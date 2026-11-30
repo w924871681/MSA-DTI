@@ -1,0 +1,5 @@
+# Data Availability — text for the paper
+
+The MSA-DTI final reproduction package is available from the [MSA-DTI repository](https://github.com/w924871681/MSA-DTI), through its [v1.1 release](https://github.com/w924871681/MSA-DTI/releases/tag/v1.1). It contains the article and supplementary sources and PDFs, final figures and available plotting scripts, frozen evaluation inputs and records, source checkpoints, reproduction code, and verification scripts. The accompanying status report distinguishes computations rerun for release verification from replay of frozen artifacts and steps not rerun; it does not claim complete retraining from raw data. The original Bitbrains fastStorage trace is available from the Grid Workloads Archive, Microsoft provides the Azure V2 trace and its schema, and the UFCG OpenStack private cloud dataset is available on Mendeley Data. Retain the existing provider citations in the LaTeX version.
+
+The release version remains v1.1 at the author’s request; the recommended asset name is MSA-DTI_final_reproduction.zip. Publication must finish successfully before this wording is used as a statement of public availability.

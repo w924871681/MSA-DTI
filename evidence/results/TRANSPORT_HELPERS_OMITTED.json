@@ -1,0 +1,17 @@
+[
+  {
+    "path": "baselines/original/r02_20261115/src/remote.py",
+    "sha256": "f3f922bba671820b6608c7b828efb3832dc726ecf67b6640201049a6dc5c9c11",
+    "reason": "non-numerical transport helper omitted"
+  },
+  {
+    "path": "baselines/original/r06_20261115/src/remote.py",
+    "sha256": "b5df558841024150fac3de314c7b1b6250d5ce39f088cd87bf41a8161ddc1e75",
+    "reason": "non-numerical transport helper omitted"
+  },
+  {
+    "path": "baselines/original/r04_20261115/src/remote.py",
+    "sha256": "d797d9335b0504cdeaf566c517c34620db890c21eb87cc090b1d2d2f356030c9",
+    "reason": "non-numerical transport helper omitted"
+  }
+]

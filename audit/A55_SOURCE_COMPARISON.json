@@ -1,0 +1,12 @@
+{
+  "read": true,
+  "sha": true,
+  "tensor_digest": true,
+  "require": true,
+  "write_csv": true,
+  "read_profiles": true,
+  "confirm_panel": true,
+  "verify_case": true,
+  "count_wins": true,
+  "aggregate_unchanged_except_explicit_reference_resolution": true
+}

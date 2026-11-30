@@ -1,0 +1,23 @@
+{
+ "verified_projects": 4,
+ "eligible_vms": 14,
+ "selection_and_rank_match": true,
+ "no_byte_from_cpu_member_requested": true,
+ "publisher_archive_digest_only": true,
+ "first_paper_known_azure_manifest_sha": "4b82ac00c6aba575977c3a13ffcfbe9e39b2bfd7bde46c1a314bf008f908be02",
+ "known_manifest_name": "https://github.com/Azure/AzurePublicDataset/blob/master/AzurePublicDatasetLinksV2.txt",
+ "vm_previous_scope": {
+  "directories": 8250,
+  "code_and_manifests": 8655,
+  "source_name_hits": [],
+  "source_content_hits": []
+ },
+ "note": "A named-source inventory cannot resolve unpublished repacks. Different private operator and dated collection are affirmative site provenance.",
+ "objects": {
+  "directory.json": "575595e029bbeae7e30161ba0fe5c39159d4e3504620002ba66b489ef5c2f7b1",
+  "roster_receipt.json": "be787dcf8bfcba1d68df923b188625a7bef59af079f5b64ef1dfac958b33050b",
+  "prior_manifest_scan.json": "07fb1340cca034c20a9965309ad572dab4345200623421840512b6880b04a44b",
+  "sealed_projects.csv": "4e18044cf6054cb4491ca0909a7c917333783ef7e4c887942c86f817b60b2802"
+ },
+ "code": "4079b3aa41ee5bb8c686d64082130a219ca6be80944866d379b1ad61f1e4034e"
+}

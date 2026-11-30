@@ -1,0 +1,188 @@
+{
+  "cohort": "rnd6",
+  "project": "rnd:499",
+  "intake": "2013-08",
+  "VM": "rnd:499",
+  "slug": "rnd499_H4_K20",
+  "H": 4,
+  "K": 20,
+  "T": 1559,
+  "B": 621,
+  "seed": 3713217443,
+  "prefix_hash": "16e627eedd64f93c0c371fb24b9ffd5c6a668ebb64a57a8d37148a415e4a468e",
+  "selections": {
+    "tight": {
+      "NTKQ": 61,
+      "ZeroStep": 32,
+      "MSA": 32,
+      "FullVal": 32,
+      "NTKP": 32,
+      "PairKNN": 55,
+      "R44": 55
+    },
+    "medium": {
+      "NTKQ": 61,
+      "ZeroStep": 32,
+      "MSA": 32,
+      "FullVal": 32,
+      "NTKP": 32,
+      "PairKNN": 55,
+      "R44": 55
+    },
+    "loose": {
+      "NTKQ": 61,
+      "ZeroStep": 32,
+      "MSA": 32,
+      "FullVal": 32,
+      "NTKP": 32,
+      "PairKNN": 55,
+      "R44": 55
+    }
+  },
+  "standalone_cpu_weights": [
+    [
+      0.25,
+      0.75,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -0.042900980473473384,
+      0.985071498532246,
+      -0.001438577562497121,
+      -0.0024071279642248486,
+      7.451422090047814e-05
+    ],
+    [
+      0.25,
+      0.75,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "standalone_cpu_actions": [
+    "level0_1_0.25",
+    "level0_1_0.5",
+    "mean5_ridge1.0",
+    "level0_1_0.25"
+  ],
+  "archs": {
+    "32": {
+      "arch": 32,
+      "family": "TCN",
+      "source_sha": "982a8de571572d9f1057231687b6a6e1547bc77ec33177afd1041807c8362b53",
+      "base_name": "b50",
+      "base_pt": "outputs/prefix_tasks/rnd6/rnd499_H4_K20/A32_base02.pt",
+      "base_sha": "f7df667a6a863f027f61912cdf37e331e02872036ce2a2f75ad4d41f576c1d59",
+      "base_tensor_sha": "4a8df8bbe723f1294e6ba05391024a7658d26dd4234fc183e2736a81e67fe474",
+      "u50_pt": "outputs/prefix_tasks/rnd6/rnd499_H4_K20/A32_u50.pt",
+      "u50_sha": "7611617816842fdd5f2a177e73ca69f24a71654f8f27c59b205bbac3b0d44c59",
+      "r64_npz": "outputs/prefix_tasks/rnd6/rnd499_H4_K20/A32_r64_heads.npz",
+      "r64_sha": "2526c48e09c459869e62d0258a6da434e13d4e5d32380f9a7a530e36de2fb614",
+      "routed": {
+        "low1": {
+          "j": 2,
+          "width": 1,
+          "feature": 3,
+          "scale": 1.0,
+          "state_sha": "6f2ed02ecdc1c5cdfc31823df1e8946135acdf5048d6af12759e805ff9ed8a6e"
+        },
+        "low5": {
+          "j": 2,
+          "width": 5,
+          "feature": 10,
+          "scale": 1.0,
+          "state_sha": "82df81ce5dfbce9450ba88befd023b6cc1f505433fed198c5728a653b79dde44"
+        }
+      },
+      "bodies": {
+        "base02_early": "orig",
+        "orig_full_rows": "orig",
+        "external_full_rows": "external",
+        "unrestricted_full": "external",
+        "native_channel": "low1"
+      }
+    },
+    "55": {
+      "arch": 55,
+      "family": "GRU",
+      "source_sha": "9f06a192313f050783c442b9cdc134857e63280f30acad94ecaa18f6544b32d0",
+      "base_name": "b25",
+      "base_pt": "outputs/prefix_tasks/rnd6/rnd499_H4_K20/A55_base02.pt",
+      "base_sha": "c831121d746658b9a44ff742fa586910c32227f3292d1f1c3008ef8daa566986",
+      "base_tensor_sha": "4bb786c09b2261852e4f2f5975312aeb30c14da0d32764af98265e158a33fca7",
+      "u50_pt": "outputs/prefix_tasks/rnd6/rnd499_H4_K20/A55_u50.pt",
+      "u50_sha": "138e1cb7d5660c7ce2f97177ceeedfd6e69e8332f427a99586ec0d672ea231cb",
+      "r64_npz": "outputs/prefix_tasks/rnd6/rnd499_H4_K20/A55_r64_heads.npz",
+      "r64_sha": "da45a74854e69fd10f8b69136da0bc9ad184a0f753b37d0311fee767bd9aa0f1",
+      "routed": {
+        "low1": {
+          "j": 9,
+          "width": 1,
+          "feature": 3,
+          "scale": 0.05,
+          "state_sha": "27afe4cd1a32e458df692e712aa0694a7f5fbcb332ab211cfcc091f2fd5e8510"
+        },
+        "low5": {
+          "j": 9,
+          "width": 5,
+          "feature": 10,
+          "scale": 0.05,
+          "state_sha": "b470d49dc96336c1b154bc68387ed4b97ca280aa5e404a1798ef68d8a2518468"
+        }
+      },
+      "bodies": {
+        "base02_early": "orig",
+        "orig_full_rows": "orig",
+        "external_full_rows": "external",
+        "unrestricted_full": "external",
+        "native_channel": "low1"
+      }
+    },
+    "61": {
+      "arch": 61,
+      "family": "GRU",
+      "source_sha": "f6549c259f6f85d89790218a149fec84702f270cb26f394f1a76ab6b6afbfb1a",
+      "base_name": "b10",
+      "base_pt": "outputs/prefix_tasks/rnd6/rnd499_H4_K20/A61_base02.pt",
+      "base_sha": "f80e8561721277d6c6a3a39f07abb17436b955fbbee58c49658358d484f07657",
+      "base_tensor_sha": "ca771d02353eb2ed1de04be73a6d2aa3ff09080db1ce6c5baeb7770ed7e1c027",
+      "u50_pt": "outputs/prefix_tasks/rnd6/rnd499_H4_K20/A61_u50.pt",
+      "u50_sha": "cd2dbdfa923fd09f38674a8d63751f6455561e7c5de7f8b92a0dfcbc4723011e",
+      "r64_npz": "outputs/prefix_tasks/rnd6/rnd499_H4_K20/A61_r64_heads.npz",
+      "r64_sha": "e88a8dcffd224a7a56f147f88816d82642289e4534665b32b252f07740820791",
+      "routed": {
+        "low1": {
+          "j": 7,
+          "width": 1,
+          "feature": 3,
+          "scale": 0.05,
+          "state_sha": "bf0f367e04b9d5802dd32acadba0f12f29c6be6974b85a50cbd9c280d8d68488"
+        },
+        "low5": {
+          "j": 7,
+          "width": 5,
+          "feature": 10,
+          "scale": 0.05,
+          "state_sha": "d02b8ab6c4401fc47dfe5f2efa8dd0922aafa4d40da27da00c8d660c47aff631"
+        }
+      },
+      "bodies": {
+        "base02_early": "orig",
+        "orig_full_rows": "orig",
+        "external_full_rows": "external",
+        "unrestricted_full": "external",
+        "native_channel": "low1"
+      }
+    }
+  }
+}

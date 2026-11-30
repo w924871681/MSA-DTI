@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "checks": [
+    "INTERIOR_OPTIMUM_0.6_NOT_OLD_REPRESENTATIVE",
+    "TARGET_BLIND_CONDITION_REMOVAL",
+    "HELDOUT_LABEL_SENTINEL",
+    "ZERO_CORRECTION_IDENTITY",
+    "COMMON_SHIFT_INVARIANCE"
+  ],
+  "legacy": [
+    {
+      "shard": 0,
+      "index": 117,
+      "alpha": 0.37934808494949157
+    },
+    {
+      "shard": 1,
+      "index": 116,
+      "alpha": 0.13054635430451136
+    },
+    {
+      "shard": 2,
+      "index": 0,
+      "alpha": 0.01444942398504477
+    },
+    {
+      "shard": 3,
+      "index": 122,
+      "alpha": 0.6775294499474445
+    }
+  ],
+  "legacy_calibrations": 500,
+  "quadratic_error_max": 8.526512829121202e-14,
+  "toy": {
+    "ABC": [
+      4.0,
+      2.4,
+      1.44
+    ],
+    "oracle": 0.2,
+    "regions": 2,
+    "candidate_count": 24,
+    "stationary": 0.6,
+    "boundary_repairs": 0,
+    "solutions": [
+      {
+        "alpha": 0.7,
+        "risk": 0.2,
+        "regret": 0.0,
+        "pair": 0.039999999999999813,
+        "objective": 0.0,
+        "pair_lambda": 0.0,
+        "choices": [
+          [
+            1
+          ]
+        ],
+        "candidate_index": 18,
+        "legacy_representative": true
+      },
+      {
+        "alpha": 0.5999999999999999,
+        "risk": 0.2,
+        "regret": 0.0,
+        "pair": 0.0,
+        "objective": 0.0,
+        "pair_lambda": 0.1,
+        "choices": [
+          [
+            1
+          ]
+        ],
+        "candidate_index": 15,
+        "legacy_representative": false
+      }
+    ]
+  },
+  "seconds": 12.154178619384766,
+  "protocol": {
+    "path": "/dev/shm/msa_dti_paper1_r18_20261116/r34_20261118/protocol.json",
+    "sha256": "41cb333af444f5a6079dd893c7e8afdb9fa6cb79840db90f545b24b17072cdfd",
+    "bytes": 6379
+  }
+}

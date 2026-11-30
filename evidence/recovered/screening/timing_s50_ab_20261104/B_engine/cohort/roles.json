@@ -1,0 +1,287 @@
+{
+  "group": "B",
+  "raw_dataset": "GWA-T-12 Bitbrains fastStorage (one original CSV per VM)",
+  "archive_sha256": "11313f528a0cbcbe57e63162f8ae5a41a9c7e7c1a79872e294ff3c5bbaa2e671",
+  "members": [
+    {
+      "vm": "fastStorage:22",
+      "vm_sha256": "59abca8a73b01f446e74c96bc829dfc1bc56b561bdbcb47c1b438654e81b9567",
+      "member": "fastStorage/2013-8/22.csv",
+      "member_sha256": "ab479baa300ef32854aea6f8d98dfdb3b35351c723ec8cdeaebc3fab0ab879e5",
+      "native_start": 288,
+      "tier": "medium"
+    },
+    {
+      "vm": "fastStorage:71",
+      "vm_sha256": "2f43a12f957799ca84b3279a4f01403167004b21ba49f7186a21cb413ce0a004",
+      "member": "fastStorage/2013-8/71.csv",
+      "member_sha256": "d431eee61269fa89004c159dd6f16defc63ec51cf4590e856713fc4fd2de69e6",
+      "native_start": 288,
+      "tier": "medium"
+    },
+    {
+      "vm": "fastStorage:127",
+      "vm_sha256": "2d02e7bd563dfc02c72c4ec68fa829ee4cc7043d27310186f45514dd1620daec",
+      "member": "fastStorage/2013-8/127.csv",
+      "member_sha256": "da2d4149f01d6ca07c91a46bd94043c9135a587c4779267462f3617cb7e43ff6",
+      "native_start": 288,
+      "tier": "tight"
+    },
+    {
+      "vm": "fastStorage:147",
+      "vm_sha256": "aff310835e918568affdda30eea0199584b854cec4257fbe7f5d92e75280a673",
+      "member": "fastStorage/2013-8/147.csv",
+      "member_sha256": "8dec23cdb44688cdcc7b717b39b7bbdb6f49156ae09fe64b809063017abf2f8d",
+      "native_start": 288,
+      "tier": "tight"
+    },
+    {
+      "vm": "fastStorage:249",
+      "vm_sha256": "9cbf69ad151670b0cc87ced16f38cefc8d15cd8a3363fe79741e3930b0818ba0",
+      "member": "fastStorage/2013-8/249.csv",
+      "member_sha256": "259113d47645052cdb4bcd8084369bac53161f9b81071526370f5cb19260b895",
+      "native_start": 288,
+      "tier": "loose"
+    },
+    {
+      "vm": "fastStorage:292",
+      "vm_sha256": "8dd1994f5dcae74e2dabdcac359b4f085cb7f05c19ae22501b6ebe3f6ca01db2",
+      "member": "fastStorage/2013-8/292.csv",
+      "member_sha256": "3bf6b63069c02cdf0c64ec4a457c619ba38d4f22f1e1b6e8b9f3b42be9e9823a",
+      "native_start": 288,
+      "tier": "medium"
+    },
+    {
+      "vm": "fastStorage:458",
+      "vm_sha256": "7bf7947785450a97570a914d36b6e7fdc320371eda83fb1683366c4b5664c2e2",
+      "member": "fastStorage/2013-8/458.csv",
+      "member_sha256": "69a4911ef6d0bc54db55c52a7fc927992b8e7874ecd681c449f93a03aa90607b",
+      "native_start": 288,
+      "tier": "loose"
+    },
+    {
+      "vm": "fastStorage:530",
+      "vm_sha256": "568dc19dd9f1018cf1cfec71a2c19479bb2d2fd3338a65d58833b6bb2c88fd4c",
+      "member": "fastStorage/2013-8/530.csv",
+      "member_sha256": "50431f48d17a454b2925c90a08c2b724fbf6fc3cd88eabb1e77eed89641b2177",
+      "native_start": 288,
+      "tier": "loose"
+    },
+    {
+      "vm": "fastStorage:535",
+      "vm_sha256": "2631cb44ce3b0f30eea1d2c233913a1a01f3d77cef1604f5d4289d3e14301f5f",
+      "member": "fastStorage/2013-8/535.csv",
+      "member_sha256": "3e6c70ebcdc25fc554fd8cfd02424265edc03fde55f7cbe5074ff016619e285c",
+      "native_start": 288,
+      "tier": "loose"
+    },
+    {
+      "vm": "fastStorage:733",
+      "vm_sha256": "9ca1173195ebf6738da55728f111a82c45dd428239070094b8dc0ef4559f14ff",
+      "member": "fastStorage/2013-8/733.csv",
+      "member_sha256": "b391227ba83d5f3310e3d8796fa2872f2bed516d7d49a6041a83de1449dff835",
+      "native_start": 288,
+      "tier": "medium"
+    },
+    {
+      "vm": "fastStorage:895",
+      "vm_sha256": "da2e46ba5fea7d8b6ec389ec31e114ca660e4e541423511c1be336684628e7ed",
+      "member": "fastStorage/2013-8/895.csv",
+      "member_sha256": "fb0d583883b389014f8ffa145d4323be1b3154c6e9626c6e4bb1578cf53753f9",
+      "native_start": 288,
+      "tier": "loose"
+    },
+    {
+      "vm": "fastStorage:968",
+      "vm_sha256": "caf658b65e77ad6e04edc41ed84fd2c253992fba1b7376d726fc4d3e6feaab6a",
+      "member": "fastStorage/2013-8/968.csv",
+      "member_sha256": "882b22a59b36521d415b7faa56f8fb8df35eb7ecc91449021c64789479f5a71a",
+      "native_start": 287,
+      "tier": "medium"
+    },
+    {
+      "vm": "fastStorage:1015",
+      "vm_sha256": "a82d9418f4ee7fa5db4e3ca57214e9a644e40bfaaf62a2961bb9a844f44648df",
+      "member": "fastStorage/2013-8/1015.csv",
+      "member_sha256": "8fd6ddb609c1a1a2e6d1eacacfbea70c9120da81ca9be3e9c6c647d26e1e7bdc",
+      "native_start": 288,
+      "tier": "tight"
+    },
+    {
+      "vm": "fastStorage:1041",
+      "vm_sha256": "d4a71855d0b45b5a25ab4d1c66a44b3d4c43a9832ccffa7364ff6c82397175b0",
+      "member": "fastStorage/2013-8/1041.csv",
+      "member_sha256": "51cfd62c655e28cbafbf1afa300a27111419933590602eff6a02d8ebcdc0c3fe",
+      "native_start": 288,
+      "tier": "loose"
+    },
+    {
+      "vm": "fastStorage:1046",
+      "vm_sha256": "c15865ef931ff1436eaaca078ab4602b9467db46308cecda5833191cb7a2ea7a",
+      "member": "fastStorage/2013-8/1046.csv",
+      "member_sha256": "1a09523df8c2c566ce99164fe0aa1043aa12a5274bffc9d0c5299f0d0ff48afd",
+      "native_start": 288,
+      "tier": "tight"
+    },
+    {
+      "vm": "fastStorage:1149",
+      "vm_sha256": "8bcf77530474d670f4259648c49e6205fc35351535beaab345cce3027920eb6e",
+      "member": "fastStorage/2013-8/1149.csv",
+      "member_sha256": "9e5b3452b4c84607d28547d12bb66bd8d9de50099617e7e4b0d2ff8d2e13f277",
+      "native_start": 288,
+      "tier": "medium"
+    },
+    {
+      "vm": "fastStorage:1171",
+      "vm_sha256": "a248699cec8f4e0fb8c438beeb35417c833cf310fafb1c11c6a8dee30126ac0c",
+      "member": "fastStorage/2013-8/1171.csv",
+      "member_sha256": "7dc9eb7f45cb13e833d070d08a4dc91630b59218027efcfff49315410ba293bc",
+      "native_start": 288,
+      "tier": "tight"
+    },
+    {
+      "vm": "fastStorage:1172",
+      "vm_sha256": "30ba5d20996e2d88ae8db64801120dae398158b82b69c2272d56f57405c78a9d",
+      "member": "fastStorage/2013-8/1172.csv",
+      "member_sha256": "fa5b94d3fe890d452314ad7c362edf0cb2d7c3ee887c5216db3fc1a5ffe4ede5",
+      "native_start": 288,
+      "tier": "tight"
+    },
+    {
+      "vm": "fastStorage:1204",
+      "vm_sha256": "c941554bcbb4b62f040f062affcd6e4d815ccb562ad7b9340f337dca107a8c05",
+      "member": "fastStorage/2013-8/1204.csv",
+      "member_sha256": "615ac21b42876bb61b30f0ecce8d0193148dac46d736100e07f8fbf312f64a40",
+      "native_start": 288,
+      "tier": "tight"
+    },
+    {
+      "vm": "fastStorage:1237",
+      "vm_sha256": "a9e01cf5b0151e95a334ff1756bfd15bf86b215a129d851e729017bebece66fe",
+      "member": "fastStorage/2013-8/1237.csv",
+      "member_sha256": "af58c9b2047fee80461449542030e3f2c35e9e6276f167cb6291ac8ccde1e4bc",
+      "native_start": 288,
+      "tier": "loose"
+    }
+  ],
+  "vm_ids": [
+    "fastStorage:22",
+    "fastStorage:71",
+    "fastStorage:127",
+    "fastStorage:147",
+    "fastStorage:249",
+    "fastStorage:292",
+    "fastStorage:458",
+    "fastStorage:530",
+    "fastStorage:535",
+    "fastStorage:733",
+    "fastStorage:895",
+    "fastStorage:968",
+    "fastStorage:1015",
+    "fastStorage:1041",
+    "fastStorage:1046",
+    "fastStorage:1149",
+    "fastStorage:1171",
+    "fastStorage:1172",
+    "fastStorage:1204",
+    "fastStorage:1237"
+  ],
+  "historical_role": "complete legacy calibration pool",
+  "selection_reason": "Existing full 20-VM role, reusable real inputs and stored adaptations; no selection by candidate loss. Prior historical exposure.",
+  "source_excluded": [
+    "fastStorage:20",
+    "fastStorage:44",
+    "fastStorage:153",
+    "fastStorage:270",
+    "fastStorage:278",
+    "fastStorage:293",
+    "fastStorage:306",
+    "fastStorage:323",
+    "fastStorage:342",
+    "fastStorage:400",
+    "fastStorage:471",
+    "fastStorage:710",
+    "fastStorage:865",
+    "fastStorage:867",
+    "fastStorage:872",
+    "fastStorage:890",
+    "fastStorage:933",
+    "fastStorage:1018",
+    "fastStorage:1050",
+    "fastStorage:1181"
+  ],
+  "a_excluded": [
+    "fastStorage:34",
+    "fastStorage:77",
+    "fastStorage:86",
+    "fastStorage:117",
+    "fastStorage:137",
+    "fastStorage:177",
+    "fastStorage:209",
+    "fastStorage:244",
+    "fastStorage:265",
+    "fastStorage:407",
+    "fastStorage:453",
+    "fastStorage:499",
+    "fastStorage:574",
+    "fastStorage:783",
+    "fastStorage:793",
+    "fastStorage:965",
+    "fastStorage:979",
+    "fastStorage:1033",
+    "fastStorage:1122",
+    "fastStorage:1157"
+  ],
+  "historic_eval_reserved": [
+    "fastStorage:80",
+    "fastStorage:164",
+    "fastStorage:171",
+    "fastStorage:250",
+    "fastStorage:281",
+    "fastStorage:313",
+    "fastStorage:344",
+    "fastStorage:466",
+    "fastStorage:514",
+    "fastStorage:559",
+    "fastStorage:587",
+    "fastStorage:604",
+    "fastStorage:657",
+    "fastStorage:660",
+    "fastStorage:680",
+    "fastStorage:709",
+    "fastStorage:741",
+    "fastStorage:778",
+    "fastStorage:848",
+    "fastStorage:917",
+    "fastStorage:943",
+    "fastStorage:1009",
+    "fastStorage:1036",
+    "fastStorage:1066",
+    "fastStorage:1140",
+    "fastStorage:1142",
+    "fastStorage:1146",
+    "fastStorage:1153",
+    "fastStorage:1222",
+    "fastStorage:1250"
+  ],
+  "all_four_roles_disjoint": true,
+  "tier_rule": "Existing source-side screening convention: [tight,medium,loose][int(SHA256(canonical VM ID),16)%3]. Assigned to B for this run; not measured hardware.",
+  "tier_vm_counts": {
+    "medium": 6,
+    "tight": 7,
+    "loose": 7
+  },
+  "active_tasks": 80,
+  "num_vms": 20,
+  "raw_prefixes_byte_identical_to_legacy_files": 80,
+  "raw_check_payloads_byte_identical_to_legacy_files": 80,
+  "new_adaptation_scoring_uses_role": "B",
+  "note": "B uses legacy calibration VM identities. Do not reuse them as C, D, or E of the new protocol. The rolling check starts at origin T; all scored future labels lie after T. Prefix and check live in separate directories. Stage B is offline development, not final testing.",
+  "historical_input_sha256": {
+    "paper\\data\\data_roles.json": "6c4f4a88bf35a41b169fa5f0ccb3e7915cd3852be8f739af706c13dd6b7b8240",
+    "protocol\\target_tasks.json": "b91ecfe3970b52d284edbb69817b94c42adabb859592bd10f1a1764021c5552a",
+    "data\\bitbrains\\data\\source_normalization.json": "552ec54c8cf3e7fc79974fe29a6339f4ba12a5ee182a924c4d8a7220e9f56023",
+    "expected\\target_binary_hashes.json": "5e9bfb3b0d5be0f35a9491f74fadd97999fa595ce7bacfbeea7ff419f1a30ded"
+  },
+  "stage_a_role_manifest_sha256": "36642993cfffc25f7e5cd02db4646a80c370f3590ea269e28f19a351a1319a5d"
+}

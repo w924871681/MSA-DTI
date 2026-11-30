@@ -61,7 +61,7 @@ def prepare(raw: Path) -> None:
     print(f"Prepared Bitbrains cohorts under {RUN.resolve()}")
 
 
-def run_native_source(stage: str) -> None:
+def run_native_source(stage: str, archs=None, horizons=(1, 4), compare_dir=None) -> None:
     if not (RUN / "prepared.json").is_file():
         raise RuntimeError("Run `python code/train.py prepare --bitbrains PATH` first.")
     sys.path.insert(0, str(ORIGINAL / "src"))
@@ -71,6 +71,14 @@ def run_native_source(stage: str) -> None:
     if stage == "c1":
         for h in (1, 4):
             st.train_c1({"H": h, "id": f"c1_H{h}"})
+    elif stage == "paper":
+        for h in horizons:
+            st.paper_source({
+                "H": h,
+                "id": f"paper_H{h}",
+                "arch_ids": archs,
+                "compare_dir": compare_dir,
+            })
     elif stage == "medet":
         for h in (1, 4):
             st.medet({"H": h, "id": f"medet_H{h}"})
@@ -82,19 +90,50 @@ def run_native_source(stage: str) -> None:
         raise ValueError(f"Unsupported stage: {stage}")
 
 
+def check_source_assets(weights_dir: Path) -> int:
+    """Verify frozen bank checkpoints without training or touching target data."""
+    os.environ.setdefault("MSADTI_OUTPUT", str(CODE / "native" / "results"))
+    sys.path.insert(0, str(CODE / "native" / "src"))
+    from msa_dti_native import source_training as st  # noqa: E402
+
+    result = st.verify_source_assets(weights_dir)
+    out = RUN / "source_asset_check.json"
+    _write_json(out, result)
+    print(
+        f"Source assets: {result['status']} ({result['checked']} checkpoints, "
+        f"{len(result['failures'])} failures) -> {out.resolve()}"
+    )
+    return 0 if result["status"] == "PASS" else 1
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "stage",
-        choices=["prepare", "c1", "medet", "hmeta", "teacher", "all"],
-        help="prepare: build verified Bitbrains cohorts; c1/medet/hmeta/teacher/all: source training.",
+        choices=["prepare", "c1", "paper", "medet", "hmeta", "teacher", "check-source", "all"],
+        help=(
+            "prepare: build verified Bitbrains cohorts; paper: 66x2 source models with the "
+            "50-epoch recipe; c1: legacy release entry (not the paper recipe); "
+            "check-source: verify frozen bank checkpoint identities; all: legacy pipeline."
+        ),
     )
     parser.add_argument("--bitbrains", type=Path, help="Path to GWA-T-12 fastStorage.zip")
+    parser.add_argument("--weights-dir", type=Path,
+                        help="Directory with published checkpoints (for check-source/paper comparison)")
+    parser.add_argument("--archs", type=int, nargs="+",
+                        help="Architecture indices for the paper recipe (default: all 66)")
+    parser.add_argument("--horizons", type=int, nargs="+", choices=(1, 4), default=[1, 4],
+                        help="Horizons for the paper recipe (default: 1 4)")
     args = parser.parse_args()
 
-    if args.stage in ("prepare", "all"):
+    if args.stage == "check-source":
+        if args.weights_dir is None:
+            parser.error("--weights-dir PATH is required for check-source")
+        return check_source_assets(args.weights_dir.resolve())
+
+    if args.stage in ("prepare", "all", "paper"):
         if args.bitbrains is None:
-            parser.error("--bitbrains PATH_TO_FASTSTORAGE_ZIP is required for prepare/all")
+            parser.error("--bitbrains PATH_TO_FASTSTORAGE_ZIP is required for prepare/all/paper")
         prepare(args.bitbrains.resolve())
         if args.stage == "prepare":
             return 0
@@ -102,7 +141,12 @@ def main() -> int:
         for sub in ("c1", "teacher", "medet", "hmeta"):
             run_native_source(sub)
         return 0
-    run_native_source(args.stage)
+    run_native_source(
+        args.stage,
+        archs=args.archs,
+        horizons=tuple(args.horizons),
+        compare_dir=args.weights_dir,
+    )
     return 0
 
 

@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-22T18:32:20.131245+00:00",
+ "protocol": "a37c3af5a28198ace4d1c0576dc15d97b6687854fbdf20c650dca5d9518e4d6f",
+ "source": "9bea712c7ba2ef8a718bf7a620ef69fc511f966e624d24ff3cedeb7423209389",
+ "doi": "10.17632/trvb5k4x5m.2",
+ "archive_dir_sha": "82de9fadf4e8d9eaec636859775aa7ed7333e4e99d4e27d8a652c5b06766f4bd",
+ "file_sha": {
+  "sealed_calendar_projects.csv": "3813de6437a2c51bc13a7096eaca2950291d4f2d470aa80e096d029fd35f326a",
+  "calendar_counts.csv": "0861856f6da8c005e2877d14e8cb89951f9e3095cbaf7703c2ff0f5e40841855",
+  "calendar_eligible_administrative.csv": "cb651071e030661851f7a8abc8cdc01223bb932faaca4b9926c5bcc046f69f39"
+ },
+ "ownership_rows": 14739862,
+ "original_cohort": 4,
+ "unique_projects": 27,
+ "unique_vms": 27,
+ "source_facilities": 1,
+ "intakes_prespecified": 11,
+ "months_with_new_projects": 9,
+ "previous_proof": "701dc14c570bf6f9f95156dd132cd98d771fb36a46d4932ecb4ac0a88a9a9a41",
+ "workload_bytes_requested": 0,
+ "target_evaluations": 0,
+ "published_example_selected": false
+}

@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-23T08:21:50.123139+00:00",
+  "archive_sha": "4994783a5e0cfa204273083060b4895ae4ba50ba1d24e99920fd0f68bc2cd976",
+  "member": "Dataset on Resource Allocation and Usage for a Private Cloud/servers_utilization.csv",
+  "member_crc": 2491817987,
+  "csv_header": [
+    "",
+    "id",
+    "timestamp",
+    "server_id",
+    "vcpu_utilization",
+    "ram_utilization",
+    "host_id"
+  ],
+  "value_stats": {
+    "count": 556497,
+    "min": 0.0,
+    "p50": 5.83,
+    "p95": 47.07,
+    "max": 1324.07
+  },
+  "scale_to_pct": 1.0,
+  "eligible_projects": 12,
+  "eligible_tasks": 48
+}

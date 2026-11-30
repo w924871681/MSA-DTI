@@ -87,10 +87,6 @@
     "ufcg_openstack_2024_2025": {
       "centers": 12,
       "role": "prospective_zero_tuning"
-    },
-    "bitbrains_rnd6": {
-      "centers": 6,
-      "role": "prospective_heldout_queue"
     }
   },
   "hyperparameters": {

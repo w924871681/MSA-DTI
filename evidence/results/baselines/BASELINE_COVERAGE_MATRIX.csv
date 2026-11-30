@@ -1,0 +1,6 @@
+method,rows,unique_predictions,unique_adapted_states,max_metric_error,raw_replay,representative_saved_weight_forward,online_selection,source_training,scope
+RA-direct,720,454,454,0.0,PASS,PASS,NOT RUN,NOT RUN,original research port; not the lightweight release harness
+PAVE-formula,720,448,448,0.0,PASS,PASS,NOT RUN,NOT RUN,original research port; not the lightweight release harness
+T-NAS-style,720,240,240,0.0,PASS,PASS,NOT RUN,NOT RUN,original research port; not the lightweight release harness
+H-Meta-NAS-shared,720,661,661,0.0,PASS,PASS,NOT RUN,NOT RUN,original research port; not the lightweight release harness
+LEAD-full-NTK,720,267,267,0.0,PASS,PASS,NOT RUN,NOT RUN,original research port; not the lightweight release harness

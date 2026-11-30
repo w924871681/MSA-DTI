@@ -1,0 +1,253 @@
+{
+  "stage": "E",
+  "slug": "vm313_H1_K20",
+  "H": 1,
+  "K": 20,
+  "n": 20,
+  "q": 50,
+  "seconds": 12.756908178329468,
+  "sha256": "9e3720981b69e24c5188fbf222b8e0e0d7c029aa78daccf26db1d36a0f9afc04",
+  "records": [
+    {
+      "arch": 0,
+      "blocks": [
+        "net.0",
+        "net.2",
+        "net.4"
+      ],
+      "jacobian_seconds": 0.02032756805419922,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "3fa1bcbd0b53da9605c0ac9a3d8f8bcdc4823e4ab8437cd316cb06023f3d5900"
+    },
+    {
+      "arch": 6,
+      "blocks": [
+        "net.0",
+        "net.2",
+        "net.4",
+        "net.6"
+      ],
+      "jacobian_seconds": 0.025856733322143555,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "5cfa3fc44e1936112372f34640b67de2ee0cd6cca9215d42e0fccbe8664e6aa3"
+    },
+    {
+      "arch": 8,
+      "blocks": [
+        "net.0",
+        "net.2",
+        "net.4",
+        "net.6"
+      ],
+      "jacobian_seconds": 0.026610374450683594,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "853266dc1b893690ac40020169ae5d64f819eb0d1ffb159e41d408c7b5c1a035"
+    },
+    {
+      "arch": 13,
+      "blocks": [
+        "net.0",
+        "net.3",
+        "net.6",
+        "net.9",
+        "net.12"
+      ],
+      "jacobian_seconds": 0.03177976608276367,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "981e444e199079c2d7abfceebe798e0eeeac3fb4bfc022392a9fe4555172cfe1"
+    },
+    {
+      "arch": 27,
+      "blocks": [
+        "blocks.0",
+        "blocks.1",
+        "head"
+      ],
+      "jacobian_seconds": 0.527073860168457,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "c78e5e36b37560ac739ea1e13790f44f58f31b669fab53813b4b846556ffda2f"
+    },
+    {
+      "arch": 31,
+      "blocks": [
+        "blocks.0",
+        "blocks.1",
+        "blocks.2",
+        "head"
+      ],
+      "jacobian_seconds": 0.7466695308685303,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "58732212388bf2763a7dda24024242a7f04c785b661fef8315dd29e4ee28ffba"
+    },
+    {
+      "arch": 32,
+      "blocks": [
+        "blocks.0",
+        "blocks.1",
+        "blocks.2",
+        "head"
+      ],
+      "jacobian_seconds": 0.06607270240783691,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "9937f47a1d17907e3608cec926629f3579a4193f9be620254229c55699367e49"
+    },
+    {
+      "arch": 35,
+      "blocks": [
+        "blocks.0",
+        "blocks.1",
+        "blocks.2",
+        "head"
+      ],
+      "jacobian_seconds": 0.7581393718719482,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "eef53dbac0febee645bbd2d9797239f9808cd004dcf74503b2813dfbcabbde75"
+    },
+    {
+      "arch": 40,
+      "blocks": [
+        "blocks.0",
+        "blocks.1",
+        "blocks.2",
+        "head"
+      ],
+      "jacobian_seconds": 0.06758904457092285,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "fde8dbe7a29b4977c7e083e1f011f43763472e5fbb7f1b9c7820ca0e5ac55714"
+    },
+    {
+      "arch": 45,
+      "blocks": [
+        "blocks.0",
+        "blocks.1",
+        "blocks.2",
+        "blocks.3",
+        "head"
+      ],
+      "jacobian_seconds": 1.0041308403015137,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "4ce4e511bed25d15d79e002314faf47feeaf5fec5c325b15448428b5478e9179"
+    },
+    {
+      "arch": 46,
+      "blocks": [
+        "blocks.0",
+        "blocks.1",
+        "blocks.2",
+        "blocks.3",
+        "head"
+      ],
+      "jacobian_seconds": 0.0865473747253418,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "432a188d25327627ba0385cf61457e2d049ccac5c889a89d95683c984b2cf04a"
+    },
+    {
+      "arch": 47,
+      "blocks": [
+        "blocks.0",
+        "blocks.1",
+        "blocks.2",
+        "blocks.3",
+        "head"
+      ],
+      "jacobian_seconds": 1.0286846160888672,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "4b88b9e9b68b4432d36bce3b468a6ffc99fe36dce0ed2d8b2f93e4ea726be884"
+    },
+    {
+      "arch": 50,
+      "blocks": [
+        "blocks.0",
+        "blocks.1",
+        "blocks.2",
+        "blocks.3",
+        "head"
+      ],
+      "jacobian_seconds": 0.08456802368164062,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "c79b90457521b89cb3fc3f8dffcc8cd890c42507b04e5ed2b9e5105f7c278639"
+    },
+    {
+      "arch": 54,
+      "blocks": [
+        "rnn.0",
+        "head"
+      ],
+      "jacobian_seconds": 0.9801328182220459,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "e294fac8684da7f059944084c4f3477ba005d599c480621e5573db67cada1e9b"
+    },
+    {
+      "arch": 55,
+      "blocks": [
+        "rnn.0",
+        "head"
+      ],
+      "jacobian_seconds": 1.0521912574768066,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "a6f59cb25ed3219c5bb00834ecda2c114da7ee906db313535ae310ec87d3ecef"
+    },
+    {
+      "arch": 57,
+      "blocks": [
+        "rnn.0",
+        "head"
+      ],
+      "jacobian_seconds": 1.0020549297332764,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "b78472efafc031ef3363267f098c721d4a0ef2ca488770dbee0a583bc94d2486"
+    },
+    {
+      "arch": 58,
+      "blocks": [
+        "rnn.0",
+        "head"
+      ],
+      "jacobian_seconds": 0.9944908618927002,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "37da101598e62c7e1447d4aaf6c9e2ab118e633ae9dcdd82941d8e0d8452da28"
+    },
+    {
+      "arch": 61,
+      "blocks": [
+        "rnn.0",
+        "rnn.1",
+        "head"
+      ],
+      "jacobian_seconds": 2.046515464782715,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "c300f1537bab1e5e40c0ddd706b56413e1a5d8824f8e9da35a45ae221336592b"
+    },
+    {
+      "arch": 63,
+      "blocks": [
+        "rnn.0",
+        "rnn.1",
+        "head"
+      ],
+      "jacobian_seconds": 2.072366237640381,
+      "adapt_seconds": 0.0,
+      "response_source": "not accessed for target",
+      "source_sha256": "8d9e4348f083f5b6f723db8aedab374f7410abbbb9e022e345c0c10701577611"
+    }
+  ],
+  "source_spec_sha256": "01afaed2114a30337bf69d637bd2d9e8ddc79a1fbc2428f2a5519e6d649d6dad"
+}

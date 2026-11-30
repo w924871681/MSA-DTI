@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "mode": "replay_from_frozen_prediction_panels",
+  "comparator": "S50_A55",
+  "tasks": 80,
+  "prediction_rows": 3728,
+  "retained": 19,
+  "threshold": 2,
+  "legacy_static_reference": 22,
+  "comparator_source": "sealed A_fresh/outputs/stage_a_reference.json",
+  "full_retraining": false
+}

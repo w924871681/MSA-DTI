@@ -1,13 +1,4 @@
-"""Generate publication-ready experimental figures (Fig. 5--10) and exact LaTeX tables
-(Main Tables 1--6 + Supplementary Tables S8--S11) for MSA-DTI.
-
-Layout contract (strictly aligned with the revised manuscript):
-- Sections 5.2--5.5 (Fig. 5--9, Tables 3--5): Bitbrains E primary evaluation ONLY.
-- Section 5.6 (Fig. 10, Table 6): Cross-platform External Evaluation (Azure Public Dataset V2 + UFCG 2024--2025).
-- Supplementary Material: Full 3-budget tables (Bitbrains E & Azure), Azure ablation, and Bitbrains Rnd6 prospective cohort.
-- Zero coined acronyms (no BC-ARS, no AP-NCI, no (M1)/(M2)), zero semicolons in captions or cells.
-- Reads strictly frozen CSV/JSON artifacts in code/data/.
-"""
+"""Recompute the numerical contents of the manuscript tables backed by frozen data."""
 from __future__ import annotations
 
 from collections import Counter
@@ -30,7 +21,7 @@ DATA_DIR = REPO_ROOT / "code" / "data"
 FONT_DIR = REPO_ROOT / "code" / "plotting" / "fonts"
 OUT_ROOT = REPO_ROOT / "work" / "paper"
 FIG_DIRS = [OUT_ROOT / "figures"]
-TAB_DIRS = [OUT_ROOT / "tables"]
+TAB_DIRS = [OUT_ROOT / "recomputed_tables"]
 OUT_DATA = OUT_ROOT / "audit"
 
 # Frozen audited datasets
@@ -802,19 +793,20 @@ def build_tables():
 \centering
 \footnotesize
 \setlength{\tabcolsep}{3.5pt}
-\caption{Datasets, cohort roles, and experimental settings used for primary and external evaluations.}
+\caption{Datasets and cohort roles.}
 \label{tab:setup}
 \begin{tabularx}{\linewidth}{llllY}
 \toprule
 Dataset / Cohort & Role & Centers (Tasks) & Observed Channels & Evaluation Protocol \\
 \midrule
-Bitbrains (Source, A, B) & Candidate bank construction & 60 VMs & 10 raw (25 feat.) & Frozen 19-model bank \\
-Bitbrains (C, D) & Historical records / dev & 20 + 20 VMs (160) & 10 raw (25 feat.) & Calibration (C), development (D) \\
-Bitbrains (E) & Primary evaluation & 30 VMs (120 $\times$ 3) & 10 raw (25 feat.) & Retrospective evaluation \\
-Azure Public Dataset V2 & Cross-platform external & 30 subs (120 $\times$ 3) & 1 CPU (9 missing) & Retrospective evaluation \\
-UFCG OpenStack 2024--2025 & Prospective external & 12 proj (48 $\times$ 3) & 1 vCPU (9 missing) & Prospective, fixed method \\
-\midrule
-\multicolumn{5}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\textbf{Common settings}: Lookback $L=96$, horizons $H\in\{1,4\}$, support sizes $K\in\{10,20\}$, and update cap $T=50$. \textbf{Deployment budgets} (Ops / Params): Tight ($1.5\times 10^6$ / $3\times 10^4$, 10), Medium ($5\times 10^6$ / $10^5$, 17), Loose ($20\times 10^6$ / $5\times 10^5$, 19).} \\
+Bitbrains (Source) & Source training & 20 VMs & 10 raw (25 feat.) & Source checkpoints \\
+Bitbrains (A) & Reference selection & 20 VMs (80) & 10 raw (25 feat.) & Screening reference \\
+Bitbrains (B) & Candidate screening & 20 VMs (80) & 10 raw (25 feat.) & Candidate bank construction \\
+Bitbrains (C) & Historical records & 20 VMs (80) & 10 raw (25 feat.) & Calibration \\
+Bitbrains (D) & Development & 20 VMs (80) & 10 raw (25 feat.) & Development checks \\
+Bitbrains (E) & Primary evaluation & 30 VMs (120) & 10 raw (25 feat.) & Development and evaluation \\
+Azure & External evaluation & 30 subs. (120) & CPU only & Development and evaluation \\
+UFCG & External evaluation & 12 proj. (48) & CPU only & Evaluation with a fixed method \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -886,39 +878,6 @@ Full-Val & Post-adaptation validation & Yes & Fine-tune all feasible candidates 
         return ([float(rE["MSE"]) * 1e3, float(rE["MAE"]) * 1e3, float(rE["Worst10"]) * 1e3, float(rE["CVaR10"]) * 1e3],
                 [float(rA["MSE"]) * 1e3, float(rA["MAE"]) * 1e3, float(rA["Worst10"]) * 1e3, float(rA["CVaR10"]) * 1e3])
 
-    # --- Table 3: Primary Bitbrains E Results (Medium Budget) ---
-    sub_e = ev_df[(ev_df["stage"] == "E") & (ev_df["budget"] == "medium")]
-    cpu_e_m = float(sub_e.groupby("VM")["MSE_standalone_cpu"].mean().mean()) * 1e3
-    cpu_e_c = float(sub_e["MSE_standalone_cpu"].nlargest(12).mean()) * 1e3
-
-    t3_lines = [
-        r"\begin{table}[pos=!htbp]",
-        r"\centering",
-        r"\footnotesize",
-        r"\setlength{\tabcolsep}{5pt}",
-        rf"\caption{{Prediction accuracy ($\times 10^{{-3}}$, where lower is better) and native deployment feasibility on Bitbrains E (30 VMs, 120 tasks) under the medium deployment budget ($\le 5.0\times 10^6$ Ops, $\le 10^5$ Params, 17 feasible candidates). The non-reuse linear anchor Standalone-CPU achieves MSE $={cpu_e_m:.3f}$ and CVaR-10\% $={cpu_e_c:.3f}$. Feas.\ counts tasks that satisfy both limits before any additional filtering. For rows marked $^{{\dagger}}$, errors cover all 120 tasks after restricting selection to feasible candidates.}}",
-        r"\label{tab:main_bitbrains}",
-        r"\begin{tabular}{l c rrrr}",
-        r"\toprule",
-        r"Method & Feas. & MSE & MAE & Worst-10\% & CVaR-10\% \\",
-        r"\midrule",
-    ]
-    for cn, lab in [("PT-FT", "PT-FT"), ("T-NAS-style", "T-NAS"), ("H-Meta-NAS-style（修正）", "H-Meta-NAS")]:
-        ef, _, evs, _ = extract_nat(cn, "中")
-        t3_lines.append(row_6col(lab, ef, evs))
-    for cn, lab in [("Reuse-Aware-style", r"Reuse-Aware$^{\dagger}$"),
-                    ("PAVE-style", r"PAVE$^{\dagger}$"),
-                    ("LEAD-style（完整NTK）", r"LEAD (Full-NTK)$^{\dagger}$")]:
-        ef, _, _, _ = extract_nat(cn, "中")
-        evs, _ = extract_sb(cn, "中")
-        t3_lines.append(row_6col(lab, ef, evs))
-    for cn, lab in [("零步验证选型", "Zero-step-Val"), ("全部适配后验证", "Full-Val")]:
-        evs, _ = extract_sb(cn, "中")
-        t3_lines.append(row_6col(lab, "120/120", evs))
-    evs, _ = extract_unified("MSA-DTI (Full)", "medium")
-    t3_lines.append(row_6col("MSA-DTI (Ours)", "120/120", evs, bold=True))
-    t3_lines += [r"\bottomrule", r"\end{tabular}", r"\end{table}", ""]
-    write_table_all("table3_main_bitbrains.tex", "\n".join(t3_lines))
 
     # --- Table 4: Dedicated Hardware Onboarding Cost & Zero Deployment Overhead ---
     sel_by_b = {r["budget"]: r for r in timing_sum["selection_by_budget"]}
@@ -1127,32 +1086,7 @@ Standard FT & {inst['u50_sec']:.2f} & {inst['u50_vram_mb']:.1f} & 0 / 0 & {inf['
     ).replace(r"\footnotesize", r"\supptablefont")
     write_table_all("art_table_supp_ablation_azure.tex", tab_supp_ab_azure)
 
-    # Bitbrains Rnd6 prospective cohort table (Supplementary)
-    rnd_lines = [
-        r"\begin{table}[t]",
-        r"\centering",
-        r"\supptablefont",
-        r"\setlength{\tabcolsep}{5pt}",
-        r"\caption{Evaluation on Bitbrains Rnd6 after method freezing (6 VMs, 24 medium tasks and 72 deployments).}",
-        r"\label{tab:supp_rnd6}",
-        r"\begin{tabular}{l r rrrr}",
-        r"\toprule",
-        r"Method & Norm.\ Risk & MSE ($\times 10^{-5}$) & MAE ($\times 10^{-3}$) & W-10\% ($\times 10^{-4}$) & CVaR ($\times 10^{-4}$) \\",
-        r"\midrule",
-    ]
-    for key_t1, lab, dep_col, is_ours in ext_methods:
-        r_risk = float(ext_dep[ext_dep["cohort"] == "rnd6"][dep_col].mean())
-        rr = get_ext_t1("rnd6", key_t1)
-        r_mse, r_mae, r_w10, r_cvar = float(rr["MSE"]), float(rr["MAE"]), float(rr["Worst10"]), float(rr["CVaR10"])
-        b0, b1 = (r"\textbf{", "}") if is_ours else ("", "")
-        rnd_lines.append(
-            f"{b0}{lab}{b1} & {b0}{r_risk:.4f}{b1} & {b0}{r_mse*1e5:.3f}{b1} & "
-            f"{b0}{r_mae*1e3:.3f}{b1} & {b0}{r_w10*1e4:.3f}{b1} & {b0}{r_cvar*1e4:.3f}{b1} \\\\"
-        )
-    rnd_lines += [r"\bottomrule", r"\end{tabular}", r"\end{table}", ""]
-    write_table_all("art_table_supp_rnd6.tex", "\n".join(rnd_lines))
-
-    print("OK generated all 6 main tables and 4 supplementary tables cleanly (0 semicolons, 0 coined acronyms).")
+    print("Recomputed five main and three supplementary table inputs.")
 
 
 def main():
@@ -1160,8 +1094,7 @@ def main():
 
     parser = argparse.ArgumentParser(
         description=(
-            "Regenerate MSA-DTI LaTeX tables (Tables 1-5 in final manuscript + archived legacy "
-            "table3_main_bitbrains.tex + Supplementary tables). Pass --tables-only when pairing "
+            "Recompute MSA-DTI LaTeX table inputs. Pass --tables-only when pairing "
             "with paper_figures/render_figures.py for the finalized Figs. 5-10."
         )
     )

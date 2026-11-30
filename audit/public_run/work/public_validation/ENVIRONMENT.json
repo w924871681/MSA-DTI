@@ -1,0 +1,14 @@
+{
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-6.8.0-57-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "3.0.3",
+    "torch": "2.5.1+cu121",
+    "scipy": "1.18.1",
+    "matplotlib": "3.10.9",
+    "PyMuPDF": "1.26.7"
+  },
+  "figure_python": "/run/user/1004/MSA_DTI_final_release_check/figure_env/bin/python",
+  "mode": "frozen replay + live verification/adaptation; no source retraining"
+}

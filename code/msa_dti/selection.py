@@ -9,11 +9,35 @@ consensus ranking, and direct-margin guarded switching).
 from __future__ import annotations
 
 import itertools
+import math
 from typing import Sequence
 
 import numpy as np
 
 from .config import CANDIDATE_BANK
+
+
+class NoFeasibleCandidateError(ValueError):
+    """Eq. (5)/(8): Q_c^fea is empty, so no compliant model can be instantiated."""
+
+
+class InsufficientHistoryError(ValueError):
+    """The full RGMS pipeline needs at least two historical centers for leave-one-out donors."""
+
+
+class InvalidSelectionInputError(ValueError):
+    """Input arrays or settings violate the documented selection contract."""
+
+
+def _finite(name: str, value, shape: tuple[int, ...] | None = None) -> np.ndarray:
+    arr = np.asarray(value, dtype=np.float64)
+    if shape is not None and arr.shape != shape:
+        raise InvalidSelectionInputError(f"{name}: expected shape {shape}, got {arr.shape}")
+    if arr.size == 0:
+        raise InvalidSelectionInputError(f"{name}: empty array")
+    if not np.isfinite(arr).all():
+        raise InvalidSelectionInputError(f"{name}: non-finite values")
+    return arr
 
 
 def center_scale(
@@ -23,7 +47,11 @@ def center_scale(
 ) -> float:
     """Eq. (10): Robust center scale s_c = max(median_{q in Q^fea} J_c^lin(q), floor)."""
     feas = np.asarray(feasible_order, dtype=int)
+    if feas.size == 0:
+        raise NoFeasibleCandidateError("Empty deployment-feasible set; instantiation terminates.")
     vals = np.asarray(lin_losses, dtype=np.float64)[feas]
+    if not np.isfinite(vals).all():
+        raise InvalidSelectionInputError("lin_losses: non-finite feasible value")
     return max(float(np.median(vals)), float(floor))
 
 
@@ -37,6 +65,8 @@ def history_reference_scale(
     q = np.asarray(hist_true_losses, dtype=np.float64)
     ref = np.asarray(hist_ref_scores, dtype=np.float64)
     order = np.asarray(feasible_order, dtype=int)
+    if order.size == 0:
+        raise NoFeasibleCandidateError("Empty deployment-feasible set; instantiation terminates.")
     picks = order[np.argmin(ref[:, order], axis=1)]
     chosen_losses = q[np.arange(len(q)), picks]
     return max(float(floor), float(chosen_losses.mean()))
@@ -118,6 +148,23 @@ def calibrated_scores(
     order = np.asarray(feasible_order, dtype=int)
 
     n_hist = len(x_h)
+    if n_hist < 1:
+        raise InsufficientHistoryError("Stage A requires at least one historical center.")
+    if int(k) < 1:
+        raise InvalidSelectionInputError(f"k must be a positive integer, got {k!r}")
+    if x_h.shape[1:] != x_t.shape or b_h.shape[1:] != b_t.shape or q_h.shape[1:] != b_t.shape:
+        raise InvalidSelectionInputError(
+            f"Historical target arrays do not match bank size: "
+            f"x_h{x_h.shape} b_h{b_h.shape} q_h{q_h.shape} target{x_t.shape}/{b_t.shape}"
+        )
+    for name, arr in (("target_feat17", x_t), ("target_lin_losses", b_t),
+                      ("hist_feat17", x_h), ("hist_lin_losses", b_h),
+                      ("hist_true_losses", q_h), ("hist_ref_scores", hist_ref_scores)):
+        if not np.isfinite(np.asarray(arr, dtype=np.float64)).all():
+            raise InvalidSelectionInputError(f"{name}: non-finite values")
+    if order.size == 0:
+        raise NoFeasibleCandidateError("Empty deployment-feasible set; instantiation terminates.")
+
     k_eff = min(int(k), n_hist)
 
     mu = x_h.mean(axis=(0, 1))
@@ -226,6 +273,10 @@ def pairwise_direct_margins(
     """
     ids = np.asarray(sorted_feasible_idx, dtype=int)
     n_feas = len(ids)
+    if n_feas == 0:
+        raise NoFeasibleCandidateError("Empty deployment-feasible set; instantiation terminates.")
+    if n_feas == 1:
+        return np.zeros((1, 1), dtype=np.float64)
     iu, iv = np.triu_indices(n_feas, 1)
     left, right = ids[iu], ids[iv]
 
@@ -276,6 +327,65 @@ def guarded_replacement(
     if consensus_cand != initial_cand and float(direct_margin) > 0.0:
         return int(consensus_cand)
     return int(initial_cand)
+
+
+def _validate_selection_inputs(
+    target_feat17: np.ndarray,
+    target_lin_losses: np.ndarray,
+    target_block_features: np.ndarray,
+    hist_feat17: np.ndarray,
+    hist_lin_losses: np.ndarray,
+    hist_true_losses: np.ndarray,
+    hist_ref_scores: np.ndarray,
+    hist_block_features: np.ndarray,
+    feasible_order: Sequence[int],
+    k: int,
+    alpha: float,
+    hist_loo_k: Sequence[int] | None,
+    hist_loo_alpha: Sequence[float] | None,
+    bank: Sequence[int],
+) -> tuple[int, int]:
+    x_t = np.asarray(target_feat17, dtype=np.float64)
+    if x_t.ndim != 2 or x_t.shape[0] == 0:
+        raise InvalidSelectionInputError(f"target_feat17 must be (M, 17); got {x_t.shape}")
+    m = x_t.shape[0]
+    _finite("target_feat17", x_t, (m, 17))
+    _finite("target_lin_losses", target_lin_losses, (m,))
+    _finite("target_block_features", target_block_features, (m, 8))
+    x_h = np.asarray(hist_feat17, dtype=np.float64)
+    if x_h.ndim != 3 or x_h.shape[0] < 2:
+        raise InsufficientHistoryError(
+            "The complete RGMS pipeline requires at least two historical centers "
+            f"(leave-one-center-out donors); got {x_h.shape[0] if x_h.ndim == 3 else 'non-3D input'}."
+        )
+    n = x_h.shape[0]
+    _finite("hist_feat17", x_h, (n, m, 17))
+    _finite("hist_lin_losses", hist_lin_losses, (n, m))
+    _finite("hist_true_losses", hist_true_losses, (n, m))
+    _finite("hist_ref_scores", hist_ref_scores, (n, m))
+    _finite("hist_block_features", hist_block_features, (n, m, 8))
+    order = [int(i) for i in feasible_order]
+    if not order:
+        raise NoFeasibleCandidateError("Empty deployment-feasible set; instantiation terminates.")
+    if len(set(order)) != len(order):
+        raise InvalidSelectionInputError("feasible_order contains duplicate indices")
+    if min(order) < 0 or max(order) >= m:
+        raise InvalidSelectionInputError(f"feasible_order outside [0,{m - 1}]: {order}")
+    if len(bank) < m:
+        raise InvalidSelectionInputError(f"bank has {len(bank)} entries but M={m}")
+    if int(k) != k or int(k) < 1:
+        raise InvalidSelectionInputError(f"k must be a positive integer, got {k!r}")
+    if not math.isfinite(float(alpha)) or not 0.0 <= float(alpha) <= 1.0:
+        raise InvalidSelectionInputError(f"alpha must lie in [0,1], got {alpha!r}")
+    if hist_loo_k is not None:
+        if len(hist_loo_k) != n or any(int(v) < 1 for v in hist_loo_k):
+            raise InvalidSelectionInputError("hist_loo_k must provide one positive integer per historical center")
+    if hist_loo_alpha is not None:
+        if len(hist_loo_alpha) != n or any(
+            (not math.isfinite(float(v))) or not 0.0 <= float(v) <= 1.0 for v in hist_loo_alpha
+        ):
+            raise InvalidSelectionInputError("hist_loo_alpha must lie in [0,1] for every historical center")
+    return m, n
 
 
 def select_candidate(
@@ -334,6 +444,11 @@ def select_candidate(
         for anchor, initial (PairKNN), reachable set R_c, consensus top,
         direct margin, final selected candidate, calibrated scores, and s_c.
     """
+    _validate_selection_inputs(
+        target_feat17, target_lin_losses, target_block_features,
+        hist_feat17, hist_lin_losses, hist_true_losses, hist_ref_scores,
+        hist_block_features, feasible_order, k, alpha, hist_loo_k, hist_loo_alpha, bank,
+    )
     order = [int(i) for i in feasible_order]
     n_hist = len(hist_feat17)
     loo_k = [int(k)] * n_hist if hist_loo_k is None else [int(v) for v in hist_loo_k]

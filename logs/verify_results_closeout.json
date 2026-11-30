@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-28T09:59:41Z",
+  "tiers": {
+    "tier1": {
+      "status": "PASS",
+      "artifacts": 21,
+      "deployments": 864
+    },
+    "tier2": {
+      "status": "PASS",
+      "matched": 720,
+      "max_margin_diff": 6.106226635438361e-16,
+      "seconds": 14.983740200055763
+    },
+    "tier3": {
+      "status": "PASS",
+      "fixtures": 3,
+      "device": "cpu",
+      "seconds": 3.823502099956386
+    }
+  },
+  "overall": "PASS"
+}

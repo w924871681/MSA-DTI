@@ -1,0 +1,79 @@
+{
+  "scope": "Operational scheduling observation on the single RTX 3060 Laptop GPU. This was not a controlled deployment/runtime benchmark. VM and candidate reuse mix, load and temperature varied. No same-case timing was repeated.",
+  "dispatched_third_worker_pid": 30864,
+  "third_worker_cases": [
+    {
+      "third_worker_slug": "vm1149_H1_K10",
+      "tier": "medium",
+      "new_adaptations": 32,
+      "three_worker_observed_seconds": 80.94127650000155,
+      "two_worker_comparison_slugs": [
+        "vm292_H1_K10"
+      ],
+      "two_worker_comparison_new_counts": [
+        32
+      ],
+      "two_worker_comparison_median_seconds": 46.85189270000046
+    },
+    {
+      "third_worker_slug": "vm1149_H4_K20",
+      "tier": "medium",
+      "new_adaptations": 31,
+      "three_worker_observed_seconds": 67.3145435999977,
+      "two_worker_comparison_slugs": [
+        "vm22_H4_K20"
+      ],
+      "two_worker_comparison_new_counts": [
+        31
+      ],
+      "two_worker_comparison_median_seconds": 43.432453699999314
+    },
+    {
+      "third_worker_slug": "vm1237_H1_K10",
+      "tier": "loose",
+      "new_adaptations": 50,
+      "three_worker_observed_seconds": 94.52115360000244,
+      "two_worker_comparison_slugs": [
+        "vm249_H1_K10"
+      ],
+      "two_worker_comparison_new_counts": [
+        50
+      ],
+      "two_worker_comparison_median_seconds": 59.76039789999777
+    },
+    {
+      "third_worker_slug": "vm1237_H4_K20",
+      "tier": "loose",
+      "new_adaptations": 50,
+      "three_worker_observed_seconds": 165.72205089999989,
+      "two_worker_comparison_slugs": [
+        "vm249_H4_K20"
+      ],
+      "two_worker_comparison_new_counts": [
+        49
+      ],
+      "two_worker_comparison_median_seconds": 65.66054169999916
+    }
+  ],
+  "two_workers_observed_before_trial": {
+    "start": "2026-11-03T18:30:03",
+    "end": "2026-11-03T18:38:22",
+    "minutes": 8.307834136486054,
+    "average_active_case_workers": 1.9983722164047064,
+    "approx_feasible_rows_per_minute": 120.15972807666382,
+    "approx_new_50_step_adaptations_per_minute": 89.05571710455942
+  },
+  "three_workers_observed_active_trial": {
+    "start": "2026-11-03T18:38:22",
+    "end": "2026-11-03T18:45:10",
+    "minutes": 6.80915253162384,
+    "average_active_case_workers": 2.999621247768287,
+    "approx_feasible_rows_per_minute": 101.17576833481372,
+    "approx_new_50_step_adaptations_per_minute": 74.59239098786419
+  },
+  "boundary_estimation": "Rate through each window weights a straddling task by its fraction of worker elapsed time. Start/end inferred from atomic score-file timestamp and per-case elapsed time.",
+  "approximate_concurrency_adjusted_throughput_ratio_for_matched_tasks": 0.7920653649462688,
+  "initial_cli_trial": "One additional launch exited during argument parsing before doing any model computation. Four following cases succeeded.",
+  "decision": "Do not dispatch another third-worker batch. Keep the two original disjoint workers running.",
+  "separate_science_outputs": true
+}

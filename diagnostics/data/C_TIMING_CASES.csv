@@ -1,0 +1,13 @@
+stage,VM,slug,H,K
+E,fastStorage:1009,vm1009_H1_K10,1,10
+E,fastStorage:1009,vm1009_H4_K20,4,20
+E,fastStorage:1036,vm1036_H1_K10,1,10
+E,fastStorage:1036,vm1036_H4_K20,4,20
+E,fastStorage:1066,vm1066_H1_K10,1,10
+E,fastStorage:1066,vm1066_H4_K20,4,20
+azure,+fWkA+VxMUL0kCkbjfkGcPm/IldATGJ1LoVJysqRM42SPlRaL2QqGOixbx+x7PmC,32e1fb55169fbff0_H1_K10,1,10
+azure,+fWkA+VxMUL0kCkbjfkGcPm/IldATGJ1LoVJysqRM42SPlRaL2QqGOixbx+x7PmC,32e1fb55169fbff0_H4_K20,4,20
+azure,0ZF4WygcQgzsFf+UbyjNpdYci1IQjzJlBimy7u0TMR9DJsjDecmmxo5VJRQvwHnl,0a49b5c19f8a734e_H1_K10,1,10
+azure,0ZF4WygcQgzsFf+UbyjNpdYci1IQjzJlBimy7u0TMR9DJsjDecmmxo5VJRQvwHnl,0a49b5c19f8a734e_H4_K20,4,20
+azure,4hranm/Zz7t0RO+jAMKswBfwjcT14RW5/HDP5Jx9LCLTD3GbpYZSz/vNfGkgel3b,679f41b1e6b4b9c5_H1_K10,1,10
+azure,4hranm/Zz7t0RO+jAMKswBfwjcT14RW5/HDP5Jx9LCLTD3GbpYZSz/vNfGkgel3b,679f41b1e6b4b9c5_H4_K20,4,20

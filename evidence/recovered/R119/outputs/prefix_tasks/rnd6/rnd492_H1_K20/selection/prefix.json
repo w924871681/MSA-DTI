@@ -1,0 +1,13 @@
+{
+  "case": {
+    "VM": "rnd:492",
+    "slug": "rnd492_H1_K20",
+    "H": 1,
+    "K": 20,
+    "T": 1557,
+    "B": 625,
+    "seed": 2723332377,
+    "prefix_hash": "1dbd568166c2d97c8603d6587dbe42e873fa37ec5b0dde865dc380bd02e22639"
+  },
+  "prefix_npz": "50cc0dbc97ac16fa424cfd4d9a65e59712558148971c5780f1dd66c6cb688187"
+}

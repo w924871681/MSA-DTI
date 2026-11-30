@@ -1,0 +1,2 @@
+project,n_routed_gru,n_worse,mse_native_mean,mse_output_calib_mean,mean_deployment_pct_change,pooled_mean_mse_pct_change,pre_decision_peak_pct
+806d9d4e0ed644369a694fea8cc02576,6,6,0.16375358433573486,0.15240425980165342,7.502960312326541,7.446855192139656,413.8

@@ -1,0 +1,9 @@
+usage: run_targets.py [-h] [--dataset {bitbrains,azure}]
+                      [--bitbrains BITBRAINS] [--weights-dir WEIGHTS_DIR]
+                      [--budgets {tight,medium,loose} [{tight,medium,loose} ...]]
+                      [--tasks TASKS] [--device DEVICE]
+                      [--source-mode {frozen,retrained}]
+                      [--output-dir OUTPUT_DIR] [--seal-dir SEAL_DIR]
+                      [--decision-only] [--allow-azure-logical-fallback]
+                      [--verify-fixture]
+run_targets.py: error: --weights-dir PATH is required for full target instantiation

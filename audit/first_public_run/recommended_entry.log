@@ -1,0 +1,454 @@
+[Tier 1 PASS] 21 frozen artifacts, 720 Bitbrains E/Azure and 144 UFCG deployments, and benchmark metrics verified.
+[Tier 2 PASS] Live RGMS selection matched 720/720 dev deployments (q_init=720/720, q_top=720/720, pick=720/720, max|margin_diff|=6.11e-16, 8.69s).
+[Tier 3 PASS] Live SPA adaptation matched 3/3 frozen Bitbrains E instances on cpu (exact j*, body, families, actions, topology invariance +0/+0, MSE rel<1e-4, 1.00s).
+ALL VERIFICATION TIERS PASSED.
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:57: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return frame.set_index("slug", verify_integrity=True).sort_index()
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:118: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  c = read("C_TIMING_RAW.csv").set_index(cols,verify_integrity=True)
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:119: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  z = read("C_ZERO256_RAW.csv").set_index(cols,verify_integrity=True)
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:120: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  refs = read("C_FROZEN_SELECTORS.csv").set_index(cols,verify_integrity=True)
+/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/diagnostics/reproduce.py:130: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  summary = read("C_TIMING_SUMMARY.csv").set_index("budget",verify_integrity=True)
+Supplementary diagnostic verification PASS (A, B, C, D).
+{"status": "PASS", "mode": "replay_from_frozen_prediction_panels", "comparator": "S50_A55", "tasks": 80, "prediction_rows": 3728, "retained": 19, "threshold": 2, "legacy_static_reference": 22, "comparator_source": "sealed A_fresh/outputs/stage_a_reference.json", "full_retraining": false}
+findfont: Font family ['cursive'] not found. Falling back to DejaVu Sans.
+findfont: Generic family 'cursive' not found because none of the following families were found: Apple Chancery, Textile, Zapf Chancery, Sand, Script MT, Felipa, Comic Neue, Comic Sans MS, cursive
+Debg NOT subset; don't know how to subset; dropped
+Debg NOT subset; don't know how to subset; dropped
+Debg NOT subset; don't know how to subset; dropped
+Debg NOT subset; don't know how to subset; dropped
+findfont: Font family ['cursive'] not found. Falling back to DejaVu Sans.
+findfont: Generic family 'cursive' not found because none of the following families were found: Apple Chancery, Textile, Zapf Chancery, Sand, Script MT, Felipa, Comic Neue, Comic Sans MS, cursive
+Debg NOT subset; don't know how to subset; dropped
+Debg NOT subset; don't know how to subset; dropped
+Saved Figure 6; numerical artists unchanged.
+Main experimental figures 5-10 written to /run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/work/paper/figures
+Recomputed five main and three supplementary table inputs.
+ALL PAPER ASSETS GENERATED & AUDITED!
+Traceback (most recent call last):
+  File "/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/code/verification/verify_publication.py", line 169, in <module>
+    main()
+  File "/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/code/verification/verify_publication.py", line 164, in main
+    verify_recomputed_tables()
+  File "/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/code/verification/verify_publication.py", line 121, in verify_recomputed_tables
+    assert numerical_rows(rows(name,folder))==numerical_rows(rows(name)),name
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: table1_setup.tex
+Traceback (most recent call last):
+  File "/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/code/reproduce.py", line 61, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/code/reproduce.py", line 52, in main
+    run("code/verification/verify_publication.py", "--export")
+  File "/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/code/reproduce.py", line 14, in run
+    subprocess.run(
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/run/user/1004/MSA_DTI_final_release_check/core_env/bin/python', '-B', '/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/code/verification/verify_publication.py', '--export']' returned non-zero exit status 1.

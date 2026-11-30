@@ -1,0 +1,200 @@
+{
+  "cohort": "rnd6",
+  "project": "rnd:497",
+  "intake": "2013-08",
+  "VM": "rnd:497",
+  "slug": "rnd497_H1_K10",
+  "H": 1,
+  "K": 10,
+  "T": 1552,
+  "B": 627,
+  "seed": 3499029254,
+  "prefix_hash": "d70023249cc41dedd3fcf1d070b80ae463849d0a65778861be5a322cf3ace286",
+  "selections": {
+    "tight": {
+      "NTKQ": 32,
+      "ZeroStep": 61,
+      "MSA": 45,
+      "FullVal": 45,
+      "NTKP": 45,
+      "PairKNN": 45,
+      "R44": 45
+    },
+    "medium": {
+      "NTKQ": 32,
+      "ZeroStep": 61,
+      "MSA": 45,
+      "FullVal": 45,
+      "NTKP": 45,
+      "PairKNN": 45,
+      "R44": 45
+    },
+    "loose": {
+      "NTKQ": 32,
+      "ZeroStep": 61,
+      "MSA": 45,
+      "FullVal": 45,
+      "NTKP": 45,
+      "PairKNN": 40,
+      "R44": 40
+    }
+  },
+  "standalone_cpu_weights": [
+    [
+      0.0,
+      0.0,
+      0.75,
+      0.25,
+      0.0
+    ]
+  ],
+  "standalone_cpu_actions": [
+    "level2_3_0.75"
+  ],
+  "archs": {
+    "32": {
+      "arch": 32,
+      "family": "TCN",
+      "source_sha": "9937f47a1d17907e3608cec926629f3579a4193f9be620254229c55699367e49",
+      "base_name": "b50",
+      "base_pt": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A32_base02.pt",
+      "base_sha": "5ba5ed26711faf6ca72102c97507e794bd0bf3628afe81e0f75230cab042a247",
+      "base_tensor_sha": "cb7c8d1721fd8f15c973314895265895301d46f1d8c8d41bc41c21f5c7c44a8a",
+      "u50_pt": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A32_u50.pt",
+      "u50_sha": "1b9b9e2f517ab98d749a1bb47db3e722c7eb051dcec287fa28658f9c29cf81a9",
+      "r64_npz": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A32_r64_heads.npz",
+      "r64_sha": "6f66c65c22b43a3f113cd64521e8dcab7bc9d95eba1f8c5a6735d3538d180b39",
+      "routed": {
+        "low1": {
+          "j": 0,
+          "width": 1,
+          "feature": 3,
+          "scale": 1.0,
+          "state_sha": "a378aaca166b22acdfc025c4ebef6df0229741849448ab26a80d651ea33610dd"
+        },
+        "low5": {
+          "j": 0,
+          "width": 5,
+          "feature": 10,
+          "scale": 1.0,
+          "state_sha": "53e1152eba57e5aa56485c0fd0969aebb3d1ba4e43af9bd374d5a9909e149fe2"
+        }
+      },
+      "bodies": {
+        "base02_early": "orig",
+        "orig_full_rows": "orig",
+        "external_full_rows": "external",
+        "unrestricted_full": "external",
+        "native_channel": "low5"
+      }
+    },
+    "40": {
+      "arch": 40,
+      "family": "TCN",
+      "source_sha": "fde8dbe7a29b4977c7e083e1f011f43763472e5fbb7f1b9c7820ca0e5ac55714",
+      "base_name": "b50",
+      "base_pt": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A40_base02.pt",
+      "base_sha": "3f223bd220aba25fc518bd4aaba0a6db10db7175e9bd179fdffc7d3a1865a2aa",
+      "base_tensor_sha": "dea095b478b6a907d3cf1ffbd77e09be67853887978a90621762b633114ac7d6",
+      "u50_pt": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A40_u50.pt",
+      "u50_sha": "25c91fdeb26e4492d399b5df3b81c1b8f9c71fc2e2417d0cfff9d93278b9233e",
+      "r64_npz": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A40_r64_heads.npz",
+      "r64_sha": "e673408b1e0dfffddf4e0918d14e0d6cd95d0f3cfd8cc1cf171fa3cbc5c98b52",
+      "routed": {
+        "low1": {
+          "j": 0,
+          "width": 1,
+          "feature": 3,
+          "scale": 1.0,
+          "state_sha": "3706420d24ca02a8199d95dea39f4b7ba77eb698ee59a06d09dd25f774e2c8b8"
+        },
+        "low5": {
+          "j": 0,
+          "width": 5,
+          "feature": 10,
+          "scale": 1.0,
+          "state_sha": "7b37234bbb6931af1afe0f9cdd9160faa3fb7deb248cc93c29ed98d195acd144"
+        }
+      },
+      "bodies": {
+        "base02_early": "orig",
+        "orig_full_rows": "orig",
+        "external_full_rows": "external",
+        "unrestricted_full": "external",
+        "native_channel": "low5"
+      }
+    },
+    "45": {
+      "arch": 45,
+      "family": "TCN",
+      "source_sha": "4ce4e511bed25d15d79e002314faf47feeaf5fec5c325b15448428b5478e9179",
+      "base_name": "b25",
+      "base_pt": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A45_base02.pt",
+      "base_sha": "a2ed16879fc1cd0be262bdcb1a8a84f23f43afd7ea38622f35f6ca2784f9c562",
+      "base_tensor_sha": "cdf4535dc1c195bd610d943dfb01c4728976b20397c1c76fae375b66382952a4",
+      "u50_pt": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A45_u50.pt",
+      "u50_sha": "7d7e429d3a0bbbf96b7a06a5a124b9e83ba7345ef994c12bb0d050ef44c7f352",
+      "r64_npz": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A45_r64_heads.npz",
+      "r64_sha": "e38c1bc662dd26187945bda72f78055e11d9618d5fbc08028462becc71b00281",
+      "routed": {
+        "low1": {
+          "j": 0,
+          "width": 1,
+          "feature": 3,
+          "scale": 1.0,
+          "state_sha": "d0a2dac0d1ee7fb012a6fc3924cd4f6f6a266c0df2af2ffd7ecbc38891f0399d"
+        },
+        "low5": {
+          "j": 0,
+          "width": 5,
+          "feature": 10,
+          "scale": 1.0,
+          "state_sha": "e1d179bd9cca17c0bd80ec04bf70c4a8b76d542e13f0b2a1114184a4137d782b"
+        }
+      },
+      "bodies": {
+        "base02_early": "orig",
+        "orig_full_rows": "orig",
+        "external_full_rows": "external",
+        "unrestricted_full": "external",
+        "native_channel": "low5"
+      }
+    },
+    "61": {
+      "arch": 61,
+      "family": "GRU",
+      "source_sha": "c300f1537bab1e5e40c0ddd706b56413e1a5d8824f8e9da35a45ae221336592b",
+      "base_name": "b50",
+      "base_pt": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A61_base02.pt",
+      "base_sha": "d11e7e329f1d8085a5243968c5206a61051f14c3e70f60a7fab5546479461d9b",
+      "base_tensor_sha": "e248bef0f635e8e561091dca27d6b9b5bd8df643b100a1db533a3efb793a9b39",
+      "u50_pt": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A61_u50.pt",
+      "u50_sha": "7481ff717a8cbb62a43537e1f7db829afae445c794b291d7b288fd5fe2bb4786",
+      "r64_npz": "outputs/prefix_tasks/rnd6/rnd497_H1_K10/A61_r64_heads.npz",
+      "r64_sha": "4c32d78b37ede60814bbf7d66a0dab20e4252f834d8c1a32eee7368aca8088ab",
+      "routed": {
+        "low1": {
+          "j": 15,
+          "width": 1,
+          "feature": 3,
+          "scale": 0.05,
+          "state_sha": "ac18ff070863de0cb98b52747cbb754f0a3fd032f94b17ad2ed332f252a1657b"
+        },
+        "low5": {
+          "j": 15,
+          "width": 5,
+          "feature": 10,
+          "scale": 0.05,
+          "state_sha": "7ed808e2b21bc13105d475e54f02302295d1cb7a4b8639827f9cdb9961854cd1"
+        }
+      },
+      "bodies": {
+        "base02_early": "orig",
+        "orig_full_rows": "orig",
+        "external_full_rows": "external",
+        "unrestricted_full": "external",
+        "native_channel": "orig"
+      }
+    }
+  }
+}

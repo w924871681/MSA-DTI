@@ -37,6 +37,8 @@ def main():
         with np.load(CODE/"data/azure_series"/(slug+".npz"),allow_pickle=False) as frozen:
             np.testing.assert_array_equal(raw,frozen["raw"]);np.testing.assert_array_equal(ts,frozen["timestamp"])
         np.savez_compressed(out/(slug+".npz"),timestamp=ts,raw=raw)
-    print("Matched 30 subscriptions and 120 tasks.")
+    from prepare_azure_split import build as build_split
+    build_split()
+    print("Matched 30 subscriptions and 120 tasks; wrote prefix/tail split.")
 if __name__=="__main__":main()
 

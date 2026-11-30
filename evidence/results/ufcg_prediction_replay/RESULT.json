@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "tasks": 48,
+  "deployments": 144,
+  "new_forward_predictions": 86,
+  "max_error_to_original_metrics": 1.0408340855860843e-16,
+  "groups": [
+    {
+      "H": 1,
+      "K": 10,
+      "budget": "loose",
+      "projects": 12,
+      "raw_mean": 0.023220802226524877,
+      "normscale": 0.023220802226524836,
+      "abs_diff": 4.163336342344337e-17
+    },
+    {
+      "H": 1,
+      "K": 10,
+      "budget": "medium",
+      "projects": 12,
+      "raw_mean": 0.023220802226524877,
+      "normscale": 0.023220802226524836,
+      "abs_diff": 4.163336342344337e-17
+    },
+    {
+      "H": 1,
+      "K": 10,
+      "budget": "tight",
+      "projects": 12,
+      "raw_mean": 0.023733826738002024,
+      "normscale": 0.023733826738001996,
+      "abs_diff": 2.7755575615628914e-17
+    },
+    {
+      "H": 1,
+      "K": 20,
+      "budget": "loose",
+      "projects": 12,
+      "raw_mean": 0.02141203406940269,
+      "normscale": 0.021412034069402664,
+      "abs_diff": 2.42861286636753e-17
+    },
+    {
+      "H": 1,
+      "K": 20,
+      "budget": "medium",
+      "projects": 12,
+      "raw_mean": 0.02141203406940269,
+      "normscale": 0.021412034069402664,
+      "abs_diff": 2.42861286636753e-17
+    },
+    {
+      "H": 1,
+      "K": 20,
+      "budget": "tight",
+      "projects": 12,
+      "raw_mean": 0.023703558446305357,
+      "normscale": 0.023703558446305322,
+      "abs_diff": 3.469446951953614e-17
+    },
+    {
+      "H": 4,
+      "K": 10,
+      "budget": "loose",
+      "projects": 12,
+      "raw_mean": 0.031124185463316356,
+      "normscale": 0.031124185463316315,
+      "abs_diff": 4.163336342344337e-17
+    },
+    {
+      "H": 4,
+      "K": 10,
+      "budget": "medium",
+      "projects": 12,
+      "raw_mean": 0.03095599099527048,
+      "normscale": 0.030955990995270428,
+      "abs_diff": 5.204170427930421e-17
+    },
+    {
+      "H": 4,
+      "K": 10,
+      "budget": "tight",
+      "projects": 12,
+      "raw_mean": 0.03149490698254011,
+      "normscale": 0.03149490698254007,
+      "abs_diff": 3.469446951953614e-17
+    },
+    {
+      "H": 4,
+      "K": 20,
+      "budget": "loose",
+      "projects": 12,
+      "raw_mean": 0.02898534479839546,
+      "normscale": 0.028985344798395433,
+      "abs_diff": 2.7755575615628914e-17
+    },
+    {
+      "H": 4,
+      "K": 20,
+      "budget": "medium",
+      "projects": 12,
+      "raw_mean": 0.028944811053015915,
+      "normscale": 0.028944811053015895,
+      "abs_diff": 2.0816681711721685e-17
+    },
+    {
+      "H": 4,
+      "K": 20,
+      "budget": "tight",
+      "projects": 12,
+      "raw_mean": 0.03113617426040657,
+      "normscale": 0.031136174260406532,
+      "abs_diff": 3.8163916471489756e-17
+    }
+  ],
+  "scope": "new forward validation; historical task seals, timestamps and one-time original evaluation log are unchanged"
+}

@@ -1,0 +1,19 @@
+{
+  "run_sha256": "30e43c3edaf57de3353d1874458077e3d220cb9837979bd5faa29d06870725c6",
+  "signature": {
+    "engine_sha256": "024e525c8b0f0f427360d2b618a447977bec428b43565c4b32852307606b7250",
+    "cohort_cases_sha256": "84b416dc2fbbaa3e607afe47a1840779a77a2e053d09aea8df66ea67c4d512aa",
+    "protocol_sha256": "d007ccf0925ed8fd2ccc5aa287f2fd233cef42f07385d0e6bfc19b7ab730e59c",
+    "a_reference_sha256": "012515bbf36f05f95f5dcd5adebe7a4ead4fbb48c07419c88f9292ec80dc7034",
+    "a_resource_csv_sha256": "03dafad92c44f9b1291dc1ebe87f07bb2a943c3955e58bde4aeb01ca416fa67b",
+    "a_protocol_sha256": "71f93ce615c2a594ed373d879d1ff480c22579165d14eab8a5aa1673551b312e",
+    "normalization_sha256": "552ec54c8cf3e7fc79974fe29a6339f4ba12a5ee182a924c4d8a7220e9f56023",
+    "python": "3.12.3",
+    "torch": "2.5.1+cu121",
+    "numpy": "2.2.6",
+    "cuda": "12.1",
+    "gpu": "Tesla V100S-PCIE-32GB",
+    "check_version": "first B rolling origins starting at selection position T; complete valid horizons only"
+  },
+  "started_utc": "2026-11-04T11:56:02.939023+00:00"
+}

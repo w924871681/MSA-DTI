@@ -1,0 +1,72 @@
+--- historical/selection/screen.py
++++ code/screening.py
+@@ -10,6 +10,20 @@
+ 
+ 
+ ROOT = Path(__file__).resolve().parents[1]
++SCREENING = ROOT / "evidence/recovered/screening/timing_s50_ab_20261104"
++
++
++def resolve_reference(a_root, run, profiles):
++    """Use the sealed A-stage winner, exactly as the historical execution engine."""
++    path = a_root / "outputs/stage_a_reference.json"
++    require(sha(path) == run["signature"]["a_reference_sha256"], "Changed A reference seal")
++    reference = read(path)
++    ref_id = reference["architecture_index"]
++    for horizon in (1, 4):
++        require(profiles[ref_id, horizon][2] == reference["source_checkpoints"][f"H{horizon}"]["sha256"],
++                "A reference checkpoint differs from the sealed resource profile")
++    return ref_id
++
+ 
+ 
+ def read(path):
+@@ -144,9 +158,9 @@
+     cases = read(b_root / "cohort/cases.json")["cases"]
+     architectures = protocol["architecture_ids"]
+     threshold = protocol["rules"]["threshold"]
+-    ref_id = protocol["screening_reference"]["arch_id"]
+     specs = {s["arch_id"]: s for s in read(a_root / "inputs/architecture_space.json")}
+     profiles = read_profiles(a_root)
++    ref_id = resolve_reference(a_root, run, profiles)
+     expected = {(v, h, k) for v in protocol["vm_ids"] for h in protocol["horizons"] for k in protocol["support_windows"]}
+     require(len(cases) == len(expected) and {(c["VM"], c["H"], c["K"]) for c in cases} == expected,
+             "Incomplete or duplicated cohort")
+@@ -218,12 +232,29 @@
+     return summary
+ 
+ 
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--output", type=Path, default=ROOT / "work/screening")
++    args = parser.parse_args()
++    output = args.output.resolve()
++    protected = [ROOT / p for p in ("code", "evidence", "manuscript", "paper_figures", "diagnostics")]
++    if any(output == p.resolve() or output.is_relative_to(p.resolve()) for p in protected):
++        parser.error("Output must be outside immutable source/input directories")
++    a = SCREENING / "A_fresh"
++    b = SCREENING / "B_engine"
++    got = aggregate(b, a, SCREENING / "B_fresh/results", output)
++    for expected in [SCREENING / "B_fresh/outputs/retained_bank.json", ROOT / "code/data/screening_bank.json"]:
++        require(got == read(expected), "Screening result differs from frozen bank: " + str(expected))
++    require(got["retained_including_comparator"] == read(ROOT / "code/protocol/frozen_config.json")["candidate_bank"],
++            "Screened bank differs from the deployment bank")
++    report = dict(status="PASS", mode="replay_from_frozen_prediction_panels", comparator=got["screening_comparator"],
++                  tasks=got["tasks"], prediction_rows=got["validation_and_check_rows"],
++                  retained=got["retained_including_comparator_count"], threshold=got["threshold_per_evidence_type"],
++                  legacy_static_reference=read(b / "protocol.json")["screening_reference"]["arch_id"],
++                  comparator_source="sealed A_fresh/outputs/stage_a_reference.json", full_retraining=False)
++    (output / "verification.json").write_text(json.dumps(report, indent=2)+"\n", encoding="utf8")
++    print(json.dumps(report))
++
++
+ if __name__ == "__main__":
+-    parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--b-root", type=Path, default=ROOT)
+-    parser.add_argument("--a-root", type=Path, required=True)
+-    parser.add_argument("--results", type=Path, required=True)
+-    parser.add_argument("--output", type=Path, required=True)
+-    args = parser.parse_args()
+-    s = aggregate(args.b_root, args.a_root, args.results, args.output)
+-    print(f"{s['tasks']} tasks verified; passed {s['passing_challengers']}; retained {s['retained_including_comparator']}")
++    main()

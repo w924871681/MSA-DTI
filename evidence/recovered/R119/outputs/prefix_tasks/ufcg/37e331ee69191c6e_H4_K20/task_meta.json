@@ -1,0 +1,152 @@
+{
+  "cohort": "ufcg",
+  "project": "7b5af7dd99bb4c4fa89464ad855805a8",
+  "intake": "2024-08-01",
+  "VM": "UFCG-V2:a67ecf13-959d-4783-b3f6-3f7ee9c978ce",
+  "slug": "37e331ee69191c6e_H4_K20",
+  "H": 4,
+  "K": 20,
+  "T": 1559,
+  "B": 621,
+  "seed": 937640446,
+  "prefix_hash": "4d643190501970de3397f402802830391525e57f5352f24bcb2c8fc968ab37e3",
+  "selections": {
+    "tight": {
+      "NTKQ": 46,
+      "ZeroStep": 46,
+      "MSA": 46,
+      "FullVal": 46,
+      "NTKP": 46,
+      "PairKNN": 46,
+      "R44": 46
+    },
+    "medium": {
+      "NTKQ": 0,
+      "ZeroStep": 0,
+      "MSA": 0,
+      "FullVal": 0,
+      "NTKP": 0,
+      "PairKNN": 0,
+      "R44": 46
+    },
+    "loose": {
+      "NTKQ": 0,
+      "ZeroStep": 0,
+      "MSA": 0,
+      "FullVal": 0,
+      "NTKP": 0,
+      "PairKNN": 0,
+      "R44": 46
+    }
+  },
+  "standalone_cpu_weights": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0034000000217929483
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0034200000227428973
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0034700000192970037
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0035050000180490313
+    ]
+  ],
+  "standalone_cpu_actions": [
+    "support_mean",
+    "support_mean",
+    "support_mean",
+    "support_mean"
+  ],
+  "archs": {
+    "0": {
+      "arch": 0,
+      "family": "MLP",
+      "source_sha": "29adfde3606ae24f1ec5e5f3bcd04767636624c29cd9649956e5c27b91739536",
+      "base_name": "b50",
+      "base_pt": "outputs/prefix_tasks/ufcg/37e331ee69191c6e_H4_K20/A0_base02.pt",
+      "base_sha": "f27fe96359caebc49ce7c2b40be16cecb36dbce7915c474eafba539c3e761b15",
+      "base_tensor_sha": "11a4ea0f0061a5d6e505ea318790ec9601167c9db232f2d495359f2897729c45",
+      "u50_pt": "outputs/prefix_tasks/ufcg/37e331ee69191c6e_H4_K20/A0_u50.pt",
+      "u50_sha": "c5e6f57d9d73e9fcbf384d6110db78b3cae110229fa3709e1b6cbfda0dde5704",
+      "r64_npz": "outputs/prefix_tasks/ufcg/37e331ee69191c6e_H4_K20/A0_r64_heads.npz",
+      "r64_sha": "d5bc0c266418e0537987351e0858e9903d1e69451f0948ca87db98d6c2f6022f",
+      "routed": {
+        "low1": {
+          "j": 0,
+          "width": 1,
+          "feature": 3,
+          "scale": 1.0,
+          "state_sha": "4edfe08ca9deb2533cd37d6ade0dc2ff3e7b0f17dcf4bafe427fc6045287656f"
+        },
+        "low5": {
+          "j": 0,
+          "width": 5,
+          "feature": 10,
+          "scale": 1.0,
+          "state_sha": "fc91870d796828b1e8d37964070e5fd9bee3911d2852c1f1737a1d2c0a024fb0"
+        }
+      },
+      "bodies": {
+        "base02_early": "orig",
+        "orig_full_rows": "orig",
+        "external_full_rows": "external",
+        "unrestricted_full": "external",
+        "native_channel": "orig"
+      }
+    },
+    "46": {
+      "arch": 46,
+      "family": "TCN",
+      "source_sha": "1c4cf4de365b21c8125e527070753c0fe2b51ee4b71b0fe5c99ded4406e8f27b",
+      "base_name": "b50",
+      "base_pt": "outputs/prefix_tasks/ufcg/37e331ee69191c6e_H4_K20/A46_base02.pt",
+      "base_sha": "aed7878249846cf6a39b8fe87634721ebbf1af6c72e73ef7277b9dc018314411",
+      "base_tensor_sha": "614c94ca1c4a4df044f06a725bd6c8b880922d620c19726412e7f1f43eed89a9",
+      "u50_pt": "outputs/prefix_tasks/ufcg/37e331ee69191c6e_H4_K20/A46_u50.pt",
+      "u50_sha": "e9b67b0c20b7c6d49cb9da7938ab92b60b96fbec03d55cafc53fe909a4a2f181",
+      "r64_npz": "outputs/prefix_tasks/ufcg/37e331ee69191c6e_H4_K20/A46_r64_heads.npz",
+      "r64_sha": "cf5cfc74417ddc0198d46a0bd3665d768125b23b494eb1286d2a17ab487c5b2d",
+      "routed": {
+        "low1": {
+          "j": 1,
+          "width": 1,
+          "feature": 3,
+          "scale": 1.0,
+          "state_sha": "6cc2dbe398322c7e9c00b38c5d9e999d378efdda53d8b0d64dc2bf530972e6af"
+        },
+        "low5": {
+          "j": 1,
+          "width": 5,
+          "feature": 10,
+          "scale": 1.0,
+          "state_sha": "9039514e9114798b40ea08e7b336ed53dcd5727369e8755889e54d9f8f3a04fc"
+        }
+      },
+      "bodies": {
+        "base02_early": "orig",
+        "orig_full_rows": "orig",
+        "external_full_rows": "external",
+        "unrestricted_full": "orig",
+        "native_channel": "low1"
+      }
+    }
+  }
+}

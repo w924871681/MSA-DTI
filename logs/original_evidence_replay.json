@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "checks": {
+    "R28_response_profiles": {
+      "status": "PASS",
+      "checked": 19,
+      "candidates": 19,
+      "reconstructed_labels": 1351,
+      "prefix_sha256": "e859e42af5d555f97e09f4579d9b7eaafa2e592f1b0cb53add1eea8595bbffa2",
+      "polynomial_max_abs": 0.0,
+      "feature_tail_max_abs": 4.440892098500626e-16,
+      "shape_errors": [],
+      "clip_errors": [],
+      "trace_errors": [],
+      "q_roundoff": 1.1048158373404282e-10,
+      "choices_equal": true
+    },
+    "R28_calibration_case": {
+      "status": "PASS",
+      "interventions": 18,
+      "roots_ok": true,
+      "errors": []
+    },
+    "R14_response_cache": {
+      "status": "PASS",
+      "archives": 19,
+      "pre_q_max_abs": 8.219286189159458e-11,
+      "errors": []
+    },
+    "R34_fit_calibration": {
+      "status": "PASS",
+      "families": 4,
+      "solutions": 1032,
+      "risk_max_abs": 4.440892098500626e-16,
+      "regret_max_abs": 4.440892098500626e-16,
+      "pair_max_abs": 1.4210854715202004e-14,
+      "objective_max_abs": 8.881784197001252e-16,
+      "final_winners_checked": 6,
+      "errors": []
+    }
+  },
+  "blocked": [],
+  "failed": [],
+  "full_probe_regeneration": "BLOCKED: original R27/R28 prefix/spec/probe VM caches and complete runner state are not in this package; archived NPZ profiles are replayed instead.",
+  "full_r34_solver_replay": "BLOCKED: R33 calibration NPZ and R30/R24 state receipts are external; the archived fit arrays and solutions are replayed instead."
+}

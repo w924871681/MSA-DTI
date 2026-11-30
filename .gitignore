@@ -1,5 +1,9 @@
+/work/
+/build/
 __pycache__/
-*.py[cod]
+*.pyc
 .venv*/
-work/
-.DS_Store
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz

@@ -1,0 +1,25 @@
+\begin{table}[pos=!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\caption{Isolated single-center onboarding cost and deployed inference latency measured on a dedicated Tesla V100S-32GB GPU and single-thread CPU (mean over 12 center and task cases).}
+\label{tab:cost}
+\begin{tabular}{lrrrrr}
+\toprule
+\multicolumn{6}{l}{\textbf{Part A: One-time model selection cost by budget (wall-clock time and peak GPU VRAM)}} \\
+\midrule
+Budget (Feasible) & Zero-step-Val (s) & Full-Val (s) & \textbf{MSA-DTI Sel.\ (s)} & \textbf{Peak VRAM (MB)} & \textbf{Compliant} \\
+\midrule
+Tight (10 cand.) & 7.72 & 35.73 & \textbf{40.31} & \textbf{124.4} & \textbf{120/120} \\
+Medium (17 cand.) & 9.95 & 51.46 & \textbf{51.01} & \textbf{156.5} & \textbf{120/120} \\
+Loose (19 cand.) & 9.98 & 51.81 & \textbf{51.27} & \textbf{214.7} & \textbf{120/120} \\
+\midrule
+\multicolumn{6}{l}{\textbf{Part B: One-time adaptation cost and deployed inference latency}} \\
+\midrule
+Adaptation Rule & Onboard (s) & Peak VRAM (MB) & $\Delta$Params / $\Delta$Ops & GPU 1-win / b=256 (ms) & CPU 1-win (ms) \\
+\midrule
+Standard FT & 2.21 & 102.4 & 0 / 0 & 9.832 / 0.506 & 1.621 \\
+\textbf{MSA-DTI} & \textbf{8.02} & \textbf{106.6} & \textbf{+0 / +0} & \textbf{9.918 / 0.511} & \textbf{1.605} \\
+\bottomrule
+\end{tabular}
+\end{table}

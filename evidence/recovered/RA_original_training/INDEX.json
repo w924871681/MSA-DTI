@@ -1,0 +1,2606 @@
+[
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\config.json",
+    "return_path": "outputs/config.json",
+    "bytes": 2858,
+    "sha256": "b2ccca3208bd82f0ec356f30168bd0dbece8594cb1d387bb5cd633596389714b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\config.sha256.json",
+    "return_path": "outputs/config.sha256.json",
+    "bytes": 110,
+    "sha256": "73fd60353c942cd20a38ad834f6b34c2cbbc01a362cfe3894eb6ff93a4c2a3ac"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\source_contract_manifest.json",
+    "return_path": "outputs/source_contract_manifest.json",
+    "bytes": 10584,
+    "sha256": "5652a04eb1c71d975dbcfbf7e3ec9be77ae77d2c4d0095fb9b3ef8806ad95a84"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\training_complete.json",
+    "return_path": "outputs/training_complete.json",
+    "bytes": 15095,
+    "sha256": "f8e78c0fdc78252a95a467281059561a7d562c2587eafbfa709a7a810f5c5e2e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\training_complete.sha256.json",
+    "return_path": "outputs/training_complete.sha256.json",
+    "bytes": 121,
+    "sha256": "d8f532364cce376a9b0e92d34717badff417e9a7422a6ba0b1719782ef95552e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\vendor_manifest.json",
+    "return_path": "outputs/vendor_manifest.json",
+    "bytes": 1684,
+    "sha256": "23a3e232d7f01cefa1490ea21263ffb931c603cded6f5278840022485dda5696"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\audit_report.py",
+    "return_path": "src/audit_report.py",
+    "bytes": 15944,
+    "sha256": "3fffbf8765f94b9957ff57896d7976b612a5bb645af1c22999599648e419c4d4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\check_reuse_sources.py",
+    "return_path": "src/check_reuse_sources.py",
+    "bytes": 2076,
+    "sha256": "3f8f6a48532dcf6f795700626c05053021f3f8527593b588f444082ea1cd16e3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\continue_pipeline.py",
+    "return_path": "src/continue_pipeline.py",
+    "bytes": 720,
+    "sha256": "4db712fc0779adee8b38a8f42f6c3f2e2dd2bbdc13218676cd3a671d1aa3b42e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\diagnose_distance.py",
+    "return_path": "src/diagnose_distance.py",
+    "bytes": 3514,
+    "sha256": "e735f9a4df6dbf216d82e6daa623dec4283ceeebf31bc937d3d541da275d1556"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\diagnose_rankability.py",
+    "return_path": "src/diagnose_rankability.py",
+    "bytes": 2740,
+    "sha256": "efa9fb987ebc6da16b59c8f313b36905ceb206a1942fc948a9a43c110508acfa"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\export_remote.py",
+    "return_path": "src/export_remote.py",
+    "bytes": 2178,
+    "sha256": "ddd7e6dfdb6b1bbb65ef1c43dc2e8801bc5b0b3a835725c634d0fdb4b1ab0f97"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\recover_preparation.py",
+    "return_path": "src/recover_preparation.py",
+    "bytes": 1460,
+    "sha256": "a2c950982eb3c0b2d84835e1c88a365cfb1c6413c091302a6c78a5d3bd27fc71"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\remote_control.py",
+    "return_path": "src/remote_control.py",
+    "bytes": 3700,
+    "sha256": "019da073d682c3a5085e9311d7cb93325bf3458601ffaf9fd83f410b3e375ebf"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\remote_master.py",
+    "return_path": "src/remote_master.py",
+    "bytes": 2176,
+    "sha256": "83968ad827e2e3f564b784f32e5f61d1d761d61bb6286b4c2f7081ed3e54e5d4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\remote_worker.py",
+    "return_path": "src/remote_worker.py",
+    "bytes": 8159,
+    "sha256": "dc089b332bbff92558700c41245b08957f1ae4cc07a42d6870a0729594ca0eda"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\run.py",
+    "return_path": "src/run.py",
+    "bytes": 29979,
+    "sha256": "8f3e9556298f4aa25cdf866ac7146aba268294bb40c07d342d58c40bf2ea5458"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\run_prepare_snapshot.py",
+    "return_path": "src/run_prepare_snapshot.py",
+    "bytes": 28047,
+    "sha256": "3064dc925b79c3e9e770684399d0f85a68d153ab62f208edd8166bc7a13b4430"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\vendor\\configs.py",
+    "return_path": "src/vendor/configs.py",
+    "bytes": 1094,
+    "sha256": "5f8b6e98076cf25b3950dd5d9593aa513d917255b4e5595e19ce360704394656"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\vendor\\data.py",
+    "return_path": "src/vendor/data.py",
+    "bytes": 158,
+    "sha256": "0b534b834cb4c67f9aeeba5302e70fbaace5765eb8af0f51f0b738c0e078e6bc"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\vendor\\distance.py",
+    "return_path": "src/vendor/distance.py",
+    "bytes": 16943,
+    "sha256": "a09676b62692ca00e7bbffce63663c98920113b6cd729ae6fec11307e531d051"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\vendor\\encoder.py",
+    "return_path": "src/vendor/encoder.py",
+    "bytes": 4410,
+    "sha256": "15d7109bd8fb8a4236d17955a7917f908c43f3937fa9b7421a87a7d9522c2479"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\vendor\\ranking.py",
+    "return_path": "src/vendor/ranking.py",
+    "bytes": 3647,
+    "sha256": "275d7ae274fa6c1d951868b25c673cd4ec358b6c10506f260bf62d9b67deec74"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\src\\vendor\\__init__.py",
+    "return_path": "src/vendor/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\checkpoints\\H1_K10.json",
+    "return_path": "outputs/checkpoints/H1_K10.json",
+    "bytes": 3176,
+    "sha256": "056a370cb251c6a98e9002cb64db09c3f7caceddc82c52a58ce18cd33893f407"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\checkpoints\\H1_K10.pt",
+    "return_path": "outputs/checkpoints/H1_K10.pt",
+    "bytes": 755495,
+    "sha256": "54d226b6ac089f43842dc0e795849e11d40f1f7318348990da67aa1d511a366b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\checkpoints\\H1_K20.json",
+    "return_path": "outputs/checkpoints/H1_K20.json",
+    "bytes": 3160,
+    "sha256": "ed63d960ea581e5edef1e4b7895bfa9272cba4c17080154807fa0d3e660adece"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\checkpoints\\H1_K20.pt",
+    "return_path": "outputs/checkpoints/H1_K20.pt",
+    "bytes": 755495,
+    "sha256": "2a664a209cde04bf8a795921ff87d5e6f85ec0c4ec5f6e8d3b52570d71b6b5f9"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\checkpoints\\H4_K10.json",
+    "return_path": "outputs/checkpoints/H4_K10.json",
+    "bytes": 3165,
+    "sha256": "d4b71996ff4ac3625c77ba763eaf8d4101377166d779e26fa8a30ca42e849e31"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\checkpoints\\H4_K10.pt",
+    "return_path": "outputs/checkpoints/H4_K10.pt",
+    "bytes": 755495,
+    "sha256": "14e9a9425c34fda7a8d48d2cb5d5c8692de27a761da60902ee71541d07ddaca2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\checkpoints\\H4_K20.json",
+    "return_path": "outputs/checkpoints/H4_K20.json",
+    "bytes": 4489,
+    "sha256": "412db70d2bd9c1df9f7dedce3dcaca39d07ecec332339323f1090f190feeaaa0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\checkpoints\\H4_K20.pt",
+    "return_path": "outputs/checkpoints/H4_K20.pt",
+    "bytes": 755495,
+    "sha256": "eedae2c177e85ff410055562115b88b3ba344023643addfbcd5e11e607b197a7"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\source_H1.npz",
+    "return_path": "outputs/specs/source_H1.npz",
+    "bytes": 77044,
+    "sha256": "e63a6ce70748818a93aa72282add324765fd622c6c747b1c75b0581855d1fb61"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\source_H4.npz",
+    "return_path": "outputs/specs/source_H4.npz",
+    "bytes": 99795,
+    "sha256": "0270bf321dfd39afafa685d88ab73f2b9b8d96637d30e6f405607bf759f640fc"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\0a49b5c19f8a734e_H1_K10.npz",
+    "return_path": "outputs/specs/azure/0a49b5c19f8a734e_H1_K10.npz",
+    "bytes": 41499,
+    "sha256": "b3a1dcd68951578fd99f43c198c6d7f6a171aabde8d0a5fea9eb8ae8821e5247"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\0a49b5c19f8a734e_H1_K20.npz",
+    "return_path": "outputs/specs/azure/0a49b5c19f8a734e_H1_K20.npz",
+    "bytes": 43951,
+    "sha256": "b82742cf7b803daecf6090de8cd865c2b520bc624c981efd0499729d91e05452"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\0a49b5c19f8a734e_H4_K10.npz",
+    "return_path": "outputs/specs/azure/0a49b5c19f8a734e_H4_K10.npz",
+    "bytes": 40737,
+    "sha256": "bd994c9fc85a8ac47c619b46dddab4679eec16289647090758bb306951f166a0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\0a49b5c19f8a734e_H4_K20.npz",
+    "return_path": "outputs/specs/azure/0a49b5c19f8a734e_H4_K20.npz",
+    "bytes": 34336,
+    "sha256": "b68ce89a4ffc4b72e775fb873c3e5cb933fcddc5e4e471b22e4ec399c1f8492b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\1d38033e6b8fc283_H1_K10.npz",
+    "return_path": "outputs/specs/azure/1d38033e6b8fc283_H1_K10.npz",
+    "bytes": 50272,
+    "sha256": "a6961f9b5eb2406f3b082a33536e32fc083709c6ee675c4078c5aa22e096fca8"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\1d38033e6b8fc283_H1_K20.npz",
+    "return_path": "outputs/specs/azure/1d38033e6b8fc283_H1_K20.npz",
+    "bytes": 35017,
+    "sha256": "9bdc751d35d780ca393906cea8e5b5054a267d9b0f3117b376c821f7ffbab7af"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\1d38033e6b8fc283_H4_K10.npz",
+    "return_path": "outputs/specs/azure/1d38033e6b8fc283_H4_K10.npz",
+    "bytes": 32441,
+    "sha256": "64581afaf6639e9dd10d5a691d6c1235303a457e6604cf6a2c9e66afca495b96"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\1d38033e6b8fc283_H4_K20.npz",
+    "return_path": "outputs/specs/azure/1d38033e6b8fc283_H4_K20.npz",
+    "bytes": 39960,
+    "sha256": "f02aa9d51bad0d88bd173aa2bb79b3cb148151b4d368378935bbcefb8962900e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30082b03fc504de0_H1_K10.npz",
+    "return_path": "outputs/specs/azure/30082b03fc504de0_H1_K10.npz",
+    "bytes": 34458,
+    "sha256": "63e4b3cb84b927e17c26fe08d5498b1dd82d3318d9f028233c96ce0c751dbb3c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30082b03fc504de0_H1_K20.npz",
+    "return_path": "outputs/specs/azure/30082b03fc504de0_H1_K20.npz",
+    "bytes": 40912,
+    "sha256": "500fc4a831cc311ec1fbf1365f7695534a503199c89dee082ff51cd11eca31ab"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30082b03fc504de0_H4_K10.npz",
+    "return_path": "outputs/specs/azure/30082b03fc504de0_H4_K10.npz",
+    "bytes": 41913,
+    "sha256": "0695dad14266d3585734ad0167023c24141f52d871494b5910c6fc5d72f047f1"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30082b03fc504de0_H4_K20.npz",
+    "return_path": "outputs/specs/azure/30082b03fc504de0_H4_K20.npz",
+    "bytes": 45350,
+    "sha256": "3ea13579615fdeaf7664ca7ba1c0276493bd090cf2be5fb1f64130762ff409d5"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30411d3a8ed97123_H1_K10.npz",
+    "return_path": "outputs/specs/azure/30411d3a8ed97123_H1_K10.npz",
+    "bytes": 50048,
+    "sha256": "b071ad01374c489712961e6292f18d2bef2fac12a65dfe5a7b7af834b613d2a0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30411d3a8ed97123_H1_K20.npz",
+    "return_path": "outputs/specs/azure/30411d3a8ed97123_H1_K20.npz",
+    "bytes": 55103,
+    "sha256": "b880301971f45520220410892e0d5739d70e8989e93b4eb85f50698867c28993"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30411d3a8ed97123_H4_K10.npz",
+    "return_path": "outputs/specs/azure/30411d3a8ed97123_H4_K10.npz",
+    "bytes": 52648,
+    "sha256": "be5fa5342ea0bd203d9a37b8860bf5f6b7eeacf80cecf1f35bb375037d16f0fd"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30411d3a8ed97123_H4_K20.npz",
+    "return_path": "outputs/specs/azure/30411d3a8ed97123_H4_K20.npz",
+    "bytes": 44022,
+    "sha256": "a406e560246ce83592a0e884da7d7f557bde3d1c8d5c01e90c55209b34e9e892"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30f5a6cc717c1313_H1_K10.npz",
+    "return_path": "outputs/specs/azure/30f5a6cc717c1313_H1_K10.npz",
+    "bytes": 52542,
+    "sha256": "77661e672ca356695448d03fee9159f744705464d0816d7a6ae632ccd25004b0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30f5a6cc717c1313_H1_K20.npz",
+    "return_path": "outputs/specs/azure/30f5a6cc717c1313_H1_K20.npz",
+    "bytes": 51933,
+    "sha256": "6642f11dd5d00c3676ba0409bf507c4b37485991e8f5d5558b4f40d4e6a4ba65"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30f5a6cc717c1313_H4_K10.npz",
+    "return_path": "outputs/specs/azure/30f5a6cc717c1313_H4_K10.npz",
+    "bytes": 50121,
+    "sha256": "8403a6acb995dda9553997bf5e30645a215c23160939c1413f4b02cd06ea2e47"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\30f5a6cc717c1313_H4_K20.npz",
+    "return_path": "outputs/specs/azure/30f5a6cc717c1313_H4_K20.npz",
+    "bytes": 50907,
+    "sha256": "8eb4dbf45259e4e64fd7b2316b73d77745692f8eb961817bc1d85d2803410897"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\32e1fb55169fbff0_H1_K10.npz",
+    "return_path": "outputs/specs/azure/32e1fb55169fbff0_H1_K10.npz",
+    "bytes": 13100,
+    "sha256": "027d006beea86a6f656bb04017bd06c754e6f152c2f334e78e0ef17c4565191e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\32e1fb55169fbff0_H1_K20.npz",
+    "return_path": "outputs/specs/azure/32e1fb55169fbff0_H1_K20.npz",
+    "bytes": 19418,
+    "sha256": "c02c5a30ce92dc2998dd374d0b5f25b8a65ccab35fb7e99946840d7801019162"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\32e1fb55169fbff0_H4_K10.npz",
+    "return_path": "outputs/specs/azure/32e1fb55169fbff0_H4_K10.npz",
+    "bytes": 24574,
+    "sha256": "590e5f305c4398a8fdedc9c03336480675d6f5ad814db61d21c6d0de6d3be1d4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\32e1fb55169fbff0_H4_K20.npz",
+    "return_path": "outputs/specs/azure/32e1fb55169fbff0_H4_K20.npz",
+    "bytes": 20145,
+    "sha256": "1ef89ef8ceb2e04818ab1d87e342d25f370ce7c68ff039ec42957e4d8f3d8a03"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\3902516fdfa93544_H1_K10.npz",
+    "return_path": "outputs/specs/azure/3902516fdfa93544_H1_K10.npz",
+    "bytes": 55672,
+    "sha256": "62fa2f26edc2810a213a6a34ca123ca77552c13efa26f4ef2ead38e2566a202f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\3902516fdfa93544_H1_K20.npz",
+    "return_path": "outputs/specs/azure/3902516fdfa93544_H1_K20.npz",
+    "bytes": 55630,
+    "sha256": "b65936557aedbe26bad9a9e1d059f8edc5055c1e60eca718319802e2a27e7636"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\3902516fdfa93544_H4_K10.npz",
+    "return_path": "outputs/specs/azure/3902516fdfa93544_H4_K10.npz",
+    "bytes": 52267,
+    "sha256": "4456c5b5dc6385f72395002ada294618a0a12b4c7d402b4d3271ffaf4ce03b8a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\3902516fdfa93544_H4_K20.npz",
+    "return_path": "outputs/specs/azure/3902516fdfa93544_H4_K20.npz",
+    "bytes": 55966,
+    "sha256": "e6615112ab9f1ffb518a6148257c8784701df6f90e031c38e928e7e3ceade761"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\464da2a2135e4b2e_H1_K10.npz",
+    "return_path": "outputs/specs/azure/464da2a2135e4b2e_H1_K10.npz",
+    "bytes": 41564,
+    "sha256": "c1dbc447b615284b42c872ab318130e515ca354f72647c1543aa75835f180978"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\464da2a2135e4b2e_H1_K20.npz",
+    "return_path": "outputs/specs/azure/464da2a2135e4b2e_H1_K20.npz",
+    "bytes": 39623,
+    "sha256": "e7743f0fc663f673d83b0de1bd96aac61d335bde8c63dc0450c5b7c178138ec5"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\464da2a2135e4b2e_H4_K10.npz",
+    "return_path": "outputs/specs/azure/464da2a2135e4b2e_H4_K10.npz",
+    "bytes": 43321,
+    "sha256": "3c08dc1e8f644bad858bd67b4b83aaeb3a77ab5fde13c19225bf754e84c5fea2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\464da2a2135e4b2e_H4_K20.npz",
+    "return_path": "outputs/specs/azure/464da2a2135e4b2e_H4_K20.npz",
+    "bytes": 42638,
+    "sha256": "914a78aeb2435ca110927d32e7477fce3edd7a54ea351234f54b6e937ff23402"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\4fdf1fd3da311806_H1_K10.npz",
+    "return_path": "outputs/specs/azure/4fdf1fd3da311806_H1_K10.npz",
+    "bytes": 44453,
+    "sha256": "2f078005aeafce5c4cae4a122d866ddeef2a1a7f551f9f35bf77f6090350f042"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\4fdf1fd3da311806_H1_K20.npz",
+    "return_path": "outputs/specs/azure/4fdf1fd3da311806_H1_K20.npz",
+    "bytes": 41604,
+    "sha256": "14828452e7a5fbee4dac293cd01dbe5831948aa41805e93e3afec85710b79f69"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\4fdf1fd3da311806_H4_K10.npz",
+    "return_path": "outputs/specs/azure/4fdf1fd3da311806_H4_K10.npz",
+    "bytes": 43204,
+    "sha256": "06b24e5e8ea498c3e3bf8e268228136baada61a5c6f9f9ab3ca6c544a94a1b95"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\4fdf1fd3da311806_H4_K20.npz",
+    "return_path": "outputs/specs/azure/4fdf1fd3da311806_H4_K20.npz",
+    "bytes": 47631,
+    "sha256": "a4b9856cdd6f040acccdcbcdccd8ee7a893b308f36c0666cc07c174d4a1676ea"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\535679516dcffe91_H1_K10.npz",
+    "return_path": "outputs/specs/azure/535679516dcffe91_H1_K10.npz",
+    "bytes": 48316,
+    "sha256": "ace944b135bf31360d900f4ee39e1654b42256ac571581251a37975a4a1cfef7"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\535679516dcffe91_H1_K20.npz",
+    "return_path": "outputs/specs/azure/535679516dcffe91_H1_K20.npz",
+    "bytes": 49792,
+    "sha256": "630ce95f18c9cb9c17889b92aabc2f4c342ca20fb9da87ab1582f890afc85399"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\535679516dcffe91_H4_K10.npz",
+    "return_path": "outputs/specs/azure/535679516dcffe91_H4_K10.npz",
+    "bytes": 52921,
+    "sha256": "382f14aa21e0daa4bc970000fee282f38da1b643cd8cfb756635bfbe9653d3a9"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\535679516dcffe91_H4_K20.npz",
+    "return_path": "outputs/specs/azure/535679516dcffe91_H4_K20.npz",
+    "bytes": 51849,
+    "sha256": "0508bff354843c68f64473c60192c3eeb2c5cd42cd3d680ec30b9e2c27344dbb"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\53eb03527ad9173d_H1_K10.npz",
+    "return_path": "outputs/specs/azure/53eb03527ad9173d_H1_K10.npz",
+    "bytes": 34299,
+    "sha256": "9685d1ef44b063a933a679bbc21b515d7c2ea7bb96d40d0cc04246d43e84d6a6"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\53eb03527ad9173d_H1_K20.npz",
+    "return_path": "outputs/specs/azure/53eb03527ad9173d_H1_K20.npz",
+    "bytes": 34370,
+    "sha256": "f61c0dc5b24085ebcaadf06dd9cef09e77c71ad43d7341a78575077c3094257c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\53eb03527ad9173d_H4_K10.npz",
+    "return_path": "outputs/specs/azure/53eb03527ad9173d_H4_K10.npz",
+    "bytes": 44982,
+    "sha256": "ce58135c72452acca7d6c3153587385bc5c396b5233ca0b4a6370c873d627dfa"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\53eb03527ad9173d_H4_K20.npz",
+    "return_path": "outputs/specs/azure/53eb03527ad9173d_H4_K20.npz",
+    "bytes": 35197,
+    "sha256": "2380e16d756c1a08db9dc93b11b6129a25a99f520673198a232d3d17e3975e2a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\55b6047fa1b76ac6_H1_K10.npz",
+    "return_path": "outputs/specs/azure/55b6047fa1b76ac6_H1_K10.npz",
+    "bytes": 49957,
+    "sha256": "06662f684727ea491bbac51dbac5cde6a865b8f346f29e83443f238c284a7d68"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\55b6047fa1b76ac6_H1_K20.npz",
+    "return_path": "outputs/specs/azure/55b6047fa1b76ac6_H1_K20.npz",
+    "bytes": 55623,
+    "sha256": "edcb4336e5d2e618140baf666aea8c8dedf462c95726873910e4bf0680d7d59b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\55b6047fa1b76ac6_H4_K10.npz",
+    "return_path": "outputs/specs/azure/55b6047fa1b76ac6_H4_K10.npz",
+    "bytes": 49187,
+    "sha256": "3d38abe5a24d7443b1fe3c8fe4c5479cb747da6555090090727abd306bbd474d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\55b6047fa1b76ac6_H4_K20.npz",
+    "return_path": "outputs/specs/azure/55b6047fa1b76ac6_H4_K20.npz",
+    "bytes": 56718,
+    "sha256": "81c17a98c42e0152b16b4c6f100d6431c0a96ac561b0b7a0530eea5b03e78422"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\56e5b0cc6e6d4892_H1_K10.npz",
+    "return_path": "outputs/specs/azure/56e5b0cc6e6d4892_H1_K10.npz",
+    "bytes": 58610,
+    "sha256": "87c87281259c69c5b5015fb94002e73608b31c3fb2778d7c9ec691be259c8cd0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\56e5b0cc6e6d4892_H1_K20.npz",
+    "return_path": "outputs/specs/azure/56e5b0cc6e6d4892_H1_K20.npz",
+    "bytes": 51977,
+    "sha256": "41ca58a959344c405a1445ad39aea5b56908be6fe244bc8523f0b7a9968d9980"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\56e5b0cc6e6d4892_H4_K10.npz",
+    "return_path": "outputs/specs/azure/56e5b0cc6e6d4892_H4_K10.npz",
+    "bytes": 53164,
+    "sha256": "dd47d71c5242dd13e229c0919f12c65c02c8779f09da642538ff2f47c2b22610"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\56e5b0cc6e6d4892_H4_K20.npz",
+    "return_path": "outputs/specs/azure/56e5b0cc6e6d4892_H4_K20.npz",
+    "bytes": 54069,
+    "sha256": "0aafe968573ea69193661569f65b69bffcd6a950f84ef535ecd086d7a3cb76ce"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\61dd828ba44c7b0d_H1_K10.npz",
+    "return_path": "outputs/specs/azure/61dd828ba44c7b0d_H1_K10.npz",
+    "bytes": 44270,
+    "sha256": "a6dc2d3baef14da04c4a8cde248bbc5d5c9d5cc13de9f7257499f3d67f1f5b62"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\61dd828ba44c7b0d_H1_K20.npz",
+    "return_path": "outputs/specs/azure/61dd828ba44c7b0d_H1_K20.npz",
+    "bytes": 45323,
+    "sha256": "0d5fc7eda5d2e8958a7645ead041874cdde8ab1365b11ac58fdd31b1db59fe30"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\61dd828ba44c7b0d_H4_K10.npz",
+    "return_path": "outputs/specs/azure/61dd828ba44c7b0d_H4_K10.npz",
+    "bytes": 52827,
+    "sha256": "3bc45fd46da60a5907d4ddcafe0d64c92cfb6de1612c2f8a7e6a4fe192845a3a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\61dd828ba44c7b0d_H4_K20.npz",
+    "return_path": "outputs/specs/azure/61dd828ba44c7b0d_H4_K20.npz",
+    "bytes": 47099,
+    "sha256": "07dc98aec20c9d4a557a2356824440441bc274143e164dff9c0927fbf00ecd01"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\679f41b1e6b4b9c5_H1_K10.npz",
+    "return_path": "outputs/specs/azure/679f41b1e6b4b9c5_H1_K10.npz",
+    "bytes": 49893,
+    "sha256": "a7e36bd7709c82e8f4a1827c20f24956cf6e7f71df8ea361e255f079435335e0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\679f41b1e6b4b9c5_H1_K20.npz",
+    "return_path": "outputs/specs/azure/679f41b1e6b4b9c5_H1_K20.npz",
+    "bytes": 48206,
+    "sha256": "c64c99ebcf30d5a41f2ad1839b553b9ddbefcfae7a96c7b02cb9c86fbba8011f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\679f41b1e6b4b9c5_H4_K10.npz",
+    "return_path": "outputs/specs/azure/679f41b1e6b4b9c5_H4_K10.npz",
+    "bytes": 51102,
+    "sha256": "5bd2bd2dd314ddd6c9ae29c1651ebbeb72bd41f0eff521d8f4ee27780c08e48f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\679f41b1e6b4b9c5_H4_K20.npz",
+    "return_path": "outputs/specs/azure/679f41b1e6b4b9c5_H4_K20.npz",
+    "bytes": 52614,
+    "sha256": "499a56ad93d650cda17d440ab263760a5b3c58e4741a41e1f7d931f50b34b1d0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\690ea0acef0965c6_H1_K10.npz",
+    "return_path": "outputs/specs/azure/690ea0acef0965c6_H1_K10.npz",
+    "bytes": 53651,
+    "sha256": "249bec2acb46a0568917d374bf7b7e4e28dd766bd6b64677bd9e39a1d48f2565"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\690ea0acef0965c6_H1_K20.npz",
+    "return_path": "outputs/specs/azure/690ea0acef0965c6_H1_K20.npz",
+    "bytes": 56011,
+    "sha256": "b86e60d9185ba47c457f3fdcadbe7a912678abda6b4f866a6ee469c3822ebaa4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\690ea0acef0965c6_H4_K10.npz",
+    "return_path": "outputs/specs/azure/690ea0acef0965c6_H4_K10.npz",
+    "bytes": 52674,
+    "sha256": "553f01fc737ceb03ba42908504c45a2d7f1f67cf3269ecab260bcf87216627ff"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\690ea0acef0965c6_H4_K20.npz",
+    "return_path": "outputs/specs/azure/690ea0acef0965c6_H4_K20.npz",
+    "bytes": 57253,
+    "sha256": "c031f175042925f370449259509234ed94069e43f1ef99a464da844a288dc3a7"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7a26ab3da1d4b9d7_H1_K10.npz",
+    "return_path": "outputs/specs/azure/7a26ab3da1d4b9d7_H1_K10.npz",
+    "bytes": 53142,
+    "sha256": "3ab13ed15b179c9d5241f7154e07d943b7185dd6403fcb021e8e6ecc5202e2bd"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7a26ab3da1d4b9d7_H1_K20.npz",
+    "return_path": "outputs/specs/azure/7a26ab3da1d4b9d7_H1_K20.npz",
+    "bytes": 46726,
+    "sha256": "aa7be4dcb72dba1f2bbcc4338a021ee3dfbf10e6ce0f2c3f5daf8cff4f195559"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7a26ab3da1d4b9d7_H4_K10.npz",
+    "return_path": "outputs/specs/azure/7a26ab3da1d4b9d7_H4_K10.npz",
+    "bytes": 49301,
+    "sha256": "2a23b7e0d0a162475df801f19bc8d8de6820ca1afb424f3e4adb89969993de59"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7a26ab3da1d4b9d7_H4_K20.npz",
+    "return_path": "outputs/specs/azure/7a26ab3da1d4b9d7_H4_K20.npz",
+    "bytes": 50321,
+    "sha256": "466f0b6ee51cebdf778cd110ec1bc7387e96deee7e1479dabefa62a1740e0bd3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7cc007517668f3ab_H1_K10.npz",
+    "return_path": "outputs/specs/azure/7cc007517668f3ab_H1_K10.npz",
+    "bytes": 45653,
+    "sha256": "2a5313b472738200972bc2779dfcfb85fc613d00590b6f954d89cc69ad3377ef"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7cc007517668f3ab_H1_K20.npz",
+    "return_path": "outputs/specs/azure/7cc007517668f3ab_H1_K20.npz",
+    "bytes": 46689,
+    "sha256": "81ae35b781b90a7ffe07c24698a518c708ab2f9852271c32656cf6bd53a75c14"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7cc007517668f3ab_H4_K10.npz",
+    "return_path": "outputs/specs/azure/7cc007517668f3ab_H4_K10.npz",
+    "bytes": 42835,
+    "sha256": "6e81027152c7fd0aaef8c3d0676b83c63d0860fbbd50af6fd458c9f9ee859ab9"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7cc007517668f3ab_H4_K20.npz",
+    "return_path": "outputs/specs/azure/7cc007517668f3ab_H4_K20.npz",
+    "bytes": 53915,
+    "sha256": "f9e5a515ec9a3f5e120851019039d3c90cba2ce6cb34d6ce65c9d9cbb88bc193"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7ce2318a576f7a61_H1_K10.npz",
+    "return_path": "outputs/specs/azure/7ce2318a576f7a61_H1_K10.npz",
+    "bytes": 51341,
+    "sha256": "ee498ebf5d5dda7c0e044d031d6c04e08acd285804fbf5ee8d7dd4e9c81fb7a9"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7ce2318a576f7a61_H1_K20.npz",
+    "return_path": "outputs/specs/azure/7ce2318a576f7a61_H1_K20.npz",
+    "bytes": 52186,
+    "sha256": "38c3aa927242e6f12614865f38b6d0d0404ee02ec37508b4bc390806a5ba6ae2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7ce2318a576f7a61_H4_K10.npz",
+    "return_path": "outputs/specs/azure/7ce2318a576f7a61_H4_K10.npz",
+    "bytes": 52669,
+    "sha256": "8ebbb98ec6a9ca060e12f1857c06343996d0e18839165ea8d63e9f946211a509"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7ce2318a576f7a61_H4_K20.npz",
+    "return_path": "outputs/specs/azure/7ce2318a576f7a61_H4_K20.npz",
+    "bytes": 49818,
+    "sha256": "ef599c45c158e606dc646233de5c4c143178f80f5858edaa1121be0f801db921"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7dd7973ecc3f36fc_H1_K10.npz",
+    "return_path": "outputs/specs/azure/7dd7973ecc3f36fc_H1_K10.npz",
+    "bytes": 51074,
+    "sha256": "1451e7c3a8d093514e5dbd6b2b0d5181904ac5585b17b07b3bc1c209496cbde8"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7dd7973ecc3f36fc_H1_K20.npz",
+    "return_path": "outputs/specs/azure/7dd7973ecc3f36fc_H1_K20.npz",
+    "bytes": 40510,
+    "sha256": "fe8f5b2557ca86f01d01c2cee8b29b8cd213ebc5b66c1c64b5b4e448cff66e1f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7dd7973ecc3f36fc_H4_K10.npz",
+    "return_path": "outputs/specs/azure/7dd7973ecc3f36fc_H4_K10.npz",
+    "bytes": 46381,
+    "sha256": "14939f7364ee6804faea7e261d6eb59a70ddb57ed4a47caa520d5fd9c63674b5"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\7dd7973ecc3f36fc_H4_K20.npz",
+    "return_path": "outputs/specs/azure/7dd7973ecc3f36fc_H4_K20.npz",
+    "bytes": 47820,
+    "sha256": "057f92eb1f7fb09abc3e1456b0809df594dc7dfc21cc3a841669ec944e17f7d0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\8f490fc9ea13fc8f_H1_K10.npz",
+    "return_path": "outputs/specs/azure/8f490fc9ea13fc8f_H1_K10.npz",
+    "bytes": 46074,
+    "sha256": "189ece2bed3f1418fb1935daa32d645cf2cfb9af7b90076271ad066f6a6a8906"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\8f490fc9ea13fc8f_H1_K20.npz",
+    "return_path": "outputs/specs/azure/8f490fc9ea13fc8f_H1_K20.npz",
+    "bytes": 49137,
+    "sha256": "62c9f0089ddd74a742c154f7755dce8f72e35d959787389d9bf38df82b714a83"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\8f490fc9ea13fc8f_H4_K10.npz",
+    "return_path": "outputs/specs/azure/8f490fc9ea13fc8f_H4_K10.npz",
+    "bytes": 47583,
+    "sha256": "051f0b6e29c28114da55878a43c252a649b4200cc9626d6d075c2899e7335b50"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\8f490fc9ea13fc8f_H4_K20.npz",
+    "return_path": "outputs/specs/azure/8f490fc9ea13fc8f_H4_K20.npz",
+    "bytes": 47362,
+    "sha256": "1170b1f0b080ff70fc439b8c549614821f9285ee9eacc6195ab5d9710c3a92ec"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\916ed1a22aed8c17_H1_K10.npz",
+    "return_path": "outputs/specs/azure/916ed1a22aed8c17_H1_K10.npz",
+    "bytes": 36912,
+    "sha256": "0d1f9b829c535e6de86fe470393231c1a8b6ccc387310a259d108005c8202b6b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\916ed1a22aed8c17_H1_K20.npz",
+    "return_path": "outputs/specs/azure/916ed1a22aed8c17_H1_K20.npz",
+    "bytes": 47970,
+    "sha256": "7887321f6000ff34a790329e2e7f2ca28bd35b88683bd886da240f71bc842094"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\916ed1a22aed8c17_H4_K10.npz",
+    "return_path": "outputs/specs/azure/916ed1a22aed8c17_H4_K10.npz",
+    "bytes": 48496,
+    "sha256": "a5d5fcdbbd1f789959ec5b7131a377497dcb0102a0d25b7c7d3cbf8fcc3924ce"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\916ed1a22aed8c17_H4_K20.npz",
+    "return_path": "outputs/specs/azure/916ed1a22aed8c17_H4_K20.npz",
+    "bytes": 51312,
+    "sha256": "8f9570e525c400f42e2823281e5d426903424ff04c40a4638a805e8428f73855"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\aaae2dac5149e69b_H1_K10.npz",
+    "return_path": "outputs/specs/azure/aaae2dac5149e69b_H1_K10.npz",
+    "bytes": 33236,
+    "sha256": "49790bcedeee3d43d13a025ce7a606502d12d423f75a2955df2d332877d41d5d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\aaae2dac5149e69b_H1_K20.npz",
+    "return_path": "outputs/specs/azure/aaae2dac5149e69b_H1_K20.npz",
+    "bytes": 32328,
+    "sha256": "d15ddc88982ac7f90d6340f121cc11064ef9d75220e09e235bceb9b4ac59ac48"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\aaae2dac5149e69b_H4_K10.npz",
+    "return_path": "outputs/specs/azure/aaae2dac5149e69b_H4_K10.npz",
+    "bytes": 31672,
+    "sha256": "c69d86d729aa8cb468183e13769790a4e787ae31399f82e6167a9a4c692cefad"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\aaae2dac5149e69b_H4_K20.npz",
+    "return_path": "outputs/specs/azure/aaae2dac5149e69b_H4_K20.npz",
+    "bytes": 34787,
+    "sha256": "15272630de92d0b04a2061c7291ff2c02a9eda8bf3c0b23d1a8e7f36e4ec67ac"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\b895068e931e4032_H1_K10.npz",
+    "return_path": "outputs/specs/azure/b895068e931e4032_H1_K10.npz",
+    "bytes": 55666,
+    "sha256": "9414af69d1ed3889c02a4ab7a9afd258204ac62d90c144dd57e98f2efa0102fa"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\b895068e931e4032_H1_K20.npz",
+    "return_path": "outputs/specs/azure/b895068e931e4032_H1_K20.npz",
+    "bytes": 54746,
+    "sha256": "76c3e0b9f0ee21d313bfe714f627efdcd6f7ed1ebe0f931a435a5fa394e9e6e3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\b895068e931e4032_H4_K10.npz",
+    "return_path": "outputs/specs/azure/b895068e931e4032_H4_K10.npz",
+    "bytes": 46283,
+    "sha256": "2f23104b5b70a68877f8267ef64785144529953491d21bb80e4be133f7dd1d0a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\b895068e931e4032_H4_K20.npz",
+    "return_path": "outputs/specs/azure/b895068e931e4032_H4_K20.npz",
+    "bytes": 53271,
+    "sha256": "472e449721b2e164819e009fedb07b3feaaf3e6561b297b2857ba863deabc693"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\c90b8a42cec8b6e4_H1_K10.npz",
+    "return_path": "outputs/specs/azure/c90b8a42cec8b6e4_H1_K10.npz",
+    "bytes": 52242,
+    "sha256": "835956b36cc59bf1d3e09157c733928a7cf6cb5743a3323ea98e045a799cf5c5"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\c90b8a42cec8b6e4_H1_K20.npz",
+    "return_path": "outputs/specs/azure/c90b8a42cec8b6e4_H1_K20.npz",
+    "bytes": 53934,
+    "sha256": "8354f3afe4b2322b3c1fcf080e28ad53adbcdefeb9e6a4966a7f2398132b3f74"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\c90b8a42cec8b6e4_H4_K10.npz",
+    "return_path": "outputs/specs/azure/c90b8a42cec8b6e4_H4_K10.npz",
+    "bytes": 55310,
+    "sha256": "a9435f67743e9dbc64f50aa6710313441f929d4552413b184f3d17d3ec31be75"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\c90b8a42cec8b6e4_H4_K20.npz",
+    "return_path": "outputs/specs/azure/c90b8a42cec8b6e4_H4_K20.npz",
+    "bytes": 52283,
+    "sha256": "06b4841e31b55588a8edcb5e4aac1141fb161ce5e7dcb11600ef2bea7ef96278"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\cec6266823900cf5_H1_K10.npz",
+    "return_path": "outputs/specs/azure/cec6266823900cf5_H1_K10.npz",
+    "bytes": 55219,
+    "sha256": "16fbb822c7df3e6b80236c9fd382c09eb0b2ad8cafe88b18df440e2ae342e9d2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\cec6266823900cf5_H1_K20.npz",
+    "return_path": "outputs/specs/azure/cec6266823900cf5_H1_K20.npz",
+    "bytes": 52313,
+    "sha256": "568c1606c5d39a0b92cb03898ef8c588e28287ba49de548cff7be67f9a07e542"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\cec6266823900cf5_H4_K10.npz",
+    "return_path": "outputs/specs/azure/cec6266823900cf5_H4_K10.npz",
+    "bytes": 50330,
+    "sha256": "a7b14ac40b16bfd74abd27308bb61fbff6f34c3c80d5cc1a8f6b79ba993cfcc4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\cec6266823900cf5_H4_K20.npz",
+    "return_path": "outputs/specs/azure/cec6266823900cf5_H4_K20.npz",
+    "bytes": 56440,
+    "sha256": "d30440f9863f507275c75642578c6a4ad6aea8744f68255ef595550b39c20c7e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\d1ac8cd76cad5309_H1_K10.npz",
+    "return_path": "outputs/specs/azure/d1ac8cd76cad5309_H1_K10.npz",
+    "bytes": 58716,
+    "sha256": "46da9d2e1d29a256be8c414ccc7acf052540c4f2e834f7f8b196bfd583c85990"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\d1ac8cd76cad5309_H1_K20.npz",
+    "return_path": "outputs/specs/azure/d1ac8cd76cad5309_H1_K20.npz",
+    "bytes": 52316,
+    "sha256": "2d3874c7f67a814d9f19ff1353227b8dc5473b829c39c7ab0521dc8d5432e2bf"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\d1ac8cd76cad5309_H4_K10.npz",
+    "return_path": "outputs/specs/azure/d1ac8cd76cad5309_H4_K10.npz",
+    "bytes": 57921,
+    "sha256": "c49941853e7804c0c7cf13251c5bfe5aec3135d9d42aa3475c355d195c53002d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\d1ac8cd76cad5309_H4_K20.npz",
+    "return_path": "outputs/specs/azure/d1ac8cd76cad5309_H4_K20.npz",
+    "bytes": 54686,
+    "sha256": "a3069c09ba89f148b851e029893532ef80a21e51c8f3355a16db0fec1042cd4f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\dd90ee5fad9d19fc_H1_K10.npz",
+    "return_path": "outputs/specs/azure/dd90ee5fad9d19fc_H1_K10.npz",
+    "bytes": 49594,
+    "sha256": "5a1558533da0b1cfe9b92e03e2dbdc35776c772285dde7ed9650ea81e9d0c762"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\dd90ee5fad9d19fc_H1_K20.npz",
+    "return_path": "outputs/specs/azure/dd90ee5fad9d19fc_H1_K20.npz",
+    "bytes": 43139,
+    "sha256": "134dfd8960c3d71d181ab6a7264503a90aa29a4451025294593162e05d4ca6d8"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\dd90ee5fad9d19fc_H4_K10.npz",
+    "return_path": "outputs/specs/azure/dd90ee5fad9d19fc_H4_K10.npz",
+    "bytes": 45721,
+    "sha256": "706d6da5ee8cd8428788f5827db5b2cee9b2a3630a969e0a6ef8c1bd87dbc9f3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\dd90ee5fad9d19fc_H4_K20.npz",
+    "return_path": "outputs/specs/azure/dd90ee5fad9d19fc_H4_K20.npz",
+    "bytes": 43745,
+    "sha256": "57289bc36079dee9dcd2eb9f2905779ae49e9b72ce486da2631e940d788a1873"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\f60c9406c2a4a770_H1_K10.npz",
+    "return_path": "outputs/specs/azure/f60c9406c2a4a770_H1_K10.npz",
+    "bytes": 38354,
+    "sha256": "e65fe2d402e82315b9fafba12674428edd0aa3efeed5e4cb930275b4b6304d48"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\f60c9406c2a4a770_H1_K20.npz",
+    "return_path": "outputs/specs/azure/f60c9406c2a4a770_H1_K20.npz",
+    "bytes": 37375,
+    "sha256": "e7425fb326b2e2b41a9411f467121a4147c3d7041c07da17b6dfdcce87cdc098"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\f60c9406c2a4a770_H4_K10.npz",
+    "return_path": "outputs/specs/azure/f60c9406c2a4a770_H4_K10.npz",
+    "bytes": 38564,
+    "sha256": "c52cc911ff10f69377ad315bce3e2085ef78228fef7ec5762009d5c7a2ab698c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\f60c9406c2a4a770_H4_K20.npz",
+    "return_path": "outputs/specs/azure/f60c9406c2a4a770_H4_K20.npz",
+    "bytes": 37143,
+    "sha256": "f9cd82654b0374e9d2639f54fca3235cebe9f1ca084290cfceaed3b9336ddc3f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\fdd01403048cbfc7_H1_K10.npz",
+    "return_path": "outputs/specs/azure/fdd01403048cbfc7_H1_K10.npz",
+    "bytes": 53845,
+    "sha256": "9101bf62fa1233a6354e783d0431d6d1497cfd70fab7390403b0e9abbefc3422"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\fdd01403048cbfc7_H1_K20.npz",
+    "return_path": "outputs/specs/azure/fdd01403048cbfc7_H1_K20.npz",
+    "bytes": 57528,
+    "sha256": "7e4f5dab813175ffc79c974147a6bc07b840700d320e0bbb2967b0736c8dd625"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\fdd01403048cbfc7_H4_K10.npz",
+    "return_path": "outputs/specs/azure/fdd01403048cbfc7_H4_K10.npz",
+    "bytes": 59032,
+    "sha256": "42e938e934f6dd4828b19bb6c749f4d1686dd1cbff09e8792d2fcd461fd2aa63"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\azure\\fdd01403048cbfc7_H4_K20.npz",
+    "return_path": "outputs/specs/azure/fdd01403048cbfc7_H4_K20.npz",
+    "bytes": 54175,
+    "sha256": "5fc854774c34d960466da4b461ea786143fa01e4f182da448af23e843590fa05"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1007_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm1007_H1_K10.npz",
+    "bytes": 66463,
+    "sha256": "ce0faee61168abe546accfd7c43c4115db54c28556d84fe8c6eedff9c0c84b07"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1007_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm1007_H1_K20.npz",
+    "bytes": 76391,
+    "sha256": "371926c170a530b37c77575d1e7125cb11ee0bc64c0364bfb648ae84b40fd70a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1007_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm1007_H4_K10.npz",
+    "bytes": 78811,
+    "sha256": "d2bb83c84ca77f117c6446e4fbec533db6f6c035346453863494a72d6fa180c1"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1007_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm1007_H4_K20.npz",
+    "bytes": 80073,
+    "sha256": "ad5a5bdebbddf8ecbc0a9b0c33c371abbddf04a1067845a51a4c679b78336bdc"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1077_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm1077_H1_K10.npz",
+    "bytes": 31174,
+    "sha256": "68823daafd999d4701c06d6db71a11f5f5d7a78562fb4c30653365197132e5cb"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1077_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm1077_H1_K20.npz",
+    "bytes": 28102,
+    "sha256": "9dacf0ada8d9a586433deffc4817c7aef1cd6155d90c0b618773d1ae0f3f8a5f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1077_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm1077_H4_K10.npz",
+    "bytes": 29425,
+    "sha256": "52fc868988b1cbbf410992fe026a5be34e8bafa79cc8454bb0ea561ef17fbae0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1077_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm1077_H4_K20.npz",
+    "bytes": 30598,
+    "sha256": "2fddf22d7d146a69dfecabc40e78fec482c17811b528197a4b4a5aac8f4b0712"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1081_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm1081_H1_K10.npz",
+    "bytes": 69858,
+    "sha256": "1b5b85c4059d481e18ad1ec170093f59c11f1b6c5683df68b9575c5c4038e735"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1081_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm1081_H1_K20.npz",
+    "bytes": 74366,
+    "sha256": "8bf1f6fdc6657aec3a2100008937c49ff1847425181a5cd2d87476dd5d1ae67f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1081_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm1081_H4_K10.npz",
+    "bytes": 71973,
+    "sha256": "ccaac39f29c56acf9f99ae84a41e9c3978fdfd2476df7542ffd249a82c557ac3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1081_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm1081_H4_K20.npz",
+    "bytes": 65991,
+    "sha256": "6971de0e4d3c34f1dff55e7b7933250deebdc20fb3da0da2051d2fbaf9fd64e8"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1124_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm1124_H1_K10.npz",
+    "bytes": 23261,
+    "sha256": "303621fa4cfa7387753e48aac05c1abc3949bd545dea63a4f0322e114c15e250"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1124_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm1124_H1_K20.npz",
+    "bytes": 27956,
+    "sha256": "b50d09e161348ae596092316a5d504d60d657b15ba67c57b7ef45e3b312d8ae5"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1124_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm1124_H4_K10.npz",
+    "bytes": 29676,
+    "sha256": "a17c0e2a0fa8970876734d9ef816cc929abb975e333d6a65d3e2f697d1c54c61"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm1124_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm1124_H4_K20.npz",
+    "bytes": 26230,
+    "sha256": "8a378a0b4a6f4c5e72e1230c56ed7779aa5a3286b16da2b313123de184a82cba"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm256_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm256_H1_K10.npz",
+    "bytes": 66329,
+    "sha256": "85fe744be8b4fa272c25dfc98330705a495b86923ea52905d73eb4613eddc71f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm256_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm256_H1_K20.npz",
+    "bytes": 65312,
+    "sha256": "6fc39a75448ac120a51c1816c9f016bae3576ff8062167a1154d869fd22978ad"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm256_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm256_H4_K10.npz",
+    "bytes": 66848,
+    "sha256": "fcbd215b5a832f22adea572828afddfe2a57f56b0b36f747c05b43761abc373e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm256_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm256_H4_K20.npz",
+    "bytes": 67827,
+    "sha256": "b7ae3f5a79922e5b0f8ea0f224da1bd5eea4ee7a8beaeb8526db27bad663ae59"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm257_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm257_H1_K10.npz",
+    "bytes": 74030,
+    "sha256": "890386680fd47dd7c8b466aeb9ec633b9e29a3ac0e7641db68f6294b47322275"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm257_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm257_H1_K20.npz",
+    "bytes": 74617,
+    "sha256": "59a4aee89fe0b50ae8666f7f96319aec51a906d8e5576ec7c471289a0cd90686"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm257_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm257_H4_K10.npz",
+    "bytes": 77514,
+    "sha256": "74355dd3723923f2a02bf415e92d0ac537b9f76126861f6f4da99bb851f5f636"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm257_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm257_H4_K20.npz",
+    "bytes": 71500,
+    "sha256": "c4c8778ebdeab8031877ac599f17824ef8e060275b4101c78dc18eeb5de2c389"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm317_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm317_H1_K10.npz",
+    "bytes": 28452,
+    "sha256": "210def3761e3477b7b18be0eccaea4ac6e141cef42d2fb7564bce6b16a84a857"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm317_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm317_H1_K20.npz",
+    "bytes": 27944,
+    "sha256": "cd6b93aae1eddce7c7557160f6e9a019547555c3035f5cc834464960056e49f7"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm317_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm317_H4_K10.npz",
+    "bytes": 25453,
+    "sha256": "9702aad319bece15797863077388e477df6c757006dc32177010113ca9496396"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm317_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm317_H4_K20.npz",
+    "bytes": 26670,
+    "sha256": "60a3f7fbfb638e07af0990d4d0474a5b94ec80c0a13d3820f9ef8a8b5a0fda06"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm378_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm378_H1_K10.npz",
+    "bytes": 40293,
+    "sha256": "c4f0b6b793cdf704dd79e380a6e205006aabe918eee132ba6b9b84e0f478e1a3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm378_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm378_H1_K20.npz",
+    "bytes": 39321,
+    "sha256": "501d6899400426c135f46eb19c3cf44a8e03012dff4f64df76b2c2b43525c9a2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm378_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm378_H4_K10.npz",
+    "bytes": 38807,
+    "sha256": "e47a7bd7b9954105227345124718010c9512b6b266123e7f5a1e5468daefbeb0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm378_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm378_H4_K20.npz",
+    "bytes": 41113,
+    "sha256": "6f69807f60e83f46f6c8aca9692d627df099fb6fc0395511cfbf3f0a35d5076e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm46_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm46_H1_K10.npz",
+    "bytes": 36932,
+    "sha256": "5518cb764dd467d6a988bd6e87f1fcf93a8a99a153ee4bcae48a9050a005f522"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm46_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm46_H1_K20.npz",
+    "bytes": 37731,
+    "sha256": "722998386cf603b82b6c712c1e52031d38126df9511b3b1b8bded2bcdacf3f22"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm46_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm46_H4_K10.npz",
+    "bytes": 38675,
+    "sha256": "790c37d59936c69ade78efb662abdda5ed0a5226a677184ad8999fd94e0b704f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm46_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm46_H4_K20.npz",
+    "bytes": 38698,
+    "sha256": "38c5d1de2e576264e828c74443eceb02d40b87ed5a21cf74fea6a5d806fa45d4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm49_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm49_H1_K10.npz",
+    "bytes": 30428,
+    "sha256": "c592bf9b344e30a0bdf66dfffa05a4b497e071369faefc3233f63f4d29bfde19"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm49_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm49_H1_K20.npz",
+    "bytes": 28750,
+    "sha256": "4240dd54d4019f52c36e87ec5ec0731ab83fb5b995cc6e511284cce7d683e704"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm49_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm49_H4_K10.npz",
+    "bytes": 31573,
+    "sha256": "8309e74437a7e287eada3cda184c78293dee8b455c34214cccad6971a1e6d5cb"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm49_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm49_H4_K20.npz",
+    "bytes": 31300,
+    "sha256": "a00a1c74a4c47fa3b39ed64316f5a0179417a314f22a1e4398dc66bd96db54f4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm540_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm540_H1_K10.npz",
+    "bytes": 44039,
+    "sha256": "ce8631db8134a207dfdc56cfbc8a75f0b7eeafb756986ceeae1d16ba017ed729"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm540_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm540_H1_K20.npz",
+    "bytes": 40211,
+    "sha256": "38f13072f3238f823f10c8f332297f172136be014c0c56fe292a402164c242b3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm540_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm540_H4_K10.npz",
+    "bytes": 42022,
+    "sha256": "71b9f26bdecae2146a2d09f3f2d706167ae800b2407b647d4a5e846a955a7dd4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm540_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm540_H4_K20.npz",
+    "bytes": 45198,
+    "sha256": "a2c14ed646f7cff0b4c4ec1d180ecb3869d71c95251cf39f782ed4fbccd36338"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm567_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm567_H1_K10.npz",
+    "bytes": 25733,
+    "sha256": "0958d7cbc3fcbd91e759608dc57fce6e59abd8d4061bfc65b5777be75aea4775"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm567_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm567_H1_K20.npz",
+    "bytes": 25541,
+    "sha256": "023210256ee5e36f66a305df895676c98876e06d451e062947da3916d9f1a228"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm567_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm567_H4_K10.npz",
+    "bytes": 25786,
+    "sha256": "b69681dc2884f4d5048a7b5ce294dc0d300155e2d82407ac41e200ce4c062b0f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm567_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm567_H4_K20.npz",
+    "bytes": 25759,
+    "sha256": "cf9b88b903d4c35b66408f6465f7d45db141eb75bb85e4f1725f1f4bb649e14b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm666_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm666_H1_K10.npz",
+    "bytes": 41022,
+    "sha256": "ed6e22b8c08f6d984c8dafe7fc57d0c2a7112846d540f0f191171cd846100259"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm666_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm666_H1_K20.npz",
+    "bytes": 38923,
+    "sha256": "c444ede7f40be3215ec4cc023359b416dd8d3b2013df7a4b61e76adfad31432c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm666_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm666_H4_K10.npz",
+    "bytes": 38916,
+    "sha256": "9f9f16e608a9556fcb76bbcd0761805782237366bf0d878c6effd94712753d50"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm666_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm666_H4_K20.npz",
+    "bytes": 38924,
+    "sha256": "b197199855758b2b70a4189e5318c2e3eadb8604482e6d44b109b33ab2729f0b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm717_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm717_H1_K10.npz",
+    "bytes": 100912,
+    "sha256": "23fe7744fb2c15092c2d267332a846e097d9e5dfbecf94292cd26e7c7d2f7566"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm717_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm717_H1_K20.npz",
+    "bytes": 100987,
+    "sha256": "e336c4e1a6ce95c741c97cbb633510da3fd61e962b3604359b7510246e9cd73e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm717_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm717_H4_K10.npz",
+    "bytes": 100313,
+    "sha256": "ccdf6f4d560cb55c4d006a814e6874e6c0532526ccde1d47cb123bb530aab309"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm717_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm717_H4_K20.npz",
+    "bytes": 104712,
+    "sha256": "edf15359569a191663db279a4b6977c1316e6145d60acf993592083a57335027"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm720_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm720_H1_K10.npz",
+    "bytes": 33161,
+    "sha256": "46412d510e04ac5ea403398ff29a9187a99fe7a5cfe0f0e56a606f8c83ccbf2c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm720_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm720_H1_K20.npz",
+    "bytes": 29197,
+    "sha256": "514bcff24e73389bec803d21782e3f906d16fbff5c33d4b5a4ed4d7d624d1a5f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm720_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm720_H4_K10.npz",
+    "bytes": 31653,
+    "sha256": "40c9f9d245ffb12dd666fc83c08e0e961b4267808309b7881759341918bb9f8e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm720_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm720_H4_K20.npz",
+    "bytes": 28315,
+    "sha256": "0244656d05a0945eabe0f967293606c3daa1a7ae6b7c5e4da0e6f7cca3dcbbea"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm798_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm798_H1_K10.npz",
+    "bytes": 22974,
+    "sha256": "38267c6ec7887201fc23806097975cf6b5a2116c98b1ed900882808ee48601b9"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm798_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm798_H1_K20.npz",
+    "bytes": 24309,
+    "sha256": "831c8bbd46653f5f2b136b1235d338675582cd347a8a02fd6e09ea7b4d9052a4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm798_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm798_H4_K10.npz",
+    "bytes": 25013,
+    "sha256": "11f4c065b007f5036d9d41ace015550b5083869a71f85b4172ab488a1fbe4029"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm798_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm798_H4_K20.npz",
+    "bytes": 23937,
+    "sha256": "671ff6a9a7e9b498633a3fcdae734eba283ef0baf22b6418bcbb89e21f3a731d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm837_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm837_H1_K10.npz",
+    "bytes": 14309,
+    "sha256": "fd51c00daf23e970cf99f4c70da796c7074b05635e92782557bbac393be8291a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm837_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm837_H1_K20.npz",
+    "bytes": 14221,
+    "sha256": "17c86474dfef81e6add1a0a82e1427abe51265d5dcc849a4c3d06c54dac4b43b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm837_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm837_H4_K10.npz",
+    "bytes": 14513,
+    "sha256": "65d5f49a65f9f481f1ec777728184ce494cd319f63daa1636b53843bc30085f4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm837_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm837_H4_K20.npz",
+    "bytes": 14671,
+    "sha256": "a5c0a21ae9ca63e4aa064b26af4cc76aab423dff53347e211bfc1483e919aa6d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm845_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm845_H1_K10.npz",
+    "bytes": 68548,
+    "sha256": "23de4018a10ed707d086475a982c65bc74723e39887116110dbe83bafff4eefb"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm845_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm845_H1_K20.npz",
+    "bytes": 59834,
+    "sha256": "c6e02eaeed39ff11204b60d277d17747a5c51c9d31bf98ffc51a84e5c68f6eda"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm845_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm845_H4_K10.npz",
+    "bytes": 62595,
+    "sha256": "dddc97a47a3d1462ec8309c66e0d39e8473f90feedf3c0288a465e0b92cec496"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm845_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm845_H4_K20.npz",
+    "bytes": 66278,
+    "sha256": "bcf74b187a1a80a1b721b78a4b3c2be54c1757e4bdfc9b24d12113ff49ba9f32"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm954_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm954_H1_K10.npz",
+    "bytes": 39151,
+    "sha256": "9cfa329205a0893d376db5af9e876df9060524126af8b7f4eef67758e256693f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm954_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm954_H1_K20.npz",
+    "bytes": 36819,
+    "sha256": "495d6c4f9a7670275c83b9da50a3d3c7213515fd43c83448527545c4e1ae72c3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm954_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm954_H4_K10.npz",
+    "bytes": 39500,
+    "sha256": "77df1fdbbe3982951430ad267790aeb4f927c7c87639bb7bbd4ebea44b7bd579"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm954_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm954_H4_K20.npz",
+    "bytes": 40657,
+    "sha256": "bd912c1ccf23a52d21adee9bbab5a44fc444016bf98adb91f7dae4d0289dc30d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm998_H1_K10.npz",
+    "return_path": "outputs/specs/C/vm998_H1_K10.npz",
+    "bytes": 43013,
+    "sha256": "99c6ea398a30996b4484ecad904f2113241712bd36e494ac4b3651b244515e9e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm998_H1_K20.npz",
+    "return_path": "outputs/specs/C/vm998_H1_K20.npz",
+    "bytes": 39248,
+    "sha256": "7494f93bc2bf3f9ba5b28eba5c46419c930c6ed4c1e85d21eaa833d3856a852e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm998_H4_K10.npz",
+    "return_path": "outputs/specs/C/vm998_H4_K10.npz",
+    "bytes": 42985,
+    "sha256": "8b2983fc5d5b0ed48a3a4d7ca3b1ef4e65333b75ee1c110c482c5b635b27fd04"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\C\\vm998_H4_K20.npz",
+    "return_path": "outputs/specs/C/vm998_H4_K20.npz",
+    "bytes": 44820,
+    "sha256": "427f746de9aeef0239dbc57fdd0e5f879ebfd6255dd054326a0c132ab37cafc6"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1002_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm1002_H1_K10.npz",
+    "bytes": 49179,
+    "sha256": "adb900659e8be4d7b77d43781a4f28c1fca4b90726027d311d8463d7bab55d40"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1002_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm1002_H1_K20.npz",
+    "bytes": 48750,
+    "sha256": "726708cff0967f858504f7569b2e038b5c8daa638dffd3daea1161593b8ef3e5"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1002_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm1002_H4_K10.npz",
+    "bytes": 50967,
+    "sha256": "f68a6de7ac6affd3f727c5c2d250abc669bbb96c0fe8d6572806f5a79920c614"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1002_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm1002_H4_K20.npz",
+    "bytes": 51105,
+    "sha256": "399985e916540b9b1bb90b4ced0818cadab6c166694b26feb72cfeb2eb1f9eb9"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1076_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm1076_H1_K10.npz",
+    "bytes": 27203,
+    "sha256": "75faca79466d2ee96c2fef77442f7a8c297ddedca7ad68b87a5a987451bcf8d6"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1076_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm1076_H1_K20.npz",
+    "bytes": 30841,
+    "sha256": "693f913a3a8de4e87d36a40e8fdd5a89c78816e93a0021fe524f6b6fdbb08857"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1076_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm1076_H4_K10.npz",
+    "bytes": 28476,
+    "sha256": "eb21a2f5f25d803679b5e1a3ef8588f5b75791328652a715363a0e3c23089552"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1076_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm1076_H4_K20.npz",
+    "bytes": 27154,
+    "sha256": "32bdefd92ae75ea27846c3bdaaa2864cf37f995d9b1f30f5578f5003c1122d55"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1158_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm1158_H1_K10.npz",
+    "bytes": 32225,
+    "sha256": "f0e7fd3c60f4933d758b4f55c1ce6272e31b54a2c90e53b2c60990b60f05b83e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1158_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm1158_H1_K20.npz",
+    "bytes": 32768,
+    "sha256": "d50e3726921d94ab4874f9d0b93d4f83dc65be24037ab8b123d65332983f75ab"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1158_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm1158_H4_K10.npz",
+    "bytes": 34578,
+    "sha256": "8233c3b0c8b56d55eb00c3043482ee2dde724fb5a5f541849670a45b8949312c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1158_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm1158_H4_K20.npz",
+    "bytes": 35017,
+    "sha256": "12a656832e10df6739f106a08ad48ef8ee907ffdafb3d8f23797da6cd6d7dd57"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1194_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm1194_H1_K10.npz",
+    "bytes": 15202,
+    "sha256": "358b1b2540b7b7125ffa1eaa9084cac66f9396851921daf91c98fe8dafa30a02"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1194_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm1194_H1_K20.npz",
+    "bytes": 14698,
+    "sha256": "e14468fcddc0cc7ac4fb8a5a4ad7add96b2d2f329a66624f10c2adb7b8d5a3a4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1194_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm1194_H4_K10.npz",
+    "bytes": 15179,
+    "sha256": "e49802d140fa2a1f9e6d921f0266ac493ec9223b8da6983400435305c1440c83"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1194_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm1194_H4_K20.npz",
+    "bytes": 15324,
+    "sha256": "550a4b1903bd2659a139ec4f086764955887ec2833a4d155ab72abc294b8413a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1206_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm1206_H1_K10.npz",
+    "bytes": 32304,
+    "sha256": "3e117468f44c3d4f7dc6ffcaae1cda38fe50e06ee5721970fde03250d55b6224"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1206_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm1206_H1_K20.npz",
+    "bytes": 31966,
+    "sha256": "5b99f8800d909209edafe95646e823cae40f873611cc77ce13bb264e3aa510e7"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1206_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm1206_H4_K10.npz",
+    "bytes": 31041,
+    "sha256": "9c81d55d977f74cd3e8a1af38757c98c8b470cc7bf43ceb21d03e730ec87d2cb"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm1206_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm1206_H4_K20.npz",
+    "bytes": 31940,
+    "sha256": "7fc55d03d0c94129614b5f0b487b22a28119a0da6b6c27ad6aa9737f14340b20"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm13_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm13_H1_K10.npz",
+    "bytes": 17144,
+    "sha256": "3f080cd92a335d67f8cc8168bf8e9450bb544146b29715108d00668d8c03575e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm13_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm13_H1_K20.npz",
+    "bytes": 15545,
+    "sha256": "56c1a1f93bdc3ea8ca33401cd6e34c755aa2704ba2ae6b5a31f5a66d2a3de50c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm13_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm13_H4_K10.npz",
+    "bytes": 18044,
+    "sha256": "2d486b9e623446a4815acec894ee8a61c60d4ff276aee98eb134a0e87ffc52b0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm13_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm13_H4_K20.npz",
+    "bytes": 17183,
+    "sha256": "596e8c289b19667c14a359f6f7415b10c4d6c47e107aee37cf7c83b9f232300a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm163_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm163_H1_K10.npz",
+    "bytes": 30525,
+    "sha256": "0dc5864d9cd7e13ee1986c11df5d408785f8a51d4f8391ce2bcffec7dedd726a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm163_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm163_H1_K20.npz",
+    "bytes": 29344,
+    "sha256": "d79a6385448b3480ddf74c99519ee1ec26cb3e61e3adfcf007fbc003e92b3790"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm163_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm163_H4_K10.npz",
+    "bytes": 30135,
+    "sha256": "5d12dc428a8daddfd296359e17ad78e1383b8e8488722209928bbad6f80198fe"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm163_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm163_H4_K20.npz",
+    "bytes": 33377,
+    "sha256": "7b171543410755076f3c026f21c6d9216b0d41e03d4b1ab32263dd64f6efde05"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm227_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm227_H1_K10.npz",
+    "bytes": 81968,
+    "sha256": "e8ea68afd6942c24f70ff0ec60a36a9f77e5101398142ad852cd55cc61734b46"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm227_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm227_H1_K20.npz",
+    "bytes": 81044,
+    "sha256": "250017ce0c15735c74369fbb125594cf606660558258fc9c07c26797e97c2dde"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm227_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm227_H4_K10.npz",
+    "bytes": 82069,
+    "sha256": "67a002aa424d3620e00ec5980dcd8a5374c007aaf32fb49d8aa2d98b6ff1e757"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm227_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm227_H4_K20.npz",
+    "bytes": 92683,
+    "sha256": "027207dcc57e62ec401d453e55cca15764efcf0d918afd29dac2ee65f54d99fb"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm229_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm229_H1_K10.npz",
+    "bytes": 97991,
+    "sha256": "b18e43b296d9fec8e892b42b7cf6335b3ad67e84ea7870f5f0264484a88f5e37"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm229_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm229_H1_K20.npz",
+    "bytes": 91688,
+    "sha256": "2aec53bd5b8be57c44c592867533483df58120ae0538760b808447c8011bd093"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm229_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm229_H4_K10.npz",
+    "bytes": 90165,
+    "sha256": "bd3aa9eca95b6c7287e46366db76c0d2df649d199ddcd00eba9b3143c66f6959"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm229_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm229_H4_K20.npz",
+    "bytes": 92243,
+    "sha256": "eaf226c5a7ee052e12ef7e3b1775af9672785c6f2e3aa2cc988293a128f01dd3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm254_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm254_H1_K10.npz",
+    "bytes": 81870,
+    "sha256": "bc7ff81b98136275f6dea43482e5c4fe8fa0f5c292b3744c876490381337cbb2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm254_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm254_H1_K20.npz",
+    "bytes": 86271,
+    "sha256": "523603ed6d40bdad228c38b39569672eef1cd75ee54ad8f9cbc02bc800ed15fb"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm254_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm254_H4_K10.npz",
+    "bytes": 79602,
+    "sha256": "bc768add1e7b7dd04888fbea0c6dfe29a802595fd7703520f402f293da561058"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm254_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm254_H4_K20.npz",
+    "bytes": 79627,
+    "sha256": "587276eb282554e70df76563bff3c2227eb0f660cd7b8b819cec87f20ac29fd3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm263_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm263_H1_K10.npz",
+    "bytes": 73548,
+    "sha256": "f2486a672172e6af297969add310a091da850e965a4d16a35e69e450c204111d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm263_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm263_H1_K20.npz",
+    "bytes": 72940,
+    "sha256": "c7f2f204fc1cedd4886b9fae8dfca321d31ac7cfb93e5ae77b436a6237005cff"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm263_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm263_H4_K10.npz",
+    "bytes": 76054,
+    "sha256": "e8d93e2887fe0ae4fc4ca8f892e454bdb93d7c9a533f3b504ee9e45f354706fe"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm263_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm263_H4_K20.npz",
+    "bytes": 66213,
+    "sha256": "d72ef1d41ffe95983c2bdb27310464be64ea464963d4c42998eed93546c5d5ee"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm353_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm353_H1_K10.npz",
+    "bytes": 10998,
+    "sha256": "f2ad5504af5287652fd48e9618754369885b8ecc831f0a3b66d34ee67ba06b05"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm353_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm353_H1_K20.npz",
+    "bytes": 11291,
+    "sha256": "0a6036adf0a1f409affcdc3316af56ff54a7f7cf06db199392e0d4b65b8af1f2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm353_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm353_H4_K10.npz",
+    "bytes": 10724,
+    "sha256": "2e9cd5de97fffce45a1eb9eca18b4faa59e73073ccc8d075e87c68d9325ce7dc"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm353_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm353_H4_K20.npz",
+    "bytes": 10409,
+    "sha256": "de69c5f1e8c2c6ec14a17b36d877e7129875f5806ca350107b671878dbab504a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm478_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm478_H1_K10.npz",
+    "bytes": 41520,
+    "sha256": "854058b93eab2ea5679fb8d6155b2ed41491582246b0760f3445318281f70dcc"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm478_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm478_H1_K20.npz",
+    "bytes": 43916,
+    "sha256": "0a815cbf143e99ded8e5810ba770e2e0b95f9d5ff0a93e22e9559c99465caf89"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm478_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm478_H4_K10.npz",
+    "bytes": 35940,
+    "sha256": "76a9f4dbfd09c4f3a237eb2ff8de852d09db6cf7822504a72b242838fca20abf"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm478_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm478_H4_K20.npz",
+    "bytes": 40096,
+    "sha256": "ed84000de8a9122fb8dcb25c90dc6d0b09d3b717f99f16964cf66cf85adec189"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm506_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm506_H1_K10.npz",
+    "bytes": 40231,
+    "sha256": "3d9f8c514e8afcb9721317ec6272368126567cef6c695d4c47e2846e90870840"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm506_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm506_H1_K20.npz",
+    "bytes": 38699,
+    "sha256": "716b3c3136394b7dcee1688946a1a7321952d02d4d43f890f822c686be3d4f62"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm506_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm506_H4_K10.npz",
+    "bytes": 41464,
+    "sha256": "d64141a3ab69e261c4882bb54d1e066eeea79817bda6fac39783c0cd7a658582"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm506_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm506_H4_K20.npz",
+    "bytes": 42165,
+    "sha256": "dc898e7f93141e57ed7090d83b23b4065f21b9f6c9e8aea98deb2fa758ae1d16"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm581_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm581_H1_K10.npz",
+    "bytes": 22393,
+    "sha256": "0d75fb469d2b2f10a48a541596dff017fe497c7eb221c04963195ec31e9ddfad"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm581_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm581_H1_K20.npz",
+    "bytes": 21327,
+    "sha256": "30723c38a36f984e51b42e174f07f2b6e15e27bfcda062a810b1168e4687b9fe"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm581_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm581_H4_K10.npz",
+    "bytes": 23109,
+    "sha256": "f686525b79393ebb5695e8faac2446c49c210e77f185547b252e075c9e30f724"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm581_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm581_H4_K20.npz",
+    "bytes": 21329,
+    "sha256": "76b86b1023d204266394b4082cddb9e1e7440cd580e2d2d651458ab39807689a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm588_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm588_H1_K10.npz",
+    "bytes": 30979,
+    "sha256": "b9cba0261b9fda24fd40a12b51e4b246bd381f848b73dcc013e149824e11d101"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm588_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm588_H1_K20.npz",
+    "bytes": 29859,
+    "sha256": "871d7e94babe975fefbd5b5ff4aca04ce330564e1d958cec07b3adc641803507"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm588_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm588_H4_K10.npz",
+    "bytes": 31700,
+    "sha256": "0ecc569bcdf88d14e63e3b6aef82ebe7217a8f206c1b0e50cb20d95817d24435"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm588_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm588_H4_K20.npz",
+    "bytes": 29863,
+    "sha256": "74578d1c6b4829521b8e7b292891c0bc2833e0c7566ae31605cd031f98a8ffc6"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm597_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm597_H1_K10.npz",
+    "bytes": 54407,
+    "sha256": "4ca7f331552b600946b0ee966768d23fe8807048b3b513d4a7d4daa4c1120e60"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm597_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm597_H1_K20.npz",
+    "bytes": 64289,
+    "sha256": "eb9a6fca082945664d6b79d912650f81ce14e542f66c19e10d3d8e14e41f6b6d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm597_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm597_H4_K10.npz",
+    "bytes": 62803,
+    "sha256": "0a88ecbed9769126ade3d5ab90667b80672239dcfc37b5b99efa41fb150816e0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm597_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm597_H4_K20.npz",
+    "bytes": 60643,
+    "sha256": "29ce2103f118249a12451c19b6b87f2cf10f5db9e2b0fc582c05fdc2bc7dd4ad"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm609_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm609_H1_K10.npz",
+    "bytes": 91042,
+    "sha256": "97cac09da7b3cbe3a8d67309d892aa593d26bd1f138aed35d5d1a65399b15693"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm609_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm609_H1_K20.npz",
+    "bytes": 81509,
+    "sha256": "2d13d7448f2b281c11ad5e7b290a3e218f3c0a5f7b440c3c5f7463fd4c68ae0d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm609_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm609_H4_K10.npz",
+    "bytes": 88257,
+    "sha256": "54116f4aa90ecdedfb557155a7cb030dfcc366aa49b94f923ec0098a9bb92133"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm609_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm609_H4_K20.npz",
+    "bytes": 74546,
+    "sha256": "40c28130ae9f2d2ff9f49992a2aaefe57be5cc7415c804e5f7bcf599502d360e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm795_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm795_H1_K10.npz",
+    "bytes": 47762,
+    "sha256": "9d6ab1f7bffdba6ae4116d9bb22dd1581ecea6114b236bab61c0e8f4124d2d6e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm795_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm795_H1_K20.npz",
+    "bytes": 49375,
+    "sha256": "75c442c0908b1560059a31690bf1d91631d6272098e6e06172580368c6771e3c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm795_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm795_H4_K10.npz",
+    "bytes": 46810,
+    "sha256": "96794fd2781a3f1acd9a2b069dee89c7082a826ff5e0ab8798d5667ecf86e20c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm795_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm795_H4_K20.npz",
+    "bytes": 50343,
+    "sha256": "ee7ef6ea25755b778766239d2cc324b199385df0ac31d8aa7fa53237aabe6322"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm893_H1_K10.npz",
+    "return_path": "outputs/specs/D/vm893_H1_K10.npz",
+    "bytes": 54586,
+    "sha256": "821ae0abba515b501892c98e5ce1474308ed34727c9c77d9e5af41b379ee0a98"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm893_H1_K20.npz",
+    "return_path": "outputs/specs/D/vm893_H1_K20.npz",
+    "bytes": 52253,
+    "sha256": "3222cd4f44c5ef106088699ddbcbbe1846cb97c4389b76115ceb79ddc084168d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm893_H4_K10.npz",
+    "return_path": "outputs/specs/D/vm893_H4_K10.npz",
+    "bytes": 51646,
+    "sha256": "e7ee2121aaf3cb046e2c842c3c85399a5abbcf0763aed72c592eeca5895603ff"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\D\\vm893_H4_K20.npz",
+    "return_path": "outputs/specs/D/vm893_H4_K20.npz",
+    "bytes": 51308,
+    "sha256": "44a473df8b122724cc383f34d4ce2fa7e405feb25aebba1378304b9473798487"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1009_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm1009_H1_K10.npz",
+    "bytes": 16258,
+    "sha256": "c7a266ed85e792b6a5e226fe0031c9648f3156052669b6537ddd4c8cc652ccc7"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1009_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm1009_H1_K20.npz",
+    "bytes": 16400,
+    "sha256": "41639f4c7ffee285a03e31e6d1104ca1ffdd43102860e1a3b3e7542933b4188c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1009_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm1009_H4_K10.npz",
+    "bytes": 16746,
+    "sha256": "5dac603742ed64e3861be8a61aa9b8ec4ee446984686e8cf80de6c82b07c4a23"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1009_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm1009_H4_K20.npz",
+    "bytes": 17692,
+    "sha256": "8d4c7cc7c1099db4729ed00603b1cb8b06d317882ae7a370dea9773f27d3ce7e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1036_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm1036_H1_K10.npz",
+    "bytes": 51122,
+    "sha256": "8e3266a7bae0ecce3eea1289e0a2fe50a133890b8b99f726f62571d4c31eb55d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1036_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm1036_H1_K20.npz",
+    "bytes": 55206,
+    "sha256": "dbfa429c5b77a1dd1dd12eb8ba6f052174f945f2db7c45457d1cdbf60d0c2aa2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1036_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm1036_H4_K10.npz",
+    "bytes": 52292,
+    "sha256": "a1c4ac725fad4532ca722d1fc7baf81630f1d682401755eeb16d0bc07d88a232"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1036_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm1036_H4_K20.npz",
+    "bytes": 51363,
+    "sha256": "5377696be006b06c361b9591e7c3eb59a23a258b2f20e14c408d7dd698c42376"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1066_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm1066_H1_K10.npz",
+    "bytes": 29239,
+    "sha256": "f3ed606ecd6e57b4194e13c4a6fbb27fd265e4b2b7c44cda3afad32a5b4f7551"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1066_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm1066_H1_K20.npz",
+    "bytes": 30411,
+    "sha256": "36af3a2b987be9cec8c8030f2e349688bb88a0ad03b59b7311c3a3b7be690d52"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1066_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm1066_H4_K10.npz",
+    "bytes": 30134,
+    "sha256": "576f4b3054bda9a580e5261d26754e2be87624771fab7919cd387c9dc6c0554b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1066_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm1066_H4_K20.npz",
+    "bytes": 28948,
+    "sha256": "872e5404aa05d83c61d62897f0370416fb5da767a1ba03b9ba598838ea12a346"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1140_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm1140_H1_K10.npz",
+    "bytes": 27322,
+    "sha256": "c801b4566868643c07996eaa496c611873113b3bcccc79ad1e29e1e5636c7051"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1140_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm1140_H1_K20.npz",
+    "bytes": 29546,
+    "sha256": "d826902de887a00223d5a8d6b4d59dbb52416882469d5a32a598098590330dd6"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1140_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm1140_H4_K10.npz",
+    "bytes": 28664,
+    "sha256": "408052c0db67553f4d27c6c71197e2668c8bf6d6d5480a150e4ef1a601aa0adc"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1140_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm1140_H4_K20.npz",
+    "bytes": 26194,
+    "sha256": "49f5231d29906f24ed654e6b0431527cb22906c86efb62fb89af77469411a444"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1142_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm1142_H1_K10.npz",
+    "bytes": 43954,
+    "sha256": "855a51f9108eae08185f54b03d74e4b3ba24d42120bc8a256d1cb95277973051"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1142_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm1142_H1_K20.npz",
+    "bytes": 43402,
+    "sha256": "4cb19b311a1a5f696f5a7bf926e7926d87c846a4e4f3a197fea08601ece50708"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1142_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm1142_H4_K10.npz",
+    "bytes": 43264,
+    "sha256": "2f00a34d05907a676726e5156ad18f89297128a13ad0535bf16ec2137aed004b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1142_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm1142_H4_K20.npz",
+    "bytes": 46690,
+    "sha256": "fe3ce8c8a53876efbe060786734a2535c93400ed1667dcee89fa52b7e5a45ac0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1146_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm1146_H1_K10.npz",
+    "bytes": 26816,
+    "sha256": "7a61874111529cbf209dbf269ae5b61a3009398336d26825821dbb116aed7f0e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1146_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm1146_H1_K20.npz",
+    "bytes": 31898,
+    "sha256": "0ca29f57ddae7400345c8a4b53fb33c4eb032c31a9291a34cfb09c9027d98309"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1146_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm1146_H4_K10.npz",
+    "bytes": 30348,
+    "sha256": "b42a58be8cf7a3c1e893352c633aaddfc7962200e43a549430302d68cb760707"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1146_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm1146_H4_K20.npz",
+    "bytes": 29600,
+    "sha256": "a716f9b81e0fc6ca490e193daf912975b445181b27b4e54db0a7d666f83ea70a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1153_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm1153_H1_K10.npz",
+    "bytes": 25713,
+    "sha256": "7cc243690e93e05f0230cc6a580cbe19404b103132fc10af3b8a86f08bfe9db4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1153_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm1153_H1_K20.npz",
+    "bytes": 24354,
+    "sha256": "16eaca92b2e1be62380755b37efcb02793324c4f5713b02fb7bce009890e9ef2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1153_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm1153_H4_K10.npz",
+    "bytes": 25172,
+    "sha256": "51d528cb1a7c3689fa98b6a66b09b77b4c850209bcfd8ce65324dc76063b6a3e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1153_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm1153_H4_K20.npz",
+    "bytes": 25585,
+    "sha256": "ae8fb63920e061e3a6f5c884c1c77e6c83a9925fa037df6b6e63a9132cb5e05d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1222_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm1222_H1_K10.npz",
+    "bytes": 36291,
+    "sha256": "d83aaa5ea6f77524715f5e8cc78e75d026ae6e0f45189071e61e92b70b8c9174"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1222_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm1222_H1_K20.npz",
+    "bytes": 36005,
+    "sha256": "01b1a563aa14ab6709e8b119e03edc5d8fd3f12c333db765960d0b98582d061e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1222_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm1222_H4_K10.npz",
+    "bytes": 32574,
+    "sha256": "dde7409c8fe9281dbbd446ba9b7f247bb18c58be9b6360a3b97ece75f6a885be"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1222_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm1222_H4_K20.npz",
+    "bytes": 33985,
+    "sha256": "7f9a4db69fdefb69ca41946aa5e9b570efb2a178605da32061db294a9eeae6d5"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1250_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm1250_H1_K10.npz",
+    "bytes": 1588,
+    "sha256": "2e4c3da22cf351748557869f08ad2ede29c66e45b33e4d7a3e9fa1903efec258"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1250_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm1250_H1_K20.npz",
+    "bytes": 1629,
+    "sha256": "058f712154e29e93a52f20540b70233514d0e6b09f587c1a7c799454f9ec6ac6"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1250_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm1250_H4_K10.npz",
+    "bytes": 1215,
+    "sha256": "04b1e439ac4e26aff1510ff82c66ee01649edab5cd5765878a9d10235aa00a38"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm1250_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm1250_H4_K20.npz",
+    "bytes": 1436,
+    "sha256": "0887350b191a94cc49395ba618ab3fcbda0e53d33e3ff3168ba58bf16ef94924"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm164_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm164_H1_K10.npz",
+    "bytes": 27939,
+    "sha256": "0b7c5260e495add2c06d185330b706af84f184774c81b21a6ba88918420dff87"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm164_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm164_H1_K20.npz",
+    "bytes": 25042,
+    "sha256": "3b87c67a4e5fd90e29a385cea5eab16e08dc418475d531e05b9e8583c58f7804"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm164_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm164_H4_K10.npz",
+    "bytes": 25849,
+    "sha256": "74a6f82a4cc8f5a331004ed4909a8eab2a273c4188508dce49b97e68050da801"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm164_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm164_H4_K20.npz",
+    "bytes": 28141,
+    "sha256": "61a90a27d65df8e8d4e5befe3ab65f650a1fe920e80c7eb7b7ff8ee6b58fd373"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm171_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm171_H1_K10.npz",
+    "bytes": 52389,
+    "sha256": "dee2393ee9d79213e0b52c7b3f79a91bccc5d81603f63bbd9ab017e984569d86"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm171_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm171_H1_K20.npz",
+    "bytes": 45909,
+    "sha256": "1ce7e25753b9f1ccbf13b644e265a1236888ca166464be0fdf4b95c9cbae1b32"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm171_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm171_H4_K10.npz",
+    "bytes": 49046,
+    "sha256": "e102fde0ec5c615bcfdb3c4d6e5798c38da0cae2c5d5b33c8c4cbb6e2f0ba7a0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm171_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm171_H4_K20.npz",
+    "bytes": 45517,
+    "sha256": "fadac071d2871a08252544ff2cbdf1ac96b7cb1a5cba050bce2221343f146b56"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm250_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm250_H1_K10.npz",
+    "bytes": 64358,
+    "sha256": "a35bb06d1920adcc63e387e35575f907b068d21ddd9e4f085a75bc912c6ebad2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm250_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm250_H1_K20.npz",
+    "bytes": 78239,
+    "sha256": "96724869adb9596ff0f24a625df3b1fbe84ea42e27098775d76dfbba2c21e21e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm250_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm250_H4_K10.npz",
+    "bytes": 65176,
+    "sha256": "cf70f834a0678e883fab504c87eec2fff4a376ac22f334eaf3037e06fcb14676"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm250_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm250_H4_K20.npz",
+    "bytes": 68690,
+    "sha256": "d038564071eba357b740072ffb30eea3072f9baeafc885053457e2d5ed62042c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm281_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm281_H1_K10.npz",
+    "bytes": 72829,
+    "sha256": "7a0966f5708b0caada748abbdac85db30401f50e83973886afdb1b9e97d4725d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm281_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm281_H1_K20.npz",
+    "bytes": 68079,
+    "sha256": "8cb36909e8ad8917014f4440b5eea021c0a93a65d6be902e334e5f126005b85a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm281_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm281_H4_K10.npz",
+    "bytes": 77247,
+    "sha256": "44ca337eae229398ebd83e668d71eb35261cac674fe3fbf6a9bbc5a7b6daa903"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm281_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm281_H4_K20.npz",
+    "bytes": 70023,
+    "sha256": "c76db18e136d95c6dafe59aea01b941941b27f94ed87f3c438aba7c5d1ee932b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm313_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm313_H1_K10.npz",
+    "bytes": 34381,
+    "sha256": "687fd1fd47af83d0640cc5f4b3c1adf4d9ad8f267153bdc8a426e316b7086050"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm313_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm313_H1_K20.npz",
+    "bytes": 32382,
+    "sha256": "01afaed2114a30337bf69d637bd2d9e8ddc79a1fbc2428f2a5519e6d649d6dad"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm313_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm313_H4_K10.npz",
+    "bytes": 37819,
+    "sha256": "91955257043b624de0d3ffbe7fcd33c24946a8a4e8c5ca81a31a5403ed60cf4b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm313_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm313_H4_K20.npz",
+    "bytes": 30798,
+    "sha256": "a98cbd88cd95b75987cc2d026054a985078cbc34bb2b3f79e9ec6b62cf958fca"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm344_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm344_H1_K10.npz",
+    "bytes": 69874,
+    "sha256": "1026a2b44f7263d3928823081f9c64079437f24af9d49e9e4e8e03fb01825037"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm344_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm344_H1_K20.npz",
+    "bytes": 71690,
+    "sha256": "d8ab28aace8900d16e8a00adaf19f0d6997dbe6f01efeff7b0b9e29cf5f9143c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm344_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm344_H4_K10.npz",
+    "bytes": 67217,
+    "sha256": "5fca25764264a04ad9a550b82f2bbd2dea29fc8098d7aef9655aed024622fbb8"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm344_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm344_H4_K20.npz",
+    "bytes": 67653,
+    "sha256": "dbd10ebf015822a17303f0570af71a308f46df7a2e35e907ce276d1d4108015f"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm466_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm466_H1_K10.npz",
+    "bytes": 38281,
+    "sha256": "5cd23a7fae4f90035ceb70fcb4cd74a6fb6defe0bb70c4c410d7f38bf3bbc4f1"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm466_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm466_H1_K20.npz",
+    "bytes": 39507,
+    "sha256": "d8b38ad53757f1ad3db87fb76a649b79a2769ff533b0a18db62b866c8a1bbe02"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm466_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm466_H4_K10.npz",
+    "bytes": 37542,
+    "sha256": "811fc9545bdd539a70cf228ea8467df6bac9b48e85e82045393ad453041c43c4"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm466_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm466_H4_K20.npz",
+    "bytes": 37602,
+    "sha256": "843526bc4fc48365481a340184babd870460c6cdb303bbdcd32351be17257d60"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm514_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm514_H1_K10.npz",
+    "bytes": 42366,
+    "sha256": "1c33dc557b1f806649d260da75dd7d8a78637a515d5a2bc7455b91d7a223422e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm514_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm514_H1_K20.npz",
+    "bytes": 39095,
+    "sha256": "f45d66bdd8310848f82a04cc520d693ac53706437b13f2971e5ded3e187d2c0a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm514_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm514_H4_K10.npz",
+    "bytes": 44371,
+    "sha256": "0d268db2165191fddbaad9876bef4cecdaf6a8120a2240747cd0e32adc861350"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm514_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm514_H4_K20.npz",
+    "bytes": 44526,
+    "sha256": "7bab59ac7e7487f56992bc79fe503eb4a5e2124ea35162d6a993fd99f3e88b31"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm559_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm559_H1_K10.npz",
+    "bytes": 20467,
+    "sha256": "b3e0a4da135405df4b4d318ec923eff136de7ee3396e8d48339e97e4459086c2"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm559_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm559_H1_K20.npz",
+    "bytes": 20721,
+    "sha256": "7db921f9be843a1e30603a0faf2f6b52a2db9d8cc596690657d254ce43275437"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm559_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm559_H4_K10.npz",
+    "bytes": 21566,
+    "sha256": "71aa5da2a59412dfcfdd2cb9fea85a9ac20000039e392bc29649992818b8cc38"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm559_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm559_H4_K20.npz",
+    "bytes": 20259,
+    "sha256": "74eb3c788c361abf5d687de661a764c3590e2a8eaa5d5d8be6bbc8c22336f055"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm587_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm587_H1_K10.npz",
+    "bytes": 64299,
+    "sha256": "bdc5071e30d7865674df9a1395fd46d6c80bf5f5aedd422631033ac6d9507d8d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm587_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm587_H1_K20.npz",
+    "bytes": 68183,
+    "sha256": "7edb6ff9b0d8207389c275b805e6a33537750eeef2b2c8915ebff6b7c45220de"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm587_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm587_H4_K10.npz",
+    "bytes": 67671,
+    "sha256": "481d9a54dc12fb00bcd69fe783cbe70b6e4ad465945e1ead9d173f55b0da19f3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm587_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm587_H4_K20.npz",
+    "bytes": 65978,
+    "sha256": "2478ef1f47130609226e9dd7aa7e7a41bccd70bd6201f25f7f9901591c318da0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm604_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm604_H1_K10.npz",
+    "bytes": 50235,
+    "sha256": "3ca30c1d81563e031b72d505876f4fec8380b3b45048cfeca270620171b33b22"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm604_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm604_H1_K20.npz",
+    "bytes": 47435,
+    "sha256": "27892ebbde355949d7f8aedf44532ac1ea81dd263aa9f81d4db8af0e3ea13b3a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm604_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm604_H4_K10.npz",
+    "bytes": 53266,
+    "sha256": "ef3ee27f5a7d3f5c7a02a4ed89469acca1c2bb237c55a1832b6086303d410c4d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm604_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm604_H4_K20.npz",
+    "bytes": 42908,
+    "sha256": "f2068cd6d150d14cdabb87f18dd41dd41606442290406a8b4aa1585f6a5f0b88"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm657_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm657_H1_K10.npz",
+    "bytes": 39618,
+    "sha256": "ef3472f247b3fd2e3e46f144ce81d10a9247a59cfb1f28ac13953e81f517e5d7"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm657_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm657_H1_K20.npz",
+    "bytes": 46026,
+    "sha256": "66484584add5ba367b1e4fc39a11b676d75f94d158f0fc4044c0783f7b06f522"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm657_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm657_H4_K10.npz",
+    "bytes": 42046,
+    "sha256": "269e47da45ae0acd84892822a9f02ed77b9e9c64e039d3d1f78d8bf6f196c1e3"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm657_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm657_H4_K20.npz",
+    "bytes": 45044,
+    "sha256": "afaf5294c70b1f53ff8560d18a2fd61b215e094f7ec3acac928f7bf43f5244bc"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm660_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm660_H1_K10.npz",
+    "bytes": 42338,
+    "sha256": "346e4dfbbdd54fafcc11ccc1e639407badc8a46b699a02fb61e7449c9cd8a120"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm660_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm660_H1_K20.npz",
+    "bytes": 46619,
+    "sha256": "987453c491050f0da9c8a7e04b6d5badde3e834103465e8b31a1eaabb9a71fe5"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm660_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm660_H4_K10.npz",
+    "bytes": 43132,
+    "sha256": "5951dff015b4af154e1adff487f035ba89504f44eda5dee94ba7d56c85d66967"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm660_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm660_H4_K20.npz",
+    "bytes": 45509,
+    "sha256": "b8a308c71eda9800d0cba5ba08fcda82e3028e820b03c40abd8dd400f5ebe5f5"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm680_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm680_H1_K10.npz",
+    "bytes": 41577,
+    "sha256": "33f5b78c27de84f1aaa65794be5a48ff1ea1ba8002f41cf4d2c598db028fc9d6"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm680_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm680_H1_K20.npz",
+    "bytes": 41340,
+    "sha256": "61d11fd1d6a909e4380ab503974c41eda3bb9c0b3010d99e2cf22c17245bf001"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm680_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm680_H4_K10.npz",
+    "bytes": 43224,
+    "sha256": "eb186bbb6b3595f516abb30f833180270124f5c292f8d244ae32848fec240cd9"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm680_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm680_H4_K20.npz",
+    "bytes": 41010,
+    "sha256": "0965782262350e5abc1f76ac0c24d9aadd7d003fd1bdcd4bf6ea1c9f638c603c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm709_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm709_H1_K10.npz",
+    "bytes": 74819,
+    "sha256": "195230c5c98cdd61e4d13bce9d3db31d8edd6f5856868458ff00796d8a6acf63"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm709_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm709_H1_K20.npz",
+    "bytes": 63602,
+    "sha256": "158a25ca5307980fb14ea49da8671879795d0c119688f9b9759cd73e5e8bfe40"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm709_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm709_H4_K10.npz",
+    "bytes": 74464,
+    "sha256": "95cc8f882bda93fea0d31340a14ef65ca0f20dff1c2729cb7a6f4a7a35814e97"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm709_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm709_H4_K20.npz",
+    "bytes": 67514,
+    "sha256": "456c985f5385f7d84cc83a9e91108f26c1a93f0974d0d7a54a096c1e244fde0a"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm741_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm741_H1_K10.npz",
+    "bytes": 46877,
+    "sha256": "5eef44907227d886395ac993845a17c92d43e44d08632fa4abfcf38a9e306d2c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm741_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm741_H1_K20.npz",
+    "bytes": 46462,
+    "sha256": "fcbd1ef85cd2400e5f4b32ed182d275de31291d6d397545983f5d7e528e6a316"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm741_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm741_H4_K10.npz",
+    "bytes": 52314,
+    "sha256": "62b07963e1b4db08b99319a05c29c9ac106313b2fe9f36e1747406e63f1b1cfe"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm741_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm741_H4_K20.npz",
+    "bytes": 53473,
+    "sha256": "27872bb4194389cf14582c5cfd5dec551d6303fe4b11d9f505524013bb22b485"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm778_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm778_H1_K10.npz",
+    "bytes": 31660,
+    "sha256": "a1e2f85b60c34a8471845920eb9ca49e2adb05b5308505eb620ace016ce5736e"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm778_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm778_H1_K20.npz",
+    "bytes": 34069,
+    "sha256": "f6c3b3b1bfeedd34cd3c53b0228d7921a20ed92f1146c5d55e9859b43b43254d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm778_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm778_H4_K10.npz",
+    "bytes": 32471,
+    "sha256": "a5c7bd5b7608e22203349047733eea98511ba022ba75d119bfe06110af55e87d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm778_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm778_H4_K20.npz",
+    "bytes": 30002,
+    "sha256": "242009a889dd651fffaa9a7261b4fad447bd2d7db1e890492e5a77b52c2f8b76"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm80_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm80_H1_K10.npz",
+    "bytes": 43181,
+    "sha256": "d614cd908fee94bb8ecd09a025da8f8e7edc7df6ac4b9f79a9f8db49f7855fef"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm80_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm80_H1_K20.npz",
+    "bytes": 32883,
+    "sha256": "3968dfdbe38770d92c28026421fb0c5128731ccc9101eb962ce369fd33fc5c77"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm80_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm80_H4_K10.npz",
+    "bytes": 36445,
+    "sha256": "3df2e55f3616a76b412ae98cf4743c7a44eabcb5dd5c3d730be7bf461c39239c"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm80_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm80_H4_K20.npz",
+    "bytes": 43333,
+    "sha256": "0fd399427d8fe6e8b5747371d1d8fc51624a684c9acf4aa45ea129b4d00c3692"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm848_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm848_H1_K10.npz",
+    "bytes": 58873,
+    "sha256": "be7dff6a54aa6d6d5e2e793dac1c2939deaa54efad57ac3368cb71be45a11cf9"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm848_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm848_H1_K20.npz",
+    "bytes": 59482,
+    "sha256": "9423241a2f180746941753a2a7e77b43af0425a503ba3665a8234d92535561ef"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm848_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm848_H4_K10.npz",
+    "bytes": 60488,
+    "sha256": "4422f714bae33abb28abb0fe46549244b969df75256c9048775ce2b7a313ac2d"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm848_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm848_H4_K20.npz",
+    "bytes": 61592,
+    "sha256": "c1e3d3a12bd9dfe4a284ce0cf25c4379210d22dc5d294a12513b6a20d31e82d6"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm917_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm917_H1_K10.npz",
+    "bytes": 80551,
+    "sha256": "23a58449858c606a707075ab9e8ea4ab854e69b4617f08823df6197fe9ab5714"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm917_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm917_H1_K20.npz",
+    "bytes": 76346,
+    "sha256": "1b7a6353e35b2cb8c3a7b541c608b3f8d94b76c591d728bbdc5285a14d08d512"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm917_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm917_H4_K10.npz",
+    "bytes": 74532,
+    "sha256": "5c197079ca3075601e4746306e2fbf2da40f8fba0d94a31fdb2c1d24cf1174a0"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm917_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm917_H4_K20.npz",
+    "bytes": 80695,
+    "sha256": "e73d0a3999af015656a2eaea6bfa2a4065deca6e64ac90f76be0408b635045aa"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm943_H1_K10.npz",
+    "return_path": "outputs/specs/E/vm943_H1_K10.npz",
+    "bytes": 132819,
+    "sha256": "361b85dd9b58d813c5651540165fa153e82b0e8f943dd6f7ae8e8448b4708818"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm943_H1_K20.npz",
+    "return_path": "outputs/specs/E/vm943_H1_K20.npz",
+    "bytes": 129382,
+    "sha256": "2b49dffeb918d52088729ee6d080b00cb5132dd6ee14827877b4183c15024462"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm943_H4_K10.npz",
+    "return_path": "outputs/specs/E/vm943_H4_K10.npz",
+    "bytes": 123974,
+    "sha256": "2bc45d10d6d8642b04fe2456b050a38a79307761def0748cdc8f5205132d460b"
+  },
+  {
+    "original_path": "E:\\MSA-DTI\\work\\20261115_R01_ReuseAware完整迁移\\outputs\\specs\\E\\vm943_H4_K20.npz",
+    "return_path": "outputs/specs/E/vm943_H4_K20.npz",
+    "bytes": 117104,
+    "sha256": "c79b3f126cc6984e84e89e5d1642a83fee83de267d9917e84ad2016166099e19"
+  }
+]

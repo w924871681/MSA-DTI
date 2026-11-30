@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "records": [
+    {
+      "setting": "H1_K10",
+      "best_epoch": 0,
+      "max_epoch_run": 15,
+      "sha256": "54d226b6ac089f43842dc0e795849e11d40f1f7318348990da67aa1d511a366b",
+      "expected": "54d226b6ac089f43842dc0e795849e11d40f1f7318348990da67aa1d511a366b"
+    },
+    {
+      "setting": "H1_K20",
+      "best_epoch": 0,
+      "max_epoch_run": 15,
+      "sha256": "2a664a209cde04bf8a795921ff87d5e6f85ec0c4ec5f6e8d3b52570d71b6b5f9",
+      "expected": "2a664a209cde04bf8a795921ff87d5e6f85ec0c4ec5f6e8d3b52570d71b6b5f9"
+    },
+    {
+      "setting": "H4_K10",
+      "best_epoch": 0,
+      "max_epoch_run": 15,
+      "sha256": "14e9a9425c34fda7a8d48d2cb5d5c8692de27a761da60902ee71541d07ddaca2",
+      "expected": "14e9a9425c34fda7a8d48d2cb5d5c8692de27a761da60902ee71541d07ddaca2"
+    },
+    {
+      "setting": "H4_K20",
+      "best_epoch": 7,
+      "max_epoch_run": 22,
+      "sha256": "eedae2c177e85ff410055562115b88b3ba344023643addfbcd5e11e607b197a7",
+      "expected": "eedae2c177e85ff410055562115b88b3ba344023643addfbcd5e11e607b197a7"
+    }
+  ]
+}

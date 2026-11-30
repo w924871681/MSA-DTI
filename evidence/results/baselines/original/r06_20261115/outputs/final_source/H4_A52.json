@@ -1,0 +1,27 @@
+{
+  "H": 4,
+  "arch": 52,
+  "steps": 400,
+  "meta_batch": 4,
+  "inner_steps": 5,
+  "trace": [
+    {
+      "step": 100,
+      "query_loss": 0.04333847254747525
+    },
+    {
+      "step": 200,
+      "query_loss": 0.0013728125268244185
+    },
+    {
+      "step": 300,
+      "query_loss": 0.0017896285135066137
+    },
+    {
+      "step": 400,
+      "query_loss": 0.0002227605782536557
+    }
+  ],
+  "seconds": 42.13221549987793,
+  "sha256": "03d3ffdf0d9c19eb1ff362fafb5905a525a8bb9eeb41893d5c0a9f098cb212df"
+}

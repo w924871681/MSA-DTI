@@ -1,0 +1,262 @@
+[
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\configs\\main_cfg.py",
+    "sha256": "857166c3259ab0f8435f2dc3dd08ff2efc890473a4ae4f7ca12983050382028d"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\configs\\__init__.py",
+    "sha256": "7abf2ef84065cec1f664fe0f584bc07f9b763747855a5f7d8da998d868891cde"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\config.py",
+    "sha256": "b34ad3b40ebb7a0c5eab584c99e2f7e44413cb2eea0c81153f7f0ec12759859c"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\access_audit.py",
+    "sha256": "41ba6d30e9b02645848df1fc1df7c7dc852ff0225a586f8b95a2c0e77c646b69"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\aggregation.py",
+    "sha256": "4c00b7d4d3c1e088b97bba623c18f93f359c838c7a28e45d47cc5971bb3dbb72"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\baselines.py",
+    "sha256": "ea418fc715fb350ee25ed4a8acd5863b94a69c5ddc2c9121171d6dff0d75a010"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\baseline_methods.py",
+    "sha256": "aa7de94f970818c6637741aff82ca8e4e1b88e36eb46d4315fb283a44035506d"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\baseline_runtime.py",
+    "sha256": "477fcf7c43d59163b358184f28f00f380ce033de84e63f81a26f4c64a4b2a15c"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\budget_first.py",
+    "sha256": "aac89815952e8e24e4da8ae33bef71bb5fc552d3cb7871d6f26526d8cb8dbaaa"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\features.py",
+    "sha256": "9a1131dca1dea3154e574a4ace955324e3281767644143333cd6ed2bd631c24f"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\forecast.py",
+    "sha256": "b2bc77f97cbee880779a1405f4e6dbb97b4419930b00d63ea6c1fe3008fc14b0"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\hmeta.py",
+    "sha256": "875ceea6f5b80b184300e40a175c479b3c50a5b02d07d8c24ebbbb604fe5346d"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\io.py",
+    "sha256": "88c1d851c91f98900734919d45a48aef17fb782462f1af7e3d6764253832a7fc"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\meta_training.py",
+    "sha256": "780dfc77dd9bc9c34cd4f577eff08520c72c280fa321bf7c9e08a8b80f75ca94"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\prefix.py",
+    "sha256": "d47c184af406ba70228a4e7023c6b6c3a2ee322b8e865a61fd379bfc594af551"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\prepare.py",
+    "sha256": "80b3bb695a7db7f9e845e5f7408d42ef17221fc3d904a4611adb67b93253fc62"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\randomness.py",
+    "sha256": "008dc5931bb6152f0bb8af090865053869e9876cbf575f22a963dd9c07b722b5"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\raw_data.py",
+    "sha256": "897c21e4d93170e345210b7d4b68d5bb6f1b4ca12c26b857d2ee0be2b790536f"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\runtime.py",
+    "sha256": "fc71dab2d1162794d1ad50f5273ab4db7517acdae7d46da3f238e347c5a2a25b"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\selection.py",
+    "sha256": "24dda9d7a7043f58c1ba9c805e3f89fe92f794061c3d7db956a97654526db017"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\source_training.py",
+    "sha256": "8a73d8a6eedd2b3c8fb5d2f2a56010f7354b5e9f756a0c41cb9a4e359503a166"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\target.py",
+    "sha256": "e0ee8173ec91bcd5f38d5e6080721e14f25f2c9064a9022f935e4176b787c23b"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\teacher.py",
+    "sha256": "668f3ce5c0480b24c0937ac8439563c2f79f19fd6880fe13bb5d81ab084eec89"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\msa_dti\\__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\data\\center_api.py",
+    "sha256": "70797cc10c6440fc3b820db649db987f050a2e720ae8da80c03cec9328f8e7e0"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\data\\sim.py",
+    "sha256": "785b4938a9b5d95efc20724e22435cc4963425d3879aaee5a8ba7c2181b23837"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\data\\__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\methods\\__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\space\\enumerator.py",
+    "sha256": "ab1fff0341f61066ff42227a9848a97070579188ec16e1d44a1800fb31299970"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\space\\models.py",
+    "sha256": "c7a5aa571032f82870bb70f5ba64da0f3287922a7196f17129f4a1139e6b48e1"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\space\\profile.py",
+    "sha256": "9bfdde9c94dedaf7a533bdb8306580172c8349b590f34f457ce2c39afe30538c"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\space\\types.py",
+    "sha256": "f55ff840246d169a019466a13f3b97ba748aaf2f620a43022d7eefff8bcce4c6"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\space\\__init__.py",
+    "sha256": "a5749143cd6d2a1e5f9ced05a6341f4fd2a49e578289d71969e92d77f1192de0"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\utils\\metrics.py",
+    "sha256": "90de689af1b5c9b97f0b7ab3b722ee4dc4be45078769d0d92a16924fdde22fc1"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\utils\\timer.py",
+    "sha256": "bbfd445ad359513036f1d6f5fcdd3662c41692b34faedf9beed2bcf1cb7238be"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\utils\\__init__.py",
+    "sha256": "7abf2ef84065cec1f664fe0f584bc07f9b763747855a5f7d8da998d868891cde"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\methods\\ours\\adapt.py",
+    "sha256": "5ba065db4923e05f9c264c93b4e59bcd80ea2e50bb4df04aa141a2dea10d5083"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\methods\\ours\\stage2_runtime.py",
+    "sha256": "797f294f401fb0fbad6649a11ad0722947a43b3ff5a5678ba6bcecc07dca8034"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\methods\\ours\\weight_bank.py",
+    "sha256": "fd2d382a8cadb958f0b8a573edadebab5d2186f429ff6d338b56e16b83ef74e6"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\core\\methods\\ours\\__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\configs\\methods\\h_meta_nas_cfg.py",
+    "sha256": "71d8b82d4f539a6d5bafbeecdc5728cf584e5615e7f1ee4c1926ce03942de08c"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\configs\\methods\\main_evaluation_cfg.py",
+    "sha256": "d47842d4c395b7539732bbeb07cbbea9ff59e2027f9b408b2fc94d2f02f7a899"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\configs\\methods\\ours_cfg.py",
+    "sha256": "b7819204c2f2e75e3220175b6fd809e791f65814eae9bd177d7da3f168e5bcb3"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\src\\configs\\methods\\__init__.py",
+    "sha256": "7abf2ef84065cec1f664fe0f584bc07f9b763747855a5f7d8da998d868891cde"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\medet.json",
+    "sha256": "edbddcd4a4da76b077e6df8a910444a8c7a1093706ebf4b29b5f2cd1cd29b7a9"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\pi50.json",
+    "sha256": "7fd850527b9167874f2d16b91acb567d816b57723081d3ede487616790ccc920"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\pt.json",
+    "sha256": "daa3d0f3aeb9fd7b155bb5dd7a708dad9b6d6f42b40d9811ae512cbbb99d552d"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\scratch.json",
+    "sha256": "027d3f1c19a426bf0e5c23e449760d3435dc04f68507b5763829750e9327464e"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\A\\normalization.json",
+    "sha256": "552ec54c8cf3e7fc79974fe29a6339f4ba12a5ee182a924c4d8a7220e9f56023"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\A\\sha256.json",
+    "sha256": "1bdd117c111b6268f759b7f629c20076f2bb319b0fd4b294b3cefad175426cf4"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\A\\tasks.json",
+    "sha256": "44b609bdf8bbad0a6a3057b90b1053611a0c65e737b5b039d07ce0cc9f9abaa1"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\azure\\candidate_order.json",
+    "sha256": "bcc307d1853a6976585c9c50acba6a05806a4e1f06affef3847d2c1417198558"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\azure\\cases.json",
+    "sha256": "421e2ceeea73d3f86ad1ca0d1e34e2ad7de8235c22090f772a47931b89fc52d9"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\azure\\sample_manifest.json",
+    "sha256": "b6378947406d5966a87d29351c1037861a832a67e55d6a70d3844fcd3797c9a9"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\azure\\shards.json",
+    "sha256": "4b82ac00c6aba575977c3a13ffcfbe9e39b2bfd7bde46c1a314bf008f908be02"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\B\\cases.json",
+    "sha256": "84b416dc2fbbaa3e607afe47a1840779a77a2e053d09aea8df66ea67c4d512aa"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\B\\source_normalization.json",
+    "sha256": "552ec54c8cf3e7fc79974fe29a6339f4ba12a5ee182a924c4d8a7220e9f56023"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\C\\cases.json",
+    "sha256": "04faf248ff8b040a72ce5464c34ae66e36121816a2789db735787c65d6e19f25"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\C\\normalization.json",
+    "sha256": "552ec54c8cf3e7fc79974fe29a6339f4ba12a5ee182a924c4d8a7220e9f56023"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\D\\cases.json",
+    "sha256": "94050e19171022051363c142d6d36c3b7aa5b9c283267b90ae284687b9b34189"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\D\\normalization.json",
+    "sha256": "552ec54c8cf3e7fc79974fe29a6339f4ba12a5ee182a924c4d8a7220e9f56023"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\E\\cases.json",
+    "sha256": "30d6308f7d2885e494748665e0e745f544041aa03c07d427f94e27fba0ae0f6b"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\protocol\\E\\normalization.json",
+    "sha256": "552ec54c8cf3e7fc79974fe29a6339f4ba12a5ee182a924c4d8a7220e9f56023"
+  },
+  {
+    "path": "E:\\MSA-DTI\\code\\native\\protocol\\source_development.json",
+    "sha256": "da78da495c62b4dccba5c714340d4c291bafb98f738a9066f8aceae6a688a049"
+  }
+]

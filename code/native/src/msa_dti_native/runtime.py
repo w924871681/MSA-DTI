@@ -13,7 +13,7 @@ from core.methods.ours.stage2_runtime import candidate_backend_context,configure
 from core.methods.ours.weight_bank import make_bank_key_shared
 from . import baseline_methods as native
 from . import raw_data as data
-DEVICE=torch.device(os.environ.get('MSADTI_DEVICE','cuda'))
+DEVICE=torch.device(os.environ.get('MSADTI_DEVICE') or ('cuda' if torch.cuda.is_available() else 'cpu'))
 configure_stage2_runtime(DEVICE,'gru-native')
 CFG=load_and_merge('ours',main_module='configs.main_cfg',methods_pkg='configs.methods',smoke=False)
 CFG.main.sim.seed=2904
@@ -34,8 +34,9 @@ def role(c,name):
     return torch.from_numpy(x),torch.from_numpy(y)
 def source_task(cid,H,K):
     with np.load(RUN/'source_tasks'/f's{cid}_h{H}_k{K}.npz',allow_pickle=False) as a:return tuple(torch.from_numpy(a[k].copy()) for k in ['Xs','ys','Xq','yq'])
-def build(idx,H,state=None,s=2904):
-    seed(s);m=build_model(ARCH[idx],input_dim=25,H=H,L=96,device=str(DEVICE))
+def build(idx,H,state=None,s=2904,device=None):
+    dev=DEVICE if device is None else torch.device(device)
+    seed(s);m=build_model(ARCH[idx],input_dim=25,H=H,L=96,device=str(dev))
     if state is not None:m.load_state_dict(state,strict=True)
     return m
 def update(m,x,y,steps,s,search=False):

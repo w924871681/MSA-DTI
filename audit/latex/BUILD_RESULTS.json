@@ -1,0 +1,98 @@
+[
+  {
+    "document": "main",
+    "pass_number": 1,
+    "command": [
+      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "-file-line-error",
+      "-no-shell-escape",
+      "-recorder",
+      "-output-directory=D:\\\u771f\u6b63\u7684\u7b2c\u4e8c\u7bc7\u63a2\u8ba8\\MSA_DTI_final_release\\source_backup\\build_logs\\latex\\main",
+      "main.tex"
+    ],
+    "exit_code": 0,
+    "seconds": 4.462096299997938
+  },
+  {
+    "document": "main",
+    "pass_number": 2,
+    "command": [
+      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "-file-line-error",
+      "-no-shell-escape",
+      "-recorder",
+      "-output-directory=D:\\\u771f\u6b63\u7684\u7b2c\u4e8c\u7bc7\u63a2\u8ba8\\MSA_DTI_final_release\\source_backup\\build_logs\\latex\\main",
+      "main.tex"
+    ],
+    "exit_code": 0,
+    "seconds": 2.592277900002955
+  },
+  {
+    "document": "main",
+    "pass_number": 3,
+    "command": [
+      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "-file-line-error",
+      "-no-shell-escape",
+      "-recorder",
+      "-output-directory=D:\\\u771f\u6b63\u7684\u7b2c\u4e8c\u7bc7\u63a2\u8ba8\\MSA_DTI_final_release\\source_backup\\build_logs\\latex\\main",
+      "main.tex"
+    ],
+    "exit_code": 0,
+    "seconds": 2.7935161999994307
+  },
+  {
+    "document": "supplementary",
+    "pass_number": 1,
+    "command": [
+      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "-file-line-error",
+      "-no-shell-escape",
+      "-recorder",
+      "-output-directory=D:\\\u771f\u6b63\u7684\u7b2c\u4e8c\u7bc7\u63a2\u8ba8\\MSA_DTI_final_release\\source_backup\\build_logs\\latex\\supplementary",
+      "supplementary.tex"
+    ],
+    "exit_code": 0,
+    "seconds": 1.7298311999984435
+  },
+  {
+    "document": "supplementary",
+    "pass_number": 2,
+    "command": [
+      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "-file-line-error",
+      "-no-shell-escape",
+      "-recorder",
+      "-output-directory=D:\\\u771f\u6b63\u7684\u7b2c\u4e8c\u7bc7\u63a2\u8ba8\\MSA_DTI_final_release\\source_backup\\build_logs\\latex\\supplementary",
+      "supplementary.tex"
+    ],
+    "exit_code": 0,
+    "seconds": 1.6918734000064433
+  },
+  {
+    "document": "supplementary",
+    "pass_number": 3,
+    "command": [
+      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "-file-line-error",
+      "-no-shell-escape",
+      "-recorder",
+      "-output-directory=D:\\\u771f\u6b63\u7684\u7b2c\u4e8c\u7bc7\u63a2\u8ba8\\MSA_DTI_final_release\\source_backup\\build_logs\\latex\\supplementary",
+      "supplementary.tex"
+    ],
+    "exit_code": 0,
+    "seconds": 1.70984199999657
+  }
+]

@@ -1,0 +1,5 @@
+H,K,L_lookback,n_sup_records,support_segment,support_origins,support_input_span,support_label_span,validation_segment,val_input_first_idx,val_origins,val_label_span,val_windows_nominal,t_dec,forecast_B,forecast_origins,forecast_label_span,support_to_val_input_overlap,support_to_val_label_overlap,val_label_exceeds_t_dec,support_end_to_t_dec_steps,support_end_to_t_dec_days,ufcg_val_valid_min,ufcg_val_valid_max
+1,10,96,106,"[0, 106)",95..104,0..104,96..105,"[106, 1553)",106,201..1551,202..1552,1351,1552,627,1552..2178,1553..2179,0,0,0,1448,5.028,1341,1351
+1,20,96,116,"[0, 116)",95..114,0..114,96..115,"[116, 1558)",116,211..1556,212..1557,1346,1557,625,1557..2181,1558..2182,0,0,0,1443,5.01,1336,1346
+4,10,96,109,"[0, 109)",95..104,0..104,96..108,"[109, 1554)",109,204..1549,205..1553,1346,1553,624,1553..2176,1554..2180,0,0,0,1449,5.031,1333,1346
+4,20,96,119,"[0, 119)",95..114,0..114,96..118,"[119, 1560)",119,214..1555,215..1559,1342,1559,621,1559..2179,1560..2183,0,0,0,1445,5.017,1329,1342

@@ -1,0 +1,54 @@
+{
+  "recorded_utc": "2026-11-22T06:45:21.851120+00:00",
+  "role": "Identity audit and reserve. Formal independent evaluation has not opened.",
+  "roster_first_seal": "4585dc619604defcc5e43971b88c2e1282654d9bb08bfb3255225fa0aa9bd741",
+  "groups": {
+    "existing exposure or unresolved earlier pool": 448,
+    "separate project screened": 24,
+    "byte-identical August observations with fastStorage": 18,
+    "reserve with bounded evidence only": 6,
+    "November 3 model-cohort role": 4
+  },
+  "fixed_reserved_ids": [
+    491,
+    492,
+    494,
+    496,
+    497,
+    499
+  ],
+  "strict_new_project_wide_n": 0,
+  "strict_status": "No complete linkage of unassigned older jobs, renamed derived data and design summaries. No hosted physical/customer crosswalk. See report for distinction.",
+  "public_trace_archive_sha256": "d3d9ddebb689c0b5463f2e4cfd8956e84bdcdf138b4476320855393e2b229a06",
+  "prior_project_inputs": {
+    "r324v_exclusion": {
+      "file": "D:\\真正的第二篇探讨\\20261120_R324V_冻结E在未见物理中心的确认\\outputs\\exposure.json",
+      "sha256": "d28d57ed467d3da2ad3709a1c6cfc4946947af2c8a2bf4150583de7be52d2d4c"
+    },
+    "r404_exclusion": {
+      "file": "D:\\真正的第二篇探讨\\20261122_R404_冻结逐步与统一选幅在新物理中心的双容量验证\\outputs\\exposure.json",
+      "sha256": "a5a813415a2d0e3dc91f157c3823b9a04e4be475e3cd86240a10115c2cdf9a63"
+    },
+    "r415_exclusion": {
+      "file": "D:\\真正的第二篇探讨\\20261122_R415_预登记持续多步合同与自然负载独立实付\\outputs\\exposure.json",
+      "sha256": "a656444c3e546d061e65944c8f2dc185a777d7bcab500955594b44cb0b0d5d03"
+    },
+    "r415_enrollment": {
+      "file": "D:\\真正的第二篇探讨\\20261122_R415_预登记持续多步合同与自然负载独立实付\\outputs\\enrollment.json",
+      "sha256": "0b9224c1e26e2e57e47255e94e4fd5c043301a19d3f082f9ac20d0fa05e1a0ec"
+    }
+  },
+  "files_sha256": {
+    "original_input_receipts.tar.gz": "1c3d17a8d045dd4eaf15d6a2f92a6ae1f1919732e24f2fe912a8d8df4cda6d61",
+    "remote_proof.json": "f3f64d17c5b5d071fcb4819df60a3c0eeac1b071dc0616880ff06321eae32134",
+    "old_intake_code_receipt.json": "a22f54004cb4a317b5bbb5b7aa9d4e3b1a21ccc1c065139ebfa7fa6d017edc61",
+    "old_roles_reconstructed.json": "a7f720f65fc357015bb8f25ceda559f40e561094e305658cad3a5a4e2c743bb7",
+    "rnd_old_identity.csv": "49fa6a3efb868167035017058a49177255255ba46b0921138ad48071d1a3f259",
+    "six_named_history.json": "91f664752703c02d275fdcf3dd714b398cf8d4c148eff64af6c560fe93ceb07e",
+    "six_materialization_vm.json": "78b181c6e30fc76adcfc572be258e83a1721caeb88bcdfb83942a8de49f96b64",
+    "qualification_500.csv": "c749b64d663418004dede3e6f04e8e950f335dbc3fda2a4ea1b0836f624e1a82",
+    "six_reserve.csv": "744fe0c63f825ddb282fdea9a2f440f6ea9fca47147a30d6e72c2a16266f05ec",
+    "候选使用协议.md": "9d94c4debc3a609adba00e5ae379d1303010db7cc27b58aab8d51d1475e89c85"
+  },
+  "rnd_predictive_outcomes_opened_this_round": 0
+}

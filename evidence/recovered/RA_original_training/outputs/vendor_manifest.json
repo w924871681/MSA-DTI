@@ -1,0 +1,30 @@
+[
+  {
+    "source": "E:\\MSA-DTI\\work\\algorithm-audit-20261115\\code\\reuseaware\\toolkit\\specification\\distance.py",
+    "source_sha256": "f6695deff9c48f888e35e6e486fce890db1e129ce95d02dcddcdcbfd94a33b4e",
+    "vendored": "distance.py",
+    "vendored_sha256": "a09676b62692ca00e7bbffce63663c98920113b6cd729ae6fec11307e531d051",
+    "changes": "Import-only compatibility; optional PLR disabled. Math unchanged."
+  },
+  {
+    "source": "E:\\MSA-DTI\\work\\algorithm-audit-20261115\\code\\reuseaware\\toolkit\\models\\encoder.py",
+    "source_sha256": "b17af3a6372c18683c80730018aea91242f703e81679f156392671f1998fd437",
+    "vendored": "encoder.py",
+    "vendored_sha256": "15d7109bd8fb8a4236d17955a7917f908c43f3937fa9b7421a87a7d9522c2479",
+    "changes": "Import-only compatibility; optional PLR disabled. Math unchanged."
+  },
+  {
+    "source": "E:\\MSA-DTI\\work\\algorithm-audit-20261115\\code\\reuseaware\\toolkit\\models\\configs.py",
+    "source_sha256": "4326aab26f5d0dbf457c5b6e35d84a4838547d1287bc0a3d304f47599fd591ca",
+    "vendored": "configs.py",
+    "vendored_sha256": "5f8b6e98076cf25b3950dd5d9593aa513d917255b4e5595e19ce360704394656",
+    "changes": "Import-only compatibility; optional PLR disabled. Math unchanged."
+  },
+  {
+    "source": "E:\\MSA-DTI\\work\\algorithm-audit-20261115\\code\\reuseaware\\toolkit\\core\\loss\\ranking.py",
+    "source_sha256": "69db452f3ede73b95701734e10b6d5577c7bb9a39ddb1f5631b89f4582675fc2",
+    "vendored": "ranking.py",
+    "vendored_sha256": "275d7ae274fa6c1d951868b25c673cd4ec358b6c10506f260bf62d9b67deec74",
+    "changes": "Import-only compatibility; optional PLR disabled. Math unchanged."
+  }
+]

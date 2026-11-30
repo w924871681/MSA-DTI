@@ -1,0 +1,15 @@
+{
+  "round":"R27", "date":"2026-11-17", "role":"read-only causal response decomposition; not a new method",
+  "question":"Separate source-Jacobian linearization, frozen-kernel recurrence, frozen learned calibration, and score aggregation in first-paper model selection.",
+  "parent":"R26 diagnostics of R25 A_ref/B25/P25. No retraining, no baseline edits, no change to true U50 or saved coefficients.",
+  "tasks":"All 30 E and 30 Azure objects, all H1/H4 and K10/K20, all19 bank candidates, all3 budgets, parent seeds0/1/2. Exposed diagnostic data, not independent confirmation.",
+  "identity":"U=f(w50)-f(w0), L=J(w0)(w50-w0), N=original frozen-kernel50 response, C=parent calibrated response; A=U-L, B=L-N, V=C-N. U-C=A+B-V. All responses use same source model and same evaluation points.",
+  "factorial":"Delta(l,d,c)=N+l*(U-L)+d*(L-N)+c*(C-N), all8 binary settings. l removes nonlinear linearization residual, d replaces proxy trajectory by source-Jacobian projection of true parameter change, c adds the same frozen learned response adjustment. Oracle corrections use true target-adapted models and cannot be deployment algorithms. Corrections held fixed across factors; no retraining or reinterpretation as reachable parameters.",
+  "measures":["weighted_Q","uniform_Q","full_prefix"],
+  "common":"Exact original legal candidate sets and tie rule, fixed future assessment interval and MSE MAE Worst10 CVaR10. Scales use original weighted-Q NTK per platform/HK/budget. Paired comparisons and2000 object-cluster bootstrap, seeds/configurations not independent objects.",
+  "derivative":"Compute source-model directional derivatives on full legal prefix, including true parameter displacement and dual-recursion parameter directions. Native original backend; verify JVP against explicit support Jacobians and central differences on a preflight panel. Weighted-Q endpoints reuse frozen R26 arrays exactly; full-prefix extension uses same support kernel and coefficients and audits differences at Q caused by existing float32 kernel storage versus directional arithmetic.",
+  "checks":"Source/adapted states and old outputs hash-bound; U50 source predictions and full validation scores checked; source-Jacobian parameter projection, sum identity, factorial endpoint scores, choice replay and future metrics independently checked. Preserve numerical ties and failures; no hidden tolerance-based winner changes.",
+  "interpretation":"Evaluate response errors, true-prefix pair gaps, changed choices and future effects. Algebra alone is not causal proof; fixed-state factor interventions identify conditional effects and interactions. Finite diagnosis does not establish a single universal cause. No new method or contribution accepted.",
+  "execution":"All numeric work and audits on VM. Local static checks, transfer and hash verification only. Reuse all saved true U50 states. No automatic subsequent algorithm round.",
+  "timeout_seconds":14400
+}

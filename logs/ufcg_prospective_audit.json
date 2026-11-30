@@ -1,0 +1,87 @@
+{
+  "status": "PARTIAL",
+  "checks": {
+    "hash_chain": {
+      "status": "PASS",
+      "errors": [],
+      "seal_sha256": "6a300c86125b48893980cfcae10dde6656eea52f883ce25f974d6c1a6163adf6",
+      "summary_sha256": "3359c6a2eaf0f1bff1268230b18891905527bc3415c95b9266710a7447575f80",
+      "script_sha256": "bdc7ad2eb6a92675495296d44d338abfb3c984488eb41817ef38b051763c5df2",
+      "protocol_sha256": "2295bc6961a4180c24e7ae3050a5dcfe822be6fcf3281323a8f65781ecb4026c"
+    },
+    "chronology": {
+      "status": "PASS",
+      "ordered": true,
+      "sequence": [
+        [
+          "r64_decision_seal",
+          "2026-11-20T17:12:36.790769+00:00"
+        ],
+        [
+          "r78_qualification_seal",
+          "2026-11-22T06:45:21.851120+00:00"
+        ],
+        [
+          "r99_roster",
+          "2026-11-22T18:27:22.942229+00:00"
+        ],
+        [
+          "r99_calendar",
+          "2026-11-22T18:32:20.131245+00:00"
+        ],
+        [
+          "r99_task_clock",
+          "2026-11-22T19:33:39.703040+00:00"
+        ],
+        [
+          "r119_prepare",
+          "2026-11-23T08:21:50.123139+00:00"
+        ],
+        [
+          "r119_prefix_seal",
+          "2026-11-23T09:06:44.543493+00:00"
+        ]
+      ]
+    },
+    "prefix_seal": {
+      "status": "PASS",
+      "errors": [],
+      "future_seen": false,
+      "eligible_tasks": 72,
+      "manifest_entries": 72,
+      "ufcg_tasks": 48,
+      "rnd6_tasks": 24,
+      "task_meta_only": true,
+      "no_future_paths": true,
+      "model_state_hashes": "BLOCKED_MISSING_TASK_META: prefix_tasks/*/task_meta.json are not present; the seal only preserves their hashes"
+    },
+    "counts": {
+      "status": "PASS",
+      "errors": [],
+      "ufcg_cases": 108,
+      "ufcg_eligible": 48,
+      "rnd6_cases": 24,
+      "deployments": 216,
+      "instance_future_rows": 1854,
+      "comparisons": 84,
+      "table1_rows": 66
+    },
+    "once_and_zero_tuning": {
+      "status": "PASS",
+      "errors": [],
+      "evaluation_complete_lines": 1,
+      "future_guarded_by_seal": true,
+      "r64_future_seen": false,
+      "r64_new_dev_seen": false,
+      "r78_strict_new_n": 0,
+      "p0_grade_b_caveat": true,
+      "model_state_hash_scope": "The seal hashes task_meta.json; per-arch source/U50/base/routed state SHA fields are inside those absent files."
+    }
+  },
+  "failed": [],
+  "blocked": [
+    "model_state_hashes"
+  ],
+  "records": "Original archived records only; no new deployment, no future read, no retuning.",
+  "boundary": "R119's seal is an operational record. It is not a cryptographic proof that no other process read the future; the code-order and one-evaluation checks are supporting evidence."
+}

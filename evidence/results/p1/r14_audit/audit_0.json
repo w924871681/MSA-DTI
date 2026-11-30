@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "rows": 2520,
+  "predictions": 189,
+  "independent_metric_max_error": 5.689893001203927e-16,
+  "cache_cases": 100,
+  "source_weights_unchanged": 19,
+  "weight_sum_max_error": 2.601882442831993e-08,
+  "minimum_weight": 0.0007401924231089652,
+  "target_response_labels_absent": true
+}

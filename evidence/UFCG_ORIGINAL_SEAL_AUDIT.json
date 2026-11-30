@@ -1,0 +1,4773 @@
+{
+  "status": "PASS",
+  "tasks": {
+    "rnd6": 24,
+    "ufcg": 48
+  },
+  "deployments": {
+    "rnd6": 72,
+    "ufcg": 144
+  },
+  "model_instances": 297,
+  "errors": [],
+  "seal_sha256": "6a300c86125b48893980cfcae10dde6656eea52f883ce25f974d6c1a6163adf6",
+  "protocol_hash_matches": true,
+  "source_hash_matches": true,
+  "evaluation_complete_lines": 1,
+  "original_loading_order": "task_meta hash -> future carrier -> source/U50/base/R64 hashes -> forward; source states are checked after future opens in the historical runner",
+  "limitations": "Saved decision/scoring path only; does not prove arbitrary processes never accessed future. Routed hashes reconstructed in memory, never saved as historical state.",
+  "records": [
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H1_K10",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H1_K10",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H1_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H1_K20",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H1_K20",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H4_K10",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H4_K10",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H4_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H4_K10",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H4_K20",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H4_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd491_H4_K20",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd492_H1_K10",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd492_H1_K10",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd492_H1_K20",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd492_H1_K20",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd492_H4_K10",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd492_H4_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd492_H4_K20",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd492_H4_K20",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd492_H4_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd492_H4_K20",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H1_K10",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H1_K10",
+      "arch": 31,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H1_K10",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H1_K20",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H1_K20",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H4_K10",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H4_K10",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H4_K10",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H4_K10",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H4_K20",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H4_K20",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd494_H4_K20",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K10",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K10",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K10",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K10",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K10",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K10",
+      "arch": 63,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K20",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K20",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K20",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K20",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H1_K20",
+      "arch": 63,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H4_K10",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H4_K10",
+      "arch": 31,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H4_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H4_K20",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H4_K20",
+      "arch": 31,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H4_K20",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd496_H4_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K10",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K10",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K10",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K10",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K20",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K20",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K20",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K20",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H1_K20",
+      "arch": 63,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H4_K10",
+      "arch": 31,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H4_K10",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H4_K10",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H4_K10",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H4_K10",
+      "arch": 63,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H4_K20",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H4_K20",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H4_K20",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd497_H4_K20",
+      "arch": 63,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H1_K10",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H1_K10",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H1_K10",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H1_K20",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H1_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H1_K20",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H1_K20",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H4_K10",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H4_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H4_K10",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H4_K20",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H4_K20",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "rnd6",
+      "slug": "rnd499_H4_K20",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "05cb2bc30f796f73_H1_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "05cb2bc30f796f73_H1_K10",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "05cb2bc30f796f73_H1_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "05cb2bc30f796f73_H1_K20",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "05cb2bc30f796f73_H4_K10",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "05cb2bc30f796f73_H4_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K10",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K10",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K10",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K10",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K10",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K20",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K20",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K20",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K20",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K20",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H1_K20",
+      "arch": 50,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H4_K10",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H4_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H4_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H4_K20",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H4_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "10142fbe867109c4_H4_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H1_K10",
+      "arch": 31,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H1_K10",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H1_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H1_K10",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H1_K20",
+      "arch": 31,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H1_K20",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H1_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H1_K20",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K10",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K10",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K10",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K10",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K20",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K20",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K20",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K10",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K10",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K10",
+      "arch": 27,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K10",
+      "arch": 32,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K10",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K10",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K20",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K20",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K20",
+      "arch": 27,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K20",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H4_K10",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H4_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H4_K20",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "37e331ee69191c6e_H4_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K10",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K10",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K10",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K10",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K20",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K20",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K20",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K20",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K20",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K10",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K10",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K10",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K10",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K20",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K20",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H1_K10",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H1_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H1_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H1_K10",
+      "arch": 63,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H1_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H1_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H1_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H1_K20",
+      "arch": 63,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H4_K10",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H4_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H4_K10",
+      "arch": 63,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H4_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H4_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "5f292f593149db52_H4_K20",
+      "arch": 63,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K10",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K10",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K10",
+      "arch": 31,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K10",
+      "arch": 50,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K20",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K20",
+      "arch": 50,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H4_K10",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H4_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H4_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H4_K20",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H4_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "825a4f8fdfe661ef_H4_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K10",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K10",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K10",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K10",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K10",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K20",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K20",
+      "arch": 45,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K20",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K20",
+      "arch": 61,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K10",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K10",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K10",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K10",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K10",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K20",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K20",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K20",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K10",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K10",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K20",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K20",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K20",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K10",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K10",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K10",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K20",
+      "arch": 6,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K20",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H1_K10",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H1_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H1_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H1_K10",
+      "arch": 50,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H1_K20",
+      "arch": 0,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H1_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H1_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H1_K20",
+      "arch": 50,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K10",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K10",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K10",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K20",
+      "arch": 8,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K20",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H1_K10",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H1_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H1_K10",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H1_K20",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H1_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H1_K20",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K10",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K10",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K10",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K10",
+      "arch": 63,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K20",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K10",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K10",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K10",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K20",
+      "arch": 54,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K20",
+      "arch": 55,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K20",
+      "arch": 57,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K10",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K10",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K10",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K10",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K10",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K10",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K20",
+      "arch": 13,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K20",
+      "arch": 35,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K20",
+      "arch": 40,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K20",
+      "arch": 46,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K20",
+      "arch": 47,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    },
+    {
+      "cohort": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K20",
+      "arch": 58,
+      "checks": {
+        "manifest": true,
+        "source_sha": true,
+        "base_sha": true,
+        "u50_sha": true,
+        "r64_sha": true,
+        "base_tensor_sha": true,
+        "routed_low1": true,
+        "routed_low5": true
+      },
+      "status": "PASS"
+    }
+  ]
+}

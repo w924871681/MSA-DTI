@@ -1,0 +1,12 @@
+# Exact core environment observed for the 2026-12-01 VM closeout.
+# Historical archive scripts additionally resolve their own original vendored dependencies.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+numpy==2.2.6
+pandas==3.0.3
+scipy==1.18.1
+matplotlib==3.10.9
+fonttools==4.63.0
+PyMuPDF==1.26.7
+psutil==5.9.8
+Pillow==11.1.0

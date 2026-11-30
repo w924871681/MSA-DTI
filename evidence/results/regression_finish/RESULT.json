@@ -1,0 +1,51 @@
+{
+  "status": "FAIL",
+  "fresh_unzip_exact": true,
+  "archive_sha256": "eca3d14b4956b5fcad47be44b0323e3c8d5fa4f44c2b717872c585b745986f35",
+  "records": [
+    {
+      "name": "reproduce_strict_attempt2",
+      "command": [
+        "code/reproduce.py",
+        "verify",
+        "--strict-verification",
+        "--verification-device",
+        "cpu"
+      ],
+      "cwd": "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/candidate/msa_dti_v1.1_closeout",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "fresh_nonascii_external_output",
+      "command": [
+        "code/run_targets.py",
+        "--dataset",
+        "azure",
+        "--tasks",
+        "1",
+        "--budgets",
+        "tight",
+        "--device",
+        "cpu",
+        "--output-dir",
+        "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/external_output_\u4e2d\u6587/azure"
+      ],
+      "cwd": "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/fresh_\u4e2d\u6587 \u7a7a\u683c/\u590d\u73b0\u5305",
+      "exit_code": 2,
+      "status": "FAIL"
+    },
+    {
+      "name": "fresh_strict_cpu",
+      "command": [
+        "code/verification/verify_results.py",
+        "--strict",
+        "--device",
+        "cpu"
+      ],
+      "cwd": "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/fresh_\u4e2d\u6587 \u7a7a\u683c/\u590d\u73b0\u5305",
+      "exit_code": 0,
+      "status": "PASS"
+    }
+  ]
+}

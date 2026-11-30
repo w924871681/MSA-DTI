@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\supptablefont
+\setlength{\tabcolsep}{4.4pt}
+\caption{Effect of individual deployment limits on Bitbrains E.}
+\label{tab:supp_single_cap}
+\begin{tabular}{ll r r r r r}
+\toprule
+Budget & Enforced Constraint & Feas.\ Cand. & Compliant (Both) & Param / Ops Viol. & Changed Tasks & MSE \\
+\midrule
+\textbf{Tight} & \textbf{Both limits} & \textbf{10} & \textbf{120/120} & \textbf{0 / 0} & \textbf{0} & \textbf{4.452} \\
+Tight & Operations limit only & 14 & 98/120 & 22 / 0 & 26 & 4.449 \\
+Tight & Parameters limit only & 14 & 107/120 & 0 / 13 & 16 & 4.461 \\
+\midrule
+\textbf{Medium} & \textbf{Both limits} & \textbf{17} & \textbf{120/120} & \textbf{0 / 0} & \textbf{0} & \textbf{4.457} \\
+Medium & Operations limit only & 18 & 115/120 & 5 / 0 & 6 & 4.458 \\
+Medium & Parameters limit only & 18 & 104/120 & 0 / 16 & 21 & 4.471 \\
+\midrule
+\textbf{Loose} & \textbf{Both limits} & \textbf{19} & \textbf{120/120} & \textbf{0 / 0} & \textbf{0} & \textbf{4.471} \\
+Loose & Operations limit only & 19 & 120/120 & 0 / 0 & 0 & 4.471 \\
+Loose & Parameters limit only & 19 & 120/120 & 0 / 0 & 0 & 4.471 \\
+\bottomrule
+\end{tabular}
+\end{table}

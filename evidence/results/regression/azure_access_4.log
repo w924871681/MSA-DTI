@@ -1,0 +1,9 @@
+test_compatibility_missing_manifest_keeps_logical_slice (__main__.AzureFileAccessTests.test_compatibility_missing_manifest_keeps_logical_slice) ... ok
+test_future_tail_tamper_is_rejected_at_scoring (__main__.AzureFileAccessTests.test_future_tail_tamper_is_rejected_at_scoring) ... ok
+test_missing_manifest_strict_entry_rejects_before_output (__main__.AzureFileAccessTests.test_missing_manifest_strict_entry_rejects_before_output) ... ok
+test_prefix_never_reads_tail (__main__.AzureFileAccessTests.test_prefix_never_reads_tail) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.013s
+
+OK

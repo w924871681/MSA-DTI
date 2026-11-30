@@ -1,0 +1,13 @@
+{
+  "case": {
+    "VM": "UFCG-V2:eb128ae6-a12b-4650-902a-01b6cbdf1e55",
+    "slug": "5f292f593149db52_H4_K10",
+    "H": 4,
+    "K": 10,
+    "T": 1553,
+    "B": 624,
+    "seed": 1596538199,
+    "prefix_hash": "793c9ffdedc41b7f70982d7f84ed5a693c9c2166af81afc06dc1df44400ba70d"
+  },
+  "prefix_npz": "efacc3dd3a0e71140029287f3b5bea352675f99cbc9d217cebb21aae571aba1b"
+}

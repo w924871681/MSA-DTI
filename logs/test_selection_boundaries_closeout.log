@@ -1,0 +1,14 @@
+test_empty_feasible_set_terminates (__main__.SelectionBoundaryTests.test_empty_feasible_set_terminates) ... ok
+test_exact_dual_limit_is_feasible_and_one_below_is_not (__main__.SelectionBoundaryTests.test_exact_dual_limit_is_feasible_and_one_below_is_not) ... ok
+test_guarded_switch_requires_strictly_positive_margin (__main__.SelectionBoundaryTests.test_guarded_switch_requires_strictly_positive_margin) ... ok
+test_k_larger_than_donor_pool_matches_k_equal_pool (__main__.SelectionBoundaryTests.test_k_larger_than_donor_pool_matches_k_equal_pool) ... ok
+test_margin_matrix_is_antisymmetric_with_zero_diagonal (__main__.SelectionBoundaryTests.test_margin_matrix_is_antisymmetric_with_zero_diagonal) ... ok
+test_nonfinite_and_shape_and_setting_validation (__main__.SelectionBoundaryTests.test_nonfinite_and_shape_and_setting_validation) ... ok
+test_one_or_zero_historical_centers_are_rejected (__main__.SelectionBoundaryTests.test_one_or_zero_historical_centers_are_rejected) ... ok
+test_single_feasible_candidate_is_returned (__main__.SelectionBoundaryTests.test_single_feasible_candidate_is_returned) ... ok
+test_tie_break_is_deterministic_and_margin_is_zero (__main__.SelectionBoundaryTests.test_tie_break_is_deterministic_and_margin_is_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.124s
+
+OK

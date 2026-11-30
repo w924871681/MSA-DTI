@@ -1,0 +1,11 @@
+{'method': 'RA-direct', 'rows': 720, 'unique_predictions': 454, 'unique_adapted_states': 454, 'max_metric_error': 0.0, 'raw_replay': 'PASS', 'representative_saved_weight_forward': 'PASS', 'online_selection': 'NOT RUN', 'source_training': 'NOT RUN', 'scope': 'original research port; not the lightweight release harness'}
+Traceback (most recent call last):
+  File "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/src/audit_baselines.py", line 67, in <module>
+    rawrel=copy(p);staterel=copy(state);srcrel=copy(source);seen.add(str(p));states.add(str(state))
+                            ^^^^^^^^^^^
+  File "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/src/audit_baselines.py", line 14, in copy
+    p=Path(p);rel=p.relative_to(OLD);dest=O/'original'/rel
+                  ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: '/home/test_qhyd_1/msa_dti_paper1/r01_20261115_0412/outputs/adapted/E/vm1066_H1_K10/A57.pt' is not in the subpath of '/dev/shm/msa_dti_paper1_r18_20261116'

@@ -1,0 +1,6 @@
+{
+  "outputs/decisions.csv.gz": "1cb727a28fdaf3c3322b71f1da332e1ef7879e3381c5b006786dda3079f6e756",
+  "src/decide.py": "6e68b13fb1662849ea3e148c96cf5dd8390a96b69654edd5b9c6cc303368102c",
+  "src/evaluate.py": "59fb9dbc7e8470e0f4f38885e23a19adfea4e0e7c839f27a90ab41d4dfff93ae",
+  "protocol.md": "4c5fc9b4a0d338390348dd9692ac7c0562b94dd3ac1c4d16f267949853c13cda"
+}

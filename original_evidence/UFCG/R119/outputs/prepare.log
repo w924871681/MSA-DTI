@@ -1,0 +1,21 @@
+Querying Mendeley V2 API...
+Resolved direct S3 host: prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com
+Downloading Dataset on Resource Allocation and Usage for a Private Cloud/servers_utilization.csv: compressed=196.5MB, uncompressed=2011.2MB
+  downloaded 20/188 chunks (10.6%) elapsed=25.7s
+  downloaded 40/188 chunks (21.3%) elapsed=29.6s
+  downloaded 60/188 chunks (31.9%) elapsed=44.0s
+  downloaded 80/188 chunks (42.6%) elapsed=47.8s
+  downloaded 100/188 chunks (53.2%) elapsed=66.0s
+  downloaded 120/188 chunks (63.8%) elapsed=66.0s
+  downloaded 140/188 chunks (74.5%) elapsed=75.6s
+  downloaded 160/188 chunks (85.1%) elapsed=93.6s
+  downloaded 180/188 chunks (95.7%) elapsed=104.0s
+  downloaded 188/188 chunks (100.0%) elapsed=111.0s
+Decompressing & filtering 27 sealed UFCG VMs...
+UFCG CSV header: ['', 'id', 'timestamp', 'server_id', 'vcpu_utilization', 'ram_utilization', 'host_id']
+VERIFIED UFCG servers_utilization.csv: size=2011211026, crc=2491817987, total_rows=14,739,325, kept=1,078,352 in 18.6s
+UFCG raw CPU value stats: {'count': 556497, 'min': 0.0, 'p50': 5.83, 'p95': 47.07, 'max': 1324.07}
+UFCG unit check: col='vcpu_utilization', max=1324.0700, scale_to_pct=1.0
+UFCG PREPARED: eligible_projects=12/27, eligible_tasks=48/108, eligible_deployments=144/324
+{'ok': 48, 'prefix_error:RuntimeError:SUPPORT_INVALID': 40, 'prefix_error:RuntimeError:MATURE_ENDPOINT_OR_COUNT_INVALID': 20}
+WARN: rnd.zip not found on VM1; skipping Rnd 6-VM prep

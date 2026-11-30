@@ -1,0 +1,46 @@
+[
+  {
+    "name": "p0",
+    "pid": 2660691,
+    "command": [
+      "python3",
+      "-B",
+      "src/audit_p0.py"
+    ]
+  },
+  {
+    "name": "ufcg",
+    "pid": 2660692,
+    "command": [
+      "python3",
+      "-B",
+      "src/audit_ufcg.py"
+    ]
+  },
+  {
+    "name": "regression",
+    "pid": 2660693,
+    "command": [
+      "python3",
+      "-B",
+      "src/run_regressions.py"
+    ]
+  },
+  {
+    "name": "screening",
+    "pid": 2660694,
+    "command": [
+      "python3",
+      "-B",
+      "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/recovered/screening/timing_s50_ab_20261104/B_engine/selection/screen.py",
+      "--b-root",
+      "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/recovered/screening/timing_s50_ab_20261104/B_engine",
+      "--a-root",
+      "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/recovered/screening/timing_s50_ab_20261104/A_fresh",
+      "--results",
+      "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/recovered/screening/timing_s50_ab_20261104/B_fresh/results",
+      "--output",
+      "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/results/screening"
+    ]
+  }
+]

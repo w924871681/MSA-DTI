@@ -89,6 +89,79 @@ def hmeta(j):
     h._build_meta_bank(root=RUN,cfg=None,cache=None,A=ARCH,input_dim=25,L=96,device=DEVICE,artifact=p,smoke=False)
     finish(j,[p])
 
+def _find_checkpoint(weights_dir,H,idx):
+    weights_dir=Path(weights_dir)
+    for p in [weights_dir/f'strong_H{H}_A{idx}.pt',weights_dir/'msa'/f'strong_H{H}_A{idx}.pt',
+              weights_dir/f'H{H}_A{idx}.pt',weights_dir/f'H{H}'/f'A{idx}.pt']:
+        if p.is_file():return p
+    raise FileNotFoundError(f'Checkpoint H{H} A{idx} not found under {weights_dir}')
+
+def verify_source_assets(weights_dir):
+    """Verify every frozen bank checkpoint: file SHA-256, parameter count and strict architecture load."""
+    prof=read(ROOT.parent/'data/budget_resource_profiles.json');rows=[];fail=[]
+    for Hs,entries in prof.items():
+        H=int(Hs)
+        for idxs,e in entries.items():
+            idx=int(idxs);row=dict(H=H,arch=idx)
+            try:
+                p=_find_checkpoint(weights_dir,H,idx);got=sha(p)
+                sd=load_state(p);numel=int(sum(int(v.numel()) for v in sd.values()))
+                build(idx,H,sd,2904)
+                row.update(path=str(p),sha256=got,parameters=numel,
+                           sha_match=got==e['sha256'],parameters_match=numel==int(e['parameters']),architecture_match=True)
+                if not (row['sha_match'] and row['parameters_match']):fail.append(row)
+            except Exception as error:
+                row.update(architecture_match=False,error=f'{type(error).__name__}: {error}');fail.append(row)
+            rows.append(row)
+    return dict(status='PASS' if not fail else 'FAIL',checked=len(rows),failures=fail,rows=rows)
+
+def paper_source(j):
+    """Restore the paper's source recipe: 20 source VMs x 50 epochs, pooled MSE, Adam 1e-3.
+
+    This is the 66-architecture recipe documented for the paper (per-center epoch
+    traversal, batches 64+36, seeds 2904+101*H+i).  The legacy `c1` entry remains
+    available but is not the paper recipe.
+    """
+    H=j['H'];arch_ids=list(j.get('arch_ids') or range(len(ARCH)));base=int(j.get('base_seed',2904))
+    out=RUN/'source_assets/paper'/f'H{H}';out.mkdir(parents=True,exist_ok=True)
+    with np.load(REAL/'bitbrains/data/bitbrains_dataset.npz') as d:
+        x=[torch.from_numpy(d[f'X_source_{o}_H{H}'].copy()) for o in range(20)]
+        y=[torch.from_numpy(d[f'y_source_{o}_H{H}'].copy()) for o in range(20)]
+    manifest=[]
+    for n,idx in enumerate(arch_ids):
+        s=base+101*H+idx;p=out/f'strong_H{H}_A{idx}.pt'
+        if p.exists():
+            manifest.append(dict(H=H,arch=idx,path=p.relative_to(ROOT).as_posix(),sha256=sha(p),recipe='per-center 50 epoch Adam MSE',seed=s,reused=True))
+            continue
+        m=build(idx,H,s=s)
+        with candidate_backend_context(ARCH[idx],DEVICE,'gru-native'):
+            opt=torch.optim.Adam(m.parameters(),lr=.001,weight_decay=0.,betas=(.9,.999),eps=1e-8,amsgrad=False)
+            for epoch in range(50):
+                order=list(range(20));random.Random(s+epoch).shuffle(order)
+                for cid in order:
+                    machine_seed=int(hashlib.sha256(DS['source_machine_ids'][cid].encode()).hexdigest()[:8],16)
+                    g=torch.Generator(device='cpu').manual_seed(s+epoch+machine_seed)
+                    shuffle=torch.randperm(100,generator=g)
+                    for ids in (shuffle[:64],shuffle[64:]):step(m,opt,x[cid][ids],y[cid][ids])
+        save_torch(p,{'state_dict':cpu_state(m),'source_only':True,'seed':s,'source_ids':DS['source_machine_ids'],
+                      'recipe':'per-center 50 epoch Adam MSE','epochs':50,'updates':2000,
+                      'batch':'64+36','optimizer':'Adam lr=1e-3'})
+        del m,opt
+        rec=dict(H=H,arch=idx,path=p.relative_to(ROOT).as_posix(),sha256=sha(p),recipe='per-center 50 epoch Adam MSE',seed=s,reused=False)
+        if j.get('compare_dir'):
+            ref=_find_checkpoint(j['compare_dir'],H,idx);sd=load_state(ref);cur=load_state(p)
+            assert set(sd)==set(cur);diffs={k:(float((cur[k]-sd[k]).abs().max()),float((cur[k]-sd[k]).abs().mean()),
+                float(((cur[k]-sd[k]).abs()/(sd[k].abs()+1e-12)).max())) for k in sd}
+            rec['reference']=dict(path=str(ref),sha256=sha(ref),
+                max_abs=max(v[0] for v in diffs.values()),max_rel=max(v[2] for v in diffs.values()),
+                mean_abs=float(np.mean([v[1] for v in diffs.values()])),per_parameter=diffs)
+        manifest.append(rec)
+        progress(j,n+1,len(arch_ids),f'H{H} A{idx}');print('PAPER',H,idx+1,flush=True)
+    p=RUN/'source_assets'/f'paper_H{H}.json'
+    write(p,dict(checkpoints=manifest,H=H,source_ids=DS['source_machine_ids'],recipe='per-center 50 epoch Adam MSE',
+                 epochs=50,updates=2000,batch='64+36',optimizer='Adam lr=1e-3',seed_rule='2904+101*H+arch'))
+    finish(j,[p])
+
 def strong_variant(j):
     H=j['H'];count=j['source_count'];base=j['source_seed'];manifest=[]
     with np.load(REAL/'bitbrains/data/bitbrains_dataset.npz') as d:
@@ -130,4 +203,5 @@ def strong_variant(j):
     p=RUN/'source_assets/variants'/j['variant']/f'H{H}.json';write(p,{'checkpoints':manifest,'source_count':count,'source_seed':base,'budget':'2000 strong updates / C1 40+180'});finish(j,[p])
 
 if __name__=='__main__':
-    j=read(sys.argv[1]);{'c1':train_c1,'teacher':teacher,'medet':medet,'hmeta':hmeta,'strong':strong_variant}[j['action']](j)
+    j=read(sys.argv[1]);{'c1':train_c1,'teacher':teacher,'medet':medet,'hmeta':hmeta,'strong':strong_variant,
+ 'paper':paper_source}[j['action']](j)

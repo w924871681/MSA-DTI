@@ -1,0 +1,11 @@
+/home/test_qhyd_1/.local/lib/python3.12/site-packages/torch/autograd/graph.py:825: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at ../aten/src/ATen/cuda/CublasHandlePool.cpp:135.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[R119 prefix w=4] done rnd6/rnd492_H1_K10 needed=2 elapsed=162.6s
+[R119 prefix w=4] done rnd6/rnd496_H1_K10 needed=8 elapsed=369.0s
+[R119 prefix w=4] done rnd6/rnd499_H1_K10 needed=3 elapsed=541.3s
+[R119 prefix w=4] done ufcg/e65e0351bbf6b2c2_H1_K10 needed=4 elapsed=714.6s
+[R119 prefix w=4] done ufcg/10142fbe867109c4_H1_K10 needed=7 elapsed=904.7s
+[R119 prefix w=4] done ufcg/37e331ee69191c6e_H1_K10 needed=8 elapsed=1109.7s
+[R119 prefix w=4] done ufcg/8f41a6d77d951c90_H1_K10 needed=6 elapsed=1304.0s
+[R119 prefix w=4] done ufcg/f8a4284dccd87b5e_H1_K10 needed=4 elapsed=1463.0s
+[R119 prefix w=4] done ufcg/825a4f8fdfe661ef_H1_K10 needed=6 elapsed=1638.4s

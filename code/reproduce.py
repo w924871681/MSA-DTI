@@ -1,89 +1,62 @@
-"""Unified entry point for reproducing MSA-DTI figures, tables, and frozen audits."""
+"""Verify the frozen results and reproduce the final publication assets."""
 from __future__ import annotations
 
 import argparse
-import shutil
 import subprocess
 import sys
 from pathlib import Path
 
-CODE_DIR = Path(__file__).resolve().parent
-REPO_ROOT = CODE_DIR.parent
-PAPER_FIGURES_DIR = REPO_ROOT / "paper_figures"
-DEFAULT_FIG_OUT = REPO_ROOT / "work" / "paper" / "figures"
+ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_FIGURES = ROOT / "work" / "paper" / "figures"
 
 
-def run_figures(fig_out: Path) -> int:
-    # Ensure the output directory contains strictly the 6 finalized main experimental figures (Figs. 5-10)
-    if fig_out.exists():
-        shutil.rmtree(fig_out)
-    fig_out.mkdir(parents=True, exist_ok=True)
-
-    rc = subprocess.call(
-        [sys.executable, str(PAPER_FIGURES_DIR / "render_figures.py"), str(fig_out)]
-    )
-    if rc != 0:
-        return rc
-
-    return subprocess.call(
-        [sys.executable, str(CODE_DIR / "plotting" / "generate_paper_assets.py"), "--tables-only"]
+def run(path, *args, python=sys.executable):
+    subprocess.run(
+        [str(python), "-B", str(ROOT / path), *map(str, args)],
+        cwd=ROOT, check=True,
     )
 
 
-def run_verify_figures(fig_out: Path, strict_final_three: bool = False) -> int:
-    rc = subprocess.call(
-        [sys.executable, str(PAPER_FIGURES_DIR / "verify_inputs.py"), str(REPO_ROOT)]
-    )
-    if rc != 0:
-        return rc
-    cmd = [sys.executable, str(PAPER_FIGURES_DIR / "verify_figures.py"), str(fig_out)]
-    if strict_final_three:
-        cmd.append("--strict-final-three")
-    return subprocess.call(cmd)
-
-
-def main() -> int:
-    parser = argparse.ArgumentParser(
-        description="Reproduce MSA-DTI finalized experimental figures (Figs. 5-10), LaTeX tables, and numerical audits."
-    )
-    parser.add_argument(
-        "command",
-        choices=["figures", "verify", "verify-figures", "all"],
-        help=(
-            "figures: regenerate finalized Figs. 5-10 (6 PDFs) and LaTeX tables; "
-            "verify: run three-tier numerical + live RGMS/SPA verification; "
-            "verify-figures: check figure inputs and compare rendered Figs. 5-10 against manuscript PDFs; "
-            "all: run verify, figures, and verify-figures."
-        ),
-    )
-    parser.add_argument(
-        "--figures-dir",
-        type=Path,
-        default=DEFAULT_FIG_OUT,
-        help="Destination directory for rendered Figs. 5-10 (default: work/paper/figures).",
-    )
-    parser.add_argument(
-        "--strict-final-three",
-        action="store_true",
-        help="Pass --strict-final-three to paper_figures/verify_figures.py.",
-    )
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("command", choices=("verify", "figures", "verify-figures", "all"))
+    parser.add_argument("--figures-dir", type=Path, default=DEFAULT_FIGURES)
+    parser.add_argument("--figure-python", type=Path, default=Path(sys.executable),
+                        help="Python executable containing the pinned paper_figures dependencies")
+    parser.add_argument("--strict-final-three", action="store_true",
+                        help="Require byte equality for Figures 5, 9, and 10")
+    parser.add_argument("--strict-verification", action="store_true",
+                        help="Require all three verification tiers, including live PyTorch SPA")
+    parser.add_argument("--verification-json", type=Path,
+                        help="Write tier statuses to this JSON file")
+    parser.add_argument("--verification-device", choices=("auto", "cpu", "cuda"), default="auto",
+                        help="Device for the live SPA verification tier")
     args = parser.parse_args()
-    fig_out = args.figures_dir.resolve()
+    figures = args.figures_dir.resolve()
 
     if args.command in ("verify", "all"):
-        rc = subprocess.call([sys.executable, str(CODE_DIR / "verification" / "verify_results.py")])
-        if rc != 0:
-            return rc
+        flags = ["--strict"] if args.strict_verification else []
+        if args.verification_device != "auto":
+            flags += ["--device", args.verification_device]
+        if args.verification_json:
+            flags += ["--json", str(args.verification_json.resolve())]
+        run("code/verification/verify_results.py", *flags)
+        run("diagnostics/reproduce.py")
+        run("code/screening.py")
+        if args.command == "verify":
+            run("code/verification/verify_publication.py")
     if args.command in ("figures", "all"):
-        rc = run_figures(fig_out)
-        if rc != 0:
-            return rc
+        figures.mkdir(parents=True, exist_ok=True)
+        run("paper_figures/render_figures.py", figures, python=args.figure_python)
+        run("code/plotting/generate_paper_assets.py", "--tables-only")
+        run("code/verification/verify_publication.py", "--export")
     if args.command in ("verify-figures", "all"):
-        rc = run_verify_figures(fig_out, strict_final_three=args.strict_final_three)
-        if rc != 0:
-            return rc
+        run("paper_figures/verify_inputs.py", ROOT, python=args.figure_python)
+        flags = ["--strict-final-three"] if args.strict_final_three else []
+        run("paper_figures/verify_figures.py", figures, *flags, python=args.figure_python)
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

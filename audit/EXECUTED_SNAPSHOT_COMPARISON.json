@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "runtime_and_evidence_files_identical": 10042,
+  "changed_nonruntime_files": [
+    ".gitignore",
+    "DATA_AVAILABILITY.md",
+    "README.md",
+    "RELEASE_NOTES.md",
+    "manuscript/latex/main.pdf",
+    "manuscript/latex/main.tex",
+    "manuscript/latex/supplementary.pdf",
+    "manuscript/latex/supplementary.tex"
+  ],
+  "later_additions": "Final release documentation, publication wording, build logs and returned audit records."
+}

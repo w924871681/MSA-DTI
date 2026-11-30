@@ -1,0 +1,13 @@
+{
+  "case": {
+    "VM": "rnd:491",
+    "slug": "rnd491_H4_K10",
+    "H": 4,
+    "K": 10,
+    "T": 1553,
+    "B": 624,
+    "seed": 2202614726,
+    "prefix_hash": "eca5c299f44e001165bb20aa52dd1c0b108499f1d59234b3842e390d3ba6cac3"
+  },
+  "prefix_npz": "a59bd9d041febb44aa21a335544284fa8a50a77540e8e78fee30c6d4c32e6f90"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "D:\\真正的第二篇探讨\\20261201_R470_MSA_DTI_V5复现收尾\\vm_input.zip",
+    "bytes": 117595795,
+    "reason": "This-round redundant transfer archive or incomplete final ZIP; extracted original carriers and source archives retained"
+  },
+  {
+    "path": "D:\\真正的第二篇探讨\\20261201_R470_MSA_DTI_V5复现收尾\\outputs\\VM_RESULTS_RETURN.tar.gz",
+    "bytes": 362784563,
+    "reason": "This-round redundant transfer archive or incomplete final ZIP; extracted original carriers and source archives retained"
+  },
+  {
+    "path": "D:\\真正的第二篇探讨\\20261201_R470_MSA_DTI_V5复现收尾\\inputs\\R119_original_return.tar",
+    "bytes": 110520320,
+    "reason": "This-round redundant transfer archive or incomplete final ZIP; extracted original carriers and source archives retained"
+  },
+  {
+    "path": "D:\\真正的第二篇探讨\\20261201_R470_MSA_DTI_V5复现收尾\\MSA_DTI_V5_REPRODUCTION_FINAL_RETURN.zip",
+    "bytes": 425770833,
+    "reason": "This-round redundant transfer archive or incomplete final ZIP; extracted original carriers and source archives retained"
+  }
+]

@@ -1,4 +1,4 @@
-"""Render the six main experimental figures of MSA-DTI v1.1."""
+"""Render the six main experimental figures of MSA-DTI."""
 import argparse
 from pathlib import Path
 import runpy
@@ -19,13 +19,14 @@ def main():
     folder.mkdir(parents=True, exist_ok=True)
 
     # Keep independent Matplotlib configurations of the two source scripts.
-    subprocess.run([sys.executable, str(ROOT / "src/bitbrains/plot_bitbrains.py"), str(folder)], check=True)
+    subprocess.run([sys.executable, "-B", str(ROOT / "src/bitbrains/plot_bitbrains.py"), str(folder)], check=True)
     for path in sorted((ROOT / "fonts/liberation").glob("*.ttf")):
         font_manager.fontManager.addfont(path)
     source = ROOT / "src/manuscript/plot_figures.py"
     sys.path.insert(0, str(source.parent))
     sys.argv = [str(source), str(folder)]
     runpy.run_path(str(source), run_name="__main__")
+    subprocess.run([sys.executable, "-B", str(ROOT.parent / "src/plot_fig6_readability.py"), str(folder)], check=True)
     print(f"Main experimental figures 5-10 written to {folder}")
 
 

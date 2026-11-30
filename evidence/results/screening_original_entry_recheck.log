@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/recovered/screening/timing_s50_ab_20261104/B_engine/selection/screen.py", line 228, in <module>
+    s = aggregate(args.b_root, args.a_root, args.results, args.output)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/recovered/screening/timing_s50_ab_20261104/B_engine/selection/screen.py", line 170, in aggregate
+    report = verify_case(c, feasible, profiles, ref_id, b_root / "cohort",
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/recovered/screening/timing_s50_ab_20261104/B_engine/selection/screen.py", line 82, in verify_case
+    require(report["case_id"] == case["case_id"] == seal["case_id"] and
+  File "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/recovered/screening/timing_s50_ab_20261104/B_engine/selection/screen.py", line 34, in require
+    raise ValueError(message)
+ValueError: Task, run, reference or budget changed: vm22_H1_K10

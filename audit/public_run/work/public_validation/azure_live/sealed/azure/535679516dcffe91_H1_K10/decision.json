@@ -1,0 +1,173 @@
+{
+  "stage": "azure",
+  "slug": "535679516dcffe91_H1_K10",
+  "VM": "Ry/G/hEmbhzUiq6VkmZ2Y+9Jsax+yIh+QR84K7B7Yuh61DbGV+NQUKXA1TlHQJf9",
+  "H": 1,
+  "K": 10,
+  "seed": 1398179552,
+  "prefix_sha256": "e175370b991c70e09960cae583786774717e13a30954f3b6e798f7438f06ebe6",
+  "source_mode": "frozen",
+  "frozen_hashes": {
+    "code/data/rgms_dev_cache.npz": "bb20e0e1f0d1f15e7024a6847e41a5a711bfc59003b78667699f578bef98045b",
+    "code/data/rgms_dev_meta.json": "849bd0ef00ca973a31e8cb72f41f58e021624ba75d0d95e4460140bf1e6c0bb1",
+    "code/data/budget_resource_profiles.json": "b7bc8e845cc81dbe29a6335eb6035bc6ed0107c988efc76c5110e3744488d9b8",
+    "code/protocol/frozen_config.json": "b19261b7e9521644eaaa10b1da62d884e2951735c858e20e4d400512d4e555ad"
+  },
+  "budgets": [
+    {
+      "budget": "tight",
+      "status": "deployed",
+      "source_mode": "frozen",
+      "H": 1,
+      "K": 10,
+      "feasible": [
+        5,
+        13,
+        14,
+        6,
+        9,
+        17,
+        7,
+        15,
+        10,
+        11
+      ],
+      "q_init": 46,
+      "q_top": 46,
+      "direct_margin": 0.0,
+      "arch": 46,
+      "state_path": "/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/work/public_validation/azure_live/sealed/azure/535679516dcffe91_H1_K10/arch46.pt",
+      "state_sha": "5221d62fa4105f7e05f7c27baa3fd70796a6aa47c90e616bc324342c24f94c85",
+      "state_file_sha": "11ce6493f3075881b43d32cfb66c0fe7a492e1fb2e850fc26d02986c1f7fb836",
+      "base02": "bW",
+      "spa_body": "low1",
+      "spa_val_mse": 0.01520074968880128,
+      "routed_info": {
+        "low1": {
+          "j": 2,
+          "width": 1,
+          "feature_col": 3,
+          "scale": 1.0
+        },
+        "low5": {
+          "j": 2,
+          "width": 5,
+          "feature_col": 10,
+          "scale": 1.0
+        }
+      },
+      "topology_invariant": true,
+      "checkpoint_path": "code/data/checkpoints/H1/A46.pt",
+      "checkpoint_sha": "432a188d25327627ba0385cf61457e2d049ccac5c889a89d95683c984b2cf04a"
+    },
+    {
+      "budget": "medium",
+      "status": "deployed",
+      "source_mode": "frozen",
+      "H": 1,
+      "K": 10,
+      "feasible": [
+        5,
+        13,
+        14,
+        6,
+        9,
+        17,
+        7,
+        15,
+        10,
+        11,
+        18,
+        4,
+        16,
+        12,
+        0,
+        1,
+        3
+      ],
+      "q_init": 46,
+      "q_top": 46,
+      "direct_margin": 0.0,
+      "arch": 46,
+      "state_path": "/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/work/public_validation/azure_live/sealed/azure/535679516dcffe91_H1_K10/arch46.pt",
+      "state_sha": "5221d62fa4105f7e05f7c27baa3fd70796a6aa47c90e616bc324342c24f94c85",
+      "state_file_sha": "11ce6493f3075881b43d32cfb66c0fe7a492e1fb2e850fc26d02986c1f7fb836",
+      "base02": "bW",
+      "spa_body": "low1",
+      "spa_val_mse": 0.01520074968880128,
+      "routed_info": {
+        "low1": {
+          "j": 2,
+          "width": 1,
+          "feature_col": 3,
+          "scale": 1.0
+        },
+        "low5": {
+          "j": 2,
+          "width": 5,
+          "feature_col": 10,
+          "scale": 1.0
+        }
+      },
+      "topology_invariant": true,
+      "checkpoint_path": "code/data/checkpoints/H1/A46.pt",
+      "checkpoint_sha": "432a188d25327627ba0385cf61457e2d049ccac5c889a89d95683c984b2cf04a"
+    },
+    {
+      "budget": "loose",
+      "status": "deployed",
+      "source_mode": "frozen",
+      "H": 1,
+      "K": 10,
+      "feasible": [
+        5,
+        13,
+        14,
+        6,
+        9,
+        17,
+        7,
+        15,
+        10,
+        11,
+        18,
+        4,
+        16,
+        12,
+        8,
+        0,
+        1,
+        3,
+        2
+      ],
+      "q_init": 46,
+      "q_top": 46,
+      "direct_margin": 0.0,
+      "arch": 46,
+      "state_path": "/run/user/1004/MSA_DTI_final_release_check/clean public 路径/MSA-DTI_final_reproduction/work/public_validation/azure_live/sealed/azure/535679516dcffe91_H1_K10/arch46.pt",
+      "state_sha": "5221d62fa4105f7e05f7c27baa3fd70796a6aa47c90e616bc324342c24f94c85",
+      "state_file_sha": "11ce6493f3075881b43d32cfb66c0fe7a492e1fb2e850fc26d02986c1f7fb836",
+      "base02": "bW",
+      "spa_body": "low1",
+      "spa_val_mse": 0.01520074968880128,
+      "routed_info": {
+        "low1": {
+          "j": 2,
+          "width": 1,
+          "feature_col": 3,
+          "scale": 1.0
+        },
+        "low5": {
+          "j": 2,
+          "width": 5,
+          "feature_col": 10,
+          "scale": 1.0
+        }
+      },
+      "topology_invariant": true,
+      "checkpoint_path": "code/data/checkpoints/H1/A46.pt",
+      "checkpoint_sha": "432a188d25327627ba0385cf61457e2d049ccac5c889a89d95683c984b2cf04a"
+    }
+  ],
+  "decision_time_utc": "2026-11-30T23:15:05Z"
+}

@@ -289,7 +289,7 @@ def build_fig8_budget_feasibility(output_dir: Path):
     wp = _passing_fraction(p, costs[:, 0], _PARAM_RANGE)
     wf = _passing_fraction(f, costs[:, 1], _OP_RANGE)
     z = wf @ wp.T
-    ax_s = fig.add_axes([0.025, 0.181, 0.471, 0.777], projection="3d", computed_zorder=False)
+    ax_s = fig.add_axes([0.025, 0.201, 0.471, 0.777], projection="3d", computed_zorder=False)
     surf_cmap = LinearSegmentedColormap.from_list(
         "feasibility", ["#e9f1e9", "#b9d8ce", "#78b9af", "#37868a", "#185665", "#173d53"], N=2048
     )
@@ -308,8 +308,8 @@ def build_fig8_budget_feasibility(output_dir: Path):
              zlim=(0, len(costs)), zticks=[0, 5, 10, 15, 19])
     ax_s.set_xticks([25, 50, 75, 100])
     ax_s.set_yticks([0.25, 0.50, 0.75, 1.00, 1.25], ["0.25", "0.50", "0.75", "1.00", "1.25"])
-    ax_s.set_xlabel("Parameter cap (thousands)", labelpad=1.0)
-    ax_s.set_ylabel("Compute cap (M FLOPs)", labelpad=1.0)
+    ax_s.set_xlabel("Parameter limit (thousands)", labelpad=1.0)
+    ax_s.set_ylabel("Operation limit\n(million operations)", labelpad=1.0, ha="center", multialignment="center")
     ax_s.set_zlabel("Mean feasible candidates", labelpad=1.0)
     ax_s.tick_params(labelsize=8.2, pad=0)
     ax_s.view_init(elev=30, azim=42)
@@ -332,7 +332,11 @@ def build_fig8_budget_feasibility(output_dir: Path):
 
     cmap_gnbu = plt.get_cmap("GnBu")
     norm_sel = Normalize(0, 60)
-    im = ax_h.imshow(rates, cmap=cmap_gnbu, norm=norm_sel, aspect="auto", interpolation="nearest")
+    # Vector cells preserve imshow cell boundaries, order, colors and limits.
+    im = ax_h.pcolormesh(np.arange(4) - 0.5, np.arange(8) - 0.5, rates,
+                         cmap=cmap_gnbu, norm=norm_sel, shading="flat",
+                         edgecolors="face", linewidth=0, rasterized=False, antialiased=False)
+    ax_h.set(xlim=(-0.5, 2.5), ylim=(6.5, -0.5), aspect="auto")
     ax_h.set_xticks([0, 1, 2], ["Tight", "Medium", "Loose"])
     ax_h.set_yticks(range(7), [f"A{x}" for x in top6] + ["Other"])
     ax_h.tick_params(length=3, width=0.7, pad=3)
@@ -342,10 +346,17 @@ def build_fig8_budget_feasibility(output_dir: Path):
             ax_h.text(j, i, f"{rates[i, j]:.1f}%", ha="center", va="center",
                       fontsize=8.0, color=contrast_text_color(rgba))
     cb = fig.colorbar(im, cax=ax_cb, ticks=range(0, 61, 15))
+    # Vector colorbar; same-color 0.4 pt cell edges match the target and avoid seams.
+    cb.solids.set_rasterized(False)
+    cb.solids.set_edgecolor("face")
+    cb.solids.set_linewidth(0.4)
     cb.set_label("Selection rate (%)", labelpad=4)
 
     place_panel_labels(fig, [(ax_s, "(a) Weighted feasible count (H = 1)"),
                              (ax_h, "(b) Final model selection")], gap_pt=4.5)
+    # Keep both original caption baselines, matching the author target.
+    for caption in fig.texts[-2:]:
+        caption.set_y(0.0418042021965195)
     save_pdf(fig, output_dir, "fig8_budget_feasibility", pdf_dpi=600)
 
 

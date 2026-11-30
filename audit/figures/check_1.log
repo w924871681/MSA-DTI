@@ -1,0 +1,6 @@
+Fig.  5: PASS — text, geometry and render agree within tolerance (mean pixel delta 0.000/255, changed 0.00%)
+Fig.  6: PASS — identical bytes (mean pixel delta 0.000/255, changed 0.00%)
+Fig.  7: PASS — text, geometry and render agree within tolerance (mean pixel delta 0.843/255, changed 0.94%)
+Fig.  8: PASS — identical bytes (mean pixel delta 0.000/255, changed 0.00%)
+Fig.  9: PASS — identical bytes (mean pixel delta 0.000/255, changed 0.00%)
+Fig. 10: PASS — identical bytes (mean pixel delta 0.000/255, changed 0.00%)

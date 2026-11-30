@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "deployments": 3600,
+  "methods": [
+    {
+      "method": "RA-direct",
+      "rows": 720,
+      "unique_predictions": 454,
+      "unique_adapted_states": 454,
+      "max_metric_error": 0.0,
+      "raw_replay": "PASS",
+      "representative_saved_weight_forward": "PASS",
+      "online_selection": "NOT RUN",
+      "source_training": "NOT RUN",
+      "scope": "original research port; not the lightweight release harness"
+    },
+    {
+      "method": "PAVE-formula",
+      "rows": 720,
+      "unique_predictions": 448,
+      "unique_adapted_states": 448,
+      "max_metric_error": 0.0,
+      "raw_replay": "PASS",
+      "representative_saved_weight_forward": "PASS",
+      "online_selection": "NOT RUN",
+      "source_training": "NOT RUN",
+      "scope": "original research port; not the lightweight release harness"
+    },
+    {
+      "method": "T-NAS-style",
+      "rows": 720,
+      "unique_predictions": 240,
+      "unique_adapted_states": 240,
+      "max_metric_error": 0.0,
+      "raw_replay": "PASS",
+      "representative_saved_weight_forward": "PASS",
+      "online_selection": "NOT RUN",
+      "source_training": "NOT RUN",
+      "scope": "original research port; not the lightweight release harness"
+    },
+    {
+      "method": "H-Meta-NAS-shared",
+      "rows": 720,
+      "unique_predictions": 661,
+      "unique_adapted_states": 661,
+      "max_metric_error": 0.0,
+      "raw_replay": "PASS",
+      "representative_saved_weight_forward": "PASS",
+      "online_selection": "NOT RUN",
+      "source_training": "NOT RUN",
+      "scope": "original research port; not the lightweight release harness"
+    },
+    {
+      "method": "LEAD-full-NTK",
+      "rows": 720,
+      "unique_predictions": 267,
+      "unique_adapted_states": 267,
+      "max_metric_error": 0.0,
+      "raw_replay": "PASS",
+      "representative_saved_weight_forward": "PASS",
+      "online_selection": "NOT RUN",
+      "source_training": "NOT RUN",
+      "scope": "original research port; not the lightweight release harness"
+    }
+  ],
+  "online_forwards": [
+    {
+      "method": "RA-direct",
+      "stage": "E",
+      "slug": "vm1066_H1_K10",
+      "arch": 54,
+      "max_prediction_error": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method": "RA-direct",
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K10",
+      "arch": 45,
+      "max_prediction_error": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method": "PAVE-formula",
+      "stage": "E",
+      "slug": "vm1066_H1_K10",
+      "arch": 57,
+      "max_prediction_error": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method": "PAVE-formula",
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K10",
+      "arch": 45,
+      "max_prediction_error": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method": "T-NAS-style",
+      "stage": "E",
+      "slug": "vm1066_H1_K10",
+      "arch": 57,
+      "max_prediction_error": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method": "T-NAS-style",
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K10",
+      "arch": 57,
+      "max_prediction_error": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method": "H-Meta-NAS-shared",
+      "stage": "E",
+      "slug": "vm1066_H1_K10",
+      "arch": 33,
+      "max_prediction_error": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method": "H-Meta-NAS-shared",
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K10",
+      "arch": 60,
+      "max_prediction_error": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method": "LEAD-full-NTK",
+      "stage": "E",
+      "slug": "vm1066_H1_K10",
+      "arch": 45,
+      "max_prediction_error": 0.0,
+      "status": "PASS"
+    },
+    {
+      "method": "LEAD-full-NTK",
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K10",
+      "arch": 47,
+      "max_prediction_error": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "source_files": 5062,
+  "full_raw_training_pipeline": "NOT RUN; no blind retraining",
+  "preserved_original_bytes": 439416879
+}
