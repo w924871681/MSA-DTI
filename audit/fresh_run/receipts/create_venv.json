@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-m",
+    "venv",
+    "--without-pip",
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core"
+  ],
+  "start": 1796097510.8626368,
+  "end": 1796097510.905385,
+  "returncode": 0,
+  "cwd": "None"
+}

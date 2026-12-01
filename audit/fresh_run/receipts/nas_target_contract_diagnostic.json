@@ -1,0 +1,31 @@
+{
+  "status": "PASS_ORIGINAL_CONTRACT",
+  "time": 1796127171.3834682,
+  "case": "vm1222_H1_K10",
+  "arch": 65,
+  "fields": {
+    "MSE": {
+      "reference": 0.0013488547427094,
+      "new": 0.0013488547427094833,
+      "absolute_difference": 8.326672684688674e-17,
+      "within_tolerance": true
+    },
+    "MAE": {
+      "reference": 0.0299303909595476,
+      "new": 0.029930390959547644,
+      "absolute_difference": 4.5102810375396984e-17,
+      "within_tolerance": true
+    },
+    "Worst10": {
+      "reference": 0.0057665711895971,
+      "new": 0.005766571189597117,
+      "absolute_difference": 1.734723475976807e-17,
+      "within_tolerance": true
+    }
+  },
+  "backend_cudnn_enabled": true,
+  "reseed_after_model_construction": false,
+  "source_weights": "newly_trained",
+  "production_files_modified": false,
+  "future_carrier_sha256": "6c708f9ef8bad4a429cb68ec1aa52f7f75999cd2b4bab2b8be8e9c7b9a966d3f"
+}

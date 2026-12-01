@@ -1,0 +1,226 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(supplementary.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/base\size10.clo))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\stix.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+))) (C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdf
+tex.def)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+)) (C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/base\flafter.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/placeins\placeins.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty)))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+)))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty) (C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+) (C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty)))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty)))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\t1stix.fd)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def)
+No file supplementary.aux.
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls1stix.fd)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls2stix.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg))
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-ptm.cfg)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls1stixscr.fd)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls2stixex.fd)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls1stixfrak.fd)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls1stixbb.fd)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls2stixcal.fd)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls1stixsf.fd)
+(C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls2stixtt.fd)
+
+LaTeX Warning: Reference `tab:sup_windows' on page 1 undefined on input line 30
+.
+
+(tables/sup_windows.tex)
+
+LaTeX Warning: Reference `tab:sup_bank' on page 1 undefined on input line 43.
+
+
+LaTeX Warning: Reference `fig:figS_bank' on page 1 undefined on input line 43.
+
+[1{C:/Users/92487/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/92
+487/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/stix/stix-t1.enc}{C:/Users/92
+487/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
+(tables/sup_bank.tex) (tables/sup_b_subsets_text.tex) [2 <./figures/figS_bank.p
+df>]
+
+Package natbib Warning: Citation `refTorchPaper' on page 3 undefined on input l
+ine 73.
+
+
+Package natbib Warning: Citation `refTorchSoftware' on page 3 undefined on inpu
+t line 73.
+
+
+Package natbib Warning: Citation `refMatplotlib' on page 3 undefined on input l
+ine 73.
+
+
+Package natbib Warning: Citation `refHunter' on page 3 undefined on input line 
+73.
+
+[3] [4] (C:\Users\92487\AppData\Local\Programs\MiKTeX\tex/latex/stix\ts1stix.fd
+)
+
+LaTeX Warning: Reference `tab:supp_3budgets_bitbrains' on page 5 undefined on i
+nput line 158.
+
+
+LaTeX Warning: Reference `tab:supp_3budgets_azure' on page 5 undefined on input
+ line 158.
+
+[5{C:/Users/92487/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/stix/stix-ts1.e
+nc}] (tables/art_table_supp_3budgets_bitbrains.tex)
+(tables/art_table_supp_3budgets_azure.tex) [6]
+
+LaTeX Warning: Reference `tab:supp_coupling' on page 7 undefined on input line 
+165.
+
+
+LaTeX Warning: Reference `tab:supp_ablation_azure' on page 7 undefined on input
+ line 165.
+
+(tables/art_table_supp_7x6_coupling.tex)
+(tables/art_table_supp_ablation_azure.tex) [7]
+
+LaTeX Warning: Reference `tab:supp_hist_sensitivity' on page 8 undefined on inp
+ut line 176.
+
+(tables/art_table_supp_hist_sensitivity.tex)
+
+LaTeX Warning: Reference `tab:supp_single_cap' on page 8 undefined on input lin
+e 180.
+
+(tables/art_table_supp_single_cap.tex)
+
+LaTeX Warning: Reference `tab:supp_routing_fidelity' on page 8 undefined on inp
+ut line 184.
+
+
+LaTeX Warning: Reference `tab:supp_coupling' on page 8 undefined on input line 
+184.
+
+[8] (tables/art_table_supp_routing_fidelity.tex) (tables/sup_hardware_text.tex
+
+LaTeX Warning: Reference `fig:figS3' on page 9 undefined on input line 1.
+
+)
+
+LaTeX Warning: Reference `fig:figS3' on page 9 undefined on input line 194.
+
+[9]
+
+LaTeX Warning: Reference `tab:supp_ufcg_selectors' on page 10 undefined on inpu
+t line 202.
+
+(tables/art_table_supp_ufcg_selectors.tex) [10 <./figures/figS3.pdf>]
+
+Package natbib Warning: There were undefined citations.
+
+[11]
+(E:\MSA-DTI\work\20261201_full_retraining_verification\outputs\manuscript_compi
+le\supplementary.aux
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `supplementary.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )<C:/Users/92487/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/STIXGen
+eral-Bold.pfb><C:/Users/92487/AppData/Local/Programs/MiKTeX/fonts/type1/public/
+stix/STIXGeneral-Italic.pfb><C:/Users/92487/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/stix/STIXGeneral-Regular.pfb><C:/Users/92487/AppData/Local/Progra
+ms/MiKTeX/fonts/type1/public/cm-super/sfss0800.pfb><C:/Users/92487/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/cm-super/sfsx0800.pfb><C:/Users/92487/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/cm-super/sftt1000.pfb><C:/Users/92
+487/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/stix-mathbb.pfb><C:/U
+sers/92487/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/stix-mathcal.p
+fb><C:/Users/92487/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/stix-m
+athex.pfb><C:/Users/92487/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix
+/stix-mathit.pfb><C:/Users/92487/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/stix/stix-mathrm.pfb><C:/Users/92487/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/stix/stix-mathscr.pfb><C:/Users/92487/AppData/Local/Programs/MiKTeX/f
+onts/type1/public/stix/stix-mathsf.pfb>
+Output written on E:\MSA-DTI\work\20261201_full_retraining_verification\outputs
+\manuscript_compile\supplementary.pdf (11 pages, 458314 bytes).
+Transcript written on E:\MSA-DTI\work\20261201_full_retraining_verification\out
+puts\manuscript_compile\supplementary.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

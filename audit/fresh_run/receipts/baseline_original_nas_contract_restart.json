@@ -1,0 +1,13 @@
+{
+  "status": "PRESERVED_AND_RESTARTED",
+  "time": 1796127372.0447497,
+  "new_pid": 3430299,
+  "old_source_sha256": "db016cce6d3a98317692735d7d523f3551bb3be88f3bd499ee38ff12977bee64",
+  "new_source_sha256": "728fd42a7371eeba3c5444db119d679aa3d1948fe50a7d294b75555ae73fca60",
+  "preserved_files": 1857,
+  "preserved_bytes": 168827923,
+  "archive": "/run/user/1004/msa_dti_full_retraining_20261201/attempts/nas_target_native_adapter_20261201",
+  "frozen_inputs_modified": false,
+  "other_training_interrupted": false,
+  "reason": "Restore R06 NAS target backend and RNG progression; no hyperparameter or frozen-result change."
+}

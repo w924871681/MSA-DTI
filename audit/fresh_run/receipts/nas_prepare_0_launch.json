@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "-c",
+    "import sys;sys.path.insert(0,'code/full_retraining');import nas_runtime as n;n.prepare_raw();n.prepare();print('SOURCE_TASKS_PREPARED')"
+  ],
+  "pid": 3026221,
+  "gpu": 0,
+  "time": 1796100463.7895153
+}

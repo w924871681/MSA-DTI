@@ -1,0 +1,74 @@
+{
+  "status": "PRESERVED",
+  "previous": "cublas121",
+  "next": "cublas124",
+  "reason": "Source A4 becomes exactly reproducible when historical cuBLAS is restored",
+  "stopped": [
+    {
+      "pid": 3003275,
+      "command": "/usr/bin/python3 -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/source_training_queue.py ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201"
+    },
+    {
+      "pid": 3003277,
+      "command": "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/source_training_queue.py --worker 1 ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201/MSA-DTI_final_reproduction"
+    },
+    {
+      "pid": 3003279,
+      "command": "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/source_training_queue.py --worker 3 ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201/MSA-DTI_final_reproduction"
+    },
+    {
+      "pid": 3003387,
+      "command": "/usr/bin/python3 -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/screening_queue.py ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201"
+    },
+    {
+      "pid": 3005050,
+      "command": "/usr/bin/python3 -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/response_queue.py ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201"
+    },
+    {
+      "pid": 3005660,
+      "command": "/usr/bin/python3 -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/nas_queue.py ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201"
+    },
+    {
+      "pid": 3005907,
+      "command": "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python -u -B code/full_retraining/nas_train.py tnas --h 1 ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201/MSA-DTI_final_reproduction"
+    },
+    {
+      "pid": 3005909,
+      "command": "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python -u -B code/full_retraining/nas_train.py tnas --h 4 ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201/MSA-DTI_final_reproduction"
+    },
+    {
+      "pid": 3010973,
+      "command": "/usr/bin/python3 -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/later_stages_queue.py ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201"
+    },
+    {
+      "pid": 3011034,
+      "command": "/usr/bin/python3 -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/baseline_queue.py ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201"
+    },
+    {
+      "pid": 3014148,
+      "command": "/usr/bin/python3 -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/baseline_eval_queue.py ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201"
+    },
+    {
+      "pid": 3004464,
+      "command": "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/compare_new_sources.py ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201"
+    },
+    {
+      "pid": 3015512,
+      "command": "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python -u -B /run/user/1004/msa_dti_full_retraining_20261201/src/compare_all_sources.py ",
+      "cwd": "/run/user/1004/msa_dti_full_retraining_20261201"
+    }
+  ],
+  "time": 1796100313.316891
+}

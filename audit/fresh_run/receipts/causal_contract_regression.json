@@ -1,0 +1,2221 @@
+{
+  "status": "PASS",
+  "time": 1796131267.0293524,
+  "prefix_cases": 368,
+  "r63_prefix_cases": 320,
+  "unchanged_ufcg_cases": 48,
+  "rows": [
+    {
+      "stage": "C",
+      "slug": "vm717_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm717_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm717_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm717_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm46_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm46_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm46_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm46_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm845_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm845_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm845_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm845_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm798_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm798_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm798_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm798_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm317_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm317_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm317_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm317_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm540_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm540_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm540_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm540_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm49_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm49_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm49_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm49_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm256_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm256_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm256_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm256_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm378_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm378_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm378_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm378_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1077_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1077_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1077_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1077_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm998_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm998_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm998_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm998_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1007_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1007_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1007_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1007_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1124_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1124_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1124_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1124_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm720_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm720_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm720_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm720_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm567_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm567_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm567_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm567_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm257_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm257_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm257_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm257_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1081_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1081_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1081_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm1081_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm954_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm954_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm954_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm954_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm666_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm666_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm666_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "C",
+      "slug": "vm666_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "ae54fe149f3100b0_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "ae54fe149f3100b0_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "e65e0351bbf6b2c2_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "4b97578b4c4fef70_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "4b97578b4c4fef70_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "10142fbe867109c4_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "10142fbe867109c4_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "10142fbe867109c4_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "10142fbe867109c4_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "28c8edb6a9573f0d_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "28c8edb6a9573f0d_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "28c8edb6a9573f0d_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "37e331ee69191c6e_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "37e331ee69191c6e_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "37e331ee69191c6e_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "05cb2bc30f796f73_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "05cb2bc30f796f73_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "05cb2bc30f796f73_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "05cb2bc30f796f73_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "8f41a6d77d951c90_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "8f41a6d77d951c90_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "f7a33ffa829ef3aa_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "f8a4284dccd87b5e_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "f8a4284dccd87b5e_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "5f292f593149db52_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "5f292f593149db52_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "5f292f593149db52_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "5f292f593149db52_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "825a4f8fdfe661ef_H1_K20",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "825a4f8fdfe661ef_H4_K10",
+      "support_exact": true,
+      "validation_exact": true
+    },
+    {
+      "stage": "ufcg",
+      "slug": "825a4f8fdfe661ef_H4_K20",
+      "support_exact": true,
+      "validation_exact": true
+    }
+  ],
+  "original_source_sha256": "0faee435c6282167364b60d5d13d64f4f5b35ab677bf9ca2d0418f1e88d23db0",
+  "adapter_sha256": "d3c745ec1ab02baa637a1338bb6d305f78506a916c9032b59ff1ad3469d01de3",
+  "historical_arrays_used_as_training_inputs": false,
+  "production_result_files_modified": false
+}

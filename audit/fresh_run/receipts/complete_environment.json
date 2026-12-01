@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-m",
+    "pip",
+    "--python",
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "install",
+    "--no-cache-dir",
+    "pip",
+    "scikit-learn==1.5.2"
+  ],
+  "returncode": 0,
+  "start": 1796098391.3333144,
+  "end": 1796098517.548563
+}

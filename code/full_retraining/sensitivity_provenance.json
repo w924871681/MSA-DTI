@@ -1,0 +1,13 @@
+{
+  "source": "E:\\MSA-DTI\\work\\20261123_\u8bba\u6587\u5b9a\u7a3f\u56fe\u8868\u4e0eLaTeX\u6c47\u603b\\src\\run_supp_sensitivity.py",
+  "sha256": "7da468497e93ffe6b2d469e1e39b7436f496df31cb7dad76f677f6b9ab72eeb0",
+  "functions": [
+    "pool_constant",
+    "base_score_r44",
+    "record_scores_match",
+    "make_node",
+    "r44_select_batch"
+  ],
+  "transformation": "Verbatim function extraction; no algorithm changes",
+  "destination_sha256": "fde7f53e56fee411431aed11c9efe83e6a95d11c1f46ceb25a95f1ca04eb0b2e"
+}

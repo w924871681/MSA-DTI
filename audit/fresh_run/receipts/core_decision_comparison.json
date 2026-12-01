@@ -1,0 +1,841 @@
+{
+  "status": "ALL_COMPARED_CHOICES_EXACT",
+  "time": 1796125529.8143682,
+  "counts": {
+    "main_RGMS": 720,
+    "main_initial": 720,
+    "main_consensus": 720,
+    "external": 1008
+  },
+  "differences": [],
+  "margin_rows_outside_strict_tolerance": 82,
+  "margin_differences": [
+    {
+      "key": [
+        "azure",
+        "cec6266823900cf5_H1_K10",
+        "tight"
+      ],
+      "reference": 0.0551306235461086,
+      "new": 0.05513085658679437,
+      "absolute_difference": 2.3304068576951442e-07
+    },
+    {
+      "key": [
+        "azure",
+        "3902516fdfa93544_H1_K10",
+        "tight"
+      ],
+      "reference": -0.0154852097855091,
+      "new": -0.015485395405731645,
+      "absolute_difference": 1.8562022254496602e-07
+    },
+    {
+      "key": [
+        "azure",
+        "4fdf1fd3da311806_H1_K10",
+        "tight"
+      ],
+      "reference": 0.0155232426674818,
+      "new": 0.015523221472226123,
+      "absolute_difference": 2.1195255677300406e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm514_H1_K10",
+        "medium"
+      ],
+      "reference": -0.0059500889447027,
+      "new": -0.005949975159096753,
+      "absolute_difference": 1.1378560594698522e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm1222_H1_K10",
+        "medium"
+      ],
+      "reference": 0.0043921403958492,
+      "new": 0.004392295366266192,
+      "absolute_difference": 1.5497041699202851e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm1153_H1_K10",
+        "medium"
+      ],
+      "reference": -0.0446402125037982,
+      "new": -0.04464012529755849,
+      "absolute_difference": 8.720623971558705e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm657_H1_K10",
+        "medium"
+      ],
+      "reference": -0.0103468594474351,
+      "new": -0.010347388805133445,
+      "absolute_difference": 5.293576983457504e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm171_H1_K10",
+        "medium"
+      ],
+      "reference": 0.0267438094494721,
+      "new": 0.02674390231255129,
+      "absolute_difference": 9.286307919159631e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm741_H1_K10",
+        "medium"
+      ],
+      "reference": -0.0192370252292391,
+      "new": -0.019237095381693454,
+      "absolute_difference": 7.015245435254558e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm660_H1_K10",
+        "medium"
+      ],
+      "reference": -0.2296911327222522,
+      "new": -0.22969149188757945,
+      "absolute_difference": 3.5916532725721595e-07
+    },
+    {
+      "key": [
+        "azure",
+        "56e5b0cc6e6d4892_H1_K10",
+        "medium"
+      ],
+      "reference": -0.019296660704008,
+      "new": -0.019295983956798976,
+      "absolute_difference": 6.767472090253579e-07
+    },
+    {
+      "key": [
+        "azure",
+        "dd90ee5fad9d19fc_H1_K10",
+        "medium"
+      ],
+      "reference": -0.1613815437666431,
+      "new": -0.16137771534455356,
+      "absolute_difference": 3.828422089541261e-06
+    },
+    {
+      "key": [
+        "azure",
+        "3902516fdfa93544_H1_K10",
+        "medium"
+      ],
+      "reference": -0.005953488042501,
+      "new": -0.005953599613599023,
+      "absolute_difference": 1.1157109802272663e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm514_H1_K10",
+        "loose"
+      ],
+      "reference": -0.0016339779019865,
+      "new": -0.0016340634615024585,
+      "absolute_difference": 8.555951595845025e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm657_H1_K10",
+        "loose"
+      ],
+      "reference": -0.1417235803907998,
+      "new": -0.14172246274780947,
+      "absolute_difference": 1.117642990322576e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm741_H1_K10",
+        "loose"
+      ],
+      "reference": -0.019324692048762,
+      "new": -0.019324762513190555,
+      "absolute_difference": 7.04644285559608e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm466_H1_K10",
+        "loose"
+      ],
+      "reference": 0.000318329882412,
+      "new": 0.0003184858611112564,
+      "absolute_difference": 1.5597869925640427e-07
+    },
+    {
+      "key": [
+        "azure",
+        "dd90ee5fad9d19fc_H1_K10",
+        "loose"
+      ],
+      "reference": -0.1598085588800312,
+      "new": -0.15980477813296365,
+      "absolute_difference": 3.78074706755549e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H1_K20",
+        "tight"
+      ],
+      "reference": 0.6459545198594461,
+      "new": 0.6459567120802445,
+      "absolute_difference": 2.192220798447053e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm587_H1_K20",
+        "tight"
+      ],
+      "reference": 0.0274544893585333,
+      "new": 0.02745460642060664,
+      "absolute_difference": 1.1706207334039043e-07
+    },
+    {
+      "key": [
+        "azure",
+        "7ce2318a576f7a61_H1_K20",
+        "tight"
+      ],
+      "reference": 0.6021284701961894,
+      "new": 0.6021297701930641,
+      "absolute_difference": 1.2999968747040569e-06
+    },
+    {
+      "key": [
+        "azure",
+        "7dd7973ecc3f36fc_H1_K20",
+        "tight"
+      ],
+      "reference": -0.0353480666013665,
+      "new": -0.03534812957216843,
+      "absolute_difference": 6.297080192702031e-08
+    },
+    {
+      "key": [
+        "azure",
+        "fdd01403048cbfc7_H1_K20",
+        "tight"
+      ],
+      "reference": 0.1006865412660593,
+      "new": 0.10068675037095984,
+      "absolute_difference": 2.0910490053371866e-07
+    },
+    {
+      "key": [
+        "azure",
+        "f60c9406c2a4a770_H1_K20",
+        "tight"
+      ],
+      "reference": -0.0247475247823139,
+      "new": -0.024747371149455178,
+      "absolute_difference": 1.53632858723024e-07
+    },
+    {
+      "key": [
+        "azure",
+        "30f5a6cc717c1313_H1_K20",
+        "tight"
+      ],
+      "reference": 0.5610611726250972,
+      "new": 0.5610621725933859,
+      "absolute_difference": 9.99968288617481e-07
+    },
+    {
+      "key": [
+        "azure",
+        "3902516fdfa93544_H1_K20",
+        "tight"
+      ],
+      "reference": 0.3070430976344278,
+      "new": 0.3070438810268333,
+      "absolute_difference": 7.833924055011821e-07
+    },
+    {
+      "key": [
+        "azure",
+        "30411d3a8ed97123_H1_K20",
+        "tight"
+      ],
+      "reference": -0.0555014080334454,
+      "new": -0.05550150420538315,
+      "absolute_difference": 9.617193774680288e-08
+    },
+    {
+      "key": [
+        "azure",
+        "61dd828ba44c7b0d_H1_K20",
+        "tight"
+      ],
+      "reference": 0.6447071842226981,
+      "new": 0.6447084601349757,
+      "absolute_difference": 1.2759122776095921e-06
+    },
+    {
+      "key": [
+        "azure",
+        "4fdf1fd3da311806_H1_K20",
+        "tight"
+      ],
+      "reference": 0.0122416647854744,
+      "new": 0.012241713046490538,
+      "absolute_difference": 4.8261016138279045e-08
+    },
+    {
+      "key": [
+        "azure",
+        "690ea0acef0965c6_H1_K20",
+        "tight"
+      ],
+      "reference": 0.6831141789284098,
+      "new": 0.6831154777635449,
+      "absolute_difference": 1.298835135110643e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H1_K20",
+        "medium"
+      ],
+      "reference": 0.6469849657117284,
+      "new": 0.646987059032034,
+      "absolute_difference": 2.0933203056516803e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm514_H1_K20",
+        "medium"
+      ],
+      "reference": 0.0107569336143091,
+      "new": 0.010756837994733762,
+      "absolute_difference": 9.561957533751886e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm80_H1_K20",
+        "medium"
+      ],
+      "reference": 0.0185740193467714,
+      "new": 0.018574168899047637,
+      "absolute_difference": 1.495522762365309e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm1222_H1_K20",
+        "medium"
+      ],
+      "reference": -0.0099244181023689,
+      "new": -0.009924518325973885,
+      "absolute_difference": 1.0022360498462834e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm250_H1_K20",
+        "medium"
+      ],
+      "reference": 0.0483589743281504,
+      "new": 0.0483589225360097,
+      "absolute_difference": 5.179214070116789e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm1146_H1_K20",
+        "medium"
+      ],
+      "reference": 0.002672281252954,
+      "new": 0.002671971178167818,
+      "absolute_difference": 3.1007478618191517e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H1_K20",
+        "medium"
+      ],
+      "reference": -0.4436359062593374,
+      "new": -0.44363432484329146,
+      "absolute_difference": 1.5814160459481919e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm313_H1_K20",
+        "medium"
+      ],
+      "reference": 0.122673545602707,
+      "new": 0.12267341574075205,
+      "absolute_difference": 1.2986195495334751e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm1142_H1_K20",
+        "medium"
+      ],
+      "reference": 0.0226540402857213,
+      "new": 0.022650598471550043,
+      "absolute_difference": 3.4418141712580508e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm466_H1_K20",
+        "medium"
+      ],
+      "reference": -0.0034855970372107,
+      "new": -0.003485692494708679,
+      "absolute_difference": 9.545749797904013e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm1036_H1_K20",
+        "medium"
+      ],
+      "reference": -0.0068953419870427,
+      "new": -0.006895211801700218,
+      "absolute_difference": 1.3018534248190883e-07
+    },
+    {
+      "key": [
+        "azure",
+        "fdd01403048cbfc7_H1_K20",
+        "medium"
+      ],
+      "reference": -0.0694694934257125,
+      "new": -0.06946932306532819,
+      "absolute_difference": 1.7036038431339495e-07
+    },
+    {
+      "key": [
+        "azure",
+        "3902516fdfa93544_H1_K20",
+        "medium"
+      ],
+      "reference": 0.2863015141911458,
+      "new": 0.28630225340851234,
+      "absolute_difference": 7.39217366541034e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H1_K20",
+        "loose"
+      ],
+      "reference": 0.6663073713796333,
+      "new": 0.6663107849734822,
+      "absolute_difference": 3.4135938489221473e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm514_H1_K20",
+        "loose"
+      ],
+      "reference": -0.0051693264562411,
+      "new": -0.005169228194233299,
+      "absolute_difference": 9.82620078004634e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm80_H1_K20",
+        "loose"
+      ],
+      "reference": 0.0155384450786854,
+      "new": 0.01553859784691642,
+      "absolute_difference": 1.5276823102025605e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm1222_H1_K20",
+        "loose"
+      ],
+      "reference": -0.0009108209371581,
+      "new": -0.000910968644159238,
+      "absolute_difference": 1.477070011379018e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm250_H1_K20",
+        "loose"
+      ],
+      "reference": 0.0471000924782518,
+      "new": 0.047100043937183485,
+      "absolute_difference": 4.854106831764238e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm1146_H1_K20",
+        "loose"
+      ],
+      "reference": 0.0392573092943347,
+      "new": 0.03925555899281469,
+      "absolute_difference": 1.7503015200120986e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H1_K20",
+        "loose"
+      ],
+      "reference": 1.23446940473004,
+      "new": 1.2344734642193265,
+      "absolute_difference": 4.059489286500906e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm1142_H1_K20",
+        "loose"
+      ],
+      "reference": 0.4693932639425474,
+      "new": 0.4693911877979185,
+      "absolute_difference": 2.0761446288819485e-06
+    },
+    {
+      "key": [
+        "E",
+        "vm660_H1_K20",
+        "loose"
+      ],
+      "reference": -0.0612232966903491,
+      "new": -0.061223093896777166,
+      "absolute_difference": 2.027935719350893e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm466_H1_K20",
+        "loose"
+      ],
+      "reference": -0.0315093050735257,
+      "new": -0.031509408099976016,
+      "absolute_difference": 1.0302645031545765e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm778_H1_K20",
+        "loose"
+      ],
+      "reference": -0.0492377347771671,
+      "new": -0.049237524278086295,
+      "absolute_difference": 2.1049908080494895e-07
+    },
+    {
+      "key": [
+        "azure",
+        "56e5b0cc6e6d4892_H1_K20",
+        "loose"
+      ],
+      "reference": 0.1298457733020459,
+      "new": 0.12984601012498864,
+      "absolute_difference": 2.3682294272853177e-07
+    },
+    {
+      "key": [
+        "azure",
+        "dd90ee5fad9d19fc_H1_K20",
+        "loose"
+      ],
+      "reference": -0.0078923951217186,
+      "new": -0.00788856335444952,
+      "absolute_difference": 3.831767269080882e-06
+    },
+    {
+      "key": [
+        "azure",
+        "7dd7973ecc3f36fc_H1_K20",
+        "loose"
+      ],
+      "reference": 0.5623851559012847,
+      "new": 0.5623877011276461,
+      "absolute_difference": 2.545226361450048e-06
+    },
+    {
+      "key": [
+        "azure",
+        "fdd01403048cbfc7_H1_K20",
+        "loose"
+      ],
+      "reference": -0.0654791745036898,
+      "new": -0.0654790105033943,
+      "absolute_difference": 1.6400029549668016e-07
+    },
+    {
+      "key": [
+        "azure",
+        "3902516fdfa93544_H1_K20",
+        "loose"
+      ],
+      "reference": 0.2233507656266785,
+      "new": 0.223351352497842,
+      "absolute_difference": 5.86871163499314e-07
+    },
+    {
+      "key": [
+        "azure",
+        "690ea0acef0965c6_H1_K20",
+        "loose"
+      ],
+      "reference": -0.0607688060291527,
+      "new": -0.06076936797714988,
+      "absolute_difference": 5.619479971769037e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm164_H4_K20",
+        "tight"
+      ],
+      "reference": -0.0129669146471151,
+      "new": -0.012966481162012558,
+      "absolute_difference": 4.3348510254254125e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm559_H4_K20",
+        "medium"
+      ],
+      "reference": -0.0637009825912902,
+      "new": -0.06370113495983876,
+      "absolute_difference": 1.5236854855604776e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm1036_H4_K20",
+        "medium"
+      ],
+      "reference": -0.0049187548627631,
+      "new": -0.004918780837544129,
+      "absolute_difference": 2.5974781029183824e-08
+    },
+    {
+      "key": [
+        "E",
+        "vm604_H4_K20",
+        "medium"
+      ],
+      "reference": -0.0080880197339323,
+      "new": -0.008088143084537633,
+      "absolute_difference": 1.233506053324035e-07
+    },
+    {
+      "key": [
+        "azure",
+        "0a49b5c19f8a734e_H4_K20",
+        "medium"
+      ],
+      "reference": 0.0420356891548283,
+      "new": 0.04203586192506018,
+      "absolute_difference": 1.7277023188488894e-07
+    },
+    {
+      "key": [
+        "azure",
+        "30082b03fc504de0_H4_K20",
+        "medium"
+      ],
+      "reference": 0.0458640902247715,
+      "new": 0.0458642629491131,
+      "absolute_difference": 1.7272434159332217e-07
+    },
+    {
+      "key": [
+        "azure",
+        "aaae2dac5149e69b_H4_K20",
+        "medium"
+      ],
+      "reference": 0.0592890809333624,
+      "new": 0.059289253708360495,
+      "absolute_difference": 1.7277499809315033e-07
+    },
+    {
+      "key": [
+        "azure",
+        "53eb03527ad9173d_H4_K20",
+        "medium"
+      ],
+      "reference": 0.0589824667762365,
+      "new": 0.05898263951188491,
+      "absolute_difference": 1.727356484099163e-07
+    },
+    {
+      "key": [
+        "azure",
+        "cec6266823900cf5_H4_K20",
+        "medium"
+      ],
+      "reference": 0.0555483560085137,
+      "new": 0.05554852874416004,
+      "absolute_difference": 1.727356463421259e-07
+    },
+    {
+      "key": [
+        "azure",
+        "30f5a6cc717c1313_H4_K20",
+        "medium"
+      ],
+      "reference": 0.0328064443191237,
+      "new": 0.03280661697304169,
+      "absolute_difference": 1.726539179958131e-07
+    },
+    {
+      "key": [
+        "azure",
+        "32e1fb55169fbff0_H4_K20",
+        "medium"
+      ],
+      "reference": 0.0660353995422862,
+      "new": 0.06603557229639449,
+      "absolute_difference": 1.7275410829631355e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K20",
+        "loose"
+      ],
+      "reference": -0.0493091621574185,
+      "new": -0.04930931567426047,
+      "absolute_difference": 1.5351684197473237e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm559_H4_K20",
+        "loose"
+      ],
+      "reference": -0.0637009825912902,
+      "new": -0.06370113495983876,
+      "absolute_difference": 1.5236854855604776e-07
+    },
+    {
+      "key": [
+        "E",
+        "vm1036_H4_K20",
+        "loose"
+      ],
+      "reference": -0.0052437210930198,
+      "new": -0.005243746829969198,
+      "absolute_difference": 2.5736949398058595e-08
+    },
+    {
+      "key": [
+        "azure",
+        "0a49b5c19f8a734e_H4_K20",
+        "loose"
+      ],
+      "reference": 0.0420356891548283,
+      "new": 0.04203586192506018,
+      "absolute_difference": 1.7277023188488894e-07
+    },
+    {
+      "key": [
+        "azure",
+        "30082b03fc504de0_H4_K20",
+        "loose"
+      ],
+      "reference": 0.0458640902247715,
+      "new": 0.0458642629491131,
+      "absolute_difference": 1.7272434159332217e-07
+    },
+    {
+      "key": [
+        "azure",
+        "aaae2dac5149e69b_H4_K20",
+        "loose"
+      ],
+      "reference": 0.0592890809333624,
+      "new": 0.059289253708360495,
+      "absolute_difference": 1.7277499809315033e-07
+    },
+    {
+      "key": [
+        "azure",
+        "53eb03527ad9173d_H4_K20",
+        "loose"
+      ],
+      "reference": 0.0589824667762365,
+      "new": 0.05898263951188491,
+      "absolute_difference": 1.727356484099163e-07
+    },
+    {
+      "key": [
+        "azure",
+        "c90b8a42cec8b6e4_H4_K20",
+        "loose"
+      ],
+      "reference": 0.1012108304599899,
+      "new": 0.10121105819491283,
+      "absolute_difference": 2.2773492293348685e-07
+    },
+    {
+      "key": [
+        "azure",
+        "cec6266823900cf5_H4_K20",
+        "loose"
+      ],
+      "reference": 0.0555483560085137,
+      "new": 0.05554852874416004,
+      "absolute_difference": 1.727356463421259e-07
+    },
+    {
+      "key": [
+        "azure",
+        "30f5a6cc717c1313_H4_K20",
+        "loose"
+      ],
+      "reference": 0.1064465707855565,
+      "new": 0.10644679913846161,
+      "absolute_difference": 2.2835290511280526e-07
+    },
+    {
+      "key": [
+        "azure",
+        "32e1fb55169fbff0_H4_K20",
+        "loose"
+      ],
+      "reference": 0.0660353995422862,
+      "new": 0.06603557229639449,
+      "absolute_difference": 1.7275410829631355e-07
+    }
+  ],
+  "references": {
+    "selection_decisions.csv.gz": "f3f794cc4786e6fbc57cf6ec6dafb5e4942ac8be3058fc3a731fe06a71603283",
+    "external_deployments.csv.gz": "16090ed5a18381c7e7d83158bf732b4111220b6826c6e6b8539c57bdf5afee09"
+  },
+  "future_labels_read": false,
+  "production_files_modified": false,
+  "note": "Choice equality only; final predictions, metrics and intervals remain separate audits."
+}

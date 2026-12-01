@@ -1,14 +1,23 @@
-# MSA-DTI v1.1 — final reproduction contents
+# MSA-DTI final reproduction — v1.1 content refresh
 
-Content refresh: 2026-12-01. The version identifier remains **v1.1**. Download **MSA-DTI_final_reproduction.zip** for the complete final package. The prior v1.1 attachments and Git metadata were backed up before replacement; no new version is introduced.
+The version stays **v1.1**. This refresh adds the current-paper fresh training/evaluation
+workflow, its generated evidence and a documented pinned runtime. It supersedes the
+earlier replay-only status; previous v1.1 assets were backed up before replacement.
 
-- Consolidates the confirmed article/supplementary sources and PDFs, final figures, frozen evaluation inputs, checkpoints, original method evidence and audit scripts.
-- Fixes the public A55 screening helper to verify and read the sealed A-stage winner; aggregation, threshold, frozen inputs and bank results are unchanged.
-- Includes final Figure 6 readability, Figure 8 labels/layout, Figure 9 backbone-state terminology and the minimal CAS front-matter repair.
-- Synchronizes Table 1 generation with the confirmed article and checks frozen cohort counts independently.
-- Clean-directory verification passed: 29 regression tests, 38 checkpoints, 120 Azure splits, 720 cached-response selection decisions, three SPA fixtures, 80 screening panels/3,728 rows, the unified figures/tables workflow and one Azure task at all three budgets.
-- Main (19 pages) and supplementary (11 pages) compile without overfull hbox or unresolved references.
+- Fresh computation: COVERAGE_COMPLETE_NUMERICAL_DIFFERENCES_REMAIN.
+- Strict numeric comparison: DIFFERENCES_REQUIRE_REVIEW (rtol=1e-6, atol=1e-11).
+- Publication-display review: PUBLICATION_REVIEW_REQUIRED.
+- Contextual review: actual non-timing table/figure number sequences match the manuscript;
+  one auxiliary three-decimal rounding boundary remains documented.
+- Scientific definitions/frozen manuscript results unchanged; detailed residuals and
+  unrerun input-preparation steps are disclosed in FINAL_REPRODUCTION_STATUS.md.
 
-**Scope:** cached-response selection and frozen prediction replay are not source retraining. Complete raw-data-to-paper retraining, full baseline retraining and full target reruns remain **NOT RUN**. Read FINAL_REPRODUCTION_STATUS.md for exact commands, evidence and limits. Failed environment/first-pass checks are retained with their resolutions.
+Download MSA-DTI_final_reproduction.zip for the clean runnable code, manuscript and
+fixed inputs; MSA-DTI_final_LaTeX.zip for the manuscript alone. Download the fresh-run
+evidence index and every listed part for the complete generated output trees. Verify
+SHA256SUMS.deliverables and use code/verify_fresh_run_evidence.py for member-level checks.
+Follow FULL_RETRAINING.md for fresh execution and the README's separate replay commands.
 
-Assets: complete reproduction ZIP, final LaTeX ZIP, main/supplementary PDFs, README, reproduction status, changes, Data Availability text and SHA-256 checksums. Frozen-input hashes are preserved. No scientific conclusions or method thresholds changed.
+Main and supplementary PDFs compile. The A55 public reference is repaired. No new
+research claim, universal hardware equivalence or unqualified bitwise retraining success
+is asserted. Keep provider citations and data licenses.

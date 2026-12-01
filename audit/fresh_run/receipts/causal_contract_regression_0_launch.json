@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "/run/user/1004/msa_dti_full_retraining_20261201/src/verify_causal_contract.py",
+    "--inner"
+  ],
+  "pid": 3485211,
+  "gpu": null,
+  "time": 1796131244.9812057
+}

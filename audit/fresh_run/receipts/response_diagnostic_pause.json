@@ -1,0 +1,23 @@
+{
+  "status": "SUSPENDED_FOR_INPUT_SPEC_DIAGNOSTIC",
+  "time": 1796112144.3643384,
+  "workers": [
+    {
+      "pid": 3198984,
+      "command": "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python -u -B code/full_retraining/responses.py --worker 0 --workers 4 "
+    },
+    {
+      "pid": 3198985,
+      "command": "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python -u -B code/full_retraining/responses.py --worker 1 --workers 4 "
+    },
+    {
+      "pid": 3198986,
+      "command": "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python -u -B code/full_retraining/responses.py --worker 2 --workers 4 "
+    },
+    {
+      "pid": 3198987,
+      "command": "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python -u -B code/full_retraining/responses.py --worker 3 --workers 4 "
+    }
+  ],
+  "reason": "Fresh representative statistics differ; no calibration or future evaluation started."
+}

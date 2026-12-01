@@ -1,0 +1,746 @@
+{
+  "status": "DIFFERENCES_REQUIRE_REVIEW",
+  "time": 1796139745.6901379,
+  "checks": [
+    {
+      "file": "A_TASK_RESULTS.csv.gz",
+      "new_file": "A_TASK_RESULTS_fresh.csv.gz",
+      "reference_sha256": "91da043e26169c47017fd46bd5baa1ca4618d10b1f2e75c8486fe01d8b224589",
+      "new_sha256": "d275e0319cd3f696e3bb84ec3bbf9485c507f442936416b93a90ad562c1688dd",
+      "rows": 6120,
+      "duplicate_keys_paired_by_occurrence": [],
+      "columns": [
+        {
+          "column": "MSE",
+          "rows": 6120,
+          "reference_missing": 0,
+          "outside_tolerance": 4,
+          "max_absolute_difference": 2.8012730000220865e-09
+        },
+        {
+          "column": "MAE",
+          "rows": 5400,
+          "reference_missing": 720,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 1.3234889800848443e-23
+        },
+        {
+          "column": "Worst10",
+          "rows": 5280,
+          "reference_missing": 840,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 5.293955920339377e-23
+        },
+        {
+          "column": "norm_risk",
+          "rows": 6120,
+          "reference_missing": 0,
+          "outside_tolerance": 14,
+          "max_absolute_difference": 0.029969358816742897
+        },
+        {
+          "column": "normscale",
+          "rows": 6120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 8.919970057724713e-11
+        }
+      ],
+      "examples": [
+        {
+          "key": [
+            "vm1066_H1_K20",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "MSE",
+          "reference": 4.633945953612402e-06,
+          "new": 4.6339082376468095e-06
+        },
+        {
+          "key": [
+            "vm1222_H1_K10",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "MSE",
+          "reference": 9.85460220103886e-05,
+          "new": 9.85461533096289e-05
+        },
+        {
+          "key": [
+            "vm171_H1_K20",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "MSE",
+          "reference": 1.764062983211142e-05,
+          "new": 1.7640681289449413e-05
+        },
+        {
+          "key": [
+            "vm917_H4_K20",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "MSE",
+          "reference": 0.0019888971853836,
+          "new": 0.0019888999866566
+        },
+        {
+          "key": [
+            "vm1066_H1_K10",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "norm_risk",
+          "reference": 0.0005630403270725,
+          "new": 0.000563041171791
+        },
+        {
+          "key": [
+            "vm1066_H1_K20",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "norm_risk",
+          "reference": 0.0018076863336716,
+          "new": 0.0018076715866087
+        },
+        {
+          "key": [
+            "vm1066_H4_K20",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "norm_risk",
+          "reference": 0.0003803180502004,
+          "new": 0.0003803198871937
+        },
+        {
+          "key": [
+            "vm1140_H1_K10",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "norm_risk",
+          "reference": 0.0005598386578716,
+          "new": 0.0005598398467615
+        },
+        {
+          "key": [
+            "vm1142_H4_K10",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "norm_risk",
+          "reference": 0.0022404540884615,
+          "new": 0.0022404515787507
+        },
+        {
+          "key": [
+            "vm1146_H1_K20",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "norm_risk",
+          "reference": 0.0020028157537269,
+          "new": 0.0020028125152497
+        },
+        {
+          "key": [
+            "vm1222_H1_K10",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "norm_risk",
+          "reference": 0.0380866197584985,
+          "new": 0.0380866701465024
+        },
+        {
+          "key": [
+            "vm1250_H4_K20",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "norm_risk",
+          "reference": 0.0001697173568542,
+          "new": 0.0001697169095488
+        },
+        {
+          "key": [
+            "vm164_H1_K10",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "norm_risk",
+          "reference": 0.0001894218774827,
+          "new": 0.0001894222643326
+        },
+        {
+          "key": [
+            "vm164_H1_K20",
+            "A2",
+            "Frozen R44 + U50, original windows",
+            ""
+          ],
+          "column": "norm_risk",
+          "reference": 0.0001906409089051,
+          "new": 0.0001906421286963
+        }
+      ],
+      "status": "DIFFERENCES"
+    },
+    {
+      "file": "A_SUMMARY.csv",
+      "new_file": "A_SUMMARY_fresh.csv",
+      "reference_sha256": "870dd9ab4a305499b880b8dd7f85a0d10e243d67c867cf7813d75a34c4ab14ca",
+      "new_sha256": "afdbe1da85658ae8216ebf7353f217e2664e47976b417bc2fcc3b72581717cae",
+      "rows": 98,
+      "duplicate_keys_paired_by_occurrence": [
+        {
+          "key": [
+            "A4",
+            "R44 + SPA, recent support",
+            "Frozen R44 + SPA, original windows",
+            ""
+          ],
+          "occurrences": 2
+        }
+      ],
+      "columns": [
+        {
+          "column": "n_tasks",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "n_centers",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "MSE",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 9.694799650572516e-12
+        },
+        {
+          "column": "MAE",
+          "rows": 90,
+          "reference_missing": 8,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "Worst10",
+          "rows": 88,
+          "reference_missing": 10,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "CVaR10",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 4.1858697064078854e-11
+        },
+        {
+          "column": "norm_risk",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.00045116691035218537
+        },
+        {
+          "column": "paired_MSE_gain",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 9.694838532772927e-12
+        },
+        {
+          "column": "pct_MSE_gain",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 2.507096947823584e-07
+        },
+        {
+          "column": "paired_norm_risk_gain",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.00045115792454453185
+        },
+        {
+          "column": "pct_risk_gain",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.012873315252363682
+        },
+        {
+          "column": "task_wins",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "task_losses",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "center_wins",
+          "rows": 98,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        }
+      ],
+      "examples": [],
+      "status": "PASS"
+    },
+    {
+      "file": "B_TASK_RESULTS.csv",
+      "new_file": "B_TASK_RESULTS_fresh.csv",
+      "reference_sha256": "19d4280db68b518c7f7c697aa92a8e7216ad0328a9e2ad4651c00647818ccac1",
+      "new_sha256": "61d2eed58cbaadfb210151af6558add2f3611466d930029dae34b4872663464a",
+      "rows": 120,
+      "duplicate_keys_paired_by_occurrence": [],
+      "columns": [
+        {
+          "column": "H",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "K",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "normscale",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 8.919970057724713e-11
+        },
+        {
+          "column": "ref_R117_standalone_MSE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 6.678854789100158e-19
+        },
+        {
+          "column": "StdFT_lr01_MSE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 5.293955920339377e-23
+        },
+        {
+          "column": "StdFT_lr01_MAE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "StdFT_lr01_Worst10",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "StdFT_lr01_risk",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 1.9628929770476589e-07
+        },
+        {
+          "column": "Early5_lr01_MSE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 5.293955920339377e-23
+        },
+        {
+          "column": "Early5_lr01_MAE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "Early5_lr01_Worst10",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "Early5_lr01_risk",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 1.953393731213282e-07
+        },
+        {
+          "column": "SPA_lr01_MSE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 4.235164736271502e-22
+        },
+        {
+          "column": "SPA_lr01_MAE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "SPA_lr01_Worst10",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "SPA_lr01_risk",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 1.9004814610923404e-07
+        },
+        {
+          "column": "StdFT_lr02_MSE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "StdFT_lr02_MAE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "StdFT_lr02_Worst10",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "StdFT_lr02_risk",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 1.9753718660808772e-07
+        },
+        {
+          "column": "Early5_lr02_MSE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 3.3881317890172014e-21
+        },
+        {
+          "column": "Early5_lr02_MAE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "Early5_lr02_Worst10",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 4.235164736271502e-22
+        },
+        {
+          "column": "Early5_lr02_risk",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 1.953393731213282e-07
+        },
+        {
+          "column": "SPA_lr02_MSE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 4.235164736271502e-22
+        },
+        {
+          "column": "SPA_lr02_MAE",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 3.3881317890172014e-21
+        },
+        {
+          "column": "SPA_lr02_Worst10",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 3.3881317890172014e-21
+        },
+        {
+          "column": "SPA_lr02_risk",
+          "rows": 120,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 1.9004814610923404e-07
+        }
+      ],
+      "examples": [],
+      "status": "PASS"
+    },
+    {
+      "file": "B_PAIRED_COMPARISONS.csv",
+      "new_file": "B_PAIRED_COMPARISONS_fresh.csv",
+      "reference_sha256": "e2f257ca3b00208d54374a46c3a06bff1f745892562b83fdeb2f159e59b5d5a7",
+      "new_sha256": "de9c24a19b89e156984f50080b4483c6a73ae97d09d0bb5436987939097f3f28",
+      "rows": 8,
+      "duplicate_keys_paired_by_occurrence": [],
+      "columns": [
+        {
+          "column": "mse_new",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "mse_ref",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "mse_reduction_pct",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 3.872457909892546e-13
+        },
+        {
+          "column": "risk_new",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 9.87593840040546e-09
+        },
+        {
+          "column": "risk_ref",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 1.1629450957784115e-08
+        },
+        {
+          "column": "risk_reduction_pct",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 3.0939862227796766e-08
+        },
+        {
+          "column": "task_wins",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "task_losses",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "task_ties",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "vm_wins",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "vm_losses",
+          "rows": 8,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        }
+      ],
+      "examples": [],
+      "status": "PASS"
+    },
+    {
+      "file": "D_UFCG_ROUTING.csv",
+      "new_file": "D_UFCG_ROUTING_fresh.csv",
+      "reference_sha256": "3e4dadaae4554a950f201d8f2ce814b4e0d98aec844721e19446ac1672252f01",
+      "new_sha256": "fc2b8d56db34f812188f6165ba32d03aae4cb505fc162c92be69db437433ba9b",
+      "rows": 144,
+      "duplicate_keys_paired_by_occurrence": [],
+      "columns": [
+        {
+          "column": "H",
+          "rows": 144,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "K",
+          "rows": 144,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "arch_R44",
+          "rows": 144,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "family",
+          "rows": 144,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "selected_body",
+          "rows": 144,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "is_routed_gru",
+          "rows": 144,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "mse_native_channel",
+          "rows": 144,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "mse_orig_full_rows",
+          "rows": 144,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "norm_risk_native",
+          "rows": 144,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 1.0658141036401503e-14
+        },
+        {
+          "column": "norm_risk_orig",
+          "rows": 144,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 1.2434497875801753e-14
+        }
+      ],
+      "examples": [],
+      "status": "PASS"
+    },
+    {
+      "file": "D_UFCG_ROUTING_SUMMARY.csv",
+      "new_file": "D_UFCG_ROUTING_SUMMARY_fresh.csv",
+      "reference_sha256": "30d4303c9d60993702013ccebf4ec0b293a6ae8083424e6c8d401b208d58f80f",
+      "new_sha256": "48946b1f3f4b451a953cccda73216a1a26c3e07e5d09975e131cedc2f3293e25",
+      "rows": 1,
+      "duplicate_keys_paired_by_occurrence": [],
+      "columns": [
+        {
+          "column": "n_routed_gru",
+          "rows": 1,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "n_worse",
+          "rows": 1,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "mean_deployment_pct_change",
+          "rows": 1,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        },
+        {
+          "column": "pooled_mean_mse_pct_change",
+          "rows": 1,
+          "reference_missing": 0,
+          "outside_tolerance": 0,
+          "max_absolute_difference": 0.0
+        }
+      ],
+      "examples": [],
+      "status": "PASS"
+    }
+  ],
+  "production_outputs_modified": false,
+  "relative_tolerance": 1e-06,
+  "absolute_tolerance": 1e-11
+}

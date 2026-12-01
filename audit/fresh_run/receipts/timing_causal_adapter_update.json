@@ -1,0 +1,11 @@
+{
+  "time": 1796137800.5809515,
+  "old_source_sha256": "127b29a519122b5f1cc5fb7f68f52fda7947617493345216e44b93a114471012",
+  "new_source_sha256": "afad3054a257f350d8da59fd64f9d1d276aadfe59393f9a417938845ad573ffc",
+  "timing_started_before_change": false,
+  "original_source": "run118.py",
+  "original_source_sha256": "87da7e88c44380bbe71d92c36f2d229717827eba16d04ccf311fb594b3ddfcc5",
+  "contract": "R118 loads the original R63 float32 causal means and promotes to float64; regenerate via causal_inputs.prefix_levels.",
+  "frozen_data_modified": false,
+  "source_models_retrained": false
+}

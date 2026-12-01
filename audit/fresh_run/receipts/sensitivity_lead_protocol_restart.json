@@ -1,0 +1,93 @@
+{
+  "status": "PRESERVED_AND_RESTARTED",
+  "time": 1796136345.8631086,
+  "pid": 3572909,
+  "affected_target_cases": [
+    [
+      "E",
+      "vm1036_H1_K10"
+    ],
+    [
+      "E",
+      "vm171_H1_K10"
+    ],
+    [
+      "E",
+      "vm250_H1_K10"
+    ],
+    [
+      "E",
+      "vm281_H1_K10"
+    ],
+    [
+      "E",
+      "vm514_H4_K20"
+    ],
+    [
+      "E",
+      "vm587_H1_K10"
+    ],
+    [
+      "E",
+      "vm657_H1_K10"
+    ],
+    [
+      "E",
+      "vm943_H1_K10"
+    ],
+    [
+      "azure",
+      "0a49b5c19f8a734e_H1_K10"
+    ],
+    [
+      "azure",
+      "30411d3a8ed97123_H1_K20"
+    ],
+    [
+      "azure",
+      "3902516fdfa93544_H1_K10"
+    ],
+    [
+      "azure",
+      "56e5b0cc6e6d4892_H1_K10"
+    ],
+    [
+      "azure",
+      "61dd828ba44c7b0d_H1_K10"
+    ],
+    [
+      "azure",
+      "7cc007517668f3ab_H1_K10"
+    ],
+    [
+      "azure",
+      "7ce2318a576f7a61_H1_K10"
+    ],
+    [
+      "azure",
+      "916ed1a22aed8c17_H1_K10"
+    ],
+    [
+      "azure",
+      "b895068e931e4032_H1_K10"
+    ],
+    [
+      "azure",
+      "d1ac8cd76cad5309_H1_K10"
+    ],
+    [
+      "azure",
+      "fdd01403048cbfc7_H1_K20"
+    ]
+  ],
+  "r06_target_states": 24,
+  "preserved_files": 212,
+  "preserved_bytes": 17711573,
+  "manifest_sha256": "cb710eee6cec84cb4f34ffe47703fc698db592cc3ab7d9ff4ab0185954385a9a",
+  "all_other_baseline_cases_reused_from_this_fresh_run": true,
+  "source_training_restarted": false,
+  "other_training_interrupted": false,
+  "frozen_inputs_modified": false,
+  "comparison_tolerance_changed": false,
+  "reason": "Restore original sorted history sampling order and original R06 cache-miss target adaptation contract."
+}

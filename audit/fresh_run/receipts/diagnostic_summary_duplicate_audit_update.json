@@ -1,0 +1,10 @@
+{
+  "time": 1796139733.4801445,
+  "old_source_sha256": "1fe5a1439b3015100a7c5fac22eb652475c3591ecb9eb1187678ce2fb241ee24",
+  "new_source_sha256": "b09f53bc940513dcea2d49574d1916da2d623fcfcafbd3b1829f716614692dec",
+  "original_and_new_rows_retained": 98,
+  "expected_duplicate_occurrences": 2,
+  "numeric_tolerances_changed": false,
+  "duplicate_values_must_be_identical_within_each_file": true,
+  "frozen_or_production_data_modified": false
+}

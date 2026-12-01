@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-m",
+    "pip",
+    "freeze"
+  ],
+  "returncode": 0,
+  "start": 1796098517.5487823,
+  "end": 1796098517.7882512
+}

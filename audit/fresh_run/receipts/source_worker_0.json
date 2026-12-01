@@ -1,0 +1,12 @@
+{
+  "completed": 27,
+  "total": 132,
+  "scheduling": "dynamic claim, one independent seeded architecture per job",
+  "last": [
+    4,
+    65
+  ],
+  "seconds": 305.4493248462677,
+  "time": 1796104590.2589521,
+  "pid": 3026222
+}

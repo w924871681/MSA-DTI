@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "compared": 1440,
+  "exact": 1440,
+  "differences": [],
+  "reference_sha256": "903349537d4a96dda4b2399bbf55ae07e73cb669fcad174098e96580bb190ba2",
+  "new_sha256": "07a72703c308fec93e85e0734ac65e6af942df745afaba7646291e84fca4204d",
+  "time": 1796106121.8849962,
+  "comparison_only": true
+}

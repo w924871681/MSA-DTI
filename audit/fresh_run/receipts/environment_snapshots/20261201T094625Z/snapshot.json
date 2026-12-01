@@ -1,0 +1,61 @@
+{
+  "time": 1796118386.5317745,
+  "platform": "Linux-6.8.0-57-generic-x86_64-with-glibc2.39",
+  "commands": {
+    "core_freeze": {
+      "command": [
+        "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+        "-m",
+        "pip",
+        "freeze",
+        "--all"
+      ],
+      "returncode": 0
+    },
+    "core_pip_inspect": {
+      "command": [
+        "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+        "-m",
+        "pip",
+        "inspect"
+      ],
+      "returncode": 0
+    },
+    "diagnostic_distributions": {
+      "command": [
+        "/run/user/1004/msa_dti_full_retraining_20261201/.venv-clustering-original/bin/python",
+        "-c",
+        "import importlib.metadata as m,json;print(json.dumps(sorted([(d.metadata['Name'],d.version) for d in m.distributions()])))"
+      ],
+      "returncode": 0
+    },
+    "nvidia_smi": {
+      "command": [
+        "nvidia-smi",
+        "-q"
+      ],
+      "returncode": 0
+    },
+    "kernel": {
+      "command": [
+        "uname",
+        "-a"
+      ],
+      "returncode": 0
+    },
+    "cpu": {
+      "command": [
+        "lscpu"
+      ],
+      "returncode": 0
+    }
+  },
+  "source_files": 595,
+  "backup_exclusions": [
+    ".venv-core",
+    ".venv-clustering-original",
+    "tmp",
+    "pip_cache"
+  ],
+  "note": "Virtual environments and pip caches are reinstallable; exact distributions, source hashes, CUDA libraries and the official cuBLAS wheel are archived."
+}

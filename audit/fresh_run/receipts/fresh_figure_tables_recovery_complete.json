@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "time": 1796146063.2989547,
+  "old_source_sha256": "53cb2e442b09090c8352fa7029356ca9a6aa90283c94c7b35b1a0853c6dbcc47",
+  "new_source_sha256": "063b936f57350d92764fe46d0d3b5bef6c8db4656b7896da1158c639de098767",
+  "change": "Replace the timing-caption semicolon with a period to satisfy the existing table exporter.",
+  "pdf_hashes_unchanged": {
+    "fig5_overall_comparison.pdf": "c11dd9901f42c64c43125d2e29533db294b2ead0092a3b1bec7077454a2e0a81",
+    "fig6_paired_reliability.pdf": "da06e2ecfdb0f1146c502598df54ca2c8fada6a1f85fb8eae4f52404cf381646",
+    "fig7_robustness_forest.pdf": "c62ec8aa45252e64e18448a37a6b023d56024d760afeeff771f4a5014f82122c",
+    "fig8_budget_feasibility.pdf": "76a5e42a83d6bca4d68bab89dec990d7cd8712baa7c07a539a0171575b4cb911",
+    "fig9_ablation_coupling.pdf": "ac32a69eca3093358620a8d1ad559205f02ef6fe5ab1e711557caf01c6f960f7",
+    "fig10_external_adaptation.pdf": "ec9cdbf087767562ef08d597ffd829392d202a3eb07d5608cf85c7f59ae7fb85",
+    "figS3.pdf": "748300b1493cd1c0821354a05ae381214342ee849beaa0e3a72debebcaab9fa1"
+  },
+  "publication_data_receipt_unchanged": "740ccd7e8ddf4ec7054af6299af3e59a0fe7f60c044f8c85c7f6ca7a930e12c3",
+  "tables": 16,
+  "training_or_statistics_rerun": false
+}

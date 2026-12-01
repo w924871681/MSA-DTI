@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "-c",
+    "import sys;sys.path.insert(0,'code/full_retraining');import nas_runtime as n;rows=[];[rows.extend(n.read(p)['rows']) for p in sorted((n.O/'nas_cases').rglob('*.json'))];assert len(rows)==1440;n.b.seal(n.O/'nas_selections.json',rows);print('SEALED',len(rows))"
+  ],
+  "pid": 3121361,
+  "gpu": 0,
+  "time": 1796106103.970764
+}

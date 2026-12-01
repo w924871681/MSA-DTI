@@ -1,0 +1,21 @@
+{
+  "status": 206,
+  "headers": {
+    "Date": "Tue, 01 Dec 2026 07:27:28 GMT",
+    "Server": "Apache",
+    "Upgrade": "h2",
+    "Connection": "Upgrade, close",
+    "Last-Modified": "Tue, 24 Nov 2026 13:29:01 GMT",
+    "ETag": "\"7fd65e7-66105b18eafd3\"",
+    "Accept-Ranges": "bytes",
+    "Content-Length": "16",
+    "Cache-Control": "max-age=172800",
+    "Expires": "Thu, 03 Dec 2026 07:27:28 GMT",
+    "Vary": "User-Agent",
+    "Strict-Transport-Security": "max-age=31536000",
+    "Content-Range": "bytes 0-15/134047207",
+    "Content-Type": "application/zip"
+  },
+  "prefix_hex": "504b03040a00000000001a884c460000",
+  "time": 1796110048.2925227
+}

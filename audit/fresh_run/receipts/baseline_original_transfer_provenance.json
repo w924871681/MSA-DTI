@@ -1,0 +1,26 @@
+{
+  "time": 1796129540.9123917,
+  "archive": "/home/test_qhyd_1/msa_dti_paper1/r01_20261115_0412/payload.tar.gz",
+  "transfer": {
+    "local_root": "E:/MSA-DTI/work/20261115_R01_ReuseAware\u5b8c\u6574\u8fc1\u79fb",
+    "purpose": "resume remaining adaptation and all evaluation on VM; no selector or settings changed",
+    "future_data": "Opaque carrier export only; no truth extraction or outcome scoring until global final selection seal",
+    "checkpoint_count": 953
+  },
+  "files": [
+    {
+      "member": "outputs/adapted/E/vm1140_H4_K20/A45.pt",
+      "sha256": "50ada70a553492a6e4e380dfd44fc78b32a79d8c9588ee82238c83ca0f334f3e",
+      "current_historical_file_sha256": "50ada70a553492a6e4e380dfd44fc78b32a79d8c9588ee82238c83ca0f334f3e",
+      "identical": true
+    },
+    {
+      "member": "outputs/adapted/E/vm1142_H1_K10/A57.pt",
+      "sha256": "d3c16c1c7f49494ef5dcd893baf597389d19fec3d4b121f9411424232fdcefa4",
+      "current_historical_file_sha256": "d3c16c1c7f49494ef5dcd893baf597389d19fec3d4b121f9411424232fdcefa4",
+      "identical": true
+    }
+  ],
+  "all_selected_states_preexisted_in_local_transfer": true,
+  "production_files_modified": false
+}

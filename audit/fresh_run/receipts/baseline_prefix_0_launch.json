@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "code/full_retraining/evaluate_baselines.py",
+    "prefix",
+    "--worker",
+    "0"
+  ],
+  "pid": 3573497,
+  "gpu": 0,
+  "time": 1796136365.9017704
+}

@@ -1,0 +1,16 @@
+{
+  "status": "RESCHEDULED_WAITING_CONTROLLER",
+  "stopped_pid": 3033226,
+  "new": [
+    {
+      "name": "calibration_queue",
+      "pid": 3096529
+    },
+    {
+      "name": "later_stages_queue",
+      "pid": 3096530
+    }
+  ],
+  "mathematical_changes": false,
+  "time": 1796104531.3127205
+}

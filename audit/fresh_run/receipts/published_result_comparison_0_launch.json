@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "code/full_retraining/compare_published.py"
+  ],
+  "pid": 3683003,
+  "gpu": null,
+  "time": 1796143758.4182212
+}

@@ -1,0 +1,403 @@
+{
+  "time": 1796112301.2159882,
+  "cases": [
+    {
+      "slug": "vm717_H1_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm717_H1_K10.npz",
+      "sha256": "23fe7744fb2c15092c2d267332a846e097d9e5dfbecf94292cd26e7c7d2f7566",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm717_H1_K20",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm717_H1_K20.npz",
+      "sha256": "e336c4e1a6ce95c741c97cbb633510da3fd61e962b3604359b7510246e9cd73e",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": true,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm717_H4_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm717_H4_K10.npz",
+      "sha256": "ccdf6f4d560cb55c4d006a814e6874e6c0532526ccde1d47cb123bb530aab309",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm717_H4_K20",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm717_H4_K20.npz",
+      "sha256": "edf15359569a191663db279a4b6977c1316e6145d60acf993592083a57335027",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm46_H1_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm46_H1_K10.npz",
+      "sha256": "5518cb764dd467d6a988bd6e87f1fcf93a8a99a153ee4bcae48a9050a005f522",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": true,
+      "beta_equal": true,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm46_H1_K20",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm46_H1_K20.npz",
+      "sha256": "722998386cf603b82b6c712c1e52031d38126df9511b3b1b8bded2bcdacf3f22",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": true,
+      "beta_equal": true,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm46_H4_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm46_H4_K10.npz",
+      "sha256": "790c37d59936c69ade78efb662abdda5ed0a5226a677184ad8999fd94e0b704f",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm46_H4_K20",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm46_H4_K20.npz",
+      "sha256": "38c5d1de2e576264e828c74443eceb02d40b87ed5a21cf74fea6a5d806fa45d4",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm845_H1_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm845_H1_K10.npz",
+      "sha256": "23de4018a10ed707d086475a982c65bc74723e39887116110dbe83bafff4eefb",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": true,
+      "beta_equal": true,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm845_H1_K20",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm845_H1_K20.npz",
+      "sha256": "c6e02eaeed39ff11204b60d277d17747a5c51c9d31bf98ffc51a84e5c68f6eda",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": true,
+      "beta_equal": true,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm845_H4_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm845_H4_K10.npz",
+      "sha256": "dddc97a47a3d1462ec8309c66e0d39e8473f90feedf3c0288a465e0b92cec496",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": true,
+      "beta_equal": true,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm845_H4_K20",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm845_H4_K20.npz",
+      "sha256": "bcf74b187a1a80a1b721b78a4b3c2be54c1757e4bdfc9b24d12113ff49ba9f32",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": true,
+      "beta_equal": true,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm837_H1_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm837_H1_K10.npz",
+      "sha256": "fd51c00daf23e970cf99f4c70da796c7074b05635e92782557bbac393be8291a",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": true,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm837_H1_K20",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm837_H1_K20.npz",
+      "sha256": "17c86474dfef81e6add1a0a82e1427abe51265d5dcc849a4c3d06c54dac4b43b",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm837_H4_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm837_H4_K10.npz",
+      "sha256": "65d5f49a65f9f481f1ec777728184ce494cd319f63daa1636b53843bc30085f4",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 49
+    },
+    {
+      "slug": "vm837_H4_K20",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm837_H4_K20.npz",
+      "sha256": "a5c0a21ae9ca63e4aa064b26af4cc76aab423dff53347e211bfc1483e919aa6d",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm798_H1_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm798_H1_K10.npz",
+      "sha256": "38267c6ec7887201fc23806097975cf6b5a2116c98b1ed900882808ee48601b9",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm798_H1_K20",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm798_H1_K20.npz",
+      "sha256": "831c8bbd46653f5f2b136b1235d338675582cd347a8a02fd6e09ea7b4d9052a4",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm798_H4_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm798_H4_K10.npz",
+      "sha256": "11f4c065b007f5036d9d41ace015550b5083869a71f85b4172ab488a1fbe4029",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm317_H1_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm317_H1_K10.npz",
+      "sha256": "210def3761e3477b7b18be0eccaea4ac6e141cef42d2fb7564bce6b16a84a857",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm317_H1_K20",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm317_H1_K20.npz",
+      "sha256": "cd6b93aae1eddce7c7557160f6e9a019547555c3035f5cc834464960056e49f7",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": true,
+      "beta_equal": true,
+      "frozen_n": 50,
+      "new_n": 50
+    },
+    {
+      "slug": "vm540_H1_K10",
+      "reference_path": "evidence/recovered/RA_original_training/outputs/specs/C/vm540_H1_K10.npz",
+      "sha256": "ce8631db8134a207dfdc56cfbc8a75f0b7eeafb756986ceeae1d16ba017ed729",
+      "keys": [
+        "Z",
+        "beta",
+        "y",
+        "indices",
+        "n_full"
+      ],
+      "frozen_x_matches_prefix": true,
+      "frozen_y_matches_prefix": true,
+      "indices_equal": false,
+      "beta_equal": false,
+      "frozen_n": 50,
+      "new_n": 50
+    }
+  ],
+  "frozen_representatives_are_valid_prefix_inputs": true,
+  "differing_reclustered_cases": 15
+}

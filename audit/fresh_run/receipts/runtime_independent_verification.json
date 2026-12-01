@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "primary_wheel": {
+    "filename": "nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl",
+    "sha256": "2fc8da60df463fdefa81e323eef2e36489e1c94335b5358bcb38360adf75ac9b",
+    "url": "https://files.pythonhosted.org/packages/ae/71/1c91302526c45ab494c23f61c7a84aa568b8c1f9d196efa5993957faf906/nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl",
+    "time": 1796100439.3554876
+  },
+  "comparisons": [
+    {
+      "name": "libcublasLt.so.12",
+      "wheel_sha256": "44a813aa2da08830f9083f81d0eb73f1ae4052a4d9b0b0de480a8f6cd9eb3078",
+      "loaded_sha256": "44a813aa2da08830f9083f81d0eb73f1ae4052a4d9b0b0de480a8f6cd9eb3078",
+      "exact": true
+    },
+    {
+      "name": "libcublas.so.12",
+      "wheel_sha256": "4cc45526449a95d3985389785e985b7832460ea3db178bc9e9963be2111fbee8",
+      "loaded_sha256": "4cc45526449a95d3985389785e985b7832460ea3db178bc9e9963be2111fbee8",
+      "exact": true
+    }
+  ],
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-m",
+    "pip",
+    "install",
+    "--no-index",
+    "--no-deps",
+    "--target",
+    "/run/user/1004/msa_dti_full_retraining_20261201/runtime/cublas124",
+    "/run/user/1004/msa_dti_full_retraining_20261201/nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl"
+  ],
+  "time": 1796100536.9650679,
+  "interpretation": "Every running job uses libraries bit-for-bit identical to a newly downloaded and hash-verified PyPI distribution"
+}

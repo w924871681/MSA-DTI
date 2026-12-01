@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "-c",
+    "import sys;sys.path.insert(0,'code/full_retraining');import pave;pave.source();pave.pave_source()"
+  ],
+  "pid": 3309366,
+  "gpu": 0,
+  "time": 1796118700.5149345
+}

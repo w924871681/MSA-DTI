@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-m",
+    "pip",
+    "--python",
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-clustering-original/bin/python",
+    "install",
+    "numpy==2.1.3",
+    "scipy==1.15.3",
+    "scikit-learn==1.6.1",
+    "joblib==1.6.0",
+    "threadpoolctl==3.8.0"
+  ],
+  "seconds": 132.54829335212708,
+  "source": "Read-only original R01 environment record and installed original workstation package metadata"
+}

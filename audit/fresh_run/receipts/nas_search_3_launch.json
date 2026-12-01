@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "code/full_retraining/nas_select.py",
+    "nas",
+    "--shard",
+    "3"
+  ],
+  "pid": 3093527,
+  "gpu": 3,
+  "time": 1796104363.9129841
+}

@@ -1,0 +1,27 @@
+{
+  "time": 1796136169.0667152,
+  "case": "vm587_H1_K10",
+  "arch": 61,
+  "metrics": {
+    "MSE": {
+      "reference": 0.0010218888549396222,
+      "new": 0.0010218888549396222,
+      "absolute_difference": 0.0
+    },
+    "MAE": {
+      "reference": 0.015947203473741282,
+      "new": 0.015947203473741282,
+      "absolute_difference": 0.0
+    },
+    "Worst10": {
+      "reference": 0.008309470409973893,
+      "new": 0.008309470409973893,
+      "absolute_difference": 0.0
+    }
+  },
+  "max_tensor_difference": 0.0,
+  "original_state_path": "original/r06_20261115/outputs/adapted/E/vm587_H1_K10/A61.pt",
+  "original_state_sha256": "9ef15de92463f93e8a75d0675e32fe24dfe17b09dd876fcd870bc0e86628c576",
+  "original_state_used_only_for_post_training_comparison": true,
+  "production_files_modified": false
+}

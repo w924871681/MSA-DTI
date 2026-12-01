@@ -1,0 +1,5770 @@
+{
+  "time": 1796119474.6473188,
+  "status": "PASS",
+  "decisions": 720,
+  "matching": 720,
+  "comparison_only": true,
+  "target_future_read": false,
+  "rows": [
+    {
+      "stage": "E",
+      "slug": "vm1066_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H1_K10",
+      "budget": "tight",
+      "arch": 6,
+      "reference": 6,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H1_K10",
+      "budget": "medium",
+      "arch": 6,
+      "reference": 6,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H1_K10",
+      "budget": "loose",
+      "arch": 6,
+      "reference": 6,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H1_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H1_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H1_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H1_K10",
+      "budget": "tight",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H1_K10",
+      "budget": "medium",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H1_K10",
+      "budget": "loose",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H1_K10",
+      "budget": "tight",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H1_K10",
+      "budget": "medium",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H1_K10",
+      "budget": "loose",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H1_K10",
+      "budget": "tight",
+      "arch": 46,
+      "reference": 46,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H1_K10",
+      "budget": "medium",
+      "arch": 46,
+      "reference": 46,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H1_K10",
+      "budget": "loose",
+      "arch": 46,
+      "reference": 46,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H1_K10",
+      "budget": "tight",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H1_K10",
+      "budget": "medium",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H1_K10",
+      "budget": "loose",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H1_K10",
+      "budget": "tight",
+      "arch": 63,
+      "reference": 63,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H1_K10",
+      "budget": "medium",
+      "arch": 63,
+      "reference": 63,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H1_K10",
+      "budget": "loose",
+      "arch": 63,
+      "reference": 63,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H1_K10",
+      "budget": "tight",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H1_K10",
+      "budget": "medium",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H1_K10",
+      "budget": "loose",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H1_K10",
+      "budget": "tight",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H1_K10",
+      "budget": "medium",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H1_K10",
+      "budget": "loose",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H1_K10",
+      "budget": "tight",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H1_K10",
+      "budget": "medium",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H1_K10",
+      "budget": "loose",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H1_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H1_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H1_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H1_K10",
+      "budget": "tight",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H1_K10",
+      "budget": "medium",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H1_K10",
+      "budget": "loose",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H1_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H1_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H1_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H1_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H1_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H1_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H1_K20",
+      "budget": "tight",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H1_K20",
+      "budget": "medium",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H1_K20",
+      "budget": "loose",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H1_K20",
+      "budget": "tight",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H1_K20",
+      "budget": "medium",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H1_K20",
+      "budget": "loose",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H1_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H1_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H1_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H1_K20",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H1_K20",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H1_K20",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H1_K20",
+      "budget": "tight",
+      "arch": 35,
+      "reference": 35,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H1_K20",
+      "budget": "medium",
+      "arch": 35,
+      "reference": 35,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H1_K20",
+      "budget": "loose",
+      "arch": 35,
+      "reference": 35,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H1_K20",
+      "budget": "tight",
+      "arch": 55,
+      "reference": 55,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H1_K20",
+      "budget": "medium",
+      "arch": 55,
+      "reference": 55,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H1_K20",
+      "budget": "loose",
+      "arch": 55,
+      "reference": 55,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H1_K20",
+      "budget": "tight",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H1_K20",
+      "budget": "medium",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H1_K20",
+      "budget": "loose",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H1_K20",
+      "budget": "tight",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H1_K20",
+      "budget": "medium",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H1_K20",
+      "budget": "loose",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H1_K20",
+      "budget": "tight",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H1_K20",
+      "budget": "medium",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H1_K20",
+      "budget": "loose",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H1_K20",
+      "budget": "tight",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H1_K20",
+      "budget": "medium",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H1_K20",
+      "budget": "loose",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H1_K20",
+      "budget": "tight",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H1_K20",
+      "budget": "medium",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H1_K20",
+      "budget": "loose",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H1_K20",
+      "budget": "tight",
+      "arch": 40,
+      "reference": 40,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H1_K20",
+      "budget": "medium",
+      "arch": 40,
+      "reference": 40,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H1_K20",
+      "budget": "loose",
+      "arch": 40,
+      "reference": 40,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H4_K10",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H4_K10",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H4_K10",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H4_K10",
+      "budget": "tight",
+      "arch": 58,
+      "reference": 58,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H4_K10",
+      "budget": "medium",
+      "arch": 58,
+      "reference": 58,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H4_K10",
+      "budget": "loose",
+      "arch": 58,
+      "reference": 58,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H4_K10",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H4_K10",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H4_K10",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H4_K10",
+      "budget": "tight",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H4_K10",
+      "budget": "medium",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H4_K10",
+      "budget": "loose",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1066_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm281_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H4_K20",
+      "budget": "tight",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H4_K20",
+      "budget": "medium",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm344_H4_K20",
+      "budget": "loose",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H4_K20",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H4_K20",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H4_K20",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm80_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1009_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H4_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H4_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1222_H4_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm559_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1250_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm848_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1146_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1140_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H4_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H4_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm164_H4_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1153_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H4_K20",
+      "budget": "tight",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H4_K20",
+      "budget": "medium",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm917_H4_K20",
+      "budget": "loose",
+      "arch": 27,
+      "reference": 27,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H4_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H4_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm680_H4_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm313_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1142_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H4_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H4_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm741_H4_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H4_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H4_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm660_H4_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm466_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm778_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H4_K20",
+      "budget": "tight",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H4_K20",
+      "budget": "medium",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm604_H4_K20",
+      "budget": "loose",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "E",
+      "slug": "vm709_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K10",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K10",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K10",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H1_K10",
+      "budget": "tight",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H1_K10",
+      "budget": "medium",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H1_K10",
+      "budget": "loose",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H1_K10",
+      "budget": "tight",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H1_K10",
+      "budget": "medium",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H1_K10",
+      "budget": "loose",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H1_K10",
+      "budget": "tight",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H1_K10",
+      "budget": "medium",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H1_K10",
+      "budget": "loose",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H1_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H1_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H1_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H1_K10",
+      "budget": "tight",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H1_K10",
+      "budget": "medium",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H1_K10",
+      "budget": "loose",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H1_K10",
+      "budget": "tight",
+      "arch": 40,
+      "reference": 40,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H1_K10",
+      "budget": "medium",
+      "arch": 40,
+      "reference": 40,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H1_K10",
+      "budget": "loose",
+      "arch": 40,
+      "reference": 40,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H1_K10",
+      "budget": "tight",
+      "arch": 35,
+      "reference": 35,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H1_K10",
+      "budget": "medium",
+      "arch": 35,
+      "reference": 35,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H1_K10",
+      "budget": "loose",
+      "arch": 35,
+      "reference": 35,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H1_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H1_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H1_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K20",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K20",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H1_K20",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H1_K20",
+      "budget": "tight",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H1_K20",
+      "budget": "medium",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H1_K20",
+      "budget": "loose",
+      "arch": 31,
+      "reference": 31,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H1_K20",
+      "budget": "tight",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H1_K20",
+      "budget": "medium",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H1_K20",
+      "budget": "loose",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H1_K20",
+      "budget": "tight",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H1_K20",
+      "budget": "medium",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H1_K20",
+      "budget": "loose",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H1_K20",
+      "budget": "tight",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H1_K20",
+      "budget": "medium",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H1_K20",
+      "budget": "loose",
+      "arch": 54,
+      "reference": 54,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H1_K20",
+      "budget": "tight",
+      "arch": 55,
+      "reference": 55,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H1_K20",
+      "budget": "medium",
+      "arch": 55,
+      "reference": 55,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H1_K20",
+      "budget": "loose",
+      "arch": 55,
+      "reference": 55,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H1_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H1_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H1_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H1_K20",
+      "budget": "tight",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H1_K20",
+      "budget": "medium",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H1_K20",
+      "budget": "loose",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H1_K20",
+      "budget": "tight",
+      "arch": 40,
+      "reference": 40,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H1_K20",
+      "budget": "medium",
+      "arch": 40,
+      "reference": 40,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H1_K20",
+      "budget": "loose",
+      "arch": 40,
+      "reference": 40,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H1_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H1_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H1_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H4_K10",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H4_K10",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H4_K10",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H4_K10",
+      "budget": "tight",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H4_K10",
+      "budget": "medium",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H4_K10",
+      "budget": "loose",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H4_K10",
+      "budget": "tight",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H4_K10",
+      "budget": "medium",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H4_K10",
+      "budget": "loose",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H4_K10",
+      "budget": "tight",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H4_K10",
+      "budget": "medium",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H4_K10",
+      "budget": "loose",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H4_K10",
+      "budget": "tight",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H4_K10",
+      "budget": "medium",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H4_K10",
+      "budget": "loose",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H4_K10",
+      "budget": "tight",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H4_K10",
+      "budget": "medium",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H4_K10",
+      "budget": "loose",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H4_K10",
+      "budget": "tight",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H4_K10",
+      "budget": "medium",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H4_K10",
+      "budget": "loose",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H4_K10",
+      "budget": "tight",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H4_K10",
+      "budget": "medium",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H4_K10",
+      "budget": "loose",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H4_K10",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H4_K10",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H4_K10",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H4_K10",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H4_K10",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H4_K10",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H4_K10",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H4_K10",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H4_K10",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H4_K10",
+      "budget": "tight",
+      "arch": 58,
+      "reference": 58,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H4_K10",
+      "budget": "medium",
+      "arch": 58,
+      "reference": 58,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H4_K10",
+      "budget": "loose",
+      "arch": 58,
+      "reference": 58,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H4_K10",
+      "budget": "tight",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H4_K10",
+      "budget": "medium",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H4_K10",
+      "budget": "loose",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H4_K10",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H4_K10",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H4_K10",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H4_K10",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H4_K10",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H4_K10",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H4_K20",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H4_K20",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "535679516dcffe91_H4_K20",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H4_K20",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H4_K20",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H4_K20",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H4_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H4_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H4_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H4_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H4_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "1d38033e6b8fc283_H4_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H4_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H4_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7a26ab3da1d4b9d7_H4_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H4_K20",
+      "budget": "tight",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H4_K20",
+      "budget": "medium",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H4_K20",
+      "budget": "loose",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H4_K20",
+      "budget": "tight",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H4_K20",
+      "budget": "medium",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "8f490fc9ea13fc8f_H4_K20",
+      "budget": "loose",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H4_K20",
+      "budget": "tight",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H4_K20",
+      "budget": "medium",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "dd90ee5fad9d19fc_H4_K20",
+      "budget": "loose",
+      "arch": 61,
+      "reference": 61,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30082b03fc504de0_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H4_K20",
+      "budget": "tight",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H4_K20",
+      "budget": "medium",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H4_K20",
+      "budget": "loose",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "aaae2dac5149e69b_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "7dd7973ecc3f36fc_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "53eb03527ad9173d_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H4_K20",
+      "budget": "tight",
+      "arch": 6,
+      "reference": 6,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H4_K20",
+      "budget": "medium",
+      "arch": 6,
+      "reference": 6,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H4_K20",
+      "budget": "loose",
+      "arch": 6,
+      "reference": 6,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "c90b8a42cec8b6e4_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "f60c9406c2a4a770_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "cec6266823900cf5_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H4_K20",
+      "budget": "tight",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H4_K20",
+      "budget": "medium",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30f5a6cc717c1313_H4_K20",
+      "budget": "loose",
+      "arch": 13,
+      "reference": 13,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H4_K20",
+      "budget": "tight",
+      "arch": 47,
+      "reference": 47,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H4_K20",
+      "budget": "medium",
+      "arch": 47,
+      "reference": 47,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H4_K20",
+      "budget": "loose",
+      "arch": 47,
+      "reference": 47,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "32e1fb55169fbff0_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H4_K20",
+      "budget": "tight",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H4_K20",
+      "budget": "medium",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "679f41b1e6b4b9c5_H4_K20",
+      "budget": "loose",
+      "arch": 45,
+      "reference": 45,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H4_K20",
+      "budget": "tight",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H4_K20",
+      "budget": "medium",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H4_K20",
+      "budget": "loose",
+      "arch": 50,
+      "reference": 50,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "4fdf1fd3da311806_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H4_K20",
+      "budget": "tight",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H4_K20",
+      "budget": "medium",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "464da2a2135e4b2e_H4_K20",
+      "budget": "loose",
+      "arch": 32,
+      "reference": 32,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H4_K20",
+      "budget": "tight",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H4_K20",
+      "budget": "medium",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "690ea0acef0965c6_H4_K20",
+      "budget": "loose",
+      "arch": 8,
+      "reference": 8,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H4_K20",
+      "budget": "tight",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H4_K20",
+      "budget": "medium",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    },
+    {
+      "stage": "azure",
+      "slug": "55b6047fa1b76ac6_H4_K20",
+      "budget": "loose",
+      "arch": 0,
+      "reference": 0,
+      "match": true
+    }
+  ]
+}

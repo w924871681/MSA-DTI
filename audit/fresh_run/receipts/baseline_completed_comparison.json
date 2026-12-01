@@ -1,0 +1,1041 @@
+{
+  "status": "DIFFERENCES_REQUIRE_REVIEW",
+  "time": 1796129013.6961405,
+  "cases": 240,
+  "native_choices_compared": 3600,
+  "native_prediction_rows_pending_all_bank_evaluation": 245,
+  "metrics_compared": 10065,
+  "fields": {
+    "T-NAS-style_MSE": {
+      "compared": 720,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 9.974659986866641e-17,
+      "max_relative_difference": 6.604045770851547e-13
+    },
+    "T-NAS-style_MAE": {
+      "compared": 720,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 9.80118763926896e-17,
+      "max_relative_difference": 2.7307632535916363e-13
+    },
+    "T-NAS-style_Worst10": {
+      "compared": 720,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 9.80118763926896e-17,
+      "max_relative_difference": 8.335054423124455e-13
+    },
+    "H-Meta-NAS-shared_MSE": {
+      "compared": 720,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 9.939423416260862e-17,
+      "max_relative_difference": 9.424362108347437e-13
+    },
+    "H-Meta-NAS-shared_MAE": {
+      "compared": 720,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 9.8879238130678e-17,
+      "max_relative_difference": 4.821841197235601e-13
+    },
+    "H-Meta-NAS-shared_Worst10": {
+      "compared": 720,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 9.98821251402271e-17,
+      "max_relative_difference": 8.429265653381502e-13
+    },
+    "LEAD-full-NTK_MSE": {
+      "compared": 688,
+      "outside_tolerance": 15,
+      "max_absolute_difference": 5.857377520512852e-09,
+      "max_relative_difference": 6.255116889122922e-06
+    },
+    "LEAD-full-NTK_MAE": {
+      "compared": 688,
+      "outside_tolerance": 18,
+      "max_absolute_difference": 1.2619643628697386e-08,
+      "max_relative_difference": 3.6829132492666803e-06
+    },
+    "LEAD-full-NTK_Worst10": {
+      "compared": 688,
+      "outside_tolerance": 24,
+      "max_absolute_difference": 2.3179399011308277e-08,
+      "max_relative_difference": 1.0318070503832519e-05
+    },
+    "PT-FT_MSE": {
+      "compared": 720,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 9.767306321378788e-17,
+      "max_relative_difference": 9.406028150294578e-13
+    },
+    "PT-FT_MAE": {
+      "compared": 720,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 9.974659986866641e-17,
+      "max_relative_difference": 1.673627573736596e-13
+    },
+    "PT-FT_Worst10": {
+      "compared": 720,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 9.871660780480518e-17,
+      "max_relative_difference": 7.439319105616374e-13
+    },
+    "PAVE-formula_MSE": {
+      "compared": 507,
+      "outside_tolerance": 9,
+      "max_absolute_difference": 5.857377520512852e-09,
+      "max_relative_difference": 6.255116889122922e-06
+    },
+    "PAVE-formula_MAE": {
+      "compared": 507,
+      "outside_tolerance": 3,
+      "max_absolute_difference": 1.0681152295966001e-08,
+      "max_relative_difference": 3.6829132492666803e-06
+    },
+    "PAVE-formula_Worst10": {
+      "compared": 507,
+      "outside_tolerance": 9,
+      "max_absolute_difference": 2.3179399011308277e-08,
+      "max_relative_difference": 5.903895224900737e-06
+    }
+  },
+  "differences": [
+    {
+      "key": [
+        "E",
+        "vm1066_H1_K10",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 4.337770875227912e-06,
+      "new": 4.337815632653632e-06,
+      "absolute_difference": 4.475742572007289e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H1_K10",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 4.337770875227912e-06,
+      "new": 4.337815632653632e-06,
+      "absolute_difference": 4.475742572007289e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H1_K10",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 4.337770875227912e-06,
+      "new": 4.337815632653632e-06,
+      "absolute_difference": 4.475742572007289e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 6.97192850329795e-06,
+      "new": 6.9719414613347835e-06,
+      "absolute_difference": 1.2958036833857721e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 1.276489490437552e-05,
+      "new": 1.2764936399918297e-05,
+      "absolute_difference": 4.149554277729892e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 6.97192850329795e-06,
+      "new": 6.9719414613347835e-06,
+      "absolute_difference": 1.2958036833857721e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 1.276489490437552e-05,
+      "new": 1.2764936399918297e-05,
+      "absolute_difference": 4.149554277729892e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 6.97192850329795e-06,
+      "new": 6.9719414613347835e-06,
+      "absolute_difference": 1.2958036833857721e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 1.276489490437552e-05,
+      "new": 1.2764936399918297e-05,
+      "absolute_difference": 4.149554277729892e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "tight",
+        "PAVE-formula"
+      ],
+      "field": "MSE",
+      "reference": 6.97192850329795e-06,
+      "new": 6.9719414613347835e-06,
+      "absolute_difference": 1.2958036833857721e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "tight",
+        "PAVE-formula"
+      ],
+      "field": "Worst10",
+      "reference": 1.276489490437552e-05,
+      "new": 1.2764936399918297e-05,
+      "absolute_difference": 4.149554277729892e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "medium",
+        "PAVE-formula"
+      ],
+      "field": "MSE",
+      "reference": 6.97192850329795e-06,
+      "new": 6.9719414613347835e-06,
+      "absolute_difference": 1.2958036833857721e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "medium",
+        "PAVE-formula"
+      ],
+      "field": "Worst10",
+      "reference": 1.276489490437552e-05,
+      "new": 1.2764936399918297e-05,
+      "absolute_difference": 4.149554277729892e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "loose",
+        "PAVE-formula"
+      ],
+      "field": "MSE",
+      "reference": 6.97192850329795e-06,
+      "new": 6.9719414613347835e-06,
+      "absolute_difference": 1.2958036833857721e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K10",
+        "loose",
+        "PAVE-formula"
+      ],
+      "field": "Worst10",
+      "reference": 1.276489490437552e-05,
+      "new": 1.2764936399918297e-05,
+      "absolute_difference": 4.149554277729892e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K20",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 1.172303702185396e-05,
+      "new": 1.1723070590192984e-05,
+      "absolute_difference": 3.356833902303804e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K20",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 1.172303702185396e-05,
+      "new": 1.1723070590192984e-05,
+      "absolute_difference": 3.356833902303804e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1066_H4_K20",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 1.172303702185396e-05,
+      "new": 1.1723070590192984e-05,
+      "absolute_difference": 3.356833902303804e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H1_K10",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0010271048153998,
+      "new": 0.0010271061462850757,
+      "absolute_difference": 1.3308852756833967e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H1_K10",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0010271048153998,
+      "new": 0.0010271061462850757,
+      "absolute_difference": 1.3308852756833967e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H1_K10",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0010271048153998,
+      "new": 0.0010271061462850757,
+      "absolute_difference": 1.3308852756833967e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H1_K20",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 7.454965481120989e-06,
+      "new": 7.454987387572775e-06,
+      "absolute_difference": 2.1906451786676297e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H1_K20",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 7.454965481120989e-06,
+      "new": 7.454987387572775e-06,
+      "absolute_difference": 2.1906451786676297e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H1_K20",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 7.454965481120989e-06,
+      "new": 7.454987387572775e-06,
+      "absolute_difference": 2.1906451786676297e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 6.856804354136042e-06,
+      "new": 6.8568472442487626e-06,
+      "absolute_difference": 4.289011272096794e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0020946815194511,
+      "new": 0.002094689233981421,
+      "absolute_difference": 7.714530320980517e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 1.2577314577857266e-05,
+      "new": 1.2577388833004745e-05,
+      "absolute_difference": 7.425514747828594e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 6.856804354136042e-06,
+      "new": 6.8568472442487626e-06,
+      "absolute_difference": 4.289011272096794e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0020946815194511,
+      "new": 0.002094689233981421,
+      "absolute_difference": 7.714530320980517e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 1.2577314577857266e-05,
+      "new": 1.2577388833004745e-05,
+      "absolute_difference": 7.425514747828594e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 6.856804354136042e-06,
+      "new": 6.8568472442487626e-06,
+      "absolute_difference": 4.289011272096794e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0020946815194511,
+      "new": 0.002094689233981421,
+      "absolute_difference": 7.714530320980517e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 1.2577314577857266e-05,
+      "new": 1.2577388833004745e-05,
+      "absolute_difference": 7.425514747828594e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "tight",
+        "PAVE-formula"
+      ],
+      "field": "MSE",
+      "reference": 6.856804354136042e-06,
+      "new": 6.8568472442487626e-06,
+      "absolute_difference": 4.289011272096794e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "tight",
+        "PAVE-formula"
+      ],
+      "field": "MAE",
+      "reference": 0.0020946815194511,
+      "new": 0.002094689233981421,
+      "absolute_difference": 7.714530320980517e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "tight",
+        "PAVE-formula"
+      ],
+      "field": "Worst10",
+      "reference": 1.2577314577857266e-05,
+      "new": 1.2577388833004745e-05,
+      "absolute_difference": 7.425514747828594e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "medium",
+        "PAVE-formula"
+      ],
+      "field": "MSE",
+      "reference": 6.856804354136042e-06,
+      "new": 6.8568472442487626e-06,
+      "absolute_difference": 4.289011272096794e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "medium",
+        "PAVE-formula"
+      ],
+      "field": "MAE",
+      "reference": 0.0020946815194511,
+      "new": 0.002094689233981421,
+      "absolute_difference": 7.714530320980517e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "medium",
+        "PAVE-formula"
+      ],
+      "field": "Worst10",
+      "reference": 1.2577314577857266e-05,
+      "new": 1.2577388833004745e-05,
+      "absolute_difference": 7.425514747828594e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "loose",
+        "PAVE-formula"
+      ],
+      "field": "MSE",
+      "reference": 6.856804354136042e-06,
+      "new": 6.8568472442487626e-06,
+      "absolute_difference": 4.289011272096794e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "loose",
+        "PAVE-formula"
+      ],
+      "field": "MAE",
+      "reference": 0.0020946815194511,
+      "new": 0.002094689233981421,
+      "absolute_difference": 7.714530320980517e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm1140_H4_K20",
+        "loose",
+        "PAVE-formula"
+      ],
+      "field": "Worst10",
+      "reference": 1.2577314577857266e-05,
+      "new": 1.2577388833004745e-05,
+      "absolute_difference": 7.425514747828594e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1142_H1_K10",
+        "tight",
+        "PAVE-formula"
+      ],
+      "field": "MSE",
+      "reference": 3.0958604072362265e-05,
+      "new": 3.095865491259218e-05,
+      "absolute_difference": 5.0840229914156636e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1142_H1_K10",
+        "tight",
+        "PAVE-formula"
+      ],
+      "field": "Worst10",
+      "reference": 0.0002071889023827,
+      "new": 0.0002071892139240319,
+      "absolute_difference": 3.115413319031493e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm1142_H1_K10",
+        "medium",
+        "PAVE-formula"
+      ],
+      "field": "MSE",
+      "reference": 3.0958604072362265e-05,
+      "new": 3.095865491259218e-05,
+      "absolute_difference": 5.0840229914156636e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1142_H1_K10",
+        "medium",
+        "PAVE-formula"
+      ],
+      "field": "Worst10",
+      "reference": 0.0002071889023827,
+      "new": 0.0002071892139240319,
+      "absolute_difference": 3.115413319031493e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm1142_H1_K10",
+        "loose",
+        "PAVE-formula"
+      ],
+      "field": "MSE",
+      "reference": 3.0958604072362265e-05,
+      "new": 3.095865491259218e-05,
+      "absolute_difference": 5.0840229914156636e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm1142_H1_K10",
+        "loose",
+        "PAVE-formula"
+      ],
+      "field": "Worst10",
+      "reference": 0.0002071889023827,
+      "new": 0.0002071892139240319,
+      "absolute_difference": 3.115413319031493e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm164_H4_K10",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 7.90648567432074e-06,
+      "new": 7.90646725360198e-06,
+      "absolute_difference": 1.8420718760298136e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm164_H4_K10",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.002106867525025,
+      "new": 0.00210686520268866,
+      "absolute_difference": 2.322336340159631e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm164_H4_K10",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 7.90648567432074e-06,
+      "new": 7.90646725360198e-06,
+      "absolute_difference": 1.8420718760298136e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm164_H4_K10",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.002106867525025,
+      "new": 0.00210686520268866,
+      "absolute_difference": 2.322336340159631e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm164_H4_K10",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 7.90648567432074e-06,
+      "new": 7.90646725360198e-06,
+      "absolute_difference": 1.8420718760298136e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm164_H4_K10",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.002106867525025,
+      "new": 0.00210686520268866,
+      "absolute_difference": 2.322336340159631e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm171_H1_K20",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 2.0414169809593512e-05,
+      "new": 2.041420888251292e-05,
+      "absolute_difference": 3.907291940965043e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm171_H1_K20",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0036079159440472,
+      "new": 0.00360792076010257,
+      "absolute_difference": 4.816055370043121e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm171_H1_K20",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 9.212624246580288e-05,
+      "new": 9.212635147402769e-05,
+      "absolute_difference": 1.0900822481002895e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm171_H1_K20",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 2.0414169809593512e-05,
+      "new": 2.041420888251292e-05,
+      "absolute_difference": 3.907291940965043e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm171_H1_K20",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0036079159440472,
+      "new": 0.00360792076010257,
+      "absolute_difference": 4.816055370043121e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm171_H1_K20",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 9.212624246580288e-05,
+      "new": 9.212635147402769e-05,
+      "absolute_difference": 1.0900822481002895e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm171_H1_K20",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 2.0414169809593512e-05,
+      "new": 2.041420888251292e-05,
+      "absolute_difference": 3.907291940965043e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm171_H1_K20",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0036079159440472,
+      "new": 0.00360792076010257,
+      "absolute_difference": 4.816055370043121e-09
+    },
+    {
+      "key": [
+        "E",
+        "vm171_H1_K20",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 9.212624246580288e-05,
+      "new": 9.212635147402769e-05,
+      "absolute_difference": 1.0900822481002895e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm514_H1_K10",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 1.3136230623437356e-05,
+      "new": 1.3136216956482716e-05,
+      "absolute_difference": 1.36669546393995e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm514_H1_K10",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 7.397479473612673e-05,
+      "new": 7.397471147661236e-05,
+      "absolute_difference": 8.325951436811713e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm514_H1_K10",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 1.3136230623437356e-05,
+      "new": 1.3136216956482716e-05,
+      "absolute_difference": 1.36669546393995e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm514_H1_K10",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 7.397479473612673e-05,
+      "new": 7.397471147661236e-05,
+      "absolute_difference": 8.325951436811713e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm514_H1_K10",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MSE",
+      "reference": 1.3136230623437356e-05,
+      "new": 1.3136216956482716e-05,
+      "absolute_difference": 1.36669546393995e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm514_H1_K10",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 7.397479473612673e-05,
+      "new": 7.397471147661236e-05,
+      "absolute_difference": 8.325951436811713e-11
+    },
+    {
+      "key": [
+        "E",
+        "vm559_H1_K20",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0004006904743611,
+      "new": 0.00040068980678915976,
+      "absolute_difference": 6.675719402184782e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm559_H1_K20",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0004006904743611,
+      "new": 0.00040068980678915976,
+      "absolute_difference": 6.675719402184782e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm559_H1_K20",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0004006904743611,
+      "new": 0.00040068980678915976,
+      "absolute_difference": 6.675719402184782e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm660_H1_K10",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 9.09625802504415e-05,
+      "new": 9.096245825024628e-05,
+      "absolute_difference": 1.2200019522455672e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm660_H1_K10",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 9.09625802504415e-05,
+      "new": 9.096245825024628e-05,
+      "absolute_difference": 1.2200019522455672e-10
+    },
+    {
+      "key": [
+        "E",
+        "vm660_H1_K10",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "Worst10",
+      "reference": 9.09625802504415e-05,
+      "new": 9.096245825024628e-05,
+      "absolute_difference": 1.2200019522455672e-10
+    },
+    {
+      "key": [
+        "azure",
+        "1d38033e6b8fc283_H1_K20",
+        "tight",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0003992746502161,
+      "new": 0.0003992732435464859,
+      "absolute_difference": 1.4066696141235013e-09
+    },
+    {
+      "key": [
+        "azure",
+        "1d38033e6b8fc283_H1_K20",
+        "medium",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0003992746502161,
+      "new": 0.0003992732435464859,
+      "absolute_difference": 1.4066696141235013e-09
+    },
+    {
+      "key": [
+        "azure",
+        "1d38033e6b8fc283_H1_K20",
+        "loose",
+        "LEAD-full-NTK"
+      ],
+      "field": "MAE",
+      "reference": 0.0003992746502161,
+      "new": 0.0003992732435464859,
+      "absolute_difference": 1.4066696141235013e-09
+    }
+  ],
+  "reference_sha256": "903349537d4a96dda4b2399bbf55ae07e73cb669fcad174098e96580bb190ba2",
+  "production_files_modified": false,
+  "note": "Partial native-arm audit only. RA/Full-validation and remaining native PAVE/LEAD predictions are checked in the final aggregate audit."
+}

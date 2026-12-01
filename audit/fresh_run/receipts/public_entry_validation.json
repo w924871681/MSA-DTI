@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "module": "aggregate",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "sensitivity",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "diagnostics",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "routing_audit",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "source_models",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "timing",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "latency",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "render_fresh",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "latency_figure",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "supp_tables",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "compare_published",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "module": "public_cli_list",
+      "returncode": 0,
+      "stdout": "prepare\nsource_models\nsource_verify\nnas_prepare\nnas_meta\nnas_search\nnas_search_seal\nnas_final_source\nscreen_A\nscreen_A_aggregate\nscreen_B\nscreen_B_aggregate\nresponses\nnested_calibration\nreuse_aware\npave_source\nselection\nsensitivity_selection\nsensitivity_seal\ncore_prefix\ncore_seal\ncore_future\nall_bank_future\npt57_source\npt_C_selection\npt_C_summary\nlead_scores\nbaseline_selection_seal\nbaseline_prefix\nbaseline_seal\nbaseline_future\nrouting_C_prefix\nrouting_reload\nrouting_summary\ndiagnostic_B_prefix\ndiagnostic_B_seal\ndiagnostic_B_future\ndiagnostic_A1_prefix\ndiagnostic_A1_seal\ndiagnostic_A1_future\ndiagnostic_A2_A3_A4_prefix\ndiagnostic_A2_A3_A4_seal\ndiagnostic_A2_A3_A4_future\ntiming\nlatency\naggregate\nfigures\n",
+      "stderr": ""
+    }
+  ],
+  "time": 1796103132.6404948
+}

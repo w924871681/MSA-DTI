@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "code/full_retraining/sensitivity.py",
+    "--seal"
+  ],
+  "pid": 3573140,
+  "gpu": null,
+  "time": 1796136355.9007337
+}

@@ -770,6 +770,28 @@ def build_fig11_external_coupling():
 # Strictly zero semicolons, zero coined acronyms, cas-sc [pos=!htbp] for main
 # =============================================================================
 def write_table_all(fname: str, content: str):
+    # Match the author-confirmed manuscript presentation. These fixed captions
+    # contain no computed outcomes; all numerical table cells remain generated.
+    confirmed_captions = {
+        "art_table_supp_3budgets_azure.tex": "Performance and native feasibility across budgets on Azure.",
+        "art_table_supp_3budgets_bitbrains.tex": "Performance and native feasibility across budgets on Bitbrains E.",
+        "art_table_supp_ablation_azure.tex": "Component ablation on Azure.",
+        "table2_baselines.tex": "Comparison methods.",
+        "table5_ablation.tex": "Component ablation on Bitbrains E.",
+        "table6_external.tex": "External evaluation on Azure and UFCG.",
+    }
+    if fname in confirmed_captions:
+        lines = content.splitlines()
+        positions = [i for i, line in enumerate(lines) if line.startswith(r"\caption{")]
+        assert len(positions) == 1 and lines[positions[0]].endswith("}")
+        lines[positions[0]] = r"\caption{" + confirmed_captions[fname] + "}"
+        content = "\n".join(lines)
+        if fname.startswith("art_table_supp_"):
+            content = content.replace(r"\begin{table}[t]", r"\begin{table}[!htbp]")
+        if fname == "table2_baselines.tex":
+            content = content.replace("No (fixed A39)", "No")
+        if fname == "table6_external.tex":
+            content = content.replace("zero-tuning prospective cohort", "fixed-method evaluation")
     assert ";" not in content, f"Semicolon found in {fname}!"
     for bad in ["BC-ARS", "AP-NCI", "(M1)", "(M2)"]:
         assert bad not in content, f"Forbidden token {bad} found in {fname}!"

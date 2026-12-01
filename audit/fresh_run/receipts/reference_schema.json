@@ -1,0 +1,328 @@
+{
+  "primary_baselines.csv": {
+    "rows": 36,
+    "columns": [
+      "method",
+      "budget",
+      "bitbrains_feasible",
+      "bitbrains_mse_x1000",
+      "bitbrains_mae_x1000",
+      "bitbrains_worst10_x1000",
+      "bitbrains_cvar10_x1000",
+      "azure_feasible",
+      "azure_mse_x1000",
+      "azure_mae_x1000",
+      "azure_worst10_x1000",
+      "azure_cvar10_x1000"
+    ],
+    "methods": {
+      "PT-FT": 3,
+      "MeDeT-style\uff08\u6d41\u7a0b\u4fee\u6b63\uff09": 3,
+      "T-NAS-style": 3,
+      "H-Meta-NAS-style\uff08\u4fee\u6b63\uff09": 3,
+      "IBFS-style": 3,
+      "Reuse-Aware-style": 3,
+      "PAVE-style": 3,
+      "TEMPLATE-style": 3,
+      "LEAD-style\uff08\u5b8c\u6574NTK\uff09": 3,
+      "ITM-style\uff08500\u6b65\uff09": 3,
+      "\u539fMSA-DTI": 3,
+      "\u5168\u90e8\u9002\u914d\u540e\u9a8c\u8bc1": 3
+    }
+  },
+  "same_bank_control.csv": {
+    "rows": 30,
+    "columns": [
+      "method",
+      "budget",
+      "bitbrains_feasible",
+      "bitbrains_mse_x1000",
+      "bitbrains_mae_x1000",
+      "bitbrains_worst10_x1000",
+      "bitbrains_cvar10_x1000",
+      "azure_feasible",
+      "azure_mse_x1000",
+      "azure_mae_x1000",
+      "azure_worst10_x1000",
+      "azure_cvar10_x1000"
+    ],
+    "methods": {
+      "\u56fa\u5b9a\u53c2\u8003A57": 3,
+      "\u6e90\u590d\u7528\u5747\u503c": 3,
+      "\u96f6\u6b65\u9a8c\u8bc1\u9009\u578b": 3,
+      "\u5168\u90e8\u9002\u914d\u540e\u9a8c\u8bc1": 3,
+      "Reuse-Aware-style": 3,
+      "PAVE-style": 3,
+      "TEMPLATE-style": 3,
+      "LEAD-style\uff08\u5b8c\u6574NTK\uff09": 3,
+      "ITM-style\uff08500\u6b65\uff09": 3,
+      "IBFS-style": 3
+    }
+  },
+  "primary_task_scores.csv": {
+    "rows": 8640,
+    "columns": [
+      "stage",
+      "slug",
+      "VM",
+      "H",
+      "K",
+      "budget",
+      "method",
+      "arch",
+      "state_sha256",
+      "fresh_validation_mse",
+      "selection_basis",
+      "MSE",
+      "MAE",
+      "Worst10",
+      "n_valid",
+      "provenance",
+      "feasible",
+      "score",
+      "validation_selected",
+      "validation_reference",
+      "guard_fallback",
+      "params",
+      "mops"
+    ],
+    "methods": {
+      "PT-FT": 720,
+      "MeDeT-native-MAML": 720,
+      "T-NAS-style": 720,
+      "H-Meta-NAS-shared": 720,
+      "IBFS-style": 720,
+      "RA-direct": 720,
+      "PAVE-formula": 720,
+      "TEMPLATE-paper-ext": 720,
+      "LEAD-full-NTK": 720,
+      "ITM-style-500": 720,
+      "MSA-original": 720,
+      "Full-validation": 720
+    }
+  },
+  "external_prospective_summary.csv": {
+    "rows": 33,
+    "columns": [
+      "cohort",
+      "budget",
+      "n_tasks",
+      "n_projects",
+      "method",
+      "MSE",
+      "MAE",
+      "Worst10",
+      "CVaR10",
+      "norm_risk"
+    ],
+    "methods": {
+      "standalone_cpu": 3,
+      "Zero-step-val (StandardFT)": 3,
+      "Original MSA-DTI (StandardFT)": 3,
+      "Full-validation (StandardFT)": 3,
+      "NTK-Q (StandardFT)": 3,
+      "NTK-P (StandardFT)": 3,
+      "PairKNN (StandardFT)": 3,
+      "RGMS + Standard-FT": 3,
+      "RGMS + Output-Calib-Only": 3,
+      "RGMS + External-Bypass": 3,
+      "MSA-DTI (Full)": 3
+    }
+  },
+  "coupling_matrix_risk.csv": {
+    "rows": 42,
+    "columns": [
+      "selector",
+      "instantiation",
+      "dev_risk",
+      "E_risk",
+      "azure_risk",
+      "gain_vs_RA_StandardFT_pct",
+      "dejump_vs_RA_StandardFT_pct",
+      "gain_vs_standalone_cpu_pct",
+      "dejump_vs_standalone_cpu_pct"
+    ],
+    "methods": null
+  },
+  "diagnostic_A": {
+    "rows": 6120,
+    "columns": [
+      "task_id",
+      "stage",
+      "VM",
+      "slug",
+      "H",
+      "K",
+      "seed",
+      "budget",
+      "V_requested",
+      "V_valid_actual",
+      "n_clusters_requested",
+      "n_clusters_nonempty",
+      "block_sizes",
+      "t_dec",
+      "support_origin_start",
+      "support_origin_end",
+      "support_labels_start",
+      "support_labels_end",
+      "validation_origin_start",
+      "validation_origin_end",
+      "validation_labels_start",
+      "validation_labels_end",
+      "future_origin_start",
+      "future_origin_end",
+      "n_fut",
+      "normscale",
+      "n_feasible",
+      "fixed_R44_arch",
+      "source_prefix_sha256",
+      "status",
+      "fallback",
+      "method",
+      "selector",
+      "adaptation",
+      "arch",
+      "family",
+      "params",
+      "operations",
+      "resource_profile",
+      "early_state",
+      "selected_body",
+      "MSE",
+      "MAE",
+      "Worst10",
+      "norm_risk",
+      "training_count",
+      "scope"
+    ],
+    "methods": [
+      {
+        "task_id": "A1",
+        "method": "Fixed-R44+Full_SPA",
+        "rows": 480
+      },
+      {
+        "task_id": "A1",
+        "method": "Fixed-R44+StdFT_U50",
+        "rows": 480
+      },
+      {
+        "task_id": "A1",
+        "method": "Full-Val+Full_SPA",
+        "rows": 480
+      },
+      {
+        "task_id": "A1",
+        "method": "Full-Val+StdFT_U50",
+        "rows": 480
+      },
+      {
+        "task_id": "A1",
+        "method": "MSA-DTI+Full_SPA",
+        "rows": 480
+      },
+      {
+        "task_id": "A1",
+        "method": "MSA-DTI+StdFT_U50",
+        "rows": 480
+      },
+      {
+        "task_id": "A1",
+        "method": "Standalone-CPU",
+        "rows": 480
+      },
+      {
+        "task_id": "A1",
+        "method": "Zero-step-Val+Full_SPA",
+        "rows": 480
+      },
+      {
+        "task_id": "A1",
+        "method": "Zero-step-Val+StdFT_U50",
+        "rows": 480
+      },
+      {
+        "task_id": "A2",
+        "method": "A39 + full-prefix Adam 20 epochs with early stopping",
+        "rows": 120
+      },
+      {
+        "task_id": "A2",
+        "method": "A39 + full-prefix SGD50",
+        "rows": 120
+      },
+      {
+        "task_id": "A2",
+        "method": "A39 + full-prefix SGD50 with early stopping",
+        "rows": 120
+      },
+      {
+        "task_id": "A2",
+        "method": "Frozen R44 + SPA, original windows",
+        "rows": 120
+      },
+      {
+        "task_id": "A2",
+        "method": "Frozen R44 + U50, original windows",
+        "rows": 120
+      },
+      {
+        "task_id": "A2",
+        "method": "Live A39 + U50, original K support",
+        "rows": 120
+      },
+      {
+        "task_id": "A2",
+        "method": "R44 + full-prefix Adam 20 epochs with early stopping",
+        "rows": 120
+      },
+      {
+        "task_id": "A2",
+        "method": "R44 + full-prefix SGD50",
+        "rows": 120
+      },
+      {
+        "task_id": "A2",
+        "method": "R44 + full-prefix SGD50 with early stopping",
+        "rows": 120
+      },
+      {
+        "task_id": "A3",
+        "method": "Frozen Standalone-CPU, original windows",
+        "rows": 120
+      },
+      {
+        "task_id": "A3",
+        "method": "Full-prefix AR(96) ridge",
+        "rows": 120
+      },
+      {
+        "task_id": "A3",
+        "method": "Full-prefix Standalone-CPU menu",
+        "rows": 120
+      },
+      {
+        "task_id": "A3",
+        "method": "Full-prefix four-statistic ridge",
+        "rows": 120
+      },
+      {
+        "task_id": "A4",
+        "method": "R44 + SPA, recent support",
+        "rows": 120
+      },
+      {
+        "task_id": "A4",
+        "method": "R44 + U50, recent support",
+        "rows": 120
+      }
+    ],
+    "V": [
+      "50",
+      "100",
+      "300",
+      "full",
+      NaN
+    ]
+  }
+}

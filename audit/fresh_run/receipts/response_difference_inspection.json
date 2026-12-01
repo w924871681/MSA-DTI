@@ -1,0 +1,267 @@
+{
+  "receipt": "response_progress_1796111959.json",
+  "largest": [
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 0,
+      "field": "feature",
+      "index": 12,
+      "reference": 6.486306214060491,
+      "new": 6.535959978717485,
+      "absolute": 0.04965376465699389,
+      "relative": 0.05090661042585568,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 13,
+      "field": "feature",
+      "index": 12,
+      "reference": 4.47205100804081,
+      "new": 4.52169265628667,
+      "absolute": 0.049641648245859926,
+      "relative": 0.05090740291478962,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 55,
+      "field": "feature",
+      "index": 12,
+      "reference": 3.892552100142722,
+      "new": 3.9421667823553506,
+      "absolute": 0.04961468221262866,
+      "relative": 0.050907402968383204,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 54,
+      "field": "feature",
+      "index": 12,
+      "reference": 3.723989767363884,
+      "new": 3.773588692581638,
+      "absolute": 0.049598925217754,
+      "relative": 0.05090809714014598,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 27,
+      "field": "feature",
+      "index": 12,
+      "reference": 3.6446467290373934,
+      "new": 3.69423620083057,
+      "absolute": 0.04958947179317663,
+      "relative": 0.05090740290300747,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 58,
+      "field": "feature",
+      "index": 12,
+      "reference": 3.4665790027535173,
+      "new": 3.5161408991230063,
+      "absolute": 0.049561896369489045,
+      "relative": 0.050907402968383295,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 47,
+      "field": "feature",
+      "index": 12,
+      "reference": 3.2380232462735714,
+      "new": 3.2875318476899236,
+      "absolute": 0.04950860141635216,
+      "relative": 0.05090184827796136,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 46,
+      "field": "feature",
+      "index": 12,
+      "reference": 3.2320400670999128,
+      "new": 3.28154692070061,
+      "absolute": 0.04950685360069729,
+      "relative": 0.050907402829666985,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 8,
+      "field": "feature",
+      "index": 12,
+      "reference": 2.974852804587702,
+      "new": 3.0242609202396045,
+      "absolute": 0.049408115651902396,
+      "relative": 0.050907402960391465,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 45,
+      "field": "feature",
+      "index": 12,
+      "reference": 2.8233380210494903,
+      "new": 2.8726593733427577,
+      "absolute": 0.049321352293267395,
+      "relative": 0.05090740295661521,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 6,
+      "field": "feature",
+      "index": 12,
+      "reference": 2.6638873738360935,
+      "new": 2.7130843032162684,
+      "absolute": 0.049196929380174836,
+      "relative": 0.050907402878993244,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 63,
+      "field": "feature",
+      "index": 12,
+      "reference": 2.6615428519131865,
+      "new": 2.71073764207377,
+      "absolute": 0.04919479016058359,
+      "relative": 0.05090740292805465,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 50,
+      "field": "feature",
+      "index": 12,
+      "reference": 2.6127718549341723,
+      "new": 2.6619198134463833,
+      "absolute": 0.04914795851221099,
+      "relative": 0.05090739661488768,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 35,
+      "field": "feature",
+      "index": 12,
+      "reference": 2.5323745043202006,
+      "new": 2.581434666159149,
+      "absolute": 0.049060161838948346,
+      "relative": 0.050907402943524825,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 57,
+      "field": "feature",
+      "index": 12,
+      "reference": 2.33232413293812,
+      "new": 2.3810944960401876,
+      "absolute": 0.048770363102067726,
+      "relative": 0.05090740296838345,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 61,
+      "field": "feature",
+      "index": 12,
+      "reference": 2.0071010216847043,
+      "new": 2.0550740276956767,
+      "absolute": 0.04797300601097243,
+      "relative": 0.05090740296767794,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 31,
+      "field": "feature",
+      "index": 12,
+      "reference": 1.9455455573339417,
+      "new": 1.99330214594982,
+      "absolute": 0.04775658861587817,
+      "relative": 0.050907297923316726,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 40,
+      "field": "feature",
+      "index": 12,
+      "reference": 1.6945559184129462,
+      "new": 1.7411104162543358,
+      "absolute": 0.04655449784138965,
+      "relative": 0.050907402968383426,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm837_H1_K20",
+      "arch": 32,
+      "field": "feature",
+      "index": 12,
+      "reference": 1.5737832028019831,
+      "new": 1.6195211955447177,
+      "absolute": 0.0457379927427346,
+      "relative": 0.05090738123607935,
+      "outside_1e6": 5
+    },
+    {
+      "stage": "C",
+      "slug": "vm46_H4_K10",
+      "arch": 58,
+      "field": "feature",
+      "index": 12,
+      "reference": 0.3916964929595328,
+      "new": 0.4051876807277792,
+      "absolute": 0.013491187768246427,
+      "relative": 0.03627879384124119,
+      "outside_1e6": 5
+    }
+  ],
+  "fields": {
+    "feature": {
+      "differing_arrays": 181,
+      "max_absolute": 0.04965376465699389,
+      "outside_1e6": 772
+    },
+    "polynomial": {
+      "differing_arrays": 39,
+      "max_absolute": 9.364044262216709e-12,
+      "outside_1e6": 0
+    },
+    "q_polynomial": {
+      "differing_arrays": 177,
+      "max_absolute": 0.00016235789497387985,
+      "outside_1e6": 660
+    },
+    "scale": {
+      "differing_arrays": 171,
+      "max_absolute": 3.8776167553234006e-05,
+      "outside_1e6": 152
+    }
+  }
+}

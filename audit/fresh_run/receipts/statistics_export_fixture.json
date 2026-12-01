@@ -1,0 +1,201 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "file": "coupling_matrix_risk.csv",
+      "reference_sha256": "51c99c61aeacf408e897b83fa3e51cbcb192be9fd563dbf81554cab70a9021cf",
+      "new_sha256": "8a9aa44673a5d5624e51a65669dc21cbf6ab89cb8d32dc56831f2b523c78b2fa",
+      "compared_rows": 42,
+      "missing_old_rows": 0,
+      "new_extra_rows": 0,
+      "subset_comparison": false,
+      "columns": [
+        {
+          "column": "dev_risk",
+          "numeric_rows": 42,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "max_relative_difference": 2.3644651761243626e-16,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "E_risk",
+          "numeric_rows": 42,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "max_relative_difference": 2.687607317068506e-16,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "azure_risk",
+          "numeric_rows": 42,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 3.3306690738754696e-16,
+          "max_relative_difference": 4.487705166329037e-16,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "gain_vs_RA_StandardFT_pct",
+          "numeric_rows": 42,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 2.1316282072803006e-14,
+          "max_relative_difference": 4.525095915105935e-16,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "dejump_vs_RA_StandardFT_pct",
+          "numeric_rows": 42,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 2.842170943040401e-14,
+          "max_relative_difference": 5.399895063123333e-16,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "gain_vs_standalone_cpu_pct",
+          "numeric_rows": 42,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 2.220446049250313e-14,
+          "max_relative_difference": 5.436343116658104e-15,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "dejump_vs_standalone_cpu_pct",
+          "numeric_rows": 42,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 2.3092638912203256e-14,
+          "max_relative_difference": 2.717617100255853e-15,
+          "outside_tolerance": 0
+        }
+      ],
+      "examples": [],
+      "status": "PASS"
+    },
+    {
+      "file": "pairwise_comparisons.csv",
+      "reference_sha256": "54d2393e9405049bf817a21d593a25c0b4e57e166dcc1020f5e1ed858118566c",
+      "new_sha256": "f72df60d702191c51d7c74a91530832be039c26d9da1c548528a42ae313d9417",
+      "compared_rows": 62,
+      "missing_old_rows": 0,
+      "new_extra_rows": 0,
+      "subset_comparison": false,
+      "columns": [
+        {
+          "column": "mean_new",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "max_relative_difference": 2.3644651761243626e-16,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "mean_ref",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "max_relative_difference": 2.3644651761243626e-16,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "gain_pct",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 2.220446049250313e-14,
+          "max_relative_difference": 8.75490878652721e-13,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "ci_lo",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 4.440892098500626e-14,
+          "max_relative_difference": 1.2021559057356274e-12,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "ci_hi",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 3.219646771412954e-14,
+          "max_relative_difference": 4.511412967769987e-14,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "peak_stage",
+          "numeric_rows": 0,
+          "non_numeric_rows": 62,
+          "max_absolute_difference": 0.0,
+          "max_relative_difference": 0.0,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "peak_VM",
+          "numeric_rows": 0,
+          "non_numeric_rows": 62,
+          "max_absolute_difference": 0.0,
+          "max_relative_difference": 0.0,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "dejump_pct",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 4.440892098500626e-14,
+          "max_relative_difference": 1.888892522060288e-12,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "dejump_ci_lo",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 4.2701953084645083e-14,
+          "max_relative_difference": 3.557368250336378e-13,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "dejump_ci_hi",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 4.3853809472693683e-14,
+          "max_relative_difference": 5.264985028865884e-13,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "E_gain_pct",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 4.4401982091102354e-14,
+          "max_relative_difference": 9.266906056020727e-13,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "azure_gain_pct",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 4.440892098500626e-14,
+          "max_relative_difference": 9.063339781805765e-14,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "center_wins",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 0.0,
+          "max_relative_difference": 0.0,
+          "outside_tolerance": 0
+        },
+        {
+          "column": "center_losses",
+          "numeric_rows": 62,
+          "non_numeric_rows": 0,
+          "max_absolute_difference": 0.0,
+          "max_relative_difference": 0.0,
+          "outside_tolerance": 0
+        }
+      ],
+      "examples": [],
+      "status": "PASS"
+    }
+  ],
+  "kind": "frozen_event_statistics_regression_fixture_not_fresh_training",
+  "time": 1796110005.846067
+}

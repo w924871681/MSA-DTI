@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "case": "vm1066_H1_K10",
+  "arch": 0,
+  "exact_state": true,
+  "max_abs": 0.0,
+  "future_read": false,
+  "ufcg_prefix": "ae54fe149f3100b0_H1_K10",
+  "ufcg_validation": 1351
+}

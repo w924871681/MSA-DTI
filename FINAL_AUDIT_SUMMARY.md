@@ -1,10 +1,15 @@
 # Final audit summary
 
-- Frozen inputs/evidence: 9,885 files unchanged by SHA-256.
-- A55 public entry: sealed A-stage reference, original aggregation semantics, full bank JSON equality; four regression cases pass.
-- Public workflow in a clean VM directory: PASS, including strict selection/SPA verification, screening replay, figure/table rebuild and bounded Azure instantiation.
-- Regression tests: 29 pass. Checkpoints: 38 pass. Azure split manifests: 120 pass.
-- LaTeX: main 19 pages and supplement 11 pages, no overfull hbox or unresolved references; homepage unchanged from the repaired baseline.
-- Full source/baseline retraining: NOT RUN. Historical evidence is not counted as newly executed.
-- Publication target: update existing GitHub v1.1 content without changing its version number. Prior release assets/tag metadata backed up.
-- Detailed commands, environment, initial failures and successful rerun are in audit/ and FINAL_REPRODUCTION_STATUS.md.
+- Fresh computational coverage: `COVERAGE_COMPLETE_NUMERICAL_DIFFERENCES_REMAIN`.
+- Strict numerical comparison: `DIFFERENCES_REQUIRE_REVIEW`; thresholds unchanged.
+- Printed values/rankings/interval review: `PUBLICATION_REVIEW_REQUIRED`.
+- Contextual review: `REVIEWED_DISPLAY_CONTEXT_WITH_AUXILIARY_ROUNDING_DIFFERENCE`; actual non-timing table/figure number
+  sequences agree, with the retained auxiliary three-decimal rounding difference.
+- Main/supplementary LaTeX: compiled, 19/11 pages, no overfull hbox or unresolved references.
+- Frozen scientific values and conclusions: preserved; new measurements remain separate.
+- A55 entry: hashed A-stage reference; historical A22 static bytes retained only as evidence.
+- Source/output backup and public evidence integrity: verify the final archive/index receipts.
+- Publication: retain tag v1.1, update its contents; final external receipts establish upload status.
+
+Read FINAL_REPRODUCTION_STATUS.md for details and explicit limitations. This summary
+does not turn a failed strict comparison into a pass or claim universal reproducibility.

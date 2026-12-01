@@ -1,0 +1,120 @@
+{
+  "status": "PASS_WITHIN_STRICT_TOLERANCE",
+  "time": 1796126104.059174,
+  "cases": 120,
+  "compared": 2160,
+  "fields": {
+    "StdFT_lr01_MSE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "StdFT_lr01_MAE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "StdFT_lr01_Worst10": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "Early5_lr01_MSE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "Early5_lr01_MAE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "Early5_lr01_Worst10": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "SPA_lr01_MSE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "SPA_lr01_MAE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "SPA_lr01_Worst10": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "StdFT_lr02_MSE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "StdFT_lr02_MAE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "StdFT_lr02_Worst10": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "Early5_lr02_MSE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "Early5_lr02_MAE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "Early5_lr02_Worst10": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "SPA_lr02_MSE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "SPA_lr02_MAE": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    },
+    "SPA_lr02_Worst10": {
+      "compared": 120,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 0.0,
+      "max_relative_difference": 0.0
+    }
+  },
+  "differences": [],
+  "reference_sha256": "19d4280db68b518c7f7c697aa92a8e7216ad0328a9e2ad4651c00647818ccac1",
+  "production_files_modified": false,
+  "note": "Raw matched-LR prediction metrics only. Normalized risks and paired summaries are checked by the final audit."
+}

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-m",
+    "pip",
+    "--python",
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "install",
+    "--no-cache-dir",
+    "torch==2.5.1",
+    "--index-url",
+    "https://download.pytorch.org/whl/cu121"
+  ],
+  "start": 1796097510.905637,
+  "end": 1796098073.6723685,
+  "returncode": 0,
+  "cwd": "None"
+}

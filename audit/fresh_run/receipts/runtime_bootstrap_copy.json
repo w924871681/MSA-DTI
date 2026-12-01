@@ -1,0 +1,21 @@
+{
+  "LD_PRELOAD": "/run/user/1004/msa_dti_full_retraining_20261201/runtime/cublas124_verified_copy/libcublasLt.so.12:/run/user/1004/msa_dti_full_retraining_20261201/runtime/cublas124_verified_copy/libcublas.so.12",
+  "package": "nvidia-cublas-cu12==12.4.5.8",
+  "status": "INSTALLED",
+  "origin": "Isolated copy verified against installed distribution RECORD; independently downloaded PyPI wheel verification pending",
+  "libraries": [
+    {
+      "source": "/home/test_qhyd_1/.local/lib/python3.12/site-packages/nvidia/cublas/lib/libcublasLt.so.12",
+      "path": "/run/user/1004/msa_dti_full_retraining_20261201/runtime/cublas124_verified_copy/libcublasLt.so.12",
+      "sha256": "44a813aa2da08830f9083f81d0eb73f1ae4052a4d9b0b0de480a8f6cd9eb3078",
+      "record_sha256": "sha256=RKgTqi2giDD5CD-B0Otz8a5AUqTZsLDeSAqPbNnrMHg"
+    },
+    {
+      "source": "/home/test_qhyd_1/.local/lib/python3.12/site-packages/nvidia/cublas/lib/libcublas.so.12",
+      "path": "/run/user/1004/msa_dti_full_retraining_20261201/runtime/cublas124_verified_copy/libcublas.so.12",
+      "sha256": "4cc45526449a95d3985389785e985b7832460ea3db178bc9e9963be2111fbee8",
+      "record_sha256": "sha256=TMRVJkSaldOYU4l4XphbeDJGDqPbF4vJ6ZY74hEfvug"
+    }
+  ],
+  "time": 1796100456.939318
+}

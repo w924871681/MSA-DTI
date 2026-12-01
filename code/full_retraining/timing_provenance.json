@@ -1,0 +1,46 @@
+[
+  {
+    "source": "r59_terminal_update_20261120/src/states59.py",
+    "sha256": "ed7f34473035fa70f5ddf40741ff78d8dc471dd6888f9c1c08c4c22d7d7f9151",
+    "functions": [
+      "equal_midpoint",
+      "actual_control"
+    ]
+  },
+  {
+    "source": "r62_readout_20261121/src/readout62.py",
+    "sha256": "527bd0de1504db97a0e71edbe85b5505abb16907fe6fb72cb7fe34edbe4856fa",
+    "functions": [
+      "head_ref",
+      "extract"
+    ]
+  },
+  {
+    "source": "r64_native_channel_20261121/src/route64.py",
+    "sha256": "ce53b04cb106d5857d72901da10f106b84f715fc7e007266a93373429b86cbdb",
+    "functions": [
+      "scores",
+      "topology",
+      "possible",
+      "rewrite"
+    ]
+  },
+  {
+    "source": "run118.py",
+    "sha256": "87da7e88c44380bbe71d92c36f2d229717827eba16d04ccf311fb594b3ddfcc5",
+    "functions": [
+      "sync",
+      "virtual_block",
+      "main"
+    ]
+  },
+  {
+    "changes": [
+      "Original numerical functions copied verbatim",
+      "Data and selected architecture from this run only",
+      "Timing outputs isolated under work/full_retraining/timing",
+      "Measured final state independently compared against new main fit",
+      "No claim of identical wall-clock measurements"
+    ]
+  }
+]

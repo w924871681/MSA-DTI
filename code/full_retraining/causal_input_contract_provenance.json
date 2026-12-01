@@ -1,0 +1,13 @@
+{
+  "original_source": "evidence/recovered/R63_original_inputs/src/input63.py",
+  "original_sha256": "0faee435c6282167364b60d5d13d64f4f5b35ab677bf9ca2d0418f1e88d23db0",
+  "public_adapter": "code/full_retraining/causal_inputs.py",
+  "adapter_sha256": "d3c745ec1ab02baa637a1338bb6d305f78506a916c9032b59ff1ad3469d01de3",
+  "original_function": "make_inputs",
+  "runtime_dependency_on_historical_paths": false,
+  "regression_receipt": "causal_contract_regression.json",
+  "prefix_cases": 320,
+  "unchanged_ufcg_cases": 48,
+  "scientific_definition_changed": false,
+  "correction": "Restore original rounding order; do not substitute means of rounded feature windows."
+}

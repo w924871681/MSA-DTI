@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "-c",
+    "import sys;sys.path.insert(0,'code/full_retraining');import render_fresh;render_fresh.verify_pdfs()"
+  ],
+  "pid": 3715639,
+  "gpu": null,
+  "time": 1796146053.2973084
+}

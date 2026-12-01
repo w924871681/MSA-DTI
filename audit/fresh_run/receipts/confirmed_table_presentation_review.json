@@ -1,0 +1,17 @@
+{
+  "status": "REVIEWED_DISPLAY_CONTEXT_WITH_AUXILIARY_ROUNDING_DIFFERENCE",
+  "time": 1796146474.619843,
+  "old_source_sha256": "f0085fa85f8b20cd6b05828425b3d2b608bc8c729563fa8e57688114ef8337d6",
+  "new_source_sha256": "11d119a35288141b5c58b736d7b907c9717cfc856fdbfce481808f4500664b92",
+  "tables": 16,
+  "pdfs_unchanged": 7,
+  "numerical_data_unchanged": "740ccd7e8ddf4ec7054af6299af3e59a0fe7f60c044f8c85c7f6ca7a930e12c3",
+  "review_command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "code/full_retraining/review_publication.py"
+  ],
+  "review_returncode": 2,
+  "context_sha256": "4c6300655a11f0148dde41a6b4a5c044c9f07ba57a23aa8a149b6ef12dfb92a8"
+}

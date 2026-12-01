@@ -1,0 +1,19 @@
+{
+  "time": 1796131972.8268585,
+  "files": 132,
+  "original_bytes": 16934936,
+  "tar_bytes": 17172480,
+  "results": [
+    {
+      "codec": "gzip1",
+      "bytes": 14624166,
+      "seconds": 0.5513603016734123
+    },
+    {
+      "codec": "xz3",
+      "bytes": 2071656,
+      "seconds": 0.9458411037921906
+    }
+  ],
+  "source_modified": false
+}

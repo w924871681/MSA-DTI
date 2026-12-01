@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "code/full_retraining/diagnostics.py",
+    "A2_A3_A4",
+    "future",
+    "--worker",
+    "0"
+  ],
+  "pid": 3616762,
+  "gpu": 0,
+  "time": 1796139218.7253838
+}

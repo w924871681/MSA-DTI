@@ -1,0 +1,1352 @@
+{
+  "rows": [
+    {
+      "key": "X_source_0_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_0_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_0_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_0_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_1_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_1_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_1_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_1_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_2_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_2_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_2_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_2_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_3_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_3_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_3_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_3_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_4_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_4_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_4_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_4_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_5_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_5_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_5_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_5_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_6_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_6_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_6_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_6_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_7_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_7_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_7_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_7_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_8_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_8_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_8_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_8_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_9_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_9_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_9_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_9_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_10_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_10_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_10_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_10_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_11_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_11_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_11_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_11_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_12_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_12_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_12_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_12_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_13_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_13_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_13_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_13_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_14_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_14_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_14_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_14_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_15_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_15_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_15_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_15_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_16_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_16_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_16_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_16_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_17_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_17_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_17_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_17_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_18_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_18_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_18_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_18_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_19_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_19_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        1
+      ],
+      "new_shape": [
+        100,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_source_19_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        96,
+        25
+      ],
+      "new_shape": [
+        100,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_source_19_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        100,
+        4
+      ],
+      "new_shape": [
+        100,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_c1_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        200,
+        96,
+        25
+      ],
+      "new_shape": [
+        200,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_c1_H1",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        200,
+        1
+      ],
+      "new_shape": [
+        200,
+        1
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "X_c1_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        200,
+        96,
+        25
+      ],
+      "new_shape": [
+        200,
+        96,
+        25
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "key": "y_c1_H4",
+      "old_dtype": "float32",
+      "new_dtype": "float32",
+      "old_shape": [
+        200,
+        4
+      ],
+      "new_shape": [
+        200,
+        4
+      ],
+      "exact": true,
+      "max_abs": 0.0
+    }
+  ],
+  "arrays": 84,
+  "exact_arrays": 84,
+  "two_cublas_retrains_tensor_exact": true,
+  "time": 1796107118.5368683
+}

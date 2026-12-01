@@ -1,0 +1,6 @@
+{
+  "source": "E:\\MSA-DTI\\work\\20261123_\u8bba\u6587\u5b9a\u7a3f\u56fe\u8868\u4e0eLaTeX\u6c47\u603b\\manuscript_v4\\plotting\\build_supplement.py",
+  "source_sha256": "18fe8d4487ea08c499d4a2a03d4a7399a673236135fc9e4267f3971a7d62c78b",
+  "style_sha256": "ead322e0ffd2756e3d2a12c680af48f8a5795bcb4cc59571d58dba043c732865",
+  "changes": "Only hardware figure section; fresh output directory replaces original data path; original target_time table excluded because it is absent from current manuscript"
+}

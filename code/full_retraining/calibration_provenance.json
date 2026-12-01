@@ -1,0 +1,74 @@
+[
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\bank34.py",
+    "object": "priority",
+    "original_file_sha256": "3b145606229835a85c7c0e90bd2539c6a8a6dd5f0977c9878a623b2bda3215e0",
+    "ast_sha256": "50b4ac7da44595bc4b9dd75c100953c97a62d7f1460ffca1e7f67434a26bef2b"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\bank34.py",
+    "object": "winners",
+    "original_file_sha256": "3b145606229835a85c7c0e90bd2539c6a8a6dd5f0977c9878a623b2bda3215e0",
+    "ast_sha256": "5b8a6cfaa5263b71089cb529a4a9641c043a57584c3a526fd57adad059d07188"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\bank34.py",
+    "object": "theta_grid",
+    "original_file_sha256": "3b145606229835a85c7c0e90bd2539c6a8a6dd5f0977c9878a623b2bda3215e0",
+    "ast_sha256": "e4a0cef7d4b625d6531beef1357cae33e65fdea09bda4b98e52a1b89cc949c50"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\bank34.py",
+    "object": "iso_indices",
+    "original_file_sha256": "3b145606229835a85c7c0e90bd2539c6a8a6dd5f0977c9878a623b2bda3215e0",
+    "ast_sha256": "a82a5ece1ce3e612bea3820df9a4e0c44bd12f55418bf062a4c1161b68a4457e"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\bank34.py",
+    "object": "basis",
+    "original_file_sha256": "3b145606229835a85c7c0e90bd2539c6a8a6dd5f0977c9878a623b2bda3215e0",
+    "ast_sha256": "dbe1e52c69b5d7313bf1e40992c05d4cf30059c65ac5f2b9915e24a703a06ae1"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\bank34.py",
+    "object": "joint_pick",
+    "original_file_sha256": "3b145606229835a85c7c0e90bd2539c6a8a6dd5f0977c9878a623b2bda3215e0",
+    "ast_sha256": "76f68581ba1721b48c84e773e9cb182b6155d436588bac1fbccade917ad514f8"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\bank34.py",
+    "object": "BankModel",
+    "original_file_sha256": "3b145606229835a85c7c0e90bd2539c6a8a6dd5f0977c9878a623b2bda3215e0",
+    "ast_sha256": "b2c4095e23f2660ac67670cb6fd427d8df5dcd0981f42f9b2dc22995cdfcaa7e"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\solver34.py",
+    "object": "intersections",
+    "original_file_sha256": "7acea6d35caef9255555bf9c6c20610af5f53eb6a7c12b4c6b40848c37a3fccd",
+    "ast_sha256": "c8bad81c3f52bc38de65577d654f885a0b51dad389831cd1ba6e6fb9085107b2"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\solver34.py",
+    "object": "objective_curve",
+    "original_file_sha256": "7acea6d35caef9255555bf9c6c20610af5f53eb6a7c12b4c6b40848c37a3fccd",
+    "ast_sha256": "b4cc632f9a79ca9a0a1e6606f76da17279f31a50b523e3fd25e3aad349df2419"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\solver34.py",
+    "object": "solve",
+    "original_file_sha256": "7acea6d35caef9255555bf9c6c20610af5f53eb6a7c12b4c6b40848c37a3fccd",
+    "ast_sha256": "9c839abe26e59d00819af5378167f95bf1411b586cbdeb6c535ff869a7185dbd"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\solver34.py",
+    "object": "pick",
+    "original_file_sha256": "7acea6d35caef9255555bf9c6c20610af5f53eb6a7c12b4c6b40848c37a3fccd",
+    "ast_sha256": "d6ac8d860549253825371fbd0d0f711607af864fc4f4502a30ea62667a020fb9"
+  },
+  {
+    "file": "original_vm_sources\\r34_20261118\\src\\train34.py",
+    "object": "Runner",
+    "original_file_sha256": "e95d0da9ab5294a385204cb08a6cc2c5812a5d937041686a09b6b0e446f5b220",
+    "ast_sha256": "1051bb8c811f73216d357fd6a074f9d64e66a32cbeda9a1979579bc7a3f0789c"
+  }
+]

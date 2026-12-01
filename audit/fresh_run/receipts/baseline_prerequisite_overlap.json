@@ -1,0 +1,14 @@
+{
+  "time": 1796118610.4671645,
+  "previous_parents": {
+    "3096530": "later_stages_queue.py",
+    "3026215": "baseline_queue.py"
+  },
+  "launched": {
+    "later_stages_queue": 3308094,
+    "early_baseline_training_queue": 3308095
+  },
+  "reason": "C/D responses are complete; RA/PAVE do not depend on E/Azure/UFCG future data or unfinished target responses.",
+  "algorithm_or_data_changed": false,
+  "source_sha256": "a8d3f15976298eed490a2d465440b8574803ea79274a27067b8afd394f96902f"
+}

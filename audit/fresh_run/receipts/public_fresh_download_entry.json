@@ -1,0 +1,198 @@
+{
+  "status": "PASS",
+  "download": {
+    "provider_page": "https://atlarge-research.com/gwa-t-12/",
+    "requested_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+    "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+    "bytes": 134047207,
+    "sha256": "11313f528a0cbcbe57e63162f8ae5a41a9c7e7c1a79872e294ff3c5bbaa2e671",
+    "seconds": 1842.5332562923431,
+    "requests": [
+      {
+        "start": 0,
+        "end": 8388607,
+        "time": 1796111960.7469687,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796111983.0385973
+      },
+      {
+        "start": 8388608,
+        "end": 16777215,
+        "time": 1796111983.038813,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "SHORT_READ_RETRY",
+        "received": 4015728,
+        "ended": 1796112076.4023354
+      },
+      {
+        "start": 12404336,
+        "end": 20792943,
+        "time": 1796112078.4025836,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "SHORT_READ_RETRY",
+        "received": 1335727,
+        "ended": 1796112131.9971175
+      },
+      {
+        "start": 13740063,
+        "end": 22128670,
+        "time": 1796112133.997359,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796112336.8456156
+      },
+      {
+        "start": 22128671,
+        "end": 30517278,
+        "time": 1796112336.8458517,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796112488.059125
+      },
+      {
+        "start": 30517279,
+        "end": 38905886,
+        "time": 1796112488.059352,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796112673.9915748
+      },
+      {
+        "start": 38905887,
+        "end": 47294494,
+        "time": 1796112673.9919,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796112787.5605698
+      },
+      {
+        "start": 47294495,
+        "end": 55683102,
+        "time": 1796112787.5608113,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796112903.3496692
+      },
+      {
+        "start": 55683103,
+        "end": 64071710,
+        "time": 1796112903.3499615,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796113084.3892875
+      },
+      {
+        "start": 64071711,
+        "end": 72460318,
+        "time": 1796113084.3899052,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796113228.04825
+      },
+      {
+        "start": 72460319,
+        "end": 80848926,
+        "time": 1796113228.0486526,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796113344.3941143
+      },
+      {
+        "start": 80848927,
+        "end": 89237534,
+        "time": 1796113344.3944883,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796113466.1767318
+      },
+      {
+        "start": 89237535,
+        "end": 97626142,
+        "time": 1796113466.1770287,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796113537.9295158
+      },
+      {
+        "start": 97626143,
+        "end": 106014750,
+        "time": 1796113537.9298131,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796113663.5159192
+      },
+      {
+        "start": 106014751,
+        "end": 114403358,
+        "time": 1796113663.5163524,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796113667.886069
+      },
+      {
+        "start": 114403359,
+        "end": 122791966,
+        "time": 1796113667.8876207,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796113754.9957623
+      },
+      {
+        "start": 122791967,
+        "end": 131180574,
+        "time": 1796113754.9962332,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 8388608,
+        "ended": 1796113759.148422
+      },
+      {
+        "start": 131180575,
+        "end": 134047206,
+        "time": 1796113759.1487322,
+        "http_status": 206,
+        "final_url": "https://atlarge-research.com/gwa-traces/gwa_t_12_fastStorage.zip",
+        "status": "COMPLETE_RANGE",
+        "received": 2866632,
+        "ended": 1796113803.2793853
+      }
+    ],
+    "resumed_from": null,
+    "attribution": "Acknowledge Bitbrains, the Grid Workloads Archive, and Shen et al., CCGrid 2015, as required by the provider."
+  },
+  "time": 1796113810.703113,
+  "resumed": false,
+  "existing_frozen_input_replaced": false
+}

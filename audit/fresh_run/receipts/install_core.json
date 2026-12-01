@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-m",
+    "pip",
+    "--python",
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "install",
+    "--no-cache-dir",
+    "-r",
+    "/run/user/1004/msa_dti_full_retraining_20261201/MSA-DTI_final_reproduction/environment/requirements-core.txt",
+    "psutil",
+    "scikit-learn",
+    "matplotlib==3.10.9"
+  ],
+  "start": 1796098073.6726003,
+  "end": 1796098386.6706264,
+  "returncode": 0,
+  "cwd": "None"
+}

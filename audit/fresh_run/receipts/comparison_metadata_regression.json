@@ -1,0 +1,17 @@
+{
+  "time": 1796119763.131024,
+  "status": "PASS",
+  "checks": {
+    "fills_only_missing_metadata": true,
+    "rejects_changed_known_count": true,
+    "rejects_changed_metric": true,
+    "rejects_missing_count_column": true
+  },
+  "filled_metadata": {
+    "n_valid": 3600,
+    "params": 4320,
+    "mops": 4320
+  },
+  "synthetic_fixture": true,
+  "experiment_results_modified": false
+}

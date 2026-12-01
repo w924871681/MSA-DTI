@@ -1,0 +1,68 @@
+{
+  "review_complete": true,
+  "time": 1796146409.0585482,
+  "review_method": "All seven generated PDF previews were displayed and visually inspected in this session. PDF hashes were matched to pdf_properties.json.",
+  "figures": [
+    {
+      "file": "fig10_external_adaptation.pdf",
+      "pdf_sha256": "ec9cdbf087767562ef08d597ffd829392d202a3eb07d5608cf85c7f59ae7fb85",
+      "preview_sha256": "41f6bb4d9d57279671a26e78d6bfe55415fe8eed9e518626577073c9754a6ee2",
+      "width_mm": 164.0000025431315,
+      "image_objects": 0,
+      "visual_result": "Legible axes, legends, numeric labels and panel titles; no material clipping or overlap observed."
+    },
+    {
+      "file": "fig5_overall_comparison.pdf",
+      "pdf_sha256": "c11dd9901f42c64c43125d2e29533db294b2ead0092a3b1bec7077454a2e0a81",
+      "preview_sha256": "7c57599e6a7145f179825ed53ee394ae715f87519e26780c089e6f8d9037c534",
+      "width_mm": 164.0000025431315,
+      "image_objects": 0,
+      "visual_result": "Legible axes, legends, numeric labels and panel titles; no material clipping or overlap observed."
+    },
+    {
+      "file": "fig6_paired_reliability.pdf",
+      "pdf_sha256": "da06e2ecfdb0f1146c502598df54ca2c8fada6a1f85fb8eae4f52404cf381646",
+      "preview_sha256": "ccd64c850a8772b856b94fd7ee17af32ae97e64baafea16afa87a880acc70901",
+      "width_mm": 164.0000025431315,
+      "image_objects": 0,
+      "visual_result": "Legible axes, legends, numeric labels and panel titles; no material clipping or overlap observed."
+    },
+    {
+      "file": "fig7_robustness_forest.pdf",
+      "pdf_sha256": "c62ec8aa45252e64e18448a37a6b023d56024d760afeeff771f4a5014f82122c",
+      "preview_sha256": "6dcfc4b12892027414e7858a35f41884b2cb1ee1fb8f5ab413ab1f23e0d5a7d1",
+      "width_mm": 164.0000025431315,
+      "image_objects": 0,
+      "visual_result": "Legible axes, legends, numeric labels and panel titles; no material clipping or overlap observed."
+    },
+    {
+      "file": "fig8_budget_feasibility.pdf",
+      "pdf_sha256": "76a5e42a83d6bca4d68bab89dec990d7cd8712baa7c07a539a0171575b4cb911",
+      "preview_sha256": "f6feef6b00dd911c692c357d5c2f70ed53845d54bfca923193f1b7fb99ca2c23",
+      "width_mm": 164.0000025431315,
+      "image_objects": 1,
+      "visual_result": "Legible axes, legends, numeric labels and panel titles; no material clipping or overlap observed."
+    },
+    {
+      "file": "fig9_ablation_coupling.pdf",
+      "pdf_sha256": "ac32a69eca3093358620a8d1ad559205f02ef6fe5ab1e711557caf01c6f960f7",
+      "preview_sha256": "a50c0fb3b9c1819f1eab9bf7df8ab9caaa4ab1fa495355cc815adcd73f1cbf1d",
+      "width_mm": 164.0000025431315,
+      "image_objects": 0,
+      "visual_result": "Legible axes, legends, numeric labels and panel titles; no material clipping or overlap observed."
+    },
+    {
+      "file": "figS3.pdf",
+      "pdf_sha256": "748300b1493cd1c0821354a05ae381214342ee849beaa0e3a72debebcaab9fa1",
+      "preview_sha256": "a6c11087f6d1fd5a9aac2576255a2ae416e28d77694a928f00d53f2bd754f74b",
+      "width_mm": 164.0000025431315,
+      "image_objects": 0,
+      "visual_result": "Legible axes, legends, numeric labels and panel titles; no material clipping or overlap observed."
+    }
+  ],
+  "fig6": "Log axes, paired markers, wins legends and enlarged typography are legible.",
+  "fig8": "Two-line operation label and panel spacing retained; includes the approved raster surface layer.",
+  "fig9": "Legend order: Standard FT, Backbone state selection, Output calibration, Full adaptation.",
+  "figS3": "New CPU/GPU measurements; median-to-p95 marks legible. Historical timing equality is not claimed.",
+  "numerical_equivalence_claimed_by_visual_review": false
+}

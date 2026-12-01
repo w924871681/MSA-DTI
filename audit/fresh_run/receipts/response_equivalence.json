@@ -1,0 +1,33 @@
+{
+  "case": "vm717_H1_K10",
+  "arch": 0,
+  "source": "freshly trained",
+  "comparison_only_reference": "/dev/shm/msa_dti_paper1_r18_20261116/r28_20261117/outputs/responses/C/vm717_H1_K10/A0.npz",
+  "reference_sha256": "684b27af24adf1a7838b1f5a1e07fbe148afd00612140d4ea80e49dd97f8f7bf",
+  "differences": {
+    "source": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "ntk": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "end": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "joint": {
+      "max_abs": 0.0,
+      "equal": true
+    }
+  },
+  "future_read": false,
+  "polynomial": [
+    0.0003632276606439789,
+    4.019481102818913e-07,
+    2.592319368690925e-10,
+    3.883699444709175e-07,
+    2.42014537227226e-10
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "time": 1796131006.5089633,
+  "stage": "azure",
+  "slug": "dd90ee5fad9d19fc_H4_K20",
+  "arch": 13,
+  "input_check": {
+    "original_function_support_exact": true,
+    "original_function_validation_exact": true,
+    "original_dtype": "float32",
+    "original_source_sha256": "0faee435c6282167364b60d5d13d64f4f5b35ab677bf9ca2d0418f1e88d23db0",
+    "historical_cache_available": false,
+    "old_adapter_max_support_difference": 2.2351741776893697e-09,
+    "old_adapter_max_validation_difference": 2.980232241545089e-09
+  },
+  "comparisons": [
+    {
+      "field": "MSE_RGMS__EarlyAdapt",
+      "reference": 2.468613618125837e-05,
+      "new": 2.4686136181258372e-05,
+      "absolute_difference": 3.3881317890172014e-21,
+      "within_tolerance": true
+    },
+    {
+      "field": "MAE_RGMS__EarlyAdapt",
+      "reference": 0.0029635491275533,
+      "new": 0.0029635491275533,
+      "absolute_difference": 0.0,
+      "within_tolerance": true
+    },
+    {
+      "field": "Worst10_RGMS__EarlyAdapt",
+      "reference": 0.0001104905666241,
+      "new": 0.00011049056662414864,
+      "absolute_difference": 4.864001996313094e-17,
+      "within_tolerance": true
+    },
+    {
+      "field": "MSE_RGMS__OutputCalib",
+      "reference": 2.287035635631161e-05,
+      "new": 2.287035635631161e-05,
+      "absolute_difference": 0.0,
+      "within_tolerance": true
+    },
+    {
+      "field": "MAE_RGMS__OutputCalib",
+      "reference": 0.0029003120007986,
+      "new": 0.0029003120007986224,
+      "absolute_difference": 2.2551405187698492e-17,
+      "within_tolerance": true
+    },
+    {
+      "field": "Worst10_RGMS__OutputCalib",
+      "reference": 0.0001035815512479,
+      "new": 0.00010358155124793517,
+      "absolute_difference": 3.516880796999855e-17,
+      "within_tolerance": true
+    },
+    {
+      "field": "MSE_RGMS__ExternalBypass",
+      "reference": 2.3108434615671624e-05,
+      "new": 2.3108434615671624e-05,
+      "absolute_difference": 0.0,
+      "within_tolerance": true
+    },
+    {
+      "field": "MAE_RGMS__ExternalBypass",
+      "reference": 0.0029370120738887,
+      "new": 0.002937012073888746,
+      "absolute_difference": 4.597017211338539e-17,
+      "within_tolerance": true
+    },
+    {
+      "field": "Worst10_RGMS__ExternalBypass",
+      "reference": 0.0001045661169756,
+      "new": 0.00010456611697568046,
+      "absolute_difference": 8.04613537255805e-17,
+      "within_tolerance": true
+    },
+    {
+      "field": "MSE_RGMS__unrestricted_full",
+      "reference": 2.3108434615671624e-05,
+      "new": 2.3108434615671624e-05,
+      "absolute_difference": 0.0,
+      "within_tolerance": true
+    },
+    {
+      "field": "MAE_RGMS__unrestricted_full",
+      "reference": 0.0029370120738887,
+      "new": 0.002937012073888746,
+      "absolute_difference": 4.597017211338539e-17,
+      "within_tolerance": true
+    },
+    {
+      "field": "Worst10_RGMS__unrestricted_full",
+      "reference": 0.0001045661169756,
+      "new": 0.00010456611697568046,
+      "absolute_difference": 8.04613537255805e-17,
+      "within_tolerance": true
+    },
+    {
+      "field": "MSE_RGMS__SPA",
+      "reference": 2.287035635631161e-05,
+      "new": 2.287035635631161e-05,
+      "absolute_difference": 0.0,
+      "within_tolerance": true
+    },
+    {
+      "field": "MAE_RGMS__SPA",
+      "reference": 0.0029003120007986,
+      "new": 0.0029003120007986224,
+      "absolute_difference": 2.2551405187698492e-17,
+      "within_tolerance": true
+    },
+    {
+      "field": "Worst10_RGMS__SPA",
+      "reference": 0.0001035815512479,
+      "new": 0.00010358155124793517,
+      "absolute_difference": 3.516880796999855e-17,
+      "within_tolerance": true
+    }
+  ],
+  "all_within_tolerance": true,
+  "production_files_modified": false,
+  "original_contract": "R63: forward-fill carried raw CPU; mean at widths 1/5/20/96; divide by 100; cast to float32; promote to float64 for head fitting."
+}

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "/run/user/1004/msa_dti_full_retraining_20261201/src/review_diagnostic_tables_corrected.py",
+    "--inner"
+  ],
+  "pid": 3624865,
+  "gpu": null,
+  "time": 1796139743.7013278
+}

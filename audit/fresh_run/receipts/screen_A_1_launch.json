@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/run/user/1004/msa_dti_full_retraining_20261201/.venv-core/bin/python",
+    "-u",
+    "-B",
+    "code/full_retraining/screen.py",
+    "A",
+    "--worker",
+    "1",
+    "--workers",
+    "4"
+  ],
+  "pid": 3097929,
+  "gpu": 1,
+  "time": 1796104603.8678808
+}

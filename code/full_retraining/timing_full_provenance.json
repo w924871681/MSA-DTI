@@ -1,0 +1,25 @@
+{
+  "source": "E:\\MSA-DTI\\work\\FINAL_REVIEW_CLOSURE\\execution\\run_task_C_r16_refs.py",
+  "sha256": "3a7d2c3636712c39b31ada456c40658e9a2ab7ac2f14a41d847c32e633875861",
+  "unchanged_math_functions": [
+    "compact_state_hash",
+    "orders_for_case",
+    "materialized_score_path",
+    "rank_details",
+    "measure_standard",
+    "measure_msa",
+    "measure_medium_delivery",
+    "summarize"
+  ],
+  "runtime_equations": [
+    "ntk_dual",
+    "jvp_single_dir",
+    "virtual_block"
+  ],
+  "changes": [
+    "Read freshly trained weights and current-run donor/selection files",
+    "Use isolated output paths",
+    "Record GPU co-tenancy instead of claiming exclusive access",
+    "Require live decision equality"
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "time": 1796119232.896395,
+  "comparison_only": true,
+  "rows": [
+    {
+      "kind": "RA",
+      "setting": "H1_K10",
+      "reference_best_epoch": 0,
+      "fresh_best_epoch": 0,
+      "reference_ndcg": 0.41789108943869524,
+      "fresh_ndcg": 0.41789108943869524,
+      "exact": false,
+      "tensors": 20,
+      "max_abs": 7.450580596923828e-09,
+      "details": [
+        {
+          "tensor": "/linear.weight",
+          "exact": false,
+          "max_abs": 1.862645149230957e-09
+        },
+        {
+          "tensor": "/linear.bias",
+          "exact": false,
+          "max_abs": 1.862645149230957e-09
+        },
+        {
+          "tensor": "/blocks_sys.0.layers.3.weight",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        },
+        {
+          "tensor": "/blocks_sys.0.layers.3.bias",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        },
+        {
+          "tensor": "/blocks_task.0.layers.4.weight",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        },
+        {
+          "tensor": "/blocks_task.0.layers.4.bias",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        }
+      ]
+    },
+    {
+      "kind": "RA",
+      "setting": "H1_K20",
+      "reference_best_epoch": 0,
+      "fresh_best_epoch": 0,
+      "reference_ndcg": 0.3915563236546397,
+      "fresh_ndcg": 0.3915563236546397,
+      "exact": false,
+      "tensors": 20,
+      "max_abs": 7.450580596923828e-09,
+      "details": [
+        {
+          "tensor": "/linear.weight",
+          "exact": false,
+          "max_abs": 1.862645149230957e-09
+        },
+        {
+          "tensor": "/linear.bias",
+          "exact": false,
+          "max_abs": 1.862645149230957e-09
+        },
+        {
+          "tensor": "/blocks_sys.0.layers.3.weight",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        },
+        {
+          "tensor": "/blocks_sys.0.layers.3.bias",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        },
+        {
+          "tensor": "/blocks_task.0.layers.4.weight",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        },
+        {
+          "tensor": "/blocks_task.0.layers.4.bias",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        }
+      ]
+    },
+    {
+      "kind": "RA",
+      "setting": "H4_K10",
+      "reference_best_epoch": 0,
+      "fresh_best_epoch": 0,
+      "reference_ndcg": 0.3345141503169021,
+      "fresh_ndcg": 0.3345141503169021,
+      "exact": false,
+      "tensors": 20,
+      "max_abs": 7.450580596923828e-09,
+      "details": [
+        {
+          "tensor": "/linear.weight",
+          "exact": false,
+          "max_abs": 1.862645149230957e-09
+        },
+        {
+          "tensor": "/linear.bias",
+          "exact": false,
+          "max_abs": 1.862645149230957e-09
+        },
+        {
+          "tensor": "/blocks_sys.0.layers.3.weight",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        },
+        {
+          "tensor": "/blocks_sys.0.layers.3.bias",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        },
+        {
+          "tensor": "/blocks_task.0.layers.4.weight",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        },
+        {
+          "tensor": "/blocks_task.0.layers.4.bias",
+          "exact": false,
+          "max_abs": 7.450580596923828e-09
+        }
+      ]
+    },
+    {
+      "kind": "RA",
+      "setting": "H4_K20",
+      "reference_best_epoch": 7,
+      "fresh_best_epoch": 7,
+      "reference_ndcg": 0.3219430180251269,
+      "fresh_ndcg": 0.3219430180251269,
+      "exact": false,
+      "tensors": 20,
+      "max_abs": 3.802155911922455,
+      "details": [
+        {
+          "tensor": "/linear.weight",
+          "exact": false,
+          "max_abs": 0.008610528893768787
+        },
+        {
+          "tensor": "/linear.bias",
+          "exact": false,
+          "max_abs": 0.0012042748276144266
+        },
+        {
+          "tensor": "/blocks_sys.0.layers.0.weight",
+          "exact": false,
+          "max_abs": 0.009865336120128632
+        },
+        {
+          "tensor": "/blocks_sys.0.layers.0.bias",
+          "exact": false,
+          "max_abs": 0.003777414560317993
+        },
+        {
+          "tensor": "/blocks_sys.0.layers.3.weight",
+          "exact": false,
+          "max_abs": 0.013000575359910727
+        },
+        {
+          "tensor": "/blocks_sys.0.layers.3.bias",
+          "exact": false,
+          "max_abs": 0.005214877426624298
+        },
+        {
+          "tensor": "/blocks_task.0.layers.0.weight",
+          "exact": false,
+          "max_abs": 0.005069553852081299
+        },
+        {
+          "tensor": "/blocks_task.0.layers.0.bias",
+          "exact": false,
+          "max_abs": 0.0034613325260579586
+        },
+        {
+          "tensor": "/blocks_task.0.layers.0.running_mean",
+          "exact": false,
+          "max_abs": 3.802155911922455
+        },
+        {
+          "tensor": "/blocks_task.0.layers.0.running_var",
+          "exact": false,
+          "max_abs": 0.8308649063110352
+        },
+        {
+          "tensor": "/blocks_task.0.layers.1.weight",
+          "exact": false,
+          "max_abs": 0.007304271683096886
+        },
+        {
+          "tensor": "/blocks_task.0.layers.1.bias",
+          "exact": false,
+          "max_abs": 0.005732404068112373
+        },
+        {
+          "tensor": "/blocks_task.0.layers.4.weight",
+          "exact": false,
+          "max_abs": 0.0096583291888237
+        },
+        {
+          "tensor": "/blocks_task.0.layers.4.bias",
+          "exact": false,
+          "max_abs": 0.005660220980644226
+        },
+        {
+          "tensor": "/norm.weight",
+          "exact": false,
+          "max_abs": 0.0047196149826049805
+        },
+        {
+          "tensor": "/norm.bias",
+          "exact": false,
+          "max_abs": 0.00031387626950163394
+        },
+        {
+          "tensor": "/norm.running_mean",
+          "exact": false,
+          "max_abs": 3.790467083454132
+        },
+        {
+          "tensor": "/norm.running_var",
+          "exact": false,
+          "max_abs": 0.8197526931762695
+        }
+      ]
+    },
+    {
+      "kind": "PAVE",
+      "setting": "H1",
+      "exact": true,
+      "tensors": 5,
+      "max_abs": 0.0,
+      "details": []
+    },
+    {
+      "kind": "PAVE",
+      "setting": "H4",
+      "exact": true,
+      "tensors": 5,
+      "max_abs": 0.0,
+      "details": []
+    }
+  ],
+  "exact_models": 2,
+  "models": 6,
+  "input_arrays": 1608,
+  "exact_input_arrays": 1608,
+  "input_differences": []
+}
