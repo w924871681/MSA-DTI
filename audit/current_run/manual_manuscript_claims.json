@@ -1,0 +1,2817 @@
+{
+  "schema_version": 1,
+  "status": "SCIENTIFIC_CLAIMS_REVIEW_REQUIRES_TEXT_ACTIONS_RELEASE_PENDING",
+  "tool_path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\src\\manual_manuscript_claims_final.py",
+  "tool_sha256": "1c9e8ea6339dccedb1954b1d987a791a8bb7537e2d6eccfdab98660aaf6d4e05",
+  "inventory_sha256": "b0ef8ff1ed39135b1baddef32dc51ab8026891e4c20862562ab304219decad92",
+  "inventory_time": 1796249585.408633,
+  "inventory_members": 75100,
+  "workflow_identity": {
+    "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+    "status": "COMPLETED_WITH_DIFFERENCES",
+    "exit_code": 2
+  },
+  "tolerances": {
+    "rtol": 1e-06,
+    "atol": 1e-11
+  },
+  "claims": [
+    {
+      "status": "CONFIRMED_WITH_CURRENT_EVIDENCE",
+      "location": "main:496",
+      "rows": [
+        {
+          "method": "PT-FT",
+          "scope": "native",
+          "MSE": 0.004975532122341203,
+          "CPU_MSE": 0.004634479270005913,
+          "difference": 0.0003410528523352897,
+          "higher_than_CPU": true
+        },
+        {
+          "method": "T-NAS-style",
+          "scope": "native",
+          "MSE": 0.005380034781071397,
+          "CPU_MSE": 0.004634479270005913,
+          "difference": 0.0007455555110654844,
+          "higher_than_CPU": true
+        },
+        {
+          "method": "H-Meta-NAS-style（修正）",
+          "scope": "native",
+          "MSE": 0.00561962874875112,
+          "CPU_MSE": 0.004634479270005913,
+          "difference": 0.000985149478745207,
+          "higher_than_CPU": true
+        },
+        {
+          "method": "Reuse-Aware-style",
+          "scope": "budget_filtered",
+          "MSE": 0.009182930972778102,
+          "CPU_MSE": 0.004634479270005913,
+          "difference": 0.004548451702772189,
+          "higher_than_CPU": true
+        },
+        {
+          "method": "PAVE-style",
+          "scope": "budget_filtered",
+          "MSE": 0.004979832800905651,
+          "CPU_MSE": 0.004634479270005913,
+          "difference": 0.00034535353089973787,
+          "higher_than_CPU": true
+        },
+        {
+          "method": "LEAD-style（完整NTK）",
+          "scope": "budget_filtered",
+          "MSE": 0.005911734418439848,
+          "CPU_MSE": 0.004634479270005913,
+          "difference": 0.001277255148433935,
+          "higher_than_CPU": true
+        },
+        {
+          "method": "零步验证选型",
+          "scope": "budget_filtered",
+          "MSE": 0.0045151447606785085,
+          "CPU_MSE": 0.004634479270005913,
+          "difference": -0.00011933450932740449,
+          "higher_than_CPU": false
+        },
+        {
+          "method": "全部适配后验证",
+          "scope": "budget_filtered",
+          "MSE": 0.004518740611565107,
+          "CPU_MSE": 0.004634479270005913,
+          "difference": -0.000115738658440806,
+          "higher_than_CPU": false
+        }
+      ],
+      "all_six_classes_above_CPU": true,
+      "zero_full_below_CPU": true,
+      "note": "Descriptive cohort means, not per-task or significance claims.",
+      "id": "negative_transfer_wording",
+      "newly_verified_inputs": [
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/primary_baselines.csv",
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/primary_task_scores.csv",
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/same_bank_control.csv",
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/unified_benchmark_summary.csv"
+      ]
+    },
+    {
+      "status": "CONFIRMED_WITH_CURRENT_EVIDENCE",
+      "location": "main:572",
+      "feasibility": [
+        {
+          "budget": "loose",
+          "n": 48,
+          "both_feasible": 48,
+          "parameter_violations": 0,
+          "operation_violations": 0,
+          "max_parameter_fraction": 0.324488,
+          "max_operation_fraction": 0.2918528
+        },
+        {
+          "budget": "medium",
+          "n": 48,
+          "both_feasible": 48,
+          "parameter_violations": 0,
+          "operation_violations": 0,
+          "max_parameter_fraction": 0.80132,
+          "max_operation_fraction": 0.9486464
+        },
+        {
+          "budget": "tight",
+          "n": 48,
+          "both_feasible": 48,
+          "parameter_violations": 0,
+          "operation_violations": 0,
+          "max_parameter_fraction": 0.2396,
+          "max_operation_fraction": 0.8930133333333333
+        }
+      ],
+      "medium_comparators": [
+        {
+          "method": "NTK-Q (StandardFT)",
+          "MSE": 0.026133409586053456,
+          "MAE": 0.04173198050960892,
+          "Worst10": 0.2259061043930027,
+          "CVaR10": 0.2052049939018435
+        },
+        {
+          "method": "Zero-step-val (StandardFT)",
+          "MSE": 0.02764641589293675,
+          "MAE": 0.04602201639082803,
+          "Worst10": 0.23477872870766833,
+          "CVaR10": 0.21262375160284344
+        },
+        {
+          "method": "Original MSA-DTI (StandardFT)",
+          "MSE": 0.02619188189580766,
+          "MAE": 0.04053876086468988,
+          "Worst10": 0.23257400255902086,
+          "CVaR10": 0.21244014224873445
+        },
+        {
+          "method": "Full-validation (StandardFT)",
+          "MSE": 0.025343285791687986,
+          "MAE": 0.040934289622175456,
+          "Worst10": 0.2218376068401674,
+          "CVaR10": 0.20142647922530088
+        },
+        {
+          "method": "standalone_cpu",
+          "MSE": 0.021987313351942626,
+          "MAE": 0.029066652699750492,
+          "Worst10": 0.19761270773105274,
+          "CVaR10": 0.17728744016064152
+        },
+        {
+          "method": "MSA-DTI (Full)",
+          "MSE": 0.021854515013081346,
+          "MAE": 0.03472971373275884,
+          "Worst10": 0.19004058065190962,
+          "CVaR10": 0.16863147419280494
+        }
+      ],
+      "strict_lowest": {
+        "MSE": true,
+        "Worst10": true,
+        "CVaR10": true
+      },
+      "medium_tasks": 48,
+      "projects": 12,
+      "CVaR_tail_tasks": 5,
+      "note": "MAE best is intentionally not claimed; scope is the six Table5(b) rows.",
+      "id": "UFCG_medium_metric_rank_and_feasibility",
+      "newly_verified_inputs": [
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/external_prospective_summary.csv"
+      ]
+    },
+    {
+      "status": "CONFIRMED_WITH_CURRENT_EVIDENCE",
+      "location": "main:570",
+      "rows": [
+        {
+          "budget": "loose",
+          "n": 120,
+          "both_feasible": 120,
+          "parameter_violations": 0,
+          "operation_violations": 0,
+          "max_parameter_fraction": 0.324488,
+          "max_operation_fraction": 0.2918528
+        },
+        {
+          "budget": "medium",
+          "n": 120,
+          "both_feasible": 120,
+          "parameter_violations": 0,
+          "operation_violations": 0,
+          "max_parameter_fraction": 0.80132,
+          "max_operation_fraction": 0.9486464
+        },
+        {
+          "budget": "tight",
+          "n": 120,
+          "both_feasible": 120,
+          "parameter_violations": 0,
+          "operation_violations": 0,
+          "max_parameter_fraction": 0.2396,
+          "max_operation_fraction": 0.8930133333333333
+        }
+      ],
+      "id": "Azure_all_budget_feasibility",
+      "newly_verified_inputs": []
+    },
+    {
+      "status": "CONFIRMED_WITH_CURRENT_EVIDENCE",
+      "locations": [
+        "main:547",
+        "main:555"
+      ],
+      "E_only": true,
+      "rows": [
+        {
+          "selector": "RA",
+          "adaptation": "StandardFT",
+          "E_risk": 2.0189007425524315
+        },
+        {
+          "selector": "RA",
+          "adaptation": "EarlyAdapt",
+          "E_risk": 1.9158552484798983
+        },
+        {
+          "selector": "RA",
+          "adaptation": "OutputCalib",
+          "E_risk": 1.5707642203972512
+        },
+        {
+          "selector": "RA",
+          "adaptation": "SPA",
+          "E_risk": 0.9018048029873321
+        },
+        {
+          "selector": "ZeroStep",
+          "adaptation": "StandardFT",
+          "E_risk": 0.9523656610642279
+        },
+        {
+          "selector": "ZeroStep",
+          "adaptation": "EarlyAdapt",
+          "E_risk": 0.9414207271202787
+        },
+        {
+          "selector": "ZeroStep",
+          "adaptation": "OutputCalib",
+          "E_risk": 0.8427311086648079
+        },
+        {
+          "selector": "ZeroStep",
+          "adaptation": "SPA",
+          "E_risk": 0.8412567179299238
+        },
+        {
+          "selector": "MSA",
+          "adaptation": "StandardFT",
+          "E_risk": 0.9839236930373372
+        },
+        {
+          "selector": "MSA",
+          "adaptation": "EarlyAdapt",
+          "E_risk": 0.978999101473464
+        },
+        {
+          "selector": "MSA",
+          "adaptation": "OutputCalib",
+          "E_risk": 0.845163693603602
+        },
+        {
+          "selector": "MSA",
+          "adaptation": "SPA",
+          "E_risk": 0.8447062128813748
+        },
+        {
+          "selector": "FullVal",
+          "adaptation": "StandardFT",
+          "E_risk": 0.956284618059554
+        },
+        {
+          "selector": "FullVal",
+          "adaptation": "EarlyAdapt",
+          "E_risk": 0.9512282222176399
+        },
+        {
+          "selector": "FullVal",
+          "adaptation": "OutputCalib",
+          "E_risk": 0.8372520254183159
+        },
+        {
+          "selector": "FullVal",
+          "adaptation": "SPA",
+          "E_risk": 0.8330885862596872
+        },
+        {
+          "selector": "RGMS",
+          "adaptation": "StandardFT",
+          "E_risk": 0.9346694733837181
+        },
+        {
+          "selector": "RGMS",
+          "adaptation": "EarlyAdapt",
+          "E_risk": 0.9281554274183751
+        },
+        {
+          "selector": "RGMS",
+          "adaptation": "OutputCalib",
+          "E_risk": 0.831130521670125
+        },
+        {
+          "selector": "RGMS",
+          "adaptation": "SPA",
+          "E_risk": 0.8261794857028449
+        }
+      ],
+      "progressive_steps": [
+        {
+          "step": "StandardFT -> EarlyAdapt",
+          "absolute_risk_reduction": 0.006514045965342996
+        },
+        {
+          "step": "EarlyAdapt -> OutputCalib",
+          "absolute_risk_reduction": 0.09702490574825007
+        },
+        {
+          "step": "OutputCalib -> SPA",
+          "absolute_risk_reduction": 0.004951035967280082
+        }
+      ],
+      "RGMS_SPA_strict_best": true,
+      "output_calibration_largest_step": true,
+      "id": "E_best_combination_and_adaptation_order",
+      "newly_verified_inputs": [
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/coupling_matrix_risk.csv"
+      ]
+    },
+    {
+      "status": "CONFIRMED_WITH_CURRENT_EVIDENCE",
+      "location": "supp:176",
+      "checks": {
+        "five_above_zero": true,
+        "ten_fifteen_twenty_below_zero": true,
+        "full_pool_lowest": true
+      },
+      "rows": [
+        {
+          "n_hist": 0,
+          "runs": 1,
+          "E_risk": [
+            0.961095287421994,
+            0.0
+          ],
+          "A_risk": [
+            0.9496787490807967,
+            0.0
+          ],
+          "dev_risk": [
+            0.9553870182513954,
+            0.0
+          ],
+          "E_med_mse": [
+            4.5400764772530975,
+            0.0
+          ],
+          "subsets": [
+            {
+              "rep": 0,
+              "E_risk": 0.961095287421994,
+              "A_risk": 0.9496787490807967,
+              "dev_risk": 0.9553870182513954,
+              "E_med_mse": 4.5400764772530975
+            }
+          ]
+        },
+        {
+          "n_hist": 5,
+          "runs": 5,
+          "E_risk": [
+            0.95458248678062,
+            0.005718918529056463
+          ],
+          "A_risk": [
+            0.9631535783498787,
+            0.011559443014491839
+          ],
+          "dev_risk": [
+            0.9588680325652492,
+            0.004698303105631479
+          ],
+          "E_med_mse": [
+            4.515701021548854,
+            0.025229632438678103
+          ],
+          "subsets": [
+            {
+              "rep": 0,
+              "E_risk": 0.9615163002798923,
+              "A_risk": 0.9537475204191694,
+              "dev_risk": 0.9576319103495309,
+              "E_med_mse": 4.544031703873646
+            },
+            {
+              "rep": 1,
+              "E_risk": 0.9582543898067235,
+              "A_risk": 0.9604874106751058,
+              "dev_risk": 0.9593709002409146,
+              "E_med_mse": 4.520609145421379
+            },
+            {
+              "rep": 2,
+              "E_risk": 0.9573536361081866,
+              "A_risk": 0.9549733363838919,
+              "dev_risk": 0.9561634862460393,
+              "E_med_mse": 4.53854089874594
+            },
+            {
+              "rep": 3,
+              "E_risk": 0.9463416419219218,
+              "A_risk": 0.961021678954501,
+              "dev_risk": 0.9536816604382115,
+              "E_med_mse": 4.476218665213565
+            },
+            {
+              "rep": 4,
+              "E_risk": 0.9494464657863753,
+              "A_risk": 0.9855379453167253,
+              "dev_risk": 0.9674922055515502,
+              "E_med_mse": 4.499104694489743
+            }
+          ]
+        },
+        {
+          "n_hist": 10,
+          "runs": 5,
+          "E_risk": [
+            0.9510031096551218,
+            0.00993157325171871
+          ],
+          "A_risk": [
+            0.9528789137298354,
+            0.0068717847337799245
+          ],
+          "dev_risk": [
+            0.9519410116924787,
+            0.005233822568076633
+          ],
+          "E_med_mse": [
+            4.504370168646425,
+            0.03366645004420042
+          ],
+          "subsets": [
+            {
+              "rep": 0,
+              "E_risk": 0.9557106176191767,
+              "A_risk": 0.9427419615850304,
+              "dev_risk": 0.9492262896021035,
+              "E_med_mse": 4.518162875358903
+            },
+            {
+              "rep": 1,
+              "E_risk": 0.9527304795226027,
+              "A_risk": 0.9501141825045096,
+              "dev_risk": 0.9514223310135561,
+              "E_med_mse": 4.5114643927548395
+            },
+            {
+              "rep": 2,
+              "E_risk": 0.9582246234133531,
+              "A_risk": 0.9627183692657977,
+              "dev_risk": 0.9604714963395754,
+              "E_med_mse": 4.532342683365573
+            },
+            {
+              "rep": 3,
+              "E_risk": 0.9568760461285388,
+              "A_risk": 0.9509313723963709,
+              "dev_risk": 0.9539037092624549,
+              "E_med_mse": 4.521476564073603
+            },
+            {
+              "rep": 4,
+              "E_risk": 0.9314737815919386,
+              "A_risk": 0.9578886828974683,
+              "dev_risk": 0.9446812322447035,
+              "E_med_mse": 4.438404327679206
+            }
+          ]
+        },
+        {
+          "n_hist": 15,
+          "runs": 5,
+          "E_risk": [
+            0.9333249042401075,
+            0.0013653026951131208
+          ],
+          "A_risk": [
+            0.9497519159886298,
+            0.004830413996462257
+          ],
+          "dev_risk": [
+            0.9415384101143687,
+            0.0025162474621442717
+          ],
+          "E_med_mse": [
+            4.441997885326813,
+            0.009027821060377797
+          ],
+          "subsets": [
+            {
+              "rep": 0,
+              "E_risk": 0.9313831375299257,
+              "A_risk": 0.9476713903625408,
+              "dev_risk": 0.9395272639462333,
+              "E_med_mse": 4.434825596674291
+            },
+            {
+              "rep": 1,
+              "E_risk": 0.9330488807549426,
+              "A_risk": 0.9591902112054154,
+              "dev_risk": 0.946119545980179,
+              "E_med_mse": 4.434029489127118
+            },
+            {
+              "rep": 2,
+              "E_risk": 0.9339652409025471,
+              "A_risk": 0.9476522715076964,
+              "dev_risk": 0.9408087562051217,
+              "E_med_mse": 4.4364491401248625
+            },
+            {
+              "rep": 3,
+              "E_risk": 0.9354955498644862,
+              "A_risk": 0.9487074743071446,
+              "dev_risk": 0.9421015120858154,
+              "E_med_mse": 4.457229105837436
+            },
+            {
+              "rep": 4,
+              "E_risk": 0.932731712148636,
+              "A_risk": 0.9455382325603519,
+              "dev_risk": 0.939134972354494,
+              "E_med_mse": 4.447456094870356
+            }
+          ]
+        },
+        {
+          "n_hist": 20,
+          "runs": 1,
+          "E_risk": [
+            0.9346694733837182,
+            0.0
+          ],
+          "A_risk": [
+            0.943510884718756,
+            0.0
+          ],
+          "dev_risk": [
+            0.9390901790512372,
+            0.0
+          ],
+          "E_med_mse": [
+            4.45741166658947,
+            0.0
+          ],
+          "subsets": [
+            {
+              "rep": 0,
+              "E_risk": 0.9346694733837182,
+              "A_risk": 0.943510884718756,
+              "dev_risk": 0.9390901790512372,
+              "E_med_mse": 4.45741166658947
+            }
+          ]
+        }
+      ],
+      "note": "Five-subset population SD, not CI; statements apply to subset means.",
+      "id": "history_pool_ordering",
+      "newly_verified_inputs": [
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/history_sensitivity_events.csv",
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/sensitivity_summary.json"
+      ]
+    },
+    {
+      "status": "MINIMAL_TEXT_CHANGE_REQUIRED",
+      "location": "supp:174",
+      "A2": [
+        {
+          "method": "R44 + full-prefix SGD50",
+          "MSE": 0.004370727618657814,
+          "reference_MSE": 0.003866957481745392,
+          "pct_MSE_gain": -13.027558210571266,
+          "task_wins": 8,
+          "task_losses": 112,
+          "task_ties": 0
+        },
+        {
+          "method": "R44 + full-prefix Adam 20 epochs with early stopping",
+          "MSE": 0.0035874512764684226,
+          "reference_MSE": 0.003866957481745392,
+          "pct_MSE_gain": 7.2280651286295345,
+          "task_wins": 33,
+          "task_losses": 87,
+          "task_ties": 0
+        }
+      ],
+      "A1": [
+        {
+          "method": "MSA-DTI+Full_SPA",
+          "V_requested": "300",
+          "full_MSE": 0.0038669574853182442,
+          "short_MSE": 0.013155618204934483,
+          "mean_increase": 0.009288660719616239,
+          "positive_delta_sum": 1.117319105152467,
+          "negative_delta_sum": -0.002679818798518288,
+          "positive_tasks": 74,
+          "negative_tasks": 42,
+          "selected_arch_changes": 56,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 0.301908717050612,
+              "fraction_net_increase": 0.27085777501901387,
+              "fraction_positive_increase": 0.2702081398755051,
+              "tasks": [
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.301908717050612,
+                  "short_MSE": 0.3276630981574657,
+                  "full_MSE": 0.0257543811068537
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "sum_increase": 1.0986893759103282,
+              "fraction_net_increase": 0.9856905183238305,
+              "fraction_positive_increase": 0.9833264023176292,
+              "tasks": [
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.301908717050612,
+                  "short_MSE": 0.3276630981574657,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.301239265604386,
+                  "short_MSE": 0.326823961944801,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.24709104480863203,
+                  "short_MSE": 0.3269748061355011,
+                  "full_MSE": 0.0798837613268691
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2457824329733989,
+                  "short_MSE": 0.3289050787411744,
+                  "full_MSE": 0.0831226457677755
+                },
+                {
+                  "slug": "vm587_H1_K10",
+                  "VM": "fastStorage:587",
+                  "delta": 0.0026679154732993,
+                  "short_MSE": 0.0036368624949916,
+                  "full_MSE": 0.0009689470216923
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "sum_increase": 1.109200556440385,
+              "fraction_net_increase": 0.9951206368013871,
+              "fraction_positive_increase": 0.9927339032558886,
+              "tasks": [
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.301908717050612,
+                  "short_MSE": 0.3276630981574657,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.301239265604386,
+                  "short_MSE": 0.326823961944801,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.24709104480863203,
+                  "short_MSE": 0.3269748061355011,
+                  "full_MSE": 0.0798837613268691
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2457824329733989,
+                  "short_MSE": 0.3289050787411744,
+                  "full_MSE": 0.0831226457677755
+                },
+                {
+                  "slug": "vm587_H1_K10",
+                  "VM": "fastStorage:587",
+                  "delta": 0.0026679154732993,
+                  "short_MSE": 0.0036368624949916,
+                  "full_MSE": 0.0009689470216923
+                },
+                {
+                  "slug": "vm587_H1_K20",
+                  "VM": "fastStorage:587",
+                  "delta": 0.0021272461162837,
+                  "short_MSE": 0.0030135895603964,
+                  "full_MSE": 0.0008863434441127
+                },
+                {
+                  "slug": "vm587_H4_K20",
+                  "VM": "fastStorage:587",
+                  "delta": 0.0018059189774103,
+                  "short_MSE": 0.0031215922393325,
+                  "full_MSE": 0.0013156732619222
+                },
+                {
+                  "slug": "vm250_H1_K20",
+                  "VM": "fastStorage:250",
+                  "delta": 0.0016431906091971009,
+                  "short_MSE": 0.0085971987430585,
+                  "full_MSE": 0.0069540081338614
+                },
+                {
+                  "slug": "vm281_H1_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0012958919385269996,
+                  "short_MSE": 0.0063601358908596,
+                  "full_MSE": 0.0050642439523326
+                },
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0012839762883135996,
+                  "short_MSE": 0.0063348584417938,
+                  "full_MSE": 0.0050508821534802
+                },
+                {
+                  "slug": "vm848_H4_K20",
+                  "VM": "fastStorage:848",
+                  "delta": 0.0011808683652679,
+                  "short_MSE": 0.0053323357224344,
+                  "full_MSE": 0.0041514673571665
+                },
+                {
+                  "slug": "vm848_H4_K10",
+                  "VM": "fastStorage:848",
+                  "delta": 0.0011740882350571996,
+                  "short_MSE": 0.0053063033432099,
+                  "full_MSE": 0.0041322151081527
+                }
+              ]
+            }
+          ],
+          "early_state_changes": 47,
+          "body_changes": 64
+        },
+        {
+          "method": "MSA-DTI+Full_SPA",
+          "V_requested": "100",
+          "full_MSE": 0.0038669574853182442,
+          "short_MSE": 0.06537418764793528,
+          "mean_increase": 0.061507230162617034,
+          "positive_delta_sum": 7.381174828974772,
+          "negative_delta_sum": -0.00030720946072656895,
+          "positive_tasks": 83,
+          "negative_tasks": 33,
+          "selected_arch_changes": 66,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 5.809332642594509,
+              "fraction_net_increase": 0.787079912832388,
+              "fraction_positive_increase": 0.7870471540370507,
+              "tasks": [
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 5.809332642594509,
+                  "short_MSE": 5.83640344711801,
+                  "full_MSE": 0.0270708045235014
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "sum_increase": 6.906371360465323,
+              "fraction_net_increase": 0.9357126718010476,
+              "fraction_positive_increase": 0.9356737268103162,
+              "tasks": [
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 5.809332642594509,
+                  "short_MSE": 5.83640344711801,
+                  "full_MSE": 0.0270708045235014
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3025775147178368,
+                  "short_MSE": 0.3281622110582518,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.30178013056773423,
+                  "short_MSE": 0.3275345116745879,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.24788800146194762,
+                  "short_MSE": 0.3277717627888167,
+                  "full_MSE": 0.0798837613268691
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.244793071123296,
+                  "short_MSE": 0.3279157168910715,
+                  "full_MSE": 0.0831226457677755
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "sum_increase": 7.341862484241382,
+              "fraction_net_increase": 0.9947153725979941,
+              "fraction_positive_increase": 0.9946739718751723,
+              "tasks": [
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 5.809332642594509,
+                  "short_MSE": 5.83640344711801,
+                  "full_MSE": 0.0270708045235014
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3025775147178368,
+                  "short_MSE": 0.3281622110582518,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.30178013056773423,
+                  "short_MSE": 0.3275345116745879,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.24788800146194762,
+                  "short_MSE": 0.3277717627888167,
+                  "full_MSE": 0.0798837613268691
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.244793071123296,
+                  "short_MSE": 0.3279157168910715,
+                  "full_MSE": 0.0831226457677755
+                },
+                {
+                  "slug": "vm281_H4_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.1377017821429764,
+                  "short_MSE": 0.1576651183976897,
+                  "full_MSE": 0.0199633362547133
+                },
+                {
+                  "slug": "vm281_H1_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0866784816917022,
+                  "short_MSE": 0.0917427256440348,
+                  "full_MSE": 0.0050642439523326
+                },
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0839897302289912,
+                  "short_MSE": 0.0890406123824714,
+                  "full_MSE": 0.0050508821534802
+                },
+                {
+                  "slug": "vm281_H4_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.060910651797542,
+                  "short_MSE": 0.0804893544569068,
+                  "full_MSE": 0.0195787026593648
+                },
+                {
+                  "slug": "vm604_H4_K20",
+                  "VM": "fastStorage:604",
+                  "delta": 0.0394561622298444,
+                  "short_MSE": 0.06862366301625,
+                  "full_MSE": 0.0291675007864056
+                },
+                {
+                  "slug": "vm604_H1_K20",
+                  "VM": "fastStorage:604",
+                  "delta": 0.018977489849500505,
+                  "short_MSE": 0.032994681135008,
+                  "full_MSE": 0.0140171912855075
+                },
+                {
+                  "slug": "vm943_H1_K10",
+                  "VM": "fastStorage:943",
+                  "delta": 0.0077768258355033,
+                  "short_MSE": 0.0089492585092361,
+                  "full_MSE": 0.0011724326737328
+                }
+              ]
+            }
+          ],
+          "early_state_changes": 61,
+          "body_changes": 70
+        },
+        {
+          "method": "MSA-DTI+Full_SPA",
+          "V_requested": "50",
+          "full_MSE": 0.0038669574853182442,
+          "short_MSE": 0.10846786552970497,
+          "mean_increase": 0.10460090804438675,
+          "positive_delta_sum": 12.552725463556019,
+          "negative_delta_sum": -0.0006164982296150863,
+          "positive_tasks": 88,
+          "negative_tasks": 28,
+          "selected_arch_changes": 65,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 10.539848008279552,
+              "fraction_net_increase": 0.8396874212448705,
+              "fraction_positive_increase": 0.8396461819291438,
+              "tasks": [
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 10.539848008279552,
+                  "short_MSE": 10.566918812803054,
+                  "full_MSE": 0.0270708045235014
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "sum_increase": 11.731774132713166,
+              "fraction_net_increase": 0.9346456571657151,
+              "fraction_positive_increase": 0.9345997541947128,
+              "tasks": [
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 10.539848008279552,
+                  "short_MSE": 10.566918812803054,
+                  "full_MSE": 0.0270708045235014
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.30160840712583664,
+                  "short_MSE": 0.3273627882326903,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.30081562847256843,
+                  "short_MSE": 0.3264003248129834,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm281_H4_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.2976071625100638,
+                  "short_MSE": 0.3175704987647771,
+                  "full_MSE": 0.0199633362547133
+                },
+                {
+                  "slug": "vm281_H4_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.2918949263251447,
+                  "short_MSE": 0.3114736289845095,
+                  "full_MSE": 0.0195787026593648
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "sum_increase": 12.496587425334317,
+              "fraction_net_increase": 0.9955767162199226,
+              "fraction_positive_increase": 0.995527820760146,
+              "tasks": [
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 10.539848008279552,
+                  "short_MSE": 10.566918812803054,
+                  "full_MSE": 0.0270708045235014
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.30160840712583664,
+                  "short_MSE": 0.3273627882326903,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.30081562847256843,
+                  "short_MSE": 0.3264003248129834,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm281_H4_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.2976071625100638,
+                  "short_MSE": 0.3175704987647771,
+                  "full_MSE": 0.0199633362547133
+                },
+                {
+                  "slug": "vm281_H4_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.2918949263251447,
+                  "short_MSE": 0.3114736289845095,
+                  "full_MSE": 0.0195787026593648
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2480389095424842,
+                  "short_MSE": 0.3279226708693533,
+                  "full_MSE": 0.0798837613268691
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2457703151906242,
+                  "short_MSE": 0.3288929609583997,
+                  "full_MSE": 0.0831226457677755
+                },
+                {
+                  "slug": "vm281_H1_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.1150056540843323,
+                  "short_MSE": 0.1200698980366649,
+                  "full_MSE": 0.0050642439523326
+                },
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.08788046958291151,
+                  "short_MSE": 0.0929313517363917,
+                  "full_MSE": 0.0050508821534802
+                },
+                {
+                  "slug": "vm604_H4_K20",
+                  "VM": "fastStorage:604",
+                  "delta": 0.035428874675777496,
+                  "short_MSE": 0.0645963754621831,
+                  "full_MSE": 0.0291675007864056
+                },
+                {
+                  "slug": "vm604_H1_K20",
+                  "VM": "fastStorage:604",
+                  "delta": 0.019224805155946705,
+                  "short_MSE": 0.0332419964414542,
+                  "full_MSE": 0.0140171912855075
+                },
+                {
+                  "slug": "vm943_H4_K10",
+                  "VM": "fastStorage:943",
+                  "delta": 0.0134642643890771,
+                  "short_MSE": 0.0149281126890528,
+                  "full_MSE": 0.0014638482999757
+                }
+              ]
+            }
+          ],
+          "early_state_changes": 60,
+          "body_changes": 71
+        },
+        {
+          "method": "MSA-DTI+StdFT_U50",
+          "V_requested": "300",
+          "full_MSE": 0.004457411666589468,
+          "short_MSE": 0.0047096833433130335,
+          "mean_increase": 0.00025227167672356514,
+          "positive_delta_sum": 0.032086625996106864,
+          "negative_delta_sum": -0.001814024789279044,
+          "positive_tasks": 42,
+          "negative_tasks": 14,
+          "selected_arch_changes": 56,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 0.007100823549786292,
+              "fraction_net_increase": 0.23456271568049925,
+              "fraction_positive_increase": 0.2213016585367327,
+              "tasks": [
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.007100823549786292,
+                  "short_MSE": 0.0971608962248122,
+                  "full_MSE": 0.0900600726750259
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "sum_increase": 0.024133884969713793,
+              "fraction_net_increase": 0.7972187393090795,
+              "fraction_positive_increase": 0.7521477943066375,
+              "tasks": [
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.007100823549786292,
+                  "short_MSE": 0.0971608962248122,
+                  "full_MSE": 0.0900600726750259
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.005278218896872397,
+                  "short_MSE": 0.0318783699240615,
+                  "full_MSE": 0.0266001510271891
+                },
+                {
+                  "slug": "vm250_H4_K20",
+                  "VM": "fastStorage:250",
+                  "delta": 0.004402707140203001,
+                  "short_MSE": 0.0377118640655289,
+                  "full_MSE": 0.0333091569253259
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.004009704766398503,
+                  "short_MSE": 0.0902842567103177,
+                  "full_MSE": 0.0862745519439192
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.0033424306164536004,
+                  "short_MSE": 0.0292796971399821,
+                  "full_MSE": 0.0259372665235285
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "sum_increase": 0.02957472248980599,
+              "fraction_net_increase": 0.9769468532864488,
+              "fraction_positive_increase": 0.9217149379742934,
+              "tasks": [
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.007100823549786292,
+                  "short_MSE": 0.0971608962248122,
+                  "full_MSE": 0.0900600726750259
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.005278218896872397,
+                  "short_MSE": 0.0318783699240615,
+                  "full_MSE": 0.0266001510271891
+                },
+                {
+                  "slug": "vm250_H4_K20",
+                  "VM": "fastStorage:250",
+                  "delta": 0.004402707140203001,
+                  "short_MSE": 0.0377118640655289,
+                  "full_MSE": 0.0333091569253259
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.004009704766398503,
+                  "short_MSE": 0.0902842567103177,
+                  "full_MSE": 0.0862745519439192
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.0033424306164536004,
+                  "short_MSE": 0.0292796971399821,
+                  "full_MSE": 0.0259372665235285
+                },
+                {
+                  "slug": "vm250_H4_K10",
+                  "VM": "fastStorage:250",
+                  "delta": 0.0019519812972468992,
+                  "short_MSE": 0.0349821318959885,
+                  "full_MSE": 0.0330301505987416
+                },
+                {
+                  "slug": "vm604_H1_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 0.0009694951313028999,
+                  "short_MSE": 0.0149575092348045,
+                  "full_MSE": 0.0139880141035016
+                },
+                {
+                  "slug": "vm604_H4_K20",
+                  "VM": "fastStorage:604",
+                  "delta": 0.0008309135144113008,
+                  "short_MSE": 0.0307729060460652,
+                  "full_MSE": 0.0299419925316539
+                },
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0005322613860165998,
+                  "short_MSE": 0.0069539950132579,
+                  "full_MSE": 0.0064217336272413
+                },
+                {
+                  "slug": "vm281_H1_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0005153698036031995,
+                  "short_MSE": 0.0069725050982092,
+                  "full_MSE": 0.006457135294606
+                },
+                {
+                  "slug": "vm250_H1_K20",
+                  "VM": "fastStorage:250",
+                  "delta": 0.00032546876793189926,
+                  "short_MSE": 0.0086715381979754,
+                  "full_MSE": 0.0083460694300435
+                },
+                {
+                  "slug": "vm587_H4_K20",
+                  "VM": "fastStorage:587",
+                  "delta": 0.00031534761957939983,
+                  "short_MSE": 0.0016871823600775,
+                  "full_MSE": 0.0013718347404981
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "method": "MSA-DTI+StdFT_U50",
+          "V_requested": "100",
+          "full_MSE": 0.004457411666589468,
+          "short_MSE": 0.006491847189227736,
+          "mean_increase": 0.0020344355226382684,
+          "positive_delta_sum": 0.24682113304775366,
+          "negative_delta_sum": -0.002688870331161433,
+          "positive_tasks": 54,
+          "negative_tasks": 12,
+          "selected_arch_changes": 66,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 0.0867855156127627,
+              "fraction_net_increase": 0.355485648013307,
+              "fraction_positive_increase": 0.35161298605647306,
+              "tasks": [
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0867855156127627,
+                  "short_MSE": 0.093207249240004,
+                  "full_MSE": 0.0064217336272413
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "sum_increase": 0.20725803797813638,
+              "fraction_net_increase": 0.8489580019939342,
+              "fraction_positive_increase": 0.8397094503979818,
+              "tasks": [
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0867855156127627,
+                  "short_MSE": 0.093207249240004,
+                  "full_MSE": 0.0064217336272413
+                },
+                {
+                  "slug": "vm281_H1_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0845258942508548,
+                  "short_MSE": 0.0909830295454608,
+                  "full_MSE": 0.006457135294606
+                },
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 0.012161839439888501,
+                  "short_MSE": 0.0407429115927612,
+                  "full_MSE": 0.0285810721528727
+                },
+                {
+                  "slug": "vm943_H1_K20",
+                  "VM": "fastStorage:943",
+                  "delta": 0.011988797345318299,
+                  "short_MSE": 0.0132785636252678,
+                  "full_MSE": 0.0012897662799495
+                },
+                {
+                  "slug": "vm943_H1_K10",
+                  "VM": "fastStorage:943",
+                  "delta": 0.011795991329312099,
+                  "short_MSE": 0.0132275350977624,
+                  "full_MSE": 0.0014315437684503
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "sum_increase": 0.23634196928401907,
+              "fraction_net_increase": 0.9680898651170217,
+              "fraction_positive_increase": 0.9575434905660727,
+              "tasks": [
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0867855156127627,
+                  "short_MSE": 0.093207249240004,
+                  "full_MSE": 0.0064217336272413
+                },
+                {
+                  "slug": "vm281_H1_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0845258942508548,
+                  "short_MSE": 0.0909830295454608,
+                  "full_MSE": 0.006457135294606
+                },
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 0.012161839439888501,
+                  "short_MSE": 0.0407429115927612,
+                  "full_MSE": 0.0285810721528727
+                },
+                {
+                  "slug": "vm943_H1_K20",
+                  "VM": "fastStorage:943",
+                  "delta": 0.011988797345318299,
+                  "short_MSE": 0.0132785636252678,
+                  "full_MSE": 0.0012897662799495
+                },
+                {
+                  "slug": "vm943_H1_K10",
+                  "VM": "fastStorage:943",
+                  "delta": 0.011795991329312099,
+                  "short_MSE": 0.0132275350977624,
+                  "full_MSE": 0.0014315437684503
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.007100823549786292,
+                  "short_MSE": 0.0971608962248122,
+                  "full_MSE": 0.0900600726750259
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.005278218896872397,
+                  "short_MSE": 0.0318783699240615,
+                  "full_MSE": 0.0266001510271891
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.004009704766398503,
+                  "short_MSE": 0.0902842567103177,
+                  "full_MSE": 0.0862745519439192
+                },
+                {
+                  "slug": "vm281_H4_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0034760677628041005,
+                  "short_MSE": 0.0342090305771853,
+                  "full_MSE": 0.0307329628143812
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.0033424306164536004,
+                  "short_MSE": 0.0292796971399821,
+                  "full_MSE": 0.0259372665235285
+                },
+                {
+                  "slug": "vm1036_H1_K10",
+                  "VM": "fastStorage:1036",
+                  "delta": 0.0029396136388162,
+                  "short_MSE": 0.0061268407962349,
+                  "full_MSE": 0.0031872271574187
+                },
+                {
+                  "slug": "vm1036_H1_K20",
+                  "VM": "fastStorage:1036",
+                  "delta": 0.0029370720747516,
+                  "short_MSE": 0.0061496673829733,
+                  "full_MSE": 0.0032125953082217
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "method": "MSA-DTI+StdFT_U50",
+          "V_requested": "50",
+          "full_MSE": 0.004457411666589468,
+          "short_MSE": 0.0058067931045842035,
+          "mean_increase": 0.0013493814379947344,
+          "positive_delta_sum": 0.16532057813497228,
+          "negative_delta_sum": -0.003394805575604171,
+          "positive_tasks": 50,
+          "negative_tasks": 15,
+          "selected_arch_changes": 65,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 0.0867855156127627,
+              "fraction_net_increase": 0.5359586324094506,
+              "fraction_positive_increase": 0.5249528920828513,
+              "tasks": [
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0867855156127627,
+                  "short_MSE": 0.093207249240004,
+                  "full_MSE": 0.0064217336272413
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "sum_increase": 0.1298329672770679,
+              "fraction_net_increase": 0.8018054521213799,
+              "fraction_positive_increase": 0.7853406317698011,
+              "tasks": [
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0867855156127627,
+                  "short_MSE": 0.093207249240004,
+                  "full_MSE": 0.0064217336272413
+                },
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 0.012161839439888501,
+                  "short_MSE": 0.0407429115927612,
+                  "full_MSE": 0.0285810721528727
+                },
+                {
+                  "slug": "vm943_H1_K20",
+                  "VM": "fastStorage:943",
+                  "delta": 0.011988797345318299,
+                  "short_MSE": 0.0132785636252678,
+                  "full_MSE": 0.0012897662799495
+                },
+                {
+                  "slug": "vm943_H1_K10",
+                  "VM": "fastStorage:943",
+                  "delta": 0.011795991329312099,
+                  "short_MSE": 0.0132275350977624,
+                  "full_MSE": 0.0014315437684503
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.007100823549786292,
+                  "short_MSE": 0.0971608962248122,
+                  "full_MSE": 0.0900600726750259
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "sum_increase": 0.1551294180025965,
+              "fraction_net_increase": 0.9580279627550962,
+              "fraction_positive_increase": 0.9383551627550235,
+              "tasks": [
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0867855156127627,
+                  "short_MSE": 0.093207249240004,
+                  "full_MSE": 0.0064217336272413
+                },
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 0.012161839439888501,
+                  "short_MSE": 0.0407429115927612,
+                  "full_MSE": 0.0285810721528727
+                },
+                {
+                  "slug": "vm943_H1_K20",
+                  "VM": "fastStorage:943",
+                  "delta": 0.011988797345318299,
+                  "short_MSE": 0.0132785636252678,
+                  "full_MSE": 0.0012897662799495
+                },
+                {
+                  "slug": "vm943_H1_K10",
+                  "VM": "fastStorage:943",
+                  "delta": 0.011795991329312099,
+                  "short_MSE": 0.0132275350977624,
+                  "full_MSE": 0.0014315437684503
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.007100823549786292,
+                  "short_MSE": 0.0971608962248122,
+                  "full_MSE": 0.0900600726750259
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.005278218896872397,
+                  "short_MSE": 0.0318783699240615,
+                  "full_MSE": 0.0266001510271891
+                },
+                {
+                  "slug": "vm250_H4_K20",
+                  "VM": "fastStorage:250",
+                  "delta": 0.004402707140203001,
+                  "short_MSE": 0.0377118640655289,
+                  "full_MSE": 0.0333091569253259
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.004009704766398503,
+                  "short_MSE": 0.0902842567103177,
+                  "full_MSE": 0.0862745519439192
+                },
+                {
+                  "slug": "vm281_H4_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0034760677628041005,
+                  "short_MSE": 0.0342090305771853,
+                  "full_MSE": 0.0307329628143812
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.0033424306164536004,
+                  "short_MSE": 0.0292796971399821,
+                  "full_MSE": 0.0259372665235285
+                },
+                {
+                  "slug": "vm1036_H1_K10",
+                  "VM": "fastStorage:1036",
+                  "delta": 0.0029396136388162,
+                  "short_MSE": 0.0061268407962349,
+                  "full_MSE": 0.0031872271574187
+                },
+                {
+                  "slug": "vm281_H1_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0018477079039808005,
+                  "short_MSE": 0.0083048431985868,
+                  "full_MSE": 0.006457135294606
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "method": "Fixed-R44+Full_SPA",
+          "V_requested": "300",
+          "full_MSE": 0.0038669574853182442,
+          "short_MSE": 0.013186684396229366,
+          "mean_increase": 0.009319726910911121,
+          "positive_delta_sum": 1.11930539469971,
+          "negative_delta_sum": -0.0009381653903755352,
+          "positive_tasks": 71,
+          "negative_tasks": 45,
+          "selected_arch_changes": 0,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 0.3017599378708866,
+              "fraction_net_increase": 0.2698218706365737,
+              "fraction_positive_increase": 0.26959571471720056,
+              "tasks": [
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3017599378708866,
+                  "short_MSE": 0.3275143189777403,
+                  "full_MSE": 0.0257543811068537
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "sum_increase": 1.1018505200287538,
+              "fraction_net_increase": 0.9852314080315275,
+              "fraction_positive_increase": 0.9844056190976913,
+              "tasks": [
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3017599378708866,
+                  "short_MSE": 0.3275143189777403,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3008731054253405,
+                  "short_MSE": 0.3264578017657555,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2489324476925937,
+                  "short_MSE": 0.3288162090194628,
+                  "full_MSE": 0.0798837613268691
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2463348581731643,
+                  "short_MSE": 0.3294575039409398,
+                  "full_MSE": 0.0831226457677755
+                },
+                {
+                  "slug": "vm587_H1_K20",
+                  "VM": "fastStorage:587",
+                  "delta": 0.0039501708667686,
+                  "short_MSE": 0.0048365143108813,
+                  "full_MSE": 0.0008863434441127
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "sum_increase": 1.1118890672513237,
+              "fraction_net_increase": 0.994207482222086,
+              "fraction_positive_increase": 0.9933741698346983,
+              "tasks": [
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3017599378708866,
+                  "short_MSE": 0.3275143189777403,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3008731054253405,
+                  "short_MSE": 0.3264578017657555,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2489324476925937,
+                  "short_MSE": 0.3288162090194628,
+                  "full_MSE": 0.0798837613268691
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2463348581731643,
+                  "short_MSE": 0.3294575039409398,
+                  "full_MSE": 0.0831226457677755
+                },
+                {
+                  "slug": "vm587_H1_K20",
+                  "VM": "fastStorage:587",
+                  "delta": 0.0039501708667686,
+                  "short_MSE": 0.0048365143108813,
+                  "full_MSE": 0.0008863434441127
+                },
+                {
+                  "slug": "vm587_H1_K10",
+                  "VM": "fastStorage:587",
+                  "delta": 0.0029023810109408002,
+                  "short_MSE": 0.0038713280326331,
+                  "full_MSE": 0.0009689470216923
+                },
+                {
+                  "slug": "vm587_H4_K20",
+                  "VM": "fastStorage:587",
+                  "delta": 0.0016210953426291,
+                  "short_MSE": 0.0029367686045513,
+                  "full_MSE": 0.0013156732619222
+                },
+                {
+                  "slug": "vm848_H4_K20",
+                  "VM": "fastStorage:848",
+                  "delta": 0.0011808683652679,
+                  "short_MSE": 0.0053323357224344,
+                  "full_MSE": 0.0041514673571665
+                },
+                {
+                  "slug": "vm848_H4_K10",
+                  "VM": "fastStorage:848",
+                  "delta": 0.0011740882350571996,
+                  "short_MSE": 0.0053063033432099,
+                  "full_MSE": 0.0041322151081527
+                },
+                {
+                  "slug": "vm281_H4_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.0011526538279825992,
+                  "short_MSE": 0.0211159900826959,
+                  "full_MSE": 0.0199633362547133
+                },
+                {
+                  "slug": "vm848_H1_K20",
+                  "VM": "fastStorage:848",
+                  "delta": 0.0010060820128661003,
+                  "short_MSE": 0.0038437948659995,
+                  "full_MSE": 0.0028377128531334
+                },
+                {
+                  "slug": "vm848_H1_K10",
+                  "VM": "fastStorage:848",
+                  "delta": 0.0010013784278259,
+                  "short_MSE": 0.0038313836826656,
+                  "full_MSE": 0.0028300052548397
+                }
+              ]
+            }
+          ],
+          "early_state_changes": 27,
+          "body_changes": 48
+        },
+        {
+          "method": "Fixed-R44+Full_SPA",
+          "V_requested": "100",
+          "full_MSE": 0.0038669574853182442,
+          "short_MSE": 0.021565289994386717,
+          "mean_increase": 0.017698332509068472,
+          "positive_delta_sum": 2.1241060897223667,
+          "negative_delta_sum": -0.000306188634150389,
+          "positive_tasks": 81,
+          "negative_tasks": 35,
+          "selected_arch_changes": 0,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 0.4807588993480285,
+              "fraction_net_increase": 0.2263673235419645,
+              "fraction_positive_increase": 0.2263346928264146,
+              "tasks": [
+                {
+                  "slug": "vm281_H4_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.4807588993480285,
+                  "short_MSE": 0.5003376020073933,
+                  "full_MSE": 0.0195787026593648
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "sum_increase": 1.5745245530460625,
+              "fraction_net_increase": 0.7413714221567154,
+              "fraction_positive_increase": 0.7412645539055266,
+              "tasks": [
+                {
+                  "slug": "vm281_H4_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.4807588993480285,
+                  "short_MSE": 0.5003376020073933,
+                  "full_MSE": 0.0195787026593648
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3011665508271525,
+                  "short_MSE": 0.3269209319340062,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2997824555822123,
+                  "short_MSE": 0.3253671519226273,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.24701956011481818,
+                  "short_MSE": 0.3301422058825937,
+                  "full_MSE": 0.0831226457677755
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.24579708717385101,
+                  "short_MSE": 0.3256808485007201,
+                  "full_MSE": 0.0798837613268691
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "sum_increase": 2.0786159228517134,
+              "fraction_net_increase": 0.9787249362741983,
+              "fraction_positive_increase": 0.9785838536545982,
+              "tasks": [
+                {
+                  "slug": "vm281_H4_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.4807588993480285,
+                  "short_MSE": 0.5003376020073933,
+                  "full_MSE": 0.0195787026593648
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3011665508271525,
+                  "short_MSE": 0.3269209319340062,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2997824555822123,
+                  "short_MSE": 0.3253671519226273,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.24701956011481818,
+                  "short_MSE": 0.3301422058825937,
+                  "full_MSE": 0.0831226457677755
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.24579708717385101,
+                  "short_MSE": 0.3256808485007201,
+                  "full_MSE": 0.0798837613268691
+                },
+                {
+                  "slug": "vm281_H1_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.1391481499325189,
+                  "short_MSE": 0.1442123938848515,
+                  "full_MSE": 0.0050642439523326
+                },
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.1383403785141259,
+                  "short_MSE": 0.1433912606676061,
+                  "full_MSE": 0.0050508821534802
+                },
+                {
+                  "slug": "vm281_H4_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.13766651181775388,
+                  "short_MSE": 0.1576298480724672,
+                  "full_MSE": 0.0199633362547133
+                },
+                {
+                  "slug": "vm604_H4_K20",
+                  "VM": "fastStorage:604",
+                  "delta": 0.035834706436606696,
+                  "short_MSE": 0.0650022072230123,
+                  "full_MSE": 0.0291675007864056
+                },
+                {
+                  "slug": "vm604_H1_K20",
+                  "VM": "fastStorage:604",
+                  "delta": 0.0286741415945799,
+                  "short_MSE": 0.0426913328800874,
+                  "full_MSE": 0.0140171912855075
+                },
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 0.015906638453101703,
+                  "short_MSE": 0.0429774429766031,
+                  "full_MSE": 0.0270708045235014
+                },
+                {
+                  "slug": "vm943_H1_K20",
+                  "VM": "fastStorage:943",
+                  "delta": 0.0085208430569642,
+                  "short_MSE": 0.0096570843411513,
+                  "full_MSE": 0.0011362412841871
+                }
+              ]
+            }
+          ],
+          "early_state_changes": 28,
+          "body_changes": 61
+        },
+        {
+          "method": "Fixed-R44+Full_SPA",
+          "V_requested": "50",
+          "full_MSE": 0.0038669574853182442,
+          "short_MSE": 0.022444806997529272,
+          "mean_increase": 0.018577849512211028,
+          "positive_delta_sum": 2.2298660925346736,
+          "negative_delta_sum": -0.000524151069350097,
+          "positive_tasks": 88,
+          "negative_tasks": 28,
+          "selected_arch_changes": 0,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 0.3818263170892965,
+              "fraction_net_increase": 0.1712731052995513,
+              "fraction_positive_increase": 0.17123284593976543,
+              "tasks": [
+                {
+                  "slug": "vm281_H4_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.3818263170892965,
+                  "short_MSE": 0.4014050197486613,
+                  "full_MSE": 0.0195787026593648
+                }
+              ]
+            },
+            {
+              "n": 5,
+              "sum_increase": 1.5900918952557617,
+              "fraction_net_increase": 0.7132561702089589,
+              "fraction_positive_increase": 0.7130885126148159,
+              "tasks": [
+                {
+                  "slug": "vm281_H4_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.3818263170892965,
+                  "short_MSE": 0.4014050197486613,
+                  "full_MSE": 0.0195787026593648
+                },
+                {
+                  "slug": "vm281_H4_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.358073652351749,
+                  "short_MSE": 0.3780369886064623,
+                  "full_MSE": 0.0199633362547133
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3012473611190048,
+                  "short_MSE": 0.3270017422258585,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.300583138594137,
+                  "short_MSE": 0.326167834934552,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2483614261015744,
+                  "short_MSE": 0.3282451874284435,
+                  "full_MSE": 0.0798837613268691
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "sum_increase": 2.1782687037004966,
+              "fraction_net_increase": 0.977090442334182,
+              "fraction_positive_increase": 0.976860768004447,
+              "tasks": [
+                {
+                  "slug": "vm281_H4_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.3818263170892965,
+                  "short_MSE": 0.4014050197486613,
+                  "full_MSE": 0.0195787026593648
+                },
+                {
+                  "slug": "vm281_H4_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.358073652351749,
+                  "short_MSE": 0.3780369886064623,
+                  "full_MSE": 0.0199633362547133
+                },
+                {
+                  "slug": "vm709_H1_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.3012473611190048,
+                  "short_MSE": 0.3270017422258585,
+                  "full_MSE": 0.0257543811068537
+                },
+                {
+                  "slug": "vm709_H1_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.300583138594137,
+                  "short_MSE": 0.326167834934552,
+                  "full_MSE": 0.025584696340415
+                },
+                {
+                  "slug": "vm709_H4_K10",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2483614261015744,
+                  "short_MSE": 0.3282451874284435,
+                  "full_MSE": 0.0798837613268691
+                },
+                {
+                  "slug": "vm709_H4_K20",
+                  "VM": "fastStorage:709",
+                  "delta": 0.2464391030701258,
+                  "short_MSE": 0.3295617488379013,
+                  "full_MSE": 0.0831226457677755
+                },
+                {
+                  "slug": "vm281_H1_K20",
+                  "VM": "fastStorage:281",
+                  "delta": 0.1392219441949094,
+                  "short_MSE": 0.144286188147242,
+                  "full_MSE": 0.0050642439523326
+                },
+                {
+                  "slug": "vm281_H1_K10",
+                  "VM": "fastStorage:281",
+                  "delta": 0.137972819526373,
+                  "short_MSE": 0.1430237016798532,
+                  "full_MSE": 0.0050508821534802
+                },
+                {
+                  "slug": "vm604_H4_K20",
+                  "VM": "fastStorage:604",
+                  "delta": 0.0266353551843031,
+                  "short_MSE": 0.0558028559707087,
+                  "full_MSE": 0.0291675007864056
+                },
+                {
+                  "slug": "vm604_H1_K20",
+                  "VM": "fastStorage:604",
+                  "delta": 0.0164271618433582,
+                  "short_MSE": 0.0304443531288657,
+                  "full_MSE": 0.0140171912855075
+                },
+                {
+                  "slug": "vm943_H1_K10",
+                  "VM": "fastStorage:943",
+                  "delta": 0.012518730268994,
+                  "short_MSE": 0.0136911629427268,
+                  "full_MSE": 0.0011724326737328
+                },
+                {
+                  "slug": "vm604_H4_K10",
+                  "VM": "fastStorage:604",
+                  "delta": 0.008961694356671698,
+                  "short_MSE": 0.0360324988801731,
+                  "full_MSE": 0.0270708045235014
+                }
+              ]
+            }
+          ],
+          "early_state_changes": 36,
+          "body_changes": 67
+        },
+        {
+          "method": "Fixed-R44+StdFT_U50",
+          "V_requested": "300",
+          "full_MSE": 0.004457411666589468,
+          "short_MSE": 0.004457411666589468,
+          "mean_increase": 0.0,
+          "positive_delta_sum": 0.0,
+          "negative_delta_sum": 0.0,
+          "positive_tasks": 0,
+          "negative_tasks": 0,
+          "selected_arch_changes": 0,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 0.0,
+              "fraction_net_increase": null,
+              "fraction_positive_increase": null,
+              "tasks": []
+            },
+            {
+              "n": 5,
+              "sum_increase": 0.0,
+              "fraction_net_increase": null,
+              "fraction_positive_increase": null,
+              "tasks": []
+            },
+            {
+              "n": 12,
+              "sum_increase": 0.0,
+              "fraction_net_increase": null,
+              "fraction_positive_increase": null,
+              "tasks": []
+            }
+          ]
+        },
+        {
+          "method": "Fixed-R44+StdFT_U50",
+          "V_requested": "100",
+          "full_MSE": 0.004457411666589468,
+          "short_MSE": 0.004457411666589468,
+          "mean_increase": 0.0,
+          "positive_delta_sum": 0.0,
+          "negative_delta_sum": 0.0,
+          "positive_tasks": 0,
+          "negative_tasks": 0,
+          "selected_arch_changes": 0,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 0.0,
+              "fraction_net_increase": null,
+              "fraction_positive_increase": null,
+              "tasks": []
+            },
+            {
+              "n": 5,
+              "sum_increase": 0.0,
+              "fraction_net_increase": null,
+              "fraction_positive_increase": null,
+              "tasks": []
+            },
+            {
+              "n": 12,
+              "sum_increase": 0.0,
+              "fraction_net_increase": null,
+              "fraction_positive_increase": null,
+              "tasks": []
+            }
+          ]
+        },
+        {
+          "method": "Fixed-R44+StdFT_U50",
+          "V_requested": "50",
+          "full_MSE": 0.004457411666589468,
+          "short_MSE": 0.004457411666589468,
+          "mean_increase": 0.0,
+          "positive_delta_sum": 0.0,
+          "negative_delta_sum": 0.0,
+          "positive_tasks": 0,
+          "negative_tasks": 0,
+          "selected_arch_changes": 0,
+          "top_positive_contributions": [
+            {
+              "n": 1,
+              "sum_increase": 0.0,
+              "fraction_net_increase": null,
+              "fraction_positive_increase": null,
+              "tasks": []
+            },
+            {
+              "n": 5,
+              "sum_increase": 0.0,
+              "fraction_net_increase": null,
+              "fraction_positive_increase": null,
+              "tasks": []
+            },
+            {
+              "n": 12,
+              "sum_increase": 0.0,
+              "fraction_net_increase": null,
+              "fraction_positive_increase": null,
+              "tasks": []
+            }
+          ]
+        }
+      ],
+      "source_scope": "prefix_a1 reruns score_validation_slice, decision_policies and choose_spa; fixed architecture does not isolate output calibration.",
+      "proposed_attribution": "This diagnostic varies the validation history available to both selection and adaptation.",
+      "high_loss_wording": "Review the recorded top-task contribution fractions; no new threshold/test or fit was introduced.",
+      "id": "diagnostic_qualifiers",
+      "newly_verified_inputs": [
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/A_SUMMARY_fresh.csv",
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/A_TASK_RESULTS_fresh.csv.gz"
+      ]
+    },
+    {
+      "status": "UNSUPPORTED_BY_CURRENT_SAVED_FIELDS",
+      "location": "supp:184",
+      "old_display": "0.00156",
+      "geometry_states": 1082,
+      "deployed_instances": 408,
+      "geometry_fields": [
+        "arch",
+        "body",
+        "family",
+        "repaired_ref_error",
+        "routed_signal_mse",
+        "slug",
+        "stage",
+        "unchanged_head_transfer_error"
+      ],
+      "physical_fields": [
+        "arch",
+        "body",
+        "checkpoint_sha256",
+        "family",
+        "max_abs",
+        "reloaded_prediction_exact",
+        "slug",
+        "stage"
+      ],
+      "family_fidelity": [
+        {
+          "family": "MLP",
+          "n_geom": 210,
+          "med_route_mse": 0.0,
+          "max_route_mse": 0.0,
+          "med_rep_err": 2.701718658519342e-12,
+          "n_phys": 81,
+          "max_delta": 0.0,
+          "bitwise": 81
+        },
+        {
+          "family": "TCN",
+          "n_geom": 636,
+          "med_route_mse": 0.0,
+          "max_route_mse": 0.0,
+          "med_rep_err": 2.4612343023279633e-09,
+          "n_phys": 241,
+          "max_delta": 0.0,
+          "bitwise": 241
+        },
+        {
+          "family": "GRU",
+          "n_geom": 236,
+          "med_route_mse": 1.0014186284828097e-14,
+          "max_route_mse": 2.9259520685594616e-07,
+          "med_rep_err": 2.580112997335695e-10,
+          "n_phys": 86,
+          "max_delta": 0.0,
+          "bitwise": 86
+        }
+      ],
+      "proposed_action": "Delete the standalone native-routing maximum absolute deviation sentence. Keep separately verified routing MSE and checkpoint-reload equality.",
+      "reason": "head64 saves mean-square routing diagnostics; physical.max_abs is checkpoint-reload final-prediction difference. Neither provides native routed-signal maxabs; sqrt(MSE) is not that statistic.",
+      "id": "routing_native_max_deviation",
+      "newly_verified_inputs": [
+        "MSA-DTI_final_reproduction/work/full_retraining/routing/summary.json"
+      ]
+    },
+    {
+      "status": "INPUT_PEAK_CONFIRMED_STATISTIC_WORDING_REQUIRES_CLARITY",
+      "location": "supp:184",
+      "project": "806d9d4e0ed644369a694fea8cc02576",
+      "prefixes": [
+        {
+          "slug": "05cb2bc30f796f73_H1_K10",
+          "H": 1,
+          "K": 10,
+          "prefix_rows": 1553,
+          "max_cpu_percent": 413.8,
+          "prefix_sha256": "e3fce97a60ead565ec7fc1839835f9ed7aca7be0f76ad37b2f5081b892ba44a6"
+        },
+        {
+          "slug": "05cb2bc30f796f73_H1_K20",
+          "H": 1,
+          "K": 20,
+          "prefix_rows": 1558,
+          "max_cpu_percent": 413.8,
+          "prefix_sha256": "e5a040dcae8a69e1ff0d3a0f033b3371561a6ef4818c0d279ca51eee9a72a354"
+        },
+        {
+          "slug": "05cb2bc30f796f73_H4_K10",
+          "H": 4,
+          "K": 10,
+          "prefix_rows": 1554,
+          "max_cpu_percent": 413.8,
+          "prefix_sha256": "628c62ca71c8fc4dcd3c001649d0daebe018c5299786ed823d3720c4d5e3e213"
+        },
+        {
+          "slug": "05cb2bc30f796f73_H4_K20",
+          "H": 4,
+          "K": 20,
+          "prefix_rows": 1560,
+          "max_cpu_percent": 413.8,
+          "prefix_sha256": "6640998cd494aea561a83298fed185f3ce921530a51d9f5b0243cff9de7e6a43"
+        }
+      ],
+      "peak_413_8_confirmed": true,
+      "routing": {
+        "n_routed_gru": 6,
+        "n_worse": 6,
+        "mean_deployment_pct_change": 7.5029603123265405,
+        "pooled_mean_mse_pct_change": 7.446855192139656
+      },
+      "rows": [
+        {
+          "slug": "05cb2bc30f796f73_H1_K10",
+          "H": 1,
+          "K": 10,
+          "budget": "tight",
+          "arch_R44": 57,
+          "family": "GRU",
+          "selected_body": "low1",
+          "mse_native_channel": 0.1623656151313537,
+          "mse_orig_full_rows": 0.1566248968445874
+        },
+        {
+          "slug": "05cb2bc30f796f73_H1_K10",
+          "H": 1,
+          "K": 10,
+          "budget": "medium",
+          "arch_R44": 58,
+          "family": "GRU",
+          "selected_body": "low1",
+          "mse_native_channel": 0.1640587902007388,
+          "mse_orig_full_rows": 0.1499375214244481
+        },
+        {
+          "slug": "05cb2bc30f796f73_H1_K10",
+          "H": 1,
+          "K": 10,
+          "budget": "loose",
+          "arch_R44": 58,
+          "family": "GRU",
+          "selected_body": "low1",
+          "mse_native_channel": 0.1640587902007388,
+          "mse_orig_full_rows": 0.1499375214244481
+        },
+        {
+          "slug": "05cb2bc30f796f73_H1_K20",
+          "H": 1,
+          "K": 20,
+          "budget": "tight",
+          "arch_R44": 57,
+          "family": "GRU",
+          "selected_body": "low1",
+          "mse_native_channel": 0.1628754551846768,
+          "mse_orig_full_rows": 0.1571052858614063
+        },
+        {
+          "slug": "05cb2bc30f796f73_H1_K20",
+          "H": 1,
+          "K": 20,
+          "budget": "medium",
+          "arch_R44": 58,
+          "family": "GRU",
+          "selected_body": "low1",
+          "mse_native_channel": 0.1645814276484505,
+          "mse_orig_full_rows": 0.1504101666275153
+        },
+        {
+          "slug": "05cb2bc30f796f73_H1_K20",
+          "H": 1,
+          "K": 20,
+          "budget": "loose",
+          "arch_R44": 58,
+          "family": "GRU",
+          "selected_body": "low1",
+          "mse_native_channel": 0.1645814276484505,
+          "mse_orig_full_rows": 0.1504101666275153
+        }
+      ],
+      "adopted_text_resolution": "Retain 7.50% as mean per-deployment relative MSE increase; the pooled mean ratio 7.45% is a different estimand and is not substituted.",
+      "catalogue_mapping_resolution": "The old 7.50 display maps to mean_deployment_pct_change, not pooled_mean_mse_pct_change. Preserve the initial catalogue report as an audit mapping discrepancy, not an experimental error.",
+      "note": "Both estimands are retained and distinct. Old 7.50 is not arithmetic error. Frozen prefix attribute verified; original provider ingestion not rerun.",
+      "id": "routing_original_input_peak",
+      "newly_verified_inputs": [
+        "MSA-DTI_final_reproduction/code/full_retraining/common.py",
+        "MSA-DTI_final_reproduction/code/native/src/msa_dti_native/prefix.py",
+        "MSA-DTI_final_reproduction/evidence/recovered/R119/outputs/ufcg_prefix/05cb2bc30f796f73_H1_K10.bin",
+        "MSA-DTI_final_reproduction/evidence/recovered/R119/outputs/ufcg_prefix/05cb2bc30f796f73_H1_K20.bin",
+        "MSA-DTI_final_reproduction/evidence/recovered/R119/outputs/ufcg_prefix/05cb2bc30f796f73_H4_K10.bin",
+        "MSA-DTI_final_reproduction/evidence/recovered/R119/outputs/ufcg_prefix/05cb2bc30f796f73_H4_K20.bin",
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/D_UFCG_ROUTING_SUMMARY_fresh.csv",
+        "MSA-DTI_final_reproduction/work/full_retraining/publication_data/D_UFCG_ROUTING_fresh.csv"
+      ]
+    },
+    {
+      "status": "MINIMAL_TEXT_CHANGE_REQUIRED",
+      "locations": [
+        "main:537",
+        "supp:196"
+      ],
+      "same_12_cases": true,
+      "cases": [
+        {
+          "stage": "E",
+          "slug": "vm1009_H1_K10"
+        },
+        {
+          "stage": "E",
+          "slug": "vm1009_H4_K20"
+        },
+        {
+          "stage": "E",
+          "slug": "vm1036_H1_K10"
+        },
+        {
+          "stage": "E",
+          "slug": "vm1036_H4_K20"
+        },
+        {
+          "stage": "E",
+          "slug": "vm1066_H1_K10"
+        },
+        {
+          "stage": "E",
+          "slug": "vm1066_H4_K20"
+        },
+        {
+          "stage": "azure",
+          "slug": "32e1fb55169fbff0_H1_K10"
+        },
+        {
+          "stage": "azure",
+          "slug": "32e1fb55169fbff0_H4_K20"
+        },
+        {
+          "stage": "azure",
+          "slug": "0a49b5c19f8a734e_H1_K10"
+        },
+        {
+          "stage": "azure",
+          "slug": "0a49b5c19f8a734e_H4_K20"
+        },
+        {
+          "stage": "azure",
+          "slug": "679f41b1e6b4b9c5_H1_K10"
+        },
+        {
+          "stage": "azure",
+          "slug": "679f41b1e6b4b9c5_H4_K20"
+        }
+      ],
+      "decisions": 36,
+      "selector_parity_matches": {
+        "MSA": 36,
+        "ZeroStep": 36,
+        "FullVal": 36
+      },
+      "zero256_matches": 36,
+      "probe_scope": "Fresh measurements on the current VM; historical hardware timings are not asserted identical",
+      "probe_gpu": "Tesla V100S-PCIE-32GB",
+      "probe_by_budget": [
+        {
+          "budget": "loose",
+          "n_feasible": 19.0,
+          "zero_step_sec": 9.655099052625397,
+          "full_val_sec": 48.789698816215,
+          "ntk_p_sec": 18.118267041320603,
+          "r44_probe_sec": 50.18948641512543,
+          "r44_vram_mb": 214.65604654947916
+        },
+        {
+          "budget": "medium",
+          "n_feasible": 17.0,
+          "zero_step_sec": 9.640396503421167,
+          "full_val_sec": 48.47994835736851,
+          "ntk_p_sec": 18.022803271189332,
+          "r44_probe_sec": 49.949898501858115,
+          "r44_vram_mb": 156.51517740885416
+        },
+        {
+          "budget": "tight",
+          "n_feasible": 10.0,
+          "zero_step_sec": 7.470832229902347,
+          "full_val_sec": 33.60201008835187,
+          "ntk_p_sec": 14.068211049462358,
+          "r44_probe_sec": 39.51299436483532,
+          "r44_vram_mb": 124.38240559895833
+        }
+      ],
+      "outer_gpu": "Tesla V100S-PCIE-32GB",
+      "outer_exclusive_gpu": false,
+      "outer_scope": "Current VM outer wall clock; GPU co-tenancy is recorded and historical laptop timings are not asserted identical",
+      "outer_time_seconds": {
+        "msa_full_sel_shared19_sec": {
+          "mean": 115.15071523996691,
+          "std_sample": 38.988780588420006
+        },
+        "full_val_sel_sec": {
+          "mean": 48.858543729409575,
+          "std_sample": 3.39238137141493
+        },
+        "zero_step_sel_sec": {
+          "mean": 9.638219137365619,
+          "std_sample": 0.046971890357027486
+        },
+        "zero256_shared_profile_budget_sec": {
+          "mean": 1.8803682004412015,
+          "std_sample": 0.112144861287328
+        }
+      },
+      "proposed_action": "Replace old laptop timing/device claims with current V100S-PCIE-32GB observations on a nonexclusive GPU; retain distinct refreshed-response probe versus full live-selection boundaries.",
+      "latency_scope": "timing.py explicitly separates GPU single-window, batch-256 per-window, and one-thread CPU single-window; do not substitute them.",
+      "id": "timing_boundaries_and_device_wording",
+      "newly_verified_inputs": [
+        "MSA-DTI_final_reproduction/work/full_retraining/timing/full_outer/outputs/C_FRESH_RECEIPT.json",
+        "MSA-DTI_final_reproduction/work/full_retraining/timing/full_outer/outputs/C_TIMING_RAW.csv",
+        "MSA-DTI_final_reproduction/work/full_retraining/timing/full_outer/outputs/C_TIMING_SUMMARY.csv",
+        "MSA-DTI_final_reproduction/work/full_retraining/timing/full_outer/outputs/C_ZERO256_RAW.csv",
+        "MSA-DTI_final_reproduction/work/full_retraining/timing/selection_timing.csv",
+        "MSA-DTI_final_reproduction/work/full_retraining/timing/summary118.json"
+      ]
+    },
+    {
+      "status": "WAIT_FINAL_RELEASE_EVIDENCE",
+      "location": "main:610+",
+      "clean_workflow_status": "CLEAN_WORKFLOW_COMPLETED",
+      "workflow_exit_code": 2,
+      "execution_complete": true,
+      "clean_start": true,
+      "resume_requested": false,
+      "strict_numeric_comparison_pass": false,
+      "frozen_input_roles": "Original Bitbrains download; public frozen Azure/UFCG carriers and sampling definitions.",
+      "pending": [
+        "same-run current baseline adoption",
+        "formal adopted-current replay",
+        "main/supp compile and visual review",
+        "actual v1.1 publication and anonymous asset SHA verification"
+      ],
+      "required_wording": "Differentiate fully rerun training/evaluation from frozen-artifact replay and unrerun provider ingestion. Historical differences remain disclosed; same-run replay is not independent retraining.",
+      "id": "data_availability_scope",
+      "newly_verified_inputs": [
+        "receipts/clean_acceptance_started.json"
+      ]
+    }
+  ],
+  "verified_inputs": {
+    "MSA-DTI_final_reproduction/work/full_retraining/workflow_summary.json": {
+      "size": 82642,
+      "sha256": "789bc00a6a979f3155fdade31fa3f2d9710ef6f7129f5c007c867da52792924b"
+    },
+    "receipts/clean_acceptance_complete.json": {
+      "size": 88333,
+      "sha256": "bcabde471879d4f220ea6ed9946a604e22b54bcf9ed14dcaf8d8b2c349677097"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/aggregate.py": {
+      "size": 17197,
+      "sha256": "084fe9958c0da85ce5be6011f299e0ab8dddfa215c4c855b5ca553225a1c9682"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/diagnostic_reports.py": {
+      "size": 8284,
+      "sha256": "629b79e37ead8c7e6f5d953cb2b4b813794d05695eaf700812ff1dab92891046"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/diagnostics.py": {
+      "size": 11788,
+      "sha256": "0073a61896e1bfa2c2ee0cca9d5d5bcb5c6246a7dee17e6ae92122d6568e133b"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/diagnostic_math.py": {
+      "size": 15672,
+      "sha256": "1b119543e27711af55749671089d9511f7032fbb62509913e920f916adfcce99"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/head64.py": {
+      "size": 7512,
+      "sha256": "af4a05022cf6d255bb3ad41760f45d61c37a48a5d29a6908a77100ec1e4c7b6a"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/instantiate.py": {
+      "size": 5469,
+      "sha256": "63cfe37838e4afcc1c40c2a17e3975ad495feb7f3319ddc1727c03cedecc3c08"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/routing_audit.py": {
+      "size": 4797,
+      "sha256": "f9856e307f04ec2a55fa62a2d2a75394889a51e653d4525492cdaf393db80d9b"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/timing.py": {
+      "size": 17549,
+      "sha256": "7f65c5963d7fe3887d8df4a9d30f2ab1b202c40c46d0bce25288ebccc9b7e76a"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/timing_full.py": {
+      "size": 26011,
+      "sha256": "19ee604b92e4fda8faf110ea4e0180518463a6feac278e06fbeab82cad69fd84"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/timing_zero256.py": {
+      "size": 3320,
+      "sha256": "43441ef5ae2b9e3092539eeb2f95075a30d36073a58f49c1c5764fe8e57743b1"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/deployment_events_720.csv.gz": {
+      "size": 403177,
+      "sha256": "a49904fc456d976b5375fc2ec93c63591b4670aa82bf4beec5e0699f03591892"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/external_deployments.csv.gz": {
+      "size": 71583,
+      "sha256": "f1c77730d1e18344de85e3403752bb7aaa40a287f0a9fc06f8a81f69d096b5d3"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/budget_resource_profiles.json": {
+      "size": 2796,
+      "sha256": "b2c0afc5d32d7ad5d3ba66255fbba1a8b18f6cb50ac2d430b9707c6bcb95ebf6"
+    },
+    "MSA-DTI_final_reproduction/code/protocol/frozen_config.json": {
+      "size": 2292,
+      "sha256": "b19261b7e9521644eaaa10b1da62d884e2951735c858e20e4d400512d4e555ad"
+    },
+    "MSA-DTI_final_reproduction/code/protocol/E/cases.json": {
+      "size": 95747,
+      "sha256": "30d6308f7d2885e494748665e0e745f544041aa03c07d427f94e27fba0ae0f6b"
+    },
+    "MSA-DTI_final_reproduction/code/protocol/azure/cases.json": {
+      "size": 112297,
+      "sha256": "421e2ceeea73d3f86ad1ca0d1e34e2ad7de8235c22090f772a47931b89fc52d9"
+    },
+    "MSA-DTI_final_reproduction/code/protocol/ufcg_cases.csv": {
+      "size": 44476,
+      "sha256": "2005d158839a6efa3fdd388d1a18227a3bc2949fa259d115ad49e9e11801c7f4"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/primary_baselines.csv": {
+      "size": 3721,
+      "sha256": "8cd549e8ff95c76182b43cdc97b2eea5b0529bbf82bc4c0e7e45ffabd56b875b"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/same_bank_control.csv": {
+      "size": 3010,
+      "sha256": "9f3757ec58422f5f804ce13ed434f9132ebfd740053e8be10fdb61ef1cd09a34"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/unified_benchmark_summary.csv": {
+      "size": 16457,
+      "sha256": "2572b179a16941d6b6545a1ee209e2e86424be82188279333abfccf0d00fc260"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/primary_task_scores.csv": {
+      "size": 1047470,
+      "sha256": "fc04f686efa705aa0fa1224f6d16fac4fe46151dedced14fd79f2bb2c9a8de99"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/external_prospective_summary.csv": {
+      "size": 4656,
+      "sha256": "be5342ddbc476b046ac106a03de66115c7d991da1cf2060e78e96c8dddb3fae7"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/coupling_matrix_risk.csv": {
+      "size": 6348,
+      "sha256": "841f76e3832fe2ab273febb7f184f5935ae3c836db91654977ef83263419e9dc"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/history_sensitivity_events.csv": {
+      "size": 1620308,
+      "sha256": "c494639e1eaa7987638c5fd0fa706b937d55db8f8c07447a8fcacf66377c7bf6"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/sensitivity_summary.json": {
+      "size": 5838,
+      "sha256": "3b53f1a9414b39db589516234acef7741c715fb3ad7ab6625e7b1551a2910d48"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/A_TASK_RESULTS_fresh.csv.gz": {
+      "size": 310718,
+      "sha256": "8618cc1ffedcd10a1d50f94b158ac96965fe406409c55c28a624c12091b75cff"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/A_SUMMARY_fresh.csv": {
+      "size": 24133,
+      "sha256": "ec0e566b7b03b88c3be4f9f0a8a10d3c01a12ccc4a3f504cda571ed86e371bee"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/routing/summary.json": {
+      "size": 513527,
+      "sha256": "e2979dbe1bf2fa3fbf3cbe766b902513309656590e51346c4871ddb9bb6ae0ee"
+    },
+    "MSA-DTI_final_reproduction/code/native/src/msa_dti_native/prefix.py": {
+      "size": 1288,
+      "sha256": "d47c184af406ba70228a4e7023c6b6c3a2ee322b8e865a61fd379bfc594af551"
+    },
+    "MSA-DTI_final_reproduction/code/full_retraining/common.py": {
+      "size": 5327,
+      "sha256": "2452e7e1da7e564f900c5dc2733d9ebe08814c5fc01a6bd5964402007c9fc7fe"
+    },
+    "MSA-DTI_final_reproduction/evidence/recovered/R119/outputs/ufcg_prefix/05cb2bc30f796f73_H1_K10.bin": {
+      "size": 136664,
+      "sha256": "e3fce97a60ead565ec7fc1839835f9ed7aca7be0f76ad37b2f5081b892ba44a6"
+    },
+    "MSA-DTI_final_reproduction/evidence/recovered/R119/outputs/ufcg_prefix/05cb2bc30f796f73_H1_K20.bin": {
+      "size": 137104,
+      "sha256": "e5a040dcae8a69e1ff0d3a0f033b3371561a6ef4818c0d279ca51eee9a72a354"
+    },
+    "MSA-DTI_final_reproduction/evidence/recovered/R119/outputs/ufcg_prefix/05cb2bc30f796f73_H4_K10.bin": {
+      "size": 136752,
+      "sha256": "628c62ca71c8fc4dcd3c001649d0daebe018c5299786ed823d3720c4d5e3e213"
+    },
+    "MSA-DTI_final_reproduction/evidence/recovered/R119/outputs/ufcg_prefix/05cb2bc30f796f73_H4_K20.bin": {
+      "size": 137280,
+      "sha256": "6640998cd494aea561a83298fed185f3ce921530a51d9f5b0243cff9de7e6a43"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/D_UFCG_ROUTING_fresh.csv": {
+      "size": 31639,
+      "sha256": "b2f5e223de7b4a2824d578474401046e93ff26392edf83526fe96b64c11fcfa5"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/publication_data/D_UFCG_ROUTING_SUMMARY_fresh.csv": {
+      "size": 156,
+      "sha256": "33f676a0b9f889b660783fbdc15d8c6fa4bd5177b2a6fe5a6790f91de9a1e712"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/timing/summary118.json": {
+      "size": 1637,
+      "sha256": "07deda4bdee5e068adfffd878a868fbea249fee88f778f71d256259243fb78f0"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/timing/selection_timing.csv": {
+      "size": 7658,
+      "sha256": "d1ff7a01152b5bd9adbdb19f3098c3cd96f76f1cb28044c0296100a323b01d14"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/timing/full_outer/outputs/C_TIMING_RAW.csv": {
+      "size": 33947,
+      "sha256": "4d02cf0323283981780ec0019da20afbd6234231e8bb07e1b5076b63a7d09fee"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/timing/full_outer/outputs/C_TIMING_SUMMARY.csv": {
+      "size": 6094,
+      "sha256": "69220139d9076501d7d2a640ac37dcbd26bc4059143f39c1509901f3a4d6de81"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/timing/full_outer/outputs/C_ZERO256_RAW.csv": {
+      "size": 9780,
+      "sha256": "f42023934f06ffe4754ec212a253c05fe16ca1a71dff9e4d4ef62948c8914820"
+    },
+    "MSA-DTI_final_reproduction/work/full_retraining/timing/full_outer/outputs/C_FRESH_RECEIPT.json": {
+      "size": 1838,
+      "sha256": "ac063316d0307f53947d77e737162385a9ffa19e09c87926629a83da7040a96d"
+    },
+    "receipts/clean_acceptance_started.json": {
+      "size": 1685,
+      "sha256": "a38a991fb13f016f30d80bc575a775fe7773e486a489617387515ed561aff23d"
+    }
+  },
+  "old_manuscript_sources": [
+    {
+      "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex\\main.tex",
+      "sha256": "b54c73d0b5a8ff45c5535fa49e664b135def7748f37d0e8fa13bddc532622058",
+      "line": 496,
+      "text": "MSA-DTI meets both limits on every task and achieves the lowest error across all four metrics. Relative to PT-FT, it reduces aggregate MSE by 22.28\\% (95\\% bootstrap CI: 14.89\\% to 43.26\\%) and CVaR-10\\% by 16.42\\%. Relative to Full-Val, the MSE reduction is 14.42\\% (95\\% CI: 6.56\\% to 29.61\\%). Fixed-backbone transfer, meta-NAS, and selectors without native limit filtering all yield higher MSE than Standalone-CPU, even after additional filtering where applicable. Both Zero-step-Val and Full-Val improve on the Standalone-CPU MSE of $4.634\\times10^{-3}$. MSA-DTI reduces MSE by 16.56\\% relative to Standalone-CPU and also lowers CVaR-10\\% from its reference value of $39.167\\times10^{-3}$. These comparisons show that deployment feasibility alone does not prevent negative transfer at the cohort level."
+    },
+    {
+      "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex\\main.tex",
+      "sha256": "b54c73d0b5a8ff45c5535fa49e664b135def7748f37d0e8fa13bddc532622058",
+      "line": 547,
+      "text": "With structure-preserving adaptation fixed, response-guided selection reduces normalized risk from $0.8413$ to $0.8262$ relative to zero-step validation and also lowers medium-budget MSE. With response-guided selection fixed, replacing structure-preserving adaptation with standard fine-tuning increases normalized risk by 13.1\\% relative to the full method. Among the adaptation steps in Table~\\ref{tab:ablation}, output calibration yields the largest reduction ($0.9282$ to $0.8311$). Allowing a hidden channel to carry the target load further reduces risk to $0.8262$. On the 120 medium-budget tasks, using the same learning rate for both adaptation methods on the same selected architectures yields MSE reductions of 12.97\\% at 0.01 and 13.28\\% at 0.02 with structure-preserving adaptation."
+    },
+    {
+      "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex\\main.tex",
+      "sha256": "b54c73d0b5a8ff45c5535fa49e664b135def7748f37d0e8fa13bddc532622058",
+      "line": 555,
+      "text": "Panel (b) shows that, with each selector held fixed, full adaptation reduces normalized risk by 11.6\\% to 55.3\\% relative to standard fine-tuning. With Reuse-Aware selection, full adaptation reduces risk from $1.571$ with output calibration alone to $0.902$, below Standalone-CPU ($1.048$). With full adaptation fixed, response-guided selection further reduces risk by 8.39\\% relative to Reuse-Aware. The resulting risk is the lowest among the combinations shown, 21.2\\% below Standalone-CPU."
+    },
+    {
+      "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex\\main.tex",
+      "sha256": "b54c73d0b5a8ff45c5535fa49e664b135def7748f37d0e8fa13bddc532622058",
+      "line": 570,
+      "text": "On Azure, MSA-DTI meets both limits on all 120 tasks at each budget. Selectors without native filtering violate the limits on 8 to 33 tasks at the medium budget. MSA-DTI reduces medium-budget MSE by 48.2\\% relative to PT-FT and 29.7\\% relative to Full-Val. Its MSE and CVaR-10\\% are also lower than those of Standalone-CPU ($1.427\\times10^{-3}$ and $12.739\\times10^{-3}$, respectively)."
+    },
+    {
+      "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex\\main.tex",
+      "sha256": "b54c73d0b5a8ff45c5535fa49e664b135def7748f37d0e8fa13bddc532622058",
+      "line": 572,
+      "text": "On UFCG, MSA-DTI meets both limits in all 144 deployments. Across the three budgets, its normalized risk is 15.4\\% to 20.7\\% lower than that of the four selectors paired with standard fine-tuning in Table~\\ref{tab:external}(b), and it attains the lowest medium-budget MSE, Worst-10\\%, and CVaR-10\\% in that comparison. Its aggregate normalized risk is also slightly lower than that of Standalone-CPU ($0.8299$ vs.\\ $0.8325$)."
+    },
+    {
+      "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex\\main.tex",
+      "sha256": "b54c73d0b5a8ff45c5535fa49e664b135def7748f37d0e8fa13bddc532622058",
+      "line": 537,
+      "text": "Across budgets, the recorded MSA-DTI probe takes an average of 40.31--51.27~s, with mean peak GPU memory below 215~MB. These timings cover only the refreshed-response probe segments for feasible candidates. In a separate live selection benchmark on the same 12 cases using an RTX 3060 Laptop GPU after loading and warm-up, MSA-DTI and Full-Val average 109.81~s and 41.32~s per case, respectively, with full-bank computations shared across the three budgets. On the same selected architectures, structure-preserving adaptation takes 8.02~s, compared with 2.21~s for standard fine-tuning. Mean inference latency for one input window was $9.918$~ms on the GPU and $1.605$~ms on the CPU, compared with $9.832$~ms and $1.621$~ms for standard fine-tuning. The additional selection and adaptation computation is incurred during instantiation, while parameter counts and estimated operation counts remain unchanged during adaptation and the measured inference latencies remain close."
+    },
+    {
+      "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex\\supplementary.tex",
+      "sha256": "1efe3eee547afaeeac8aad4fc55d83d9ef6225dfe04f6de9c11f966f822c710b",
+      "line": 174,
+      "text": "On the 120 medium-budget Bitbrains E tasks, we also checked sensitivity to adaptation learning rate, prefix training budget, and validation-set size. In matched-learning-rate comparisons on the same selected architectures, full adaptation reduced mean MSE relative to standard fine-tuning by 12.97\\% at learning rate 0.01 and by 13.28\\% at 0.02. Using the full observed prefix for 50-step standard fine-tuning still yielded higher mean MSE than MSA-DTI, whereas a higher-budget multi-epoch Adam diagnostic lowered mean MSE by 7.23\\% while improving 33 of 120 tasks. Reducing the validation set at a fixed decision time to 300, 100, and 50 windows increased mean MSA-DTI MSE from 0.00387 to 0.01316, 0.06537, and 0.10847, driven primarily by high-loss tasks, indicating that output calibration benefits from an adequate validation history."
+    },
+    {
+      "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex\\supplementary.tex",
+      "sha256": "1efe3eee547afaeeac8aad4fc55d83d9ef6225dfe04f6de9c11f966f822c710b",
+      "line": 176,
+      "text": "Table~\\ref{tab:supp_hist_sensitivity} varies the size of the historical pool from group C. For pool sizes of 5, 10, and 15, entries give the mean and standard deviation over five random subsets. The zero-history control, Refreshed-Val, ranks feasible candidates by the refreshed linearized loss $J_c^{\\mathrm{lin}}(q)$. All variants use the same feasible sets and standard fine-tuning. With only five historical centers, combined risk rises to $0.9589\\pm 0.0047$ from $0.9554$ for Refreshed-Val. Using 10, 15, or 20 historical centers yields lower combined risk than Refreshed-Val, with the full pool attaining the lowest risk ($0.9391$). In a separate comparison on the same 720 deployments under standard fine-tuning, requiring a positive direct margin reduced risk by 1.07\\% relative to accepting every consensus proposal (95\\% CI [0.35\\%, 3.35\\%]). Of the 98 proposals rejected by this rule, 83 would have increased risk and 15 would have reduced it."
+    },
+    {
+      "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex\\supplementary.tex",
+      "sha256": "1efe3eee547afaeeac8aad4fc55d83d9ef6225dfe04f6de9c11f966f822c710b",
+      "line": 184,
+      "text": "Table~\\ref{tab:supp_routing_fidelity} compares routing fidelity across families (a) and alternative channel selection and reconstruction rules on 720 development deployments (b). Positive gains in Panel (b) indicate lower risk for MSA-DTI. For the combined confidence intervals in Panel (b), centers are resampled separately within each cohort, keeping the equal platform weights used in Table~\\ref{tab:supp_coupling}. Across all 1,082 rewritten backbone states, routing MSE is identically zero for MLP and TCN architectures and at most $2.93\\times 10^{-7}$ for GRU architectures using near-instantaneous gates. Native forward passes give a maximum absolute routing deviation of about $0.00156$ in CPU ratio units. All 408 deployed PyTorch checkpoints across Bitbrains E and Azure reproduce the sealed pre-evaluation predictions bit-for-bit ($\\Delta = 0.0$). In Panel (b), allowing single-channel routing reduces risk by 0.89\\% relative to output calibration alone (95\\% CI [0.32\\%, 1.40\\%]). The estimated reductions relative to channel selection by marginal variance and to the external bypass are 0.14\\% and 0.64\\%, respectively. The corresponding 95\\% intervals have lower bounds of $+0.004\\%$ and $-0.004\\%$ to three decimal places. The intervals for fixing the channel index to zero and omitting response reconstruction both include zero. On UFCG, single-channel routing lowered aggregate risk overall. At the project with a 413.8\\% pre-decision utilization peak, all six GRU deployments with routing had higher forecast errors than with output calibration alone, increasing mean MSE by 7.50\\%."
+    },
+    {
+      "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex\\supplementary.tex",
+      "sha256": "1efe3eee547afaeeac8aad4fc55d83d9ef6225dfe04f6de9c11f966f822c710b",
+      "line": 196,
+      "text": "On an RTX 3060 Laptop GPU, we timed live selection after loading and warm-up on the same 12 cases as in Table 3 (six Bitbrains E and six Azure cases). With full-bank computations shared across the three budgets, MSA-DTI and Full-Val took $109.81 \\pm 52.82$~s and $41.32 \\pm 6.48$~s, respectively. Zero-step-Val took $0.36 \\pm 0.16$~s with its 256-window scoring rule and $1.31 \\pm 0.32$~s with all validation windows. Each selector reproduced its 36 archived decisions. These measurements describe computation on this device. Table 3 of the main article reports the corresponding V100S timings under the recorded timing boundary."
+    }
+  ],
+  "scientific_metric_error": false,
+  "scope": "Existing saved results only. No fit, model forward pass, production import, data/TeX/baseline mutation or publication. Not an independent retraining and not a final release PASS."
+}

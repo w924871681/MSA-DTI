@@ -1,0 +1,52 @@
+{
+  "measurement_scope": "Fresh measurements on the current VM; historical hardware timings are not asserted identical",
+  "gpu": "Tesla V100S-PCIE-32GB",
+  "torch": "2.5.1+cu121",
+  "n_cases": 12,
+  "selection_by_budget": [
+    {
+      "budget": "loose",
+      "n_feasible": 19.0,
+      "zero_step_sec": 9.655099052625397,
+      "full_val_sec": 48.789698816215,
+      "ntk_p_sec": 18.118267041320603,
+      "r44_probe_sec": 50.18948641512543,
+      "r44_vram_mb": 214.65604654947916
+    },
+    {
+      "budget": "medium",
+      "n_feasible": 17.0,
+      "zero_step_sec": 9.640396503421167,
+      "full_val_sec": 48.47994835736851,
+      "ntk_p_sec": 18.022803271189332,
+      "r44_probe_sec": 49.949898501858115,
+      "r44_vram_mb": 156.51517740885416
+    },
+    {
+      "budget": "tight",
+      "n_feasible": 10.0,
+      "zero_step_sec": 7.470832229902347,
+      "full_val_sec": 33.60201008835187,
+      "ntk_p_sec": 14.068211049462358,
+      "r44_probe_sec": 39.51299436483532,
+      "r44_vram_mb": 124.38240559895833
+    }
+  ],
+  "instantiation_mean": {
+    "u50_sec": 2.1222578066711626,
+    "r64_adapt_sec": 6.23696486496677,
+    "r64_head_route_sec": 1.517341045041879,
+    "r64_total_sec": 7.754305910008649,
+    "u50_vram_mb": 102.4210205078125,
+    "r64_vram_mb": 106.56038411458333
+  },
+  "inference_mean": {
+    "u50_gpu_1win_ms": 9.648214428996047,
+    "r64_gpu_1win_ms": 9.643168778469166,
+    "u50_gpu_batch_ms_per_win": 0.49939503200827556,
+    "r64_gpu_batch_ms_per_win": 0.49939884769022075,
+    "u50_cpu_1win_ms": 1.5105147194117308,
+    "r64_cpu_1win_ms": 1.5050554259990652
+  },
+  "all_topologies_identical": true
+}

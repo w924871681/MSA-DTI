@@ -1,208 +1,74 @@
 # Final reproduction status
 
-Recorded: 2026-12-02T01:39:05+08:00. This report distinguishes fresh computation, reference replay,
-numerical agreement and archival integrity. No frozen result or scientific definition
-has been changed to make a comparison pass.
+Release label: **v1.1**. Recommended package: **MSA-DTI_final_reproduction**. Adopted baseline: `MSA-DTI_current_20261203_ba2411e4`. Originating invocation: `ba2411e46fd2416ab5e89abb571e784d`.
 
-**Computational coverage:** `COVERAGE_COMPLETE_NUMERICAL_DIFFERENCES_REMAIN`.
-**Strict outcome comparison:** `DIFFERENCES_REQUIRE_REVIEW` at unchanged rtol=1e-6,
-atol=1e-11. **Publication-display review:** `PUBLICATION_REVIEW_REQUIRED`.
-These are separate findings; completed training does not imply strict numerical equality.
-The contextual display review is `REVIEWED_DISPLAY_CONTEXT_WITH_AUXILIARY_ROUNDING_DIFFERENCE`: actual non-timing table/figure
-number sequences agree, while one auxiliary three-decimal rounding check remains different.
+`results/current/BASELINE_MANIFEST.json` has SHA-256 `b77ef3d9b6009f9ad7576cd6cc24ff579b6f2a04cbd049b4aada42539ec8c220`. Its status is `ADOPTED`; its original workflow status remains `COMPLETED_WITH_DIFFERENCES`, with historical strict comparison and historical publication review both false. Adoption does not rewrite those original outcomes.
 
-## Fully rerun — current-paper computation from fixed experimental inputs
+## Fully rerun from fixed experimental inputs
 
-An isolated Linux Python environment was installed on the VM without system-site-packages.
-The original Bitbrains archive was downloaded and SHA-verified. Source networks and
-current-paper baseline models were trained anew; final supplied checkpoints and archived
-predictions were not substituted for new training outputs. Frozen task schedules,
-normalization, role boundaries, representative indices/sample weights and Azure/UFCG
-carriers remain experimental inputs. C/D retain their original development roles.
+The complete public entry finished **50 of 50 ordered stages in one clean VM invocation**, with `clean_start=true`, `resume_requested=false`, and final exit **2**. Valid historical-difference reports were retained and the same invocation continued through figures and final coverage audit. This closes the earlier entry-point gap; it is not a claim that historical results match exactly.
 
-| Verified computation | Completed count |
+The executed environment was Linux/Python 3.12.3, PyTorch 2.5.1+cu121, cuBLAS 12.4.5.8, with four shared Tesla V100S-PCIE-32GB GPUs. Exact commands, loaded-runtime identities, per-stage logs and source/context hashes are retained. No exclusive-GPU timing claim is made.
+
+| Completed scope | Count |
 |---|---:|
-| fresh_source_models | 132 |
-| screening_A_tasks | 80 |
-| screening_B_tasks | 80 |
-| response_C_tasks | 80 |
-| response_D_tasks | 80 |
-| response_E_tasks | 120 |
-| response_azure_tasks | 120 |
-| response_ufcg_tasks | 48 |
-| nested_calibration_fits | 844 |
-| nas_meta_jobs | 4 |
-| nas_decisions | 1440 |
-| nas_decoded_source_models | 94 |
-| ptft_C_tasks | 80 |
-| reuse_aware_encoders | 4 |
-| pave_source_probes | 2 |
-| evaluation_tasks | 288 |
-| baseline_evaluation_tasks | 240 |
-| diagnostic_B_tasks | 120 |
-| diagnostic_A1_tasks | 120 |
-| diagnostic_A2_A3_A4_tasks | 120 |
-| routing_geometry_states | 1082 |
-| routing_deployed_instances | 408 |
-| timing_cases | 12 |
-| latency_architecture_device_cases | 76 |
-| regenerated_experimental_pdfs | 7 |
+| Fresh source models, 66 architectures × two horizons | 132 |
+| Screening A and B tasks | 80 each |
+| Response tasks C / D / E / Azure / UFCG | 80 / 80 / 120 / 120 / 48 |
+| Nested calibration fits | 844 |
+| NAS meta jobs / decisions / decoded source models | 4 / 1,440 / 94 |
+| PT-FT C tasks / Reuse-Aware encoders / PAVE source probes | 80 / 4 / 2 |
+| Main evaluation / baseline evaluation tasks | 288 / 240 |
+| Matched-LR diagnostic B tasks | 120 |
+| Validation-window diagnostic A1 tasks | 120 |
+| A2/A3/A4 diagnostic tasks | 120 |
+| Routing geometry states / deployed instances | 1,082 / 408 |
+| Full selection-timing cases / latency architecture-device cases | 12 / 76 |
+| Regenerated experimental PDFs | 7 |
 
-This includes all 66 source architectures at two horizons (50 epochs, 2,000 updates
-per model), NAS meta-training and decoded source training, A/B screening, all 448
-response tasks, nested calibration, current-paper baseline/target adaptation, the three
-120-task diagnostic groups, routing checks and new hardware measurements. The method
-definitions, budgets, seeds, normalization and CI procedures are unchanged.
+The source and integrity review rehashed 130 executed Python sources, 9,885 frozen files and the 11,101 original package members. Input roles, current-source context and recorded pre-future seals were checked. These are implemented audit checks, not a proof against every unimplemented leakage route. The original Bitbrains input SHA-256 is `11313f528a0cbcbe57e63162f8ae5a41a9c7e7c1a79872e294ff3c5bbaa2e671`.
 
-The production run used recorded stage queues executing the public modules, with
-original-contract repairs and dependent-stage restarts. It was not one uninterrupted
-successful invocation of `code/retrain_paper.py`. The public entry preserves nonzero
-comparison failures; see `FULL_RETRAINING.md` for explicit subsequent inspection stages.
-Actual commands, exit codes, source hashes and environment snapshots are under
-`audit/fresh_run/receipts/` and in the separate fresh-run evidence assets.
+Public records: `results/current/audit/workflow_summary.json`, `complete_run_audit.json`, `run_context.json`, and `audit/current_run/workflow_acceptance_review.json`. The independently indexed execution evidence retains the complete two generated scientific work trees and emitted models/predictions, as well as the relevant original failure and download-retry records. Archive/part/member integrity and publication verification have separate receipts; execution completion alone does not certify a backup.
 
-## Numerical comparison
+## Independent saved-result verification
 
-| Result file | Matched rows | Cells outside strict tolerance | Result |
-|---|---:|---:|---|
-| deployment_events_720.csv.gz | 720 | 857 | DIFFERENCES |
-| external_deployments.csv.gz | 144 | 0 | PASS |
-| coupling_matrix_risk.csv | 42 | 0 | PASS |
-| primary_baselines.csv | 21 | 0 | PASS |
-| same_bank_control.csv | 15 | 0 | PASS |
-| pairwise_comparisons.csv | 62 | 5 | DIFFERENCES |
-| unified_benchmark_summary.csv | 126 | 0 | PASS |
-| primary_task_scores.csv | 5040 | 180 | DIFFERENCES |
-| external_prospective_summary.csv | 33 | 0 | PASS |
-| A_TASK_RESULTS.csv.gz | 6120 | 18 | DIFFERENCES |
-| A_SUMMARY.csv | 98 | 0 | PASS |
-| B_TASK_RESULTS.csv | 120 | 0 | PASS |
-| B_PAIRED_COMPARISONS.csv | 8 | 0 | PASS |
-| D_UFCG_ROUTING.csv | 144 | 0 | PASS |
-| D_UFCG_ROUTING_SUMMARY.csv | 1 | 0 | PASS |
+`audit/current_run/independent_prediction_metrics.json` independently recomputes metrics from saved prediction arrays without calling production metric functions. All six prediction groups passed: core 288, all-bank 288, baseline 240, B 120, A1 120, and A2/A3/A4 120 tasks. All five summary groups passed: unified 150 rows (including 16 legitimate infeasible rows), external 33, B 6, A1 36 and A2/A3/A4 12. No metric discrepancies were found at rtol `1e-6`, atol `1e-11`. This is independent calculation, not another training experiment.
 
-Sensitivity JSON entries outside the same tolerance: **2**. Full values,
-coverage exclusions and examples are in `audit/fresh_run/comparison/`.
-Historical research variants absent from the current manuscript are not counted as
-rerun current-paper baselines. Shared-machine timings are newly measured, not matched
-to historical dedicated-device timings.
+`audit/current_run/current_vs_prior.json` compares this computation with the previous separately executed fresh run preserved in its immutable evidence archive. All 45 comparison groups have complete coverage; 150 scientific source/protocol files agree. Final selected parameters, outer/scored calibration outputs, deployment selections, raw/summarized evaluation metrics, diagnostics and publication data agree within tolerance.
 
-## Interpretation of retained differences
+The complete internal calibration-search group **does not match**: candidate enumeration, repairs, regions and related records differ, and differences are not exclusively metadata. Five internal TargetBlindPair/IsotropicPair subset winners contain 10 differing alpha/pair values. Other internal candidate alpha/ABC/stationary fields also differ. Those five branch winners do not change the final adopted four configurations, target choices or evaluated metrics. The full comparison remains `COMPARISON_COMPLETE_WITH_DIFFERENCES`. We do not claim every optimization trace is identical, nor that these checks constitute an independent implementation of the whole method.
 
-The original tolerance remains rtol=1e-6 and atol=1e-11. Completed computation,
-agreement with historical outcomes, publication presentation and archival integrity
-are separate findings. No reference outcome replaced a newly computed value.
+## Historical numerical agreement — differences retained
 
-- All 132 main source networks, 16 saved NAS meta-training states and 94 decoded
-  source models match their reference tensors. The 1,440 NAS choices, A55 winner
-  and 19-model bank, PT-FT A39 selection, 720 main final choices, 1,008 external
-  selector choices and 1,440 native/budget-filtered Reuse-Aware choices agree.
-  Source-C inference nevertheless retains 34 strict residuals among 1,520 scores
-  (maximum absolute difference 1.151218618e-8).
-- Complete learned-state identity does not hold for every auxiliary model.
-  Reuse-Aware selected epochs and NDCG values agree, but its H4/K20 encoder has
-  learned-weight differences reaching approximately 0.013 and a BatchNorm running
-  mean difference of approximately 3.802. These are not uniformly tiny tensor
-  changes. Its checked target choices agree. Two special PT57 source fits also
-  differ from the original tensors; the selected PT-FT A39 target metrics pass.
-- The core raw comparison covers 864 task/budget rows and 110,016 metric entries.
-  Its 600 strict residuals are all Standard FT, with maximum raw absolute
-  difference 2.202987670899063e-8. Other adaptation raw entries and all UFCG raw
-  entries pass. An isolated check verifies the 76 relevant historical adapted
-  states against their original transfer archive and reproduces all 600 old
-  metrics from those states within tolerance. Fresh-versus-historical state
-  differences reach 3.1813979148864746e-6. Those historical diagnostic states are
-  marked ARCHIVED_REFERENCE and never replace fresh production checkpoints.
-- All 84 effective k values agree. Sixteen fitted alpha values exceed strict
-  tolerance (maximum absolute difference 1.4109771e-6), as do 82 main margins
-  (maximum 4.0594892865e-6). Their checked final choices still agree. The main
-  primary-baseline, same-bank, unified, external and coupling summaries pass.
-  Detailed deployment/task records, five paired-summary cells and two sensitivity
-  values retain the differences counted in the report above.
-- The A diagnostic task table retains four MSE and 14 normalized-risk residuals.
-  Maximum raw MSE difference is 2.8012730000220865e-9. Absolute normalized-risk
-  differences are not uniformly negligible: their all-row maximum is about
-  0.0299694, and the strict test also depends on relative scale. All 98 A summary
-  rows, 120 B task rows, eight B paired rows, 144 UFCG routing rows and its one-row
-  summary pass. Missing historical MAE/Worst10 comparison cells are explicitly
-  excluded from agreement counts; this run's newly generated outputs are retained.
+The original strict comparison remains `DIFFERENCES_REQUIRE_REVIEW` at rtol `1e-6`, atol `1e-11`. Task scores, summary CSVs, diagnostic and sensitivity residuals remain available in `results/current/audit/comparison/published_comparison.json`; no thresholds or archived values were changed to force a pass.
 
-## Publication presentation review
+The original publication review remains `PUBLICATION_REVIEW_REQUIRED`. Its remaining display discrepancy is an Azure gain on a three-decimal rounding boundary: historical `29.103500846146023` versus current `29.103497939580148`. The review's 24 ranking checks and 62 compared groups retained their recorded directions, interval signs and center counts. This limited finding does not erase the full-precision differences or certify unexamined claims.
 
-All seven newly generated PDFs were visually inspected. The six non-timing
-figures have identical extracted printed-number sequences to the confirmed paper.
-The fourteen non-timing table inputs also have identical printed-number sequences
-after aligning fixed captions, placement and terminology with the confirmed
-manuscript. That presentation repair copied no numerical result cell. All other
-table text/values, all seven PDFs, the numerical-data receipt and the strict
-comparison were hash-checked or compared and remained unchanged. The original
-verbose-caption review and the failed punctuation export are preserved.
+The current manuscript was then reviewed against the adopted records: the corrected 151-item claim catalogue has 120 unchanged displays, 21 required value/context updates and 10 explicit manual items. The updates and manual wording decisions were integrated. In particular, validation-window sensitivity is attributed to the combined selection/adaptation process, and the unsupported standalone routing maximum-absolute-deviation figure was removed. Main conclusions were not strengthened to conceal residuals.
 
-All 24 matched method rankings agree. For all 62 paired comparisons, gain signs,
-center win/loss counts and CI zero-crossing classifications agree; the checked
-paired values also agree at two decimal places. One auxiliary three-decimal check
-crosses a rounding boundary: Azure gain for RGMS+SPA versus Full-val+StandardFT is
-29.103500846146023% historically and 29.103497939580148% in the new run. Both print
-as 29.10% at two decimals, but print as 29.104% and 29.103% at three decimals. Those
-three-decimal literals are absent from the manuscript TeX. This difference remains
-reported; the automated display status is still PUBLICATION_REVIEW_REQUIRED.
-The separate publication_context_review.json records the reviewed scope.
+Two apparent changes were audit-mapping errors, not experimental changes. The direct-margin CI retains its original 10,000 draws/seed 4319 and remains `1.07% [0.35%, 3.35%]`; 3.59 arose from incorrectly applying the different R117 main CI configuration. UFCG retains the mean per-deployment relative MSE increase `7.50%`; the pooled mean ratio is a different `7.45%` estimand. See `audit/current_run/audit_mapping_corrections.json` and `direct_margin_ci.json`. Earlier audit reports remain preserved.
 
-New timing tables, Figure S3 and its hardware paragraph describe the actual shared
-VM measurements. They are not expected to equal historical dedicated-device
-measurements. The author-confirmed manuscript retains its frozen scientific
-figures and values. Printed-value/ranking/interval checks are narrower than
-full-precision equality and do not constitute new independent scientific validation.
+## Replay verified and manuscript integration
 
-Original-contract port repairs restored the NAS/R06 backend and RNG progression,
-recorded LEAD cache-miss execution, R63 causal-input precision and sensitivity
-file order. Their earlier attempts and original sources are preserved. No frozen
-outcome, normalization, seed, method threshold or CI definition was changed to
-force agreement. The original duplicate A4 summary row is retained twice and
-explicitly paired by occurrence; unexpected or unequal duplicates still fail.
+The actual current-data rendering completed: all 26 numeric/derived-data checks passed (seven PDF number sequences, sixteen table/text sequences and three derived CSV hashes). All seven figures passed visual review; the vector PDFs have no embedded image objects. This current-data result is distinct from the earlier historical-fixture renderer test.
 
-## Replay verified — separate scope
+The article and supplement were integrated and recompiled successfully. Both have zero compilation errors, overfull boxes, undefined references and missing glyphs. The remaining warnings are disabled optional epstopdf shell escape and one underfull bibliography box. The CAS author information is retained. Public evidence: `audit/current_run/current_render_validation.json`, `current_render_visual_review.json`, `manuscript_integration.json`, `manuscript_compile.json`, and `manuscript_visual_review.json`.
 
-The earlier release's frozen-artifact checks remain recorded under `audit/public_run/`
-and `audit/previous_release_scope/`. They recompute cached-response selections, replay
-sealed A55 panels, check reference checkpoints/physical splits and execute bounded
-live adaptation fixtures. Those older checks are not relabeled as new source training.
-The A55 public helper resolves the hashed A-stage seal rather than the stale static
-A22 entry retained in historical evidence. Its threshold and 19-model bank are unchanged.
+Formal public CLI acceptance completed in an isolated VM integration directory. The default current-baseline `verify`, clean-output `all`, and explicit source-run comparator all exited 0. Current replay passed 26/26 checks (`CURRENT_REPLAY_CONSISTENCY_PASS`); the source-run comparison passed 18/18 (`SOURCE_RUN_CONSISTENCY_PASS`, `same_source_run`, independent=false). Both bind to the baseline manifest above and the recorded source invocation. The original source run and baseline remained unchanged. See `audit/current_run/current_replay_comparison.json`, `source_run_current_comparison.json` and `CURRENT_INTEGRATION_VALIDATION.json`.
+
+This CLI check used real copies of the original package files plus the exact current executable and baseline additions; it reused the tested VM numerical environment. Final documentation and newly compiled PDFs were integrated separately. Final full-ZIP extraction/integrity checks and anonymous-download checks are separate external acceptance steps; this CLI result does not certify a later asset upload.
+
+The comparator labels retain their distinct meanings: `CURRENT_REPLAY_CONSISTENCY_PASS` is figure/table regeneration from adopted records; `SOURCE_RUN_CONSISTENCY_PASS` compares the originating run to its copied baseline; `NEW_RUN_NUMERICAL_AGREEMENT` requires another completed invocation. A source-run check is not a second full retraining. The separate earlier fresh-run comparison supplies the cross-run evidence described above.
 
 ## Not run / not claimed
 
-- Provider-level re-ingestion of the original Azure and UFCG archives; the supplied
-  frozen carriers were used. Cross-platform regeneration of every representative
-  clustering assignment is not claimed; fixed indices/weights were reconstructed and checked.
-- Retraining historical exploratory baselines absent from the current article.
-- Exact equality of every learned tensor across Windows/RTX and Linux/V100 runtimes.
-- Exclusive-GPU timing equivalence, a fresh OS/driver installation, or validation on
-  all possible machines. A new isolated Python environment on the existing VM was tested.
-- New independent scientific validation, collection of new outcomes, or new conclusions.
-- Editable regeneration of Figures 1-4/S1; their author-confirmed final artwork is supplied.
+- Provider-level re-ingestion of original Azure/UFCG source archives; declared frozen carriers are used.
+- Re-clustering fixed representative-window indices/weights as newly acquired inputs. The short-validation diagnostic retains its own original live-clustering protocol.
+- Historical exploratory methods absent from the current article.
+- Fresh operating-system/driver installation, exclusive GPU timing or validation on every machine.
+- Exact equality of all tensors, search traces, timing measurements or PDF metadata across hardware/software.
+- Verified source export for every method diagram. Four original Draw.io files are recovered; Figure 3 has older wording and no confirmed Figure S1 Draw.io or complete final five-figure export chain is supplied.
+- Optimizer states or intermediate checkpoints never emitted by the original recipe.
+- Additional independent retraining merely from adoption, replay, packaging or manuscript consistency checks.
 
-## Environment, manuscript and preservation
-
-The run used Linux, Python 3.12.3, PyTorch 2.5.1+cu121, four shared V100S GPUs and
-explicitly hash-verified/preloaded cuBLAS 12.4.5.8. Numerical threads were fixed to one;
-deterministic/backend settings follow each original method. Exact distributions and
-loaded-library hashes are in the environment snapshots and `FULL_RETRAINING.md`.
-
-The author-confirmed manuscript retains its frozen scientific figures/tables. Its
-availability paragraph describes the fresh code and explicit status report. Main and
-supplementary PDFs compiled for three passes (19 and 11 pages), with no overfull hbox or
-unresolved references; the repaired first main page remained pixel-identical.
-Fresh experimental figures are validation outputs under `work/full_retraining/figures/`.
-
-The clean runnable package and the separate `MSA-DTI_fresh_run_evidence_partNN.zip`
-assets have distinct purposes. The evidence index records every part and member hash.
-The complete current generated work trees, actual emitted checkpoints/predictions,
-configuration, command logs and receipts are retained. This does not mean that optimizer
-states or every epoch checkpoint not emitted by an original recipe were retroactively saved.
-Failed and superseded attempts remain in the private complete run archive; their
-diagnostic/restart receipts are retained. Archived references never replace fresh outputs.
-
-Release version remains **v1.1**; source, assets and notes are refreshed together after
-verification. Publication/download receipts are stored outside the package to avoid
-self-referential hashes. Integrity verification alone is not scientific-equivalence evidence.
+Publication/anonymous-download acceptance is recorded **outside** the immutable packages, against their actual final checksums. This document records the provided content and completed local/VM evidence; it is not an upload receipt. No further full retraining is required merely to compile, replay, compare existing complete results or package the release.

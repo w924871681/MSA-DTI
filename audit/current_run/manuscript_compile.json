@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "status": "LATEX_COMPILE_CHECKS_PASS",
+  "started_utc": "2026-12-02T22:19:26.104045+00:00",
+  "source_directory": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex",
+  "baseline_directory": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\repository\\manuscript\\latex",
+  "output_directory": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02",
+  "script_sha256": "47352e466c6be0e1c920e98ca76d4447b5f00b6e46d0f32819e5f908a573c1b2",
+  "protected_prefixes": [
+    {
+      "file": "main.tex",
+      "boundary": "\\begin{abstract}",
+      "sha256": "38cb5cb6ef5ecb08494cf5d7b7341a4568311f8394318e13671d0bb1a688b9a8",
+      "unchanged": true
+    },
+    {
+      "file": "supplementary.tex",
+      "boundary": "\\section",
+      "sha256": "9549a97bee5eaa82163fdc8efe7ac5bea51ac2dcdbba3bf4f700f3c30522c290",
+      "unchanged": true
+    }
+  ],
+  "source_files_before": {
+    "cas-common.sty": {
+      "size": 76688,
+      "sha256": "e95a01f4b33531d01ade231669fcc1e42f52193dddcb22ead5b63240eb952f8f"
+    },
+    "cas-model2-names.bst": {
+      "size": 31802,
+      "sha256": "6f6204eb7670d762042ab363c2d05cf87196052bfbdf6dbee51a1327a8ce479a"
+    },
+    "cas-sc.cls": {
+      "size": 4410,
+      "sha256": "5030545ed09c770afa31004817bf8626ca7f311cf795e6c2825ecae113bb42e9"
+    },
+    "figures/fig1.pdf": {
+      "size": 35656,
+      "sha256": "234c0cf9ba23bace86a71494d702389f418bd0511a083db390912a117d9d3eb0"
+    },
+    "figures/fig10_external_adaptation.pdf": {
+      "size": 20356,
+      "sha256": "ec9cdbf087767562ef08d597ffd829392d202a3eb07d5608cf85c7f59ae7fb85"
+    },
+    "figures/fig2.pdf": {
+      "size": 33680,
+      "sha256": "5432a65ec6f06733f7ff6cea8a9848c3d42f74de0bf54110dd446e1063d6f3cb"
+    },
+    "figures/fig3.pdf": {
+      "size": 42534,
+      "sha256": "63a52bac58c31a09bf98d599aab6c02a57c1560a03c0d7f456c3352de5271834"
+    },
+    "figures/fig4.pdf": {
+      "size": 35340,
+      "sha256": "d38ad74af230a14abd764b4f9a62f69621e64ce36032660a262d0a3a8b13cd91"
+    },
+    "figures/fig5_overall_comparison.pdf": {
+      "size": 30652,
+      "sha256": "c11dd9901f42c64c43125d2e29533db294b2ead0092a3b1bec7077454a2e0a81"
+    },
+    "figures/fig6_paired_reliability.pdf": {
+      "size": 24607,
+      "sha256": "da06e2ecfdb0f1146c502598df54ca2c8fada6a1f85fb8eae4f52404cf381646"
+    },
+    "figures/fig7_robustness_forest.pdf": {
+      "size": 14626,
+      "sha256": "c62ec8aa45252e64e18448a37a6b023d56024d760afeeff771f4a5014f82122c"
+    },
+    "figures/fig8_budget_feasibility.pdf": {
+      "size": 1369334,
+      "sha256": "c52f10e17ad2f87287bcacde9adb16654d75ea27fe7d058be53795d7f2f1650c"
+    },
+    "figures/fig9_ablation_coupling.pdf": {
+      "size": 25600,
+      "sha256": "ac32a69eca3093358620a8d1ad559205f02ef6fe5ab1e711557caf01c6f960f7"
+    },
+    "figures/figS3.pdf": {
+      "size": 15986,
+      "sha256": "f6996dfe0c6e15c06efdc0b76aa455cc7ac497b38b31d9529cf044c5084281f7"
+    },
+    "figures/figS_bank.pdf": {
+      "size": 124098,
+      "sha256": "37fde1c5e8caa37847eb021a1adf28b34f47b3bc967e28b2680f5c877039fa90"
+    },
+    "main.pdf": {
+      "size": 854254,
+      "sha256": "b185cc2c40fa03bbaaf4ffae25793467b27c4be9ca18ce601da49281f4f716c9"
+    },
+    "main.tex": {
+      "size": 76555,
+      "sha256": "abcdd975a6ade81df78a1018786752395b5625cdad9a8c7cc6572d28c21dae41"
+    },
+    "supplementary.pdf": {
+      "size": 466146,
+      "sha256": "83cca0eec0cb32856f4b8aab1f8419595a4e00175d3dd3050bc976c23d745499"
+    },
+    "supplementary.tex": {
+      "size": 33237,
+      "sha256": "db8114555f2370b293582dd3543764a113eae473393220a434c5fa4bce2144b0"
+    },
+    "tables/art_table_supp_3budgets_azure.tex": {
+      "size": 2491,
+      "sha256": "d7df23b16b0f00816eb924da598c4b10c037816c5c662e683b0f1cfcdd5c4acb"
+    },
+    "tables/art_table_supp_3budgets_bitbrains.tex": {
+      "size": 2517,
+      "sha256": "009b668d3157a8b22e28e6231ac279744d3374db8fa2a4dbd8234b60622b43fe"
+    },
+    "tables/art_table_supp_7x6_coupling.tex": {
+      "size": 979,
+      "sha256": "ee802fae87b4db6dc2f1241aefba71da7e2c1e60ddbf02bd3dcdde0f6e7f5a9c"
+    },
+    "tables/art_table_supp_ablation_azure.tex": {
+      "size": 717,
+      "sha256": "16c9736d8ba84a1ad435d42fbcc1affa80f8e7fda473a058360322b62d21c177"
+    },
+    "tables/art_table_supp_hist_sensitivity.tex": {
+      "size": 882,
+      "sha256": "39b11b61ca943994d35c0c358986f31d9b0ae5bd95999088babd9b67871009dc"
+    },
+    "tables/art_table_supp_routing_fidelity.tex": {
+      "size": 1266,
+      "sha256": "0f78a5ab2def4768faf6a73239b3e8906809662c70d2680057c8d2333704abb9"
+    },
+    "tables/art_table_supp_single_cap.tex": {
+      "size": 1161,
+      "sha256": "b2e2774c51328ebfea06a7f1a3c67950ba326c71488a52929e39e5bae7d76e36"
+    },
+    "tables/art_table_supp_ufcg_selectors.tex": {
+      "size": 734,
+      "sha256": "2559a7b76dbd8266e404a6ba2e338ed998ff76a4b7fe3e4d7627142ee1bf686c"
+    },
+    "tables/sup_b_subsets_text.tex": {
+      "size": 351,
+      "sha256": "528039d03a3668773d5e82083f643f3bf37438aea866db2d266f8bc59545bfdd"
+    },
+    "tables/sup_bank.tex": {
+      "size": 1755,
+      "sha256": "61ebcd8e26159245dea3cb658ac6858436552dc69e1d90f82108eee42f452884"
+    },
+    "tables/sup_hardware_text.tex": {
+      "size": 486,
+      "sha256": "547259b23d67a28e793dcab4eeecfd423411a69ec7413d45d94f5e60b68444c5"
+    },
+    "tables/sup_windows.tex": {
+      "size": 565,
+      "sha256": "405a172d9c984459474492d273dbf931bd25894abb8739c417f5c49c9573d1f4"
+    },
+    "tables/table1_setup.tex": {
+      "size": 1055,
+      "sha256": "5494930a2e729664bdaa2739fe7a0c8fbb0f5c3ea7c9e785d710f204b1da43d0"
+    },
+    "tables/table2_baselines.tex": {
+      "size": 1345,
+      "sha256": "8e2fc173fa3d7dda523332a2d1590d1cac7877f70614ec4e42f584e739c952ad"
+    },
+    "tables/table4_feasibility_cost.tex": {
+      "size": 1343,
+      "sha256": "556972802391d33f616b94db530801c088f4122e0aa000afda5b8e2548670286"
+    },
+    "tables/table5_ablation.tex": {
+      "size": 720,
+      "sha256": "a6dfb71e93e54f5c40894212a7382b5ad9c4945f920c3fe46cf8ef970807c0a7"
+    },
+    "tables/table6_external.tex": {
+      "size": 1366,
+      "sha256": "4b5c7a7ff940ea4be1a6927a35dd07d199d6d4d43658375d2f331075cb94d853"
+    }
+  },
+  "commands": [
+    {
+      "document": "main",
+      "pass": 1,
+      "command": [
+        "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main",
+        "main.tex"
+      ],
+      "cwd": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex",
+      "returncode": 0,
+      "elapsed_seconds": 1.9680397000047378,
+      "stdout": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\pass_01.stdout.txt"
+    },
+    {
+      "document": "main",
+      "pass": 2,
+      "command": [
+        "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main",
+        "main.tex"
+      ],
+      "cwd": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex",
+      "returncode": 0,
+      "elapsed_seconds": 2.035756199999014,
+      "stdout": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\pass_02.stdout.txt"
+    },
+    {
+      "document": "main",
+      "pass": 3,
+      "command": [
+        "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main",
+        "main.tex"
+      ],
+      "cwd": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex",
+      "returncode": 0,
+      "elapsed_seconds": 2.150484100013273,
+      "stdout": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\pass_03.stdout.txt"
+    },
+    {
+      "document": "supplementary",
+      "pass": 1,
+      "command": [
+        "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary",
+        "supplementary.tex"
+      ],
+      "cwd": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex",
+      "returncode": 0,
+      "elapsed_seconds": 1.416636699985247,
+      "stdout": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\pass_01.stdout.txt"
+    },
+    {
+      "document": "supplementary",
+      "pass": 2,
+      "command": [
+        "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary",
+        "supplementary.tex"
+      ],
+      "cwd": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex",
+      "returncode": 0,
+      "elapsed_seconds": 1.3453727000160143,
+      "stdout": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\pass_02.stdout.txt"
+    }
+  ],
+  "documents": [
+    {
+      "document": "main",
+      "passes": 3,
+      "pdf": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\main.pdf",
+      "sha256": "99fc30497ddf69d8001bfb83e46ae45f2ef1c17187ff92abf11a663d069e96f0",
+      "pages": 19,
+      "unresolved_references": [],
+      "overfull_boxes": [],
+      "missing_glyphs": [],
+      "previews": [
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_01.png",
+          "sha256": "f1ee56194a923b01686e376206e8575d496bfaf5bfaeb9df78a50eae7d25ecb7",
+          "page": 1,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_02.png",
+          "sha256": "116a3b8e4784b9eabb621589028a4f2f7c9f3684b5b7cd39a436caf2f595c716",
+          "page": 2,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_03.png",
+          "sha256": "2ee12f5493a59255ec162bcddd3edbbaef8018e5ec8652a6dcd525baddf6cbbe",
+          "page": 3,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_04.png",
+          "sha256": "7b601b56066ac7c3a19087d63e434a811ce60d44c1cdeb69573bc8233cf13a80",
+          "page": 4,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_05.png",
+          "sha256": "efe5c9f00fb04fbab81a12c1e5c93b842977da2f52476dc4dbb933791d178348",
+          "page": 5,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_06.png",
+          "sha256": "d313888d5fa701ede14095d0ef547d3db14b1464a6faaefa4fe589d5a3fd929d",
+          "page": 6,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_07.png",
+          "sha256": "5cf54b194ebe6760f931f122d36a83d4f18c12904327e8d68f4d5d3d00a4877a",
+          "page": 7,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_08.png",
+          "sha256": "9d9027aa04232d4d11f6a26c0ede53b084217bb7daebc027d1bc1b75b1a9871f",
+          "page": 8,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_09.png",
+          "sha256": "785bb6a96238a6886d41a7fad87459ec0d0ccd87f128a29ca7df99e37a485539",
+          "page": 9,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_10.png",
+          "sha256": "8ed5a4947a3233c68e74e6cf0fd01f3af5612075f31d023666770712563ddbea",
+          "page": 10,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_11.png",
+          "sha256": "3b48297b385414bd5d989796439756316a3e924262f37b0d8408927269b6823b",
+          "page": 11,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_12.png",
+          "sha256": "d10469b44f86936939f3ba7928b71019bd251d47b523cd7cd01fa7b55c68f2c9",
+          "page": 12,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_13.png",
+          "sha256": "e9e109e154fdb3585967aff47320123f9506fb2d4f83eaf499136b8554538abf",
+          "page": 13,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_14.png",
+          "sha256": "8786b3f80516c77d679f496f5410f78e2b595a574f32baab424baf27a69c1519",
+          "page": 14,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_15.png",
+          "sha256": "5dcea88434c0767b7dd4754c8a7887b70927c4499dd1db4c2ba8df4b5103142b",
+          "page": 15,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_16.png",
+          "sha256": "b721a12176b6b9ac4f1a27b9cf6bcbd1ad9a98d344884bbd5ff340c4c1b7384f",
+          "page": 16,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_17.png",
+          "sha256": "28fa5dcf3b3af60265c4b1d47037f528330e84958cde245a15cae795354d1651",
+          "page": 17,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_18.png",
+          "sha256": "e666631eafc38f503e06de4b28da4026debb827e7ffb3def8cb134a834b48248",
+          "page": 18,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\main\\page_19.png",
+          "sha256": "a31373413be2e3027e4d5a9a30f5494d0ea9f0e4b69b41433561900dd5fd13ab",
+          "page": 19,
+          "width_pt": 544.2520141601562,
+          "height_pt": 742.677001953125
+        }
+      ]
+    },
+    {
+      "document": "supplementary",
+      "passes": 2,
+      "pdf": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\supplementary.pdf",
+      "sha256": "5b9c186cf98dc1fc8494eea9349aee097557fcb7c53664cdb7aed83263f42019",
+      "pages": 11,
+      "unresolved_references": [],
+      "overfull_boxes": [],
+      "missing_glyphs": [],
+      "previews": [
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_01.png",
+          "sha256": "baa1e1ceefcfb7506f489aacce702d6768a0b73d3b35a2c40bb550c36d05d0c6",
+          "page": 1,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_02.png",
+          "sha256": "5c07b66eda7be5423ee2173d7072afb5a507a753fd4b1b5281833a10efa8218b",
+          "page": 2,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_03.png",
+          "sha256": "5e7fa3930114610f157db232699d1e6336e2958cb3f1ad15c90e33f55d9bedb0",
+          "page": 3,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_04.png",
+          "sha256": "c700b63ab8f9bb2a6c810da53339cb92be3dba9d0ea341ba9fa7c5770edd0c5c",
+          "page": 4,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_05.png",
+          "sha256": "0efd78fdff9c36cddead1a057da87a845462a9c32e390aa4b4aa798091011ae6",
+          "page": 5,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_06.png",
+          "sha256": "940d32b1a01d2c0c3ee4baef60d231fe0e1e68315ef2bd440472ffe0c69c74d9",
+          "page": 6,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_07.png",
+          "sha256": "e311472fda48ef6d1a5d4b7d1736fa5f958fbfc11dafa476f074bebd84a4cf34",
+          "page": 7,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_08.png",
+          "sha256": "56277602f3f1762d7c9f94f663464f974e85eb9f4a5b9648f59aafe049a09504",
+          "page": 8,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_09.png",
+          "sha256": "56e0c62cec7205bee2a6dc22a9deddb388505fc70d4194a7d54077a8fc8b733d",
+          "page": 9,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_10.png",
+          "sha256": "c933fa85e9ac660c4bde04d4b33929e7d428142d6bb8dbe6e1676828f87b6899",
+          "page": 10,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "file": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\outputs\\manuscript_compile_20261203_attempt02\\supplementary\\page_11.png",
+          "sha256": "7a2346d390666fd94f6cc63f383a1b926560f7b291be7778aa174c666e843147",
+          "page": 11,
+          "width_pt": 595.2760009765625,
+          "height_pt": 841.8900146484375
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "visual_review": "PENDING_MANUAL_REVIEW",
+  "no_fixed_page_count": true,
+  "whole_first_page_pixel_equality_required": false,
+  "source_files_modified": false,
+  "training_performed": false,
+  "publication_performed": false,
+  "pdflatex_version": [
+    "MiKTeX-pdfTeX 4.23 (MiKTeX 25.12)",
+    "© 1982 D. E. Knuth, © 1996-2025 Hàn Thế Thành",
+    "TeX is a trademark of the American Mathematical Society.",
+    "using bzip2 version 1.0.8, 13-Jul-2019",
+    "compiled with curl version 8.4.0; using libcurl/8.4.0 Schannel",
+    "compiled with expat version 2.5; using expat_2.5.0",
+    "compiled with jpeg version 9.5",
+    "compiled with liblzma version 50040002; using 50040002",
+    "compiled with libpng version 1.6.44; using 1.6.44",
+    "compiled with libressl version LibreSSL 3.8.1; using LibreSSL 3.8.1",
+    "compiled with MiKTeX Application Framework version 4.8; using 4.8",
+    "compiled with MiKTeX Core version 4.24; using 4.24",
+    "compiled with MiKTeX Archive Extractor version 4.1; using 4.1",
+    "compiled with MiKTeX Package Manager version 4.10; using 4.10",
+    "compiled with uriparser version 0.9.7",
+    "compiled with xpdf version 4.04",
+    "compiled with zlib version 1.2.13; using 1.2.13"
+  ],
+  "pymupdf_version": "1.27.2.3",
+  "source_files_unchanged": true,
+  "baseline_files_unchanged": true,
+  "finished_utc": "2026-12-02T22:19:37.589560+00:00",
+  "exit_code": 0
+}

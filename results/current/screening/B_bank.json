@@ -1,0 +1,855 @@
+{
+  "reference": 55,
+  "counts": {
+    "0": {
+      "check_wins": 8,
+      "validation_wins": 6
+    },
+    "1": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "2": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "3": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "4": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "5": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "6": {
+      "check_wins": 8,
+      "validation_wins": 10
+    },
+    "7": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "8": {
+      "check_wins": 2,
+      "validation_wins": 2
+    },
+    "9": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "10": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "11": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "12": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "13": {
+      "check_wins": 2,
+      "validation_wins": 0
+    },
+    "14": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "15": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "16": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "17": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "18": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "19": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "20": {
+      "check_wins": 1,
+      "validation_wins": 0
+    },
+    "21": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "22": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "23": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "24": {
+      "check_wins": 1,
+      "validation_wins": 1
+    },
+    "25": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "26": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "27": {
+      "check_wins": 2,
+      "validation_wins": 0
+    },
+    "28": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "29": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "30": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "31": {
+      "check_wins": 0,
+      "validation_wins": 2
+    },
+    "32": {
+      "check_wins": 17,
+      "validation_wins": 15
+    },
+    "33": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "34": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "35": {
+      "check_wins": 8,
+      "validation_wins": 8
+    },
+    "36": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "37": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "38": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "39": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "40": {
+      "check_wins": 6,
+      "validation_wins": 6
+    },
+    "41": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "42": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "43": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "44": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "45": {
+      "check_wins": 6,
+      "validation_wins": 1
+    },
+    "46": {
+      "check_wins": 2,
+      "validation_wins": 3
+    },
+    "47": {
+      "check_wins": 2,
+      "validation_wins": 4
+    },
+    "48": {
+      "check_wins": 1,
+      "validation_wins": 1
+    },
+    "49": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "50": {
+      "check_wins": 0,
+      "validation_wins": 2
+    },
+    "51": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "52": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "53": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "54": {
+      "check_wins": 2,
+      "validation_wins": 4
+    },
+    "55": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "56": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "57": {
+      "check_wins": 0,
+      "validation_wins": 2
+    },
+    "58": {
+      "check_wins": 2,
+      "validation_wins": 0
+    },
+    "59": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "60": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "61": {
+      "check_wins": 1,
+      "validation_wins": 2
+    },
+    "62": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "63": {
+      "check_wins": 2,
+      "validation_wins": 2
+    },
+    "64": {
+      "check_wins": 0,
+      "validation_wins": 0
+    },
+    "65": {
+      "check_wins": 1,
+      "validation_wins": 1
+    }
+  },
+  "retained": [
+    0,
+    6,
+    8,
+    13,
+    27,
+    31,
+    32,
+    35,
+    40,
+    45,
+    46,
+    47,
+    50,
+    54,
+    55,
+    57,
+    58,
+    61,
+    63
+  ],
+  "threshold": 2,
+  "tasks": 80,
+  "rows": 3728,
+  "decisions": [
+    {
+      "slug": "vm22_H1_K10",
+      "best_check_challenger": 45,
+      "check_point": 45,
+      "best_validation_challenger": 6,
+      "validation_point": 6
+    },
+    {
+      "slug": "vm22_H1_K20",
+      "best_check_challenger": 45,
+      "check_point": 45,
+      "best_validation_challenger": 6,
+      "validation_point": 6
+    },
+    {
+      "slug": "vm22_H4_K10",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm22_H4_K20",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm71_H1_K10",
+      "best_check_challenger": 6,
+      "check_point": 6,
+      "best_validation_challenger": 6,
+      "validation_point": 6
+    },
+    {
+      "slug": "vm71_H1_K20",
+      "best_check_challenger": 6,
+      "check_point": 6,
+      "best_validation_challenger": 6,
+      "validation_point": 6
+    },
+    {
+      "slug": "vm71_H4_K10",
+      "best_check_challenger": 6,
+      "check_point": 6,
+      "best_validation_challenger": 6,
+      "validation_point": 6
+    },
+    {
+      "slug": "vm71_H4_K20",
+      "best_check_challenger": 6,
+      "check_point": 6,
+      "best_validation_challenger": 6,
+      "validation_point": 6
+    },
+    {
+      "slug": "vm127_H1_K10",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm127_H1_K20",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm127_H4_K10",
+      "best_check_challenger": 46,
+      "check_point": 46,
+      "best_validation_challenger": 46,
+      "validation_point": 46
+    },
+    {
+      "slug": "vm127_H4_K20",
+      "best_check_challenger": 46,
+      "check_point": 46,
+      "best_validation_challenger": 46,
+      "validation_point": 46
+    },
+    {
+      "slug": "vm147_H1_K10",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm147_H1_K20",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm147_H4_K10",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm147_H4_K20",
+      "best_check_challenger": 20,
+      "check_point": 20,
+      "best_validation_challenger": 61,
+      "validation_point": 61
+    },
+    {
+      "slug": "vm249_H1_K10",
+      "best_check_challenger": 62,
+      "check_point": null,
+      "best_validation_challenger": 64,
+      "validation_point": null
+    },
+    {
+      "slug": "vm249_H1_K20",
+      "best_check_challenger": 62,
+      "check_point": null,
+      "best_validation_challenger": 64,
+      "validation_point": null
+    },
+    {
+      "slug": "vm249_H4_K10",
+      "best_check_challenger": 35,
+      "check_point": 35,
+      "best_validation_challenger": 54,
+      "validation_point": 54
+    },
+    {
+      "slug": "vm249_H4_K20",
+      "best_check_challenger": 35,
+      "check_point": 35,
+      "best_validation_challenger": 54,
+      "validation_point": 54
+    },
+    {
+      "slug": "vm292_H1_K10",
+      "best_check_challenger": 27,
+      "check_point": 27,
+      "best_validation_challenger": 62,
+      "validation_point": null
+    },
+    {
+      "slug": "vm292_H1_K20",
+      "best_check_challenger": 27,
+      "check_point": 27,
+      "best_validation_challenger": 62,
+      "validation_point": null
+    },
+    {
+      "slug": "vm292_H4_K10",
+      "best_check_challenger": 54,
+      "check_point": 54,
+      "best_validation_challenger": 54,
+      "validation_point": 54
+    },
+    {
+      "slug": "vm292_H4_K20",
+      "best_check_challenger": 54,
+      "check_point": 54,
+      "best_validation_challenger": 54,
+      "validation_point": 54
+    },
+    {
+      "slug": "vm458_H1_K10",
+      "best_check_challenger": 8,
+      "check_point": 8,
+      "best_validation_challenger": 8,
+      "validation_point": 8
+    },
+    {
+      "slug": "vm458_H1_K20",
+      "best_check_challenger": 8,
+      "check_point": 8,
+      "best_validation_challenger": 8,
+      "validation_point": 8
+    },
+    {
+      "slug": "vm458_H4_K10",
+      "best_check_challenger": 0,
+      "check_point": 0,
+      "best_validation_challenger": 0,
+      "validation_point": 0
+    },
+    {
+      "slug": "vm458_H4_K20",
+      "best_check_challenger": 0,
+      "check_point": 0,
+      "best_validation_challenger": 0,
+      "validation_point": 0
+    },
+    {
+      "slug": "vm530_H1_K10",
+      "best_check_challenger": 6,
+      "check_point": 6,
+      "best_validation_challenger": 6,
+      "validation_point": 6
+    },
+    {
+      "slug": "vm530_H1_K20",
+      "best_check_challenger": 6,
+      "check_point": 6,
+      "best_validation_challenger": 6,
+      "validation_point": 6
+    },
+    {
+      "slug": "vm530_H4_K10",
+      "best_check_challenger": 0,
+      "check_point": 0,
+      "best_validation_challenger": 0,
+      "validation_point": 0
+    },
+    {
+      "slug": "vm530_H4_K20",
+      "best_check_challenger": 0,
+      "check_point": 0,
+      "best_validation_challenger": 0,
+      "validation_point": 0
+    },
+    {
+      "slug": "vm535_H1_K10",
+      "best_check_challenger": 40,
+      "check_point": 40,
+      "best_validation_challenger": 40,
+      "validation_point": 40
+    },
+    {
+      "slug": "vm535_H1_K20",
+      "best_check_challenger": 40,
+      "check_point": 40,
+      "best_validation_challenger": 40,
+      "validation_point": 40
+    },
+    {
+      "slug": "vm535_H4_K10",
+      "best_check_challenger": 65,
+      "check_point": 65,
+      "best_validation_challenger": 65,
+      "validation_point": 65
+    },
+    {
+      "slug": "vm535_H4_K20",
+      "best_check_challenger": 61,
+      "check_point": 61,
+      "best_validation_challenger": 61,
+      "validation_point": 61
+    },
+    {
+      "slug": "vm733_H1_K10",
+      "best_check_challenger": 6,
+      "check_point": 6,
+      "best_validation_challenger": 6,
+      "validation_point": 6
+    },
+    {
+      "slug": "vm733_H1_K20",
+      "best_check_challenger": 6,
+      "check_point": 6,
+      "best_validation_challenger": 6,
+      "validation_point": 6
+    },
+    {
+      "slug": "vm733_H4_K10",
+      "best_check_challenger": 0,
+      "check_point": 0,
+      "best_validation_challenger": 47,
+      "validation_point": 47
+    },
+    {
+      "slug": "vm733_H4_K20",
+      "best_check_challenger": 0,
+      "check_point": 0,
+      "best_validation_challenger": 47,
+      "validation_point": 47
+    },
+    {
+      "slug": "vm895_H1_K10",
+      "best_check_challenger": 58,
+      "check_point": 58,
+      "best_validation_challenger": 46,
+      "validation_point": 46
+    },
+    {
+      "slug": "vm895_H1_K20",
+      "best_check_challenger": 58,
+      "check_point": 58,
+      "best_validation_challenger": 45,
+      "validation_point": 45
+    },
+    {
+      "slug": "vm895_H4_K10",
+      "best_check_challenger": 48,
+      "check_point": 48,
+      "best_validation_challenger": 48,
+      "validation_point": 48
+    },
+    {
+      "slug": "vm895_H4_K20",
+      "best_check_challenger": 24,
+      "check_point": 24,
+      "best_validation_challenger": 24,
+      "validation_point": 24
+    },
+    {
+      "slug": "vm968_H1_K10",
+      "best_check_challenger": 13,
+      "check_point": 13,
+      "best_validation_challenger": 50,
+      "validation_point": 50
+    },
+    {
+      "slug": "vm968_H1_K20",
+      "best_check_challenger": 13,
+      "check_point": 13,
+      "best_validation_challenger": 50,
+      "validation_point": 50
+    },
+    {
+      "slug": "vm968_H4_K10",
+      "best_check_challenger": 0,
+      "check_point": 0,
+      "best_validation_challenger": 0,
+      "validation_point": 0
+    },
+    {
+      "slug": "vm968_H4_K20",
+      "best_check_challenger": 0,
+      "check_point": 0,
+      "best_validation_challenger": 0,
+      "validation_point": 0
+    },
+    {
+      "slug": "vm1015_H1_K10",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 31,
+      "validation_point": 31
+    },
+    {
+      "slug": "vm1015_H1_K20",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 31,
+      "validation_point": 31
+    },
+    {
+      "slug": "vm1015_H4_K10",
+      "best_check_challenger": 47,
+      "check_point": 47,
+      "best_validation_challenger": 47,
+      "validation_point": 47
+    },
+    {
+      "slug": "vm1015_H4_K20",
+      "best_check_challenger": 47,
+      "check_point": 47,
+      "best_validation_challenger": 47,
+      "validation_point": 47
+    },
+    {
+      "slug": "vm1041_H1_K10",
+      "best_check_challenger": 40,
+      "check_point": 40,
+      "best_validation_challenger": 40,
+      "validation_point": 40
+    },
+    {
+      "slug": "vm1041_H1_K20",
+      "best_check_challenger": 40,
+      "check_point": 40,
+      "best_validation_challenger": 40,
+      "validation_point": 40
+    },
+    {
+      "slug": "vm1041_H4_K10",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm1041_H4_K20",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm1046_H1_K10",
+      "best_check_challenger": 45,
+      "check_point": 45,
+      "best_validation_challenger": 57,
+      "validation_point": 57
+    },
+    {
+      "slug": "vm1046_H1_K20",
+      "best_check_challenger": 45,
+      "check_point": 45,
+      "best_validation_challenger": 57,
+      "validation_point": 57
+    },
+    {
+      "slug": "vm1046_H4_K10",
+      "best_check_challenger": 57,
+      "check_point": null,
+      "best_validation_challenger": 57,
+      "validation_point": null
+    },
+    {
+      "slug": "vm1046_H4_K20",
+      "best_check_challenger": 57,
+      "check_point": null,
+      "best_validation_challenger": 57,
+      "validation_point": null
+    },
+    {
+      "slug": "vm1149_H1_K10",
+      "best_check_challenger": 35,
+      "check_point": 35,
+      "best_validation_challenger": 35,
+      "validation_point": 35
+    },
+    {
+      "slug": "vm1149_H1_K20",
+      "best_check_challenger": 35,
+      "check_point": 35,
+      "best_validation_challenger": 35,
+      "validation_point": 35
+    },
+    {
+      "slug": "vm1149_H4_K10",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm1149_H4_K20",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm1171_H1_K10",
+      "best_check_challenger": 35,
+      "check_point": 35,
+      "best_validation_challenger": 35,
+      "validation_point": 35
+    },
+    {
+      "slug": "vm1171_H1_K20",
+      "best_check_challenger": 35,
+      "check_point": 35,
+      "best_validation_challenger": 35,
+      "validation_point": 35
+    },
+    {
+      "slug": "vm1171_H4_K10",
+      "best_check_challenger": 32,
+      "check_point": null,
+      "best_validation_challenger": 32,
+      "validation_point": null
+    },
+    {
+      "slug": "vm1171_H4_K20",
+      "best_check_challenger": 32,
+      "check_point": null,
+      "best_validation_challenger": 32,
+      "validation_point": null
+    },
+    {
+      "slug": "vm1172_H1_K10",
+      "best_check_challenger": 35,
+      "check_point": 35,
+      "best_validation_challenger": 35,
+      "validation_point": 35
+    },
+    {
+      "slug": "vm1172_H1_K20",
+      "best_check_challenger": 35,
+      "check_point": 35,
+      "best_validation_challenger": 35,
+      "validation_point": 35
+    },
+    {
+      "slug": "vm1172_H4_K10",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm1172_H4_K20",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm1204_H1_K10",
+      "best_check_challenger": 45,
+      "check_point": 45,
+      "best_validation_challenger": 35,
+      "validation_point": 35
+    },
+    {
+      "slug": "vm1204_H1_K20",
+      "best_check_challenger": 45,
+      "check_point": 45,
+      "best_validation_challenger": 35,
+      "validation_point": 35
+    },
+    {
+      "slug": "vm1204_H4_K10",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm1204_H4_K20",
+      "best_check_challenger": 32,
+      "check_point": 32,
+      "best_validation_challenger": 32,
+      "validation_point": 32
+    },
+    {
+      "slug": "vm1237_H1_K10",
+      "best_check_challenger": 40,
+      "check_point": 40,
+      "best_validation_challenger": 40,
+      "validation_point": 40
+    },
+    {
+      "slug": "vm1237_H1_K20",
+      "best_check_challenger": 40,
+      "check_point": 40,
+      "best_validation_challenger": 40,
+      "validation_point": 40
+    },
+    {
+      "slug": "vm1237_H4_K10",
+      "best_check_challenger": 63,
+      "check_point": 63,
+      "best_validation_challenger": 63,
+      "validation_point": 63
+    },
+    {
+      "slug": "vm1237_H4_K20",
+      "best_check_challenger": 63,
+      "check_point": 63,
+      "best_validation_challenger": 63,
+      "validation_point": 63
+    }
+  ]
+}

@@ -1,23 +1,23 @@
-# MSA-DTI final reproduction — v1.1 content refresh
+# MSA-DTI final reproduction — refreshed v1.1 content
 
-The version stays **v1.1**. This refresh adds the current-paper fresh training/evaluation
-workflow, its generated evidence and a documented pinned runtime. It supersedes the
-earlier replay-only status; previous v1.1 assets were backed up before replacement.
+The release identifier remains **v1.1**. This content refresh provides one recommended `MSA-DTI_final_reproduction` package with the current article/supplement, fixed inputs, complete public training/evaluation workflow, adopted current baseline, current vector replay and checksummed execution evidence.
 
-- Fresh computation: COVERAGE_COMPLETE_NUMERICAL_DIFFERENCES_REMAIN.
-- Strict numeric comparison: DIFFERENCES_REQUIRE_REVIEW (rtol=1e-6, atol=1e-11).
-- Publication-display review: PUBLICATION_REVIEW_REQUIRED.
-- Contextual review: actual non-timing table/figure number sequences match the manuscript;
-  one auxiliary three-decimal rounding boundary remains documented.
-- Scientific definitions/frozen manuscript results unchanged; detailed residuals and
-  unrerun input-preparation steps are disclosed in FINAL_REPRODUCTION_STATUS.md.
+The public total entry completed all 50 stages in one clean VM invocation (`ba2411e46fd2416ab5e89abb571e784d`). Valid historical comparison differences no longer prevent subsequent figures and coverage audits. The final original status remains `COMPLETED_WITH_DIFFERENCES`, exit 2; its strict numerical and historical display reports are retained unchanged.
 
-Download MSA-DTI_final_reproduction.zip for the clean runnable code, manuscript and
-fixed inputs; MSA-DTI_final_LaTeX.zip for the manuscript alone. Download the fresh-run
-evidence index and every listed part for the complete generated output trees. Verify
-SHA256SUMS.deliverables and use code/verify_fresh_run_evidence.py for member-level checks.
-Follow FULL_RETRAINING.md for fresh execution and the README's separate replay commands.
+The adopted baseline is `MSA-DTI_current_20261203_ba2411e4`. Independent saved-prediction calculations passed six task groups and five summary groups. Comparison with a separate earlier fresh computation found matching final choices, metrics and publication data within tolerance; internal calibration-search differences are disclosed. Formal current verify/replay/source-run comparison all exited 0; replay passed 26/26 and same-source-run comparison passed 18/18. Current replay and source-run consistency have separate labels and never count as another full retraining.
 
-Main and supplementary PDFs compile. The A55 public reference is repaired. No new
-research claim, universal hardware equivalence or unqualified bitwise retraining success
-is asserted. Keep provider citations and data licenses.
+The actual current renderer passed 26/26 numeric/derived-data checks and seven visual checks. The updated main article and supplement compile with no errors, overfull boxes, undefined references or missing glyphs. The manuscript uses reviewed current values and shared-machine timing; unsupported attribution/deviation wording was narrowed. Original statistical definitions are preserved, including the gate's 10,000/4319 CI and UFCG's per-deployment 7.50% estimand.
+
+Recommended assets:
+
+- `MSA-DTI_final_reproduction.zip`: clean runnable package and adopted publication records.
+- `MSA-DTI_final_LaTeX.zip`: integrated article/supplement project.
+- `main.pdf` and `supplementary.pdf`: compiled publication PDFs.
+- `MSA-DTI_FRESH_RUN_EVIDENCE_INDEX.json` and every listed independent ZIP part: complete emitted current execution evidence.
+- Release README, reproduction status, changes and deliverable checksums.
+
+Follow the README for `release_current/reproduce.py` and `FULL_RETRAINING.md` for a new fixed-input run followed by explicit `compare_current.py --mode run`. The public A55 helper remains bound to its sealed A-stage selection, using package-relative evidence. Frozen input data, scientific definitions and method thresholds were not changed.
+
+Provider-level Azure/UFCG acquisition, reclustering frozen representative inputs, exclusive-device timing, exact equality of every internal trace, and a verified final export chain for all method diagrams are outside the completed scope. Four original V3 Draw.io sources are provided with the Figure 3 wording distinction documented.
+
+Publication and anonymous-download receipts are separate final acceptance artifacts attached to the actual hashes after upload. No new release version is introduced and no earlier failed comparison is hidden or relabeled as a pass.

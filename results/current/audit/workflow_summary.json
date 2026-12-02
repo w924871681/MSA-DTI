@@ -1,0 +1,2630 @@
+{
+  "schema": 1,
+  "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+  "started": 1796183787.7203705,
+  "scope": "full_workflow",
+  "resume_requested": false,
+  "clean_start": true,
+  "planned_stages": [
+    "prepare",
+    "source_models",
+    "source_verify",
+    "nas_prepare",
+    "nas_meta",
+    "nas_search",
+    "nas_search_seal",
+    "nas_final_source",
+    "screen_A",
+    "screen_A_aggregate",
+    "screen_B",
+    "screen_B_aggregate",
+    "responses",
+    "nested_calibration",
+    "reuse_aware",
+    "pave_source",
+    "selection",
+    "sensitivity_selection",
+    "sensitivity_seal",
+    "core_prefix",
+    "core_seal",
+    "core_future",
+    "all_bank_future",
+    "pt57_source",
+    "pt_C_selection",
+    "pt_C_summary",
+    "lead_scores",
+    "baseline_selection_seal",
+    "baseline_prefix",
+    "baseline_seal",
+    "baseline_future",
+    "routing_C_prefix",
+    "routing_reload",
+    "routing_summary",
+    "diagnostic_B_prefix",
+    "diagnostic_B_seal",
+    "diagnostic_B_future",
+    "diagnostic_A1_prefix",
+    "diagnostic_A1_seal",
+    "diagnostic_A1_future",
+    "diagnostic_A2_A3_A4_prefix",
+    "diagnostic_A2_A3_A4_seal",
+    "diagnostic_A2_A3_A4_future",
+    "timing",
+    "latency",
+    "aggregate",
+    "compare_published",
+    "figures",
+    "review_publication",
+    "audit_complete"
+  ],
+  "stages": [
+    {
+      "stage": "prepare",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/train.py",
+            "prepare",
+            "--bitbrains",
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/inputs/fastStorage.zip"
+          ],
+          "started": 1796183787.7215235,
+          "log": "work/full_retraining/run_logs/prepare_0.log",
+          "returncode": 0,
+          "ended": 1796183815.7232633
+        }
+      ],
+      "started": 1796183787.72092,
+      "ended": 1796183815.7232745,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "source_models",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/source_models.py",
+            "--worker",
+            "3"
+          ],
+          "started": 1796183815.726091,
+          "log": "work/full_retraining/run_logs/source_models_3.log",
+          "returncode": 0,
+          "ended": 1796187599.9399972
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/source_models.py",
+            "--worker",
+            "1"
+          ],
+          "started": 1796183815.7252321,
+          "log": "work/full_retraining/run_logs/source_models_1.log",
+          "returncode": 0,
+          "ended": 1796187667.943902
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/source_models.py",
+            "--worker",
+            "2"
+          ],
+          "started": 1796183815.7256505,
+          "log": "work/full_retraining/run_logs/source_models_2.log",
+          "returncode": 0,
+          "ended": 1796187821.9563074
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/source_models.py",
+            "--worker",
+            "0"
+          ],
+          "started": 1796183815.7247481,
+          "log": "work/full_retraining/run_logs/source_models_0.log",
+          "returncode": 0,
+          "ended": 1796187879.9597998
+        }
+      ],
+      "started": 1796183815.7241735,
+      "ended": 1796187879.959813,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "source_verify",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/source_models.py",
+            "--verify"
+          ],
+          "started": 1796187879.961469,
+          "log": "work/full_retraining/run_logs/source_verify_0.log",
+          "returncode": 0,
+          "ended": 1796187883.962089
+        }
+      ],
+      "started": 1796187879.9609544,
+      "ended": 1796187883.9621074,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "nas_prepare",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "-c",
+            "import sys;sys.path.insert(0,'code/full_retraining');import nas_runtime as n;n.prepare_raw();n.prepare()"
+          ],
+          "started": 1796187883.9646018,
+          "log": "work/full_retraining/run_logs/nas_prepare_0.log",
+          "returncode": 0,
+          "ended": 1796187889.965119
+        }
+      ],
+      "started": 1796187883.9639654,
+      "ended": 1796187889.9651296,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "nas_meta",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_train.py",
+            "hmeta",
+            "--h",
+            "4"
+          ],
+          "started": 1796187889.9676707,
+          "log": "work/full_retraining/run_logs/nas_meta_2.log",
+          "returncode": 0,
+          "ended": 1796188117.9809985
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_train.py",
+            "hmeta",
+            "--h",
+            "1"
+          ],
+          "started": 1796187889.9668503,
+          "log": "work/full_retraining/run_logs/nas_meta_0.log",
+          "returncode": 0,
+          "ended": 1796188123.9814672
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_train.py",
+            "tnas",
+            "--h",
+            "4"
+          ],
+          "started": 1796187889.9680698,
+          "log": "work/full_retraining/run_logs/nas_meta_3.log",
+          "returncode": 0,
+          "ended": 1796191680.1834962
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_train.py",
+            "tnas",
+            "--h",
+            "1"
+          ],
+          "started": 1796187889.9672801,
+          "log": "work/full_retraining/run_logs/nas_meta_1.log",
+          "returncode": 0,
+          "ended": 1796191770.1885104
+        }
+      ],
+      "started": 1796187889.9663374,
+      "ended": 1796191770.1885312,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "nas_search",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_select.py",
+            "nas",
+            "--shard",
+            "0"
+          ],
+          "started": 1796191770.1907446,
+          "log": "work/full_retraining/run_logs/nas_search_0.log",
+          "returncode": 0,
+          "ended": 1796193044.2635236
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_select.py",
+            "nas",
+            "--shard",
+            "2"
+          ],
+          "started": 1796191770.1915693,
+          "log": "work/full_retraining/run_logs/nas_search_2.log",
+          "returncode": 0,
+          "ended": 1796193260.2756004
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_select.py",
+            "nas",
+            "--shard",
+            "1"
+          ],
+          "started": 1796191770.1911886,
+          "log": "work/full_retraining/run_logs/nas_search_1.log",
+          "returncode": 0,
+          "ended": 1796193330.2795992
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_select.py",
+            "nas",
+            "--shard",
+            "3"
+          ],
+          "started": 1796191770.1919806,
+          "log": "work/full_retraining/run_logs/nas_search_3.log",
+          "returncode": 0,
+          "ended": 1796193368.2818785
+        }
+      ],
+      "started": 1796191770.1902254,
+      "ended": 1796193368.2819054,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "nas_search_seal",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "-c",
+            "import sys;sys.path.insert(0,'code/full_retraining');import nas_runtime as n;rows=[];[rows.extend(n.read(p)['rows']) for p in sorted((n.O/'nas_cases').rglob('*.json'))];assert len(rows)==1440;n.b.seal(n.O/'nas_selections.json',rows)"
+          ],
+          "started": 1796193368.2841163,
+          "log": "work/full_retraining/run_logs/nas_search_seal_0.log",
+          "returncode": 0,
+          "ended": 1796193372.2844813
+        }
+      ],
+      "started": 1796193368.283619,
+      "ended": 1796193372.2844923,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "nas_final_source",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_train.py",
+            "final",
+            "--shard",
+            "3"
+          ],
+          "started": 1796193372.288005,
+          "log": "work/full_retraining/run_logs/nas_final_source_3.log",
+          "returncode": 0,
+          "ended": 1796196630.4685922
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_train.py",
+            "final",
+            "--shard",
+            "1"
+          ],
+          "started": 1796193372.2871373,
+          "log": "work/full_retraining/run_logs/nas_final_source_1.log",
+          "returncode": 0,
+          "ended": 1796197090.4936323
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_train.py",
+            "final",
+            "--shard",
+            "2"
+          ],
+          "started": 1796193372.2875562,
+          "log": "work/full_retraining/run_logs/nas_final_source_2.log",
+          "returncode": 0,
+          "ended": 1796199214.6123772
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_train.py",
+            "final",
+            "--shard",
+            "0"
+          ],
+          "started": 1796193372.2867267,
+          "log": "work/full_retraining/run_logs/nas_final_source_0.log",
+          "returncode": 0,
+          "ended": 1796199320.6179564
+        }
+      ],
+      "started": 1796193372.2862248,
+      "ended": 1796199320.617968,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "screen_A",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/screen.py",
+            "A",
+            "--workers",
+            "4",
+            "--worker",
+            "2"
+          ],
+          "started": 1796199320.6215074,
+          "log": "work/full_retraining/run_logs/screen_A_2.log",
+          "returncode": 0,
+          "ended": 1796202098.8145206
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/screen.py",
+            "A",
+            "--workers",
+            "4",
+            "--worker",
+            "0"
+          ],
+          "started": 1796199320.6205947,
+          "log": "work/full_retraining/run_logs/screen_A_0.log",
+          "returncode": 0,
+          "ended": 1796202186.8197417
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/screen.py",
+            "A",
+            "--workers",
+            "4",
+            "--worker",
+            "1"
+          ],
+          "started": 1796199320.6210284,
+          "log": "work/full_retraining/run_logs/screen_A_1.log",
+          "returncode": 0,
+          "ended": 1796202566.8416243
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/screen.py",
+            "A",
+            "--workers",
+            "4",
+            "--worker",
+            "3"
+          ],
+          "started": 1796199320.6220229,
+          "log": "work/full_retraining/run_logs/screen_A_3.log",
+          "returncode": 0,
+          "ended": 1796202626.8451087
+        }
+      ],
+      "started": 1796199320.6200716,
+      "ended": 1796202626.8451269,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "screen_A_aggregate",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/screen.py",
+            "A"
+          ],
+          "started": 1796202626.849576,
+          "log": "work/full_retraining/run_logs/screen_A_aggregate_0.log",
+          "returncode": 0,
+          "ended": 1796202630.8500104
+        }
+      ],
+      "started": 1796202626.8489585,
+      "ended": 1796202630.8500261,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "screen_B",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/screen.py",
+            "B",
+            "--workers",
+            "4",
+            "--worker",
+            "0"
+          ],
+          "started": 1796202630.8526444,
+          "log": "work/full_retraining/run_logs/screen_B_0.log",
+          "returncode": 0,
+          "ended": 1796204812.9850824
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/screen.py",
+            "B",
+            "--workers",
+            "4",
+            "--worker",
+            "2"
+          ],
+          "started": 1796202630.8534954,
+          "log": "work/full_retraining/run_logs/screen_B_2.log",
+          "returncode": 0,
+          "ended": 1796204842.9869242
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/screen.py",
+            "B",
+            "--workers",
+            "4",
+            "--worker",
+            "3"
+          ],
+          "started": 1796202630.8538954,
+          "log": "work/full_retraining/run_logs/screen_B_3.log",
+          "returncode": 0,
+          "ended": 1796205215.0068734
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/screen.py",
+            "B",
+            "--workers",
+            "4",
+            "--worker",
+            "1"
+          ],
+          "started": 1796202630.8530967,
+          "log": "work/full_retraining/run_logs/screen_B_1.log",
+          "returncode": 0,
+          "ended": 1796205335.0130782
+        }
+      ],
+      "started": 1796202630.852205,
+      "ended": 1796205335.0130873,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "screen_B_aggregate",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/screen.py",
+            "B"
+          ],
+          "started": 1796205335.0160773,
+          "log": "work/full_retraining/run_logs/screen_B_aggregate_0.log",
+          "returncode": 0,
+          "ended": 1796205339.0164871
+        }
+      ],
+      "started": 1796205335.0155237,
+      "ended": 1796205339.0165,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "responses",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/responses.py",
+            "--worker",
+            "0",
+            "--workers",
+            "8"
+          ],
+          "started": 1796205339.0225742,
+          "log": "work/full_retraining/run_logs/responses_0.log",
+          "returncode": 0,
+          "ended": 1796216407.748969
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/responses.py",
+            "--worker",
+            "1",
+            "--workers",
+            "8"
+          ],
+          "started": 1796205339.0231981,
+          "log": "work/full_retraining/run_logs/responses_1.log",
+          "returncode": 0,
+          "ended": 1796216421.750015
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/responses.py",
+            "--worker",
+            "2",
+            "--workers",
+            "8"
+          ],
+          "started": 1796205339.0238338,
+          "log": "work/full_retraining/run_logs/responses_2.log",
+          "returncode": 0,
+          "ended": 1796216659.7667773
+        },
+        {
+          "index": 5,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/responses.py",
+            "--worker",
+            "5",
+            "--workers",
+            "8"
+          ],
+          "started": 1796205339.0257363,
+          "log": "work/full_retraining/run_logs/responses_5.log",
+          "returncode": 0,
+          "ended": 1796216739.771898
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/responses.py",
+            "--worker",
+            "3",
+            "--workers",
+            "8"
+          ],
+          "started": 1796205339.0244646,
+          "log": "work/full_retraining/run_logs/responses_3.log",
+          "returncode": 0,
+          "ended": 1796216755.7729886
+        },
+        {
+          "index": 4,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/responses.py",
+            "--worker",
+            "4",
+            "--workers",
+            "8"
+          ],
+          "started": 1796205339.0251193,
+          "log": "work/full_retraining/run_logs/responses_4.log",
+          "returncode": 0,
+          "ended": 1796216973.7852745
+        },
+        {
+          "index": 6,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/responses.py",
+            "--worker",
+            "6",
+            "--workers",
+            "8"
+          ],
+          "started": 1796205339.0264237,
+          "log": "work/full_retraining/run_logs/responses_6.log",
+          "returncode": 0,
+          "ended": 1796217107.792646
+        },
+        {
+          "index": 7,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/responses.py",
+            "--worker",
+            "7",
+            "--workers",
+            "8"
+          ],
+          "started": 1796205339.0270786,
+          "log": "work/full_retraining/run_logs/responses_7.log",
+          "returncode": 0,
+          "ended": 1796217249.8006458
+        }
+      ],
+      "started": 1796205339.021954,
+      "ended": 1796217249.8006592,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "nested_calibration",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/calibration.py",
+            "--shard",
+            "3"
+          ],
+          "started": 1796217249.8053415,
+          "log": "work/full_retraining/run_logs/nested_calibration_3.log",
+          "returncode": 0,
+          "ended": 1796218263.8665502
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/calibration.py",
+            "--shard",
+            "0"
+          ],
+          "started": 1796217249.8040893,
+          "log": "work/full_retraining/run_logs/nested_calibration_0.log",
+          "returncode": 0,
+          "ended": 1796218329.869934
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/calibration.py",
+            "--shard",
+            "1"
+          ],
+          "started": 1796217249.804497,
+          "log": "work/full_retraining/run_logs/nested_calibration_1.log",
+          "returncode": 0,
+          "ended": 1796218371.8722503
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/calibration.py",
+            "--shard",
+            "2"
+          ],
+          "started": 1796217249.8049552,
+          "log": "work/full_retraining/run_logs/nested_calibration_2.log",
+          "returncode": 0,
+          "ended": 1796218405.8741333
+        }
+      ],
+      "started": 1796217249.803587,
+      "ended": 1796218405.8741443,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "reuse_aware",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "-c",
+            "import sys;sys.path.insert(0,'code/full_retraining');import ra;ra.prepare_fresh();ra.prefetch();ra.source_specs();ra.train()"
+          ],
+          "started": 1796218405.8776543,
+          "log": "work/full_retraining/run_logs/reuse_aware_0.log",
+          "returncode": 0,
+          "ended": 1796218497.8824515
+        }
+      ],
+      "started": 1796218405.8772645,
+      "ended": 1796218497.8824623,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "pave_source",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "-c",
+            "import sys;sys.path.insert(0,'code/full_retraining');import pave;pave.source();pave.pave_source()"
+          ],
+          "started": 1796218497.8860488,
+          "log": "work/full_retraining/run_logs/pave_source_0.log",
+          "returncode": 0,
+          "ended": 1796218573.8901372
+        }
+      ],
+      "started": 1796218497.8855538,
+      "ended": 1796218573.8901453,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "selection",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/select_core.py",
+            "--worker",
+            "0"
+          ],
+          "started": 1796218573.893927,
+          "log": "work/full_retraining/run_logs/selection_0.log",
+          "returncode": 0,
+          "ended": 1796218583.8960862
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/select_core.py",
+            "--worker",
+            "1"
+          ],
+          "started": 1796218573.8944516,
+          "log": "work/full_retraining/run_logs/selection_1.log",
+          "returncode": 0,
+          "ended": 1796218583.896117
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/select_core.py",
+            "--worker",
+            "2"
+          ],
+          "started": 1796218573.8949716,
+          "log": "work/full_retraining/run_logs/selection_2.log",
+          "returncode": 0,
+          "ended": 1796218583.8961422
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/select_core.py",
+            "--worker",
+            "3"
+          ],
+          "started": 1796218573.8954399,
+          "log": "work/full_retraining/run_logs/selection_3.log",
+          "returncode": 0,
+          "ended": 1796218583.8961632
+        }
+      ],
+      "started": 1796218573.8934011,
+      "ended": 1796218583.8961787,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "sensitivity_selection",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/sensitivity.py",
+            "--shard",
+            "0"
+          ],
+          "started": 1796218583.900137,
+          "log": "work/full_retraining/run_logs/sensitivity_selection_0.log",
+          "returncode": 0,
+          "ended": 1796218591.9021318
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/sensitivity.py",
+            "--shard",
+            "2"
+          ],
+          "started": 1796218583.901043,
+          "log": "work/full_retraining/run_logs/sensitivity_selection_2.log",
+          "returncode": 0,
+          "ended": 1796218591.9021904
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/sensitivity.py",
+            "--shard",
+            "3"
+          ],
+          "started": 1796218583.9014428,
+          "log": "work/full_retraining/run_logs/sensitivity_selection_3.log",
+          "returncode": 0,
+          "ended": 1796218591.9022336
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/sensitivity.py",
+            "--shard",
+            "1"
+          ],
+          "started": 1796218583.9005666,
+          "log": "work/full_retraining/run_logs/sensitivity_selection_1.log",
+          "returncode": 0,
+          "ended": 1796218593.9024374
+        }
+      ],
+      "started": 1796218583.8996406,
+      "ended": 1796218593.902447,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "sensitivity_seal",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/sensitivity.py",
+            "--seal"
+          ],
+          "started": 1796218593.9067836,
+          "log": "work/full_retraining/run_logs/sensitivity_seal_0.log",
+          "returncode": 0,
+          "ended": 1796218597.9071312
+        }
+      ],
+      "started": 1796218593.9062479,
+      "ended": 1796218597.907141,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "core_prefix",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_core.py",
+            "prefix",
+            "--worker",
+            "2"
+          ],
+          "started": 1796218597.9122624,
+          "log": "work/full_retraining/run_logs/core_prefix_2.log",
+          "returncode": 0,
+          "ended": 1796221110.055173
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_core.py",
+            "prefix",
+            "--worker",
+            "0"
+          ],
+          "started": 1796218597.911459,
+          "log": "work/full_retraining/run_logs/core_prefix_0.log",
+          "returncode": 0,
+          "ended": 1796221604.0821075
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_core.py",
+            "prefix",
+            "--worker",
+            "3"
+          ],
+          "started": 1796218597.9127424,
+          "log": "work/full_retraining/run_logs/core_prefix_3.log",
+          "returncode": 0,
+          "ended": 1796221686.0870378
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_core.py",
+            "prefix",
+            "--worker",
+            "1"
+          ],
+          "started": 1796218597.9118721,
+          "log": "work/full_retraining/run_logs/core_prefix_1.log",
+          "returncode": 0,
+          "ended": 1796221788.0924792
+        }
+      ],
+      "started": 1796218597.9109411,
+      "ended": 1796221788.0924888,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "core_seal",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_core.py",
+            "seal"
+          ],
+          "started": 1796221788.1000562,
+          "log": "work/full_retraining/run_logs/core_seal_0.log",
+          "returncode": 0,
+          "ended": 1796221792.1004777
+        }
+      ],
+      "started": 1796221788.09946,
+      "ended": 1796221792.100488,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "core_future",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_core.py",
+            "future",
+            "--worker",
+            "2"
+          ],
+          "started": 1796221792.1093712,
+          "log": "work/full_retraining/run_logs/core_future_2.log",
+          "returncode": 0,
+          "ended": 1796222618.1564753
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_core.py",
+            "future",
+            "--worker",
+            "3"
+          ],
+          "started": 1796221792.109951,
+          "log": "work/full_retraining/run_logs/core_future_3.log",
+          "returncode": 0,
+          "ended": 1796222670.159442
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_core.py",
+            "future",
+            "--worker",
+            "0"
+          ],
+          "started": 1796221792.108236,
+          "log": "work/full_retraining/run_logs/core_future_0.log",
+          "returncode": 0,
+          "ended": 1796222856.1731853
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_core.py",
+            "future",
+            "--worker",
+            "1"
+          ],
+          "started": 1796221792.1088133,
+          "log": "work/full_retraining/run_logs/core_future_1.log",
+          "returncode": 0,
+          "ended": 1796222882.1746142
+        }
+      ],
+      "started": 1796221792.107752,
+      "ended": 1796222882.1746235,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "all_bank_future",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_all_bank.py",
+            "--worker",
+            "2"
+          ],
+          "started": 1796222882.1805203,
+          "log": "work/full_retraining/run_logs/all_bank_future_2.log",
+          "returncode": 0,
+          "ended": 1796223206.198545
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_all_bank.py",
+            "--worker",
+            "0"
+          ],
+          "started": 1796222882.179594,
+          "log": "work/full_retraining/run_logs/all_bank_future_0.log",
+          "returncode": 0,
+          "ended": 1796223212.1990213
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_all_bank.py",
+            "--worker",
+            "3"
+          ],
+          "started": 1796222882.180918,
+          "log": "work/full_retraining/run_logs/all_bank_future_3.log",
+          "returncode": 0,
+          "ended": 1796223214.1992772
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_all_bank.py",
+            "--worker",
+            "1"
+          ],
+          "started": 1796222882.1800811,
+          "log": "work/full_retraining/run_logs/all_bank_future_1.log",
+          "returncode": 0,
+          "ended": 1796223232.2003422
+        }
+      ],
+      "started": 1796222882.1791153,
+      "ended": 1796223232.2003548,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "pt57_source",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/ptft.py",
+            "source"
+          ],
+          "started": 1796223232.2052443,
+          "log": "work/full_retraining/run_logs/pt57_source_0.log",
+          "returncode": 0,
+          "ended": 1796223528.2203615
+        }
+      ],
+      "started": 1796223232.204747,
+      "ended": 1796223528.2203777,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "pt_C_selection",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/ptft.py",
+            "select",
+            "--worker",
+            "2"
+          ],
+          "started": 1796223528.2301478,
+          "log": "work/full_retraining/run_logs/pt_C_selection_2.log",
+          "returncode": 0,
+          "ended": 1796226474.395091
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/ptft.py",
+            "select",
+            "--worker",
+            "0"
+          ],
+          "started": 1796223528.2289143,
+          "log": "work/full_retraining/run_logs/pt_C_selection_0.log",
+          "returncode": 0,
+          "ended": 1796226658.4050567
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/ptft.py",
+            "select",
+            "--worker",
+            "3"
+          ],
+          "started": 1796223528.2306721,
+          "log": "work/full_retraining/run_logs/pt_C_selection_3.log",
+          "returncode": 0,
+          "ended": 1796226946.4232686
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/ptft.py",
+            "select",
+            "--worker",
+            "1"
+          ],
+          "started": 1796223528.2295034,
+          "log": "work/full_retraining/run_logs/pt_C_selection_1.log",
+          "returncode": 0,
+          "ended": 1796226966.4244895
+        }
+      ],
+      "started": 1796223528.2283149,
+      "ended": 1796226966.4245012,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "pt_C_summary",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/ptft.py",
+            "summarize"
+          ],
+          "started": 1796226966.4297297,
+          "log": "work/full_retraining/run_logs/pt_C_summary_0.log",
+          "returncode": 0,
+          "ended": 1796226970.430145
+        }
+      ],
+      "started": 1796226966.4292262,
+      "ended": 1796226970.43016,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "lead_scores",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_select.py",
+            "lead",
+            "--shard",
+            "0"
+          ],
+          "started": 1796226970.4397974,
+          "log": "work/full_retraining/run_logs/lead_scores_0.log",
+          "returncode": 0,
+          "ended": 1796227760.4854093
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_select.py",
+            "lead",
+            "--shard",
+            "1"
+          ],
+          "started": 1796226970.4404635,
+          "log": "work/full_retraining/run_logs/lead_scores_1.log",
+          "returncode": 0,
+          "ended": 1796227760.4855387
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_select.py",
+            "lead",
+            "--shard",
+            "3"
+          ],
+          "started": 1796226970.4415672,
+          "log": "work/full_retraining/run_logs/lead_scores_3.log",
+          "returncode": 0,
+          "ended": 1796228718.5366733
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_select.py",
+            "lead",
+            "--shard",
+            "2"
+          ],
+          "started": 1796226970.4410503,
+          "log": "work/full_retraining/run_logs/lead_scores_2.log",
+          "returncode": 0,
+          "ended": 1796228814.5419295
+        }
+      ],
+      "started": 1796226970.439095,
+      "ended": 1796228814.5419412,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "baseline_selection_seal",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/nas_select.py",
+            "seal"
+          ],
+          "started": 1796228814.550759,
+          "log": "work/full_retraining/run_logs/baseline_selection_seal_0.log",
+          "returncode": 0,
+          "ended": 1796228838.55218
+        }
+      ],
+      "started": 1796228814.550172,
+      "ended": 1796228838.5521913,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "baseline_prefix",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_baselines.py",
+            "prefix",
+            "--worker",
+            "0"
+          ],
+          "started": 1796228838.557716,
+          "log": "work/full_retraining/run_logs/baseline_prefix_0.log",
+          "returncode": 0,
+          "ended": 1796229066.5738018
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_baselines.py",
+            "prefix",
+            "--worker",
+            "2"
+          ],
+          "started": 1796228838.5586214,
+          "log": "work/full_retraining/run_logs/baseline_prefix_2.log",
+          "returncode": 0,
+          "ended": 1796229096.5755565
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_baselines.py",
+            "prefix",
+            "--worker",
+            "1"
+          ],
+          "started": 1796228838.5581424,
+          "log": "work/full_retraining/run_logs/baseline_prefix_1.log",
+          "returncode": 0,
+          "ended": 1796229188.5804093
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_baselines.py",
+            "prefix",
+            "--worker",
+            "3"
+          ],
+          "started": 1796228838.5591154,
+          "log": "work/full_retraining/run_logs/baseline_prefix_3.log",
+          "returncode": 0,
+          "ended": 1796229266.584463
+        }
+      ],
+      "started": 1796228838.5571792,
+      "ended": 1796229266.584475,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "baseline_seal",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_baselines.py",
+            "seal"
+          ],
+          "started": 1796229266.5901701,
+          "log": "work/full_retraining/run_logs/baseline_seal_0.log",
+          "returncode": 0,
+          "ended": 1796229270.5905237
+        }
+      ],
+      "started": 1796229266.5897007,
+      "ended": 1796229270.5905414,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "baseline_future",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_baselines.py",
+            "future",
+            "--worker",
+            "0"
+          ],
+          "started": 1796229270.5963848,
+          "log": "work/full_retraining/run_logs/baseline_future_0.log",
+          "returncode": 0,
+          "ended": 1796229432.6064026
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_baselines.py",
+            "future",
+            "--worker",
+            "1"
+          ],
+          "started": 1796229270.5968268,
+          "log": "work/full_retraining/run_logs/baseline_future_1.log",
+          "returncode": 0,
+          "ended": 1796229446.6072679
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_baselines.py",
+            "future",
+            "--worker",
+            "2"
+          ],
+          "started": 1796229270.5972087,
+          "log": "work/full_retraining/run_logs/baseline_future_2.log",
+          "returncode": 0,
+          "ended": 1796229454.6078405
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/evaluate_baselines.py",
+            "future",
+            "--worker",
+            "3"
+          ],
+          "started": 1796229270.5975933,
+          "log": "work/full_retraining/run_logs/baseline_future_3.log",
+          "returncode": 0,
+          "ended": 1796229458.608205
+        }
+      ],
+      "started": 1796229270.5959067,
+      "ended": 1796229458.6082168,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "routing_C_prefix",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/routing_audit.py",
+            "prefix_C",
+            "--worker",
+            "0"
+          ],
+          "started": 1796229458.6142921,
+          "log": "work/full_retraining/run_logs/routing_C_prefix_0.log",
+          "returncode": 0,
+          "ended": 1796229596.6232874
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/routing_audit.py",
+            "prefix_C",
+            "--worker",
+            "1"
+          ],
+          "started": 1796229458.6147327,
+          "log": "work/full_retraining/run_logs/routing_C_prefix_1.log",
+          "returncode": 0,
+          "ended": 1796229614.6244586
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/routing_audit.py",
+            "prefix_C",
+            "--worker",
+            "2"
+          ],
+          "started": 1796229458.615163,
+          "log": "work/full_retraining/run_logs/routing_C_prefix_2.log",
+          "returncode": 0,
+          "ended": 1796229734.630836
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/routing_audit.py",
+            "prefix_C",
+            "--worker",
+            "3"
+          ],
+          "started": 1796229458.6155992,
+          "log": "work/full_retraining/run_logs/routing_C_prefix_3.log",
+          "returncode": 0,
+          "ended": 1796229788.6338966
+        }
+      ],
+      "started": 1796229458.6138206,
+      "ended": 1796229788.633908,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "routing_reload",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/routing_audit.py",
+            "reload",
+            "--worker",
+            "2"
+          ],
+          "started": 1796229788.645834,
+          "log": "work/full_retraining/run_logs/routing_reload_2.log",
+          "returncode": 0,
+          "ended": 1796229824.6485794
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/routing_audit.py",
+            "reload",
+            "--worker",
+            "1"
+          ],
+          "started": 1796229788.6451855,
+          "log": "work/full_retraining/run_logs/routing_reload_1.log",
+          "returncode": 0,
+          "ended": 1796229826.6488395
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/routing_audit.py",
+            "reload",
+            "--worker",
+            "3"
+          ],
+          "started": 1796229788.6463976,
+          "log": "work/full_retraining/run_logs/routing_reload_3.log",
+          "returncode": 0,
+          "ended": 1796229828.6490648
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/routing_audit.py",
+            "reload",
+            "--worker",
+            "0"
+          ],
+          "started": 1796229788.6446173,
+          "log": "work/full_retraining/run_logs/routing_reload_0.log",
+          "returncode": 0,
+          "ended": 1796229836.6496515
+        }
+      ],
+      "started": 1796229788.6440296,
+      "ended": 1796229836.6496673,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "routing_summary",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/routing_audit.py",
+            "summary"
+          ],
+          "started": 1796229836.6598523,
+          "log": "work/full_retraining/run_logs/routing_summary_0.log",
+          "returncode": 0,
+          "ended": 1796229840.6602285
+        }
+      ],
+      "started": 1796229836.6592648,
+      "ended": 1796229840.66024,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "diagnostic_B_prefix",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "B",
+            "prefix",
+            "--worker",
+            "2"
+          ],
+          "started": 1796229840.6676042,
+          "log": "work/full_retraining/run_logs/diagnostic_B_prefix_2.log",
+          "returncode": 0,
+          "ended": 1796230270.6913025
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "B",
+            "prefix",
+            "--worker",
+            "1"
+          ],
+          "started": 1796229840.6671257,
+          "log": "work/full_retraining/run_logs/diagnostic_B_prefix_1.log",
+          "returncode": 0,
+          "ended": 1796230278.6918564
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "B",
+            "prefix",
+            "--worker",
+            "3"
+          ],
+          "started": 1796229840.6680946,
+          "log": "work/full_retraining/run_logs/diagnostic_B_prefix_3.log",
+          "returncode": 0,
+          "ended": 1796230308.6935685
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "B",
+            "prefix",
+            "--worker",
+            "0"
+          ],
+          "started": 1796229840.6666174,
+          "log": "work/full_retraining/run_logs/diagnostic_B_prefix_0.log",
+          "returncode": 0,
+          "ended": 1796230332.6950586
+        }
+      ],
+      "started": 1796229840.6661315,
+      "ended": 1796230332.6950707,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "diagnostic_B_seal",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "B",
+            "seal"
+          ],
+          "started": 1796230332.7028275,
+          "log": "work/full_retraining/run_logs/diagnostic_B_seal_0.log",
+          "returncode": 0,
+          "ended": 1796230336.7032661
+        }
+      ],
+      "started": 1796230332.702232,
+      "ended": 1796230336.7032773,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "diagnostic_B_future",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "B",
+            "future",
+            "--worker",
+            "1"
+          ],
+          "started": 1796230336.7102826,
+          "log": "work/full_retraining/run_logs/diagnostic_B_future_1.log",
+          "returncode": 0,
+          "ended": 1796230368.7129211
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "B",
+            "future",
+            "--worker",
+            "2"
+          ],
+          "started": 1796230336.7106514,
+          "log": "work/full_retraining/run_logs/diagnostic_B_future_2.log",
+          "returncode": 0,
+          "ended": 1796230378.7135875
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "B",
+            "future",
+            "--worker",
+            "3"
+          ],
+          "started": 1796230336.7110798,
+          "log": "work/full_retraining/run_logs/diagnostic_B_future_3.log",
+          "returncode": 0,
+          "ended": 1796230378.7137306
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "B",
+            "future",
+            "--worker",
+            "0"
+          ],
+          "started": 1796230336.7098646,
+          "log": "work/full_retraining/run_logs/diagnostic_B_future_0.log",
+          "returncode": 0,
+          "ended": 1796230396.7148428
+        }
+      ],
+      "started": 1796230336.7093623,
+      "ended": 1796230396.7148554,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "diagnostic_A1_prefix",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A1",
+            "prefix",
+            "--worker",
+            "2"
+          ],
+          "started": 1796230396.722757,
+          "log": "work/full_retraining/run_logs/diagnostic_A1_prefix_2.log",
+          "returncode": 0,
+          "ended": 1796231244.7704132
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A1",
+            "prefix",
+            "--worker",
+            "0"
+          ],
+          "started": 1796230396.7219315,
+          "log": "work/full_retraining/run_logs/diagnostic_A1_prefix_0.log",
+          "returncode": 0,
+          "ended": 1796231298.773456
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A1",
+            "prefix",
+            "--worker",
+            "3"
+          ],
+          "started": 1796230396.7231433,
+          "log": "work/full_retraining/run_logs/diagnostic_A1_prefix_3.log",
+          "returncode": 0,
+          "ended": 1796231334.7755177
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A1",
+            "prefix",
+            "--worker",
+            "1"
+          ],
+          "started": 1796230396.7223427,
+          "log": "work/full_retraining/run_logs/diagnostic_A1_prefix_1.log",
+          "returncode": 0,
+          "ended": 1796231412.779696
+        }
+      ],
+      "started": 1796230396.721413,
+      "ended": 1796231412.7797089,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "diagnostic_A1_seal",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A1",
+            "seal"
+          ],
+          "started": 1796231412.786916,
+          "log": "work/full_retraining/run_logs/diagnostic_A1_seal_0.log",
+          "returncode": 0,
+          "ended": 1796231416.7872531
+        }
+      ],
+      "started": 1796231412.786395,
+      "ended": 1796231416.7872617,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "diagnostic_A1_future",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A1",
+            "future",
+            "--worker",
+            "2"
+          ],
+          "started": 1796231416.7959857,
+          "log": "work/full_retraining/run_logs/diagnostic_A1_future_2.log",
+          "returncode": 0,
+          "ended": 1796231494.8010461
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A1",
+            "future",
+            "--worker",
+            "3"
+          ],
+          "started": 1796231416.7965047,
+          "log": "work/full_retraining/run_logs/diagnostic_A1_future_3.log",
+          "returncode": 0,
+          "ended": 1796231500.8014827
+        },
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A1",
+            "future",
+            "--worker",
+            "1"
+          ],
+          "started": 1796231416.7954504,
+          "log": "work/full_retraining/run_logs/diagnostic_A1_future_1.log",
+          "returncode": 0,
+          "ended": 1796231528.8031137
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A1",
+            "future",
+            "--worker",
+            "0"
+          ],
+          "started": 1796231416.7950103,
+          "log": "work/full_retraining/run_logs/diagnostic_A1_future_0.log",
+          "returncode": 0,
+          "ended": 1796231546.8042772
+        }
+      ],
+      "started": 1796231416.7944582,
+      "ended": 1796231546.8042898,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "diagnostic_A2_A3_A4_prefix",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A2_A3_A4",
+            "prefix",
+            "--worker",
+            "1"
+          ],
+          "started": 1796231546.8121572,
+          "log": "work/full_retraining/run_logs/diagnostic_A2_A3_A4_prefix_1.log",
+          "returncode": 0,
+          "ended": 1796241119.378073
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A2_A3_A4",
+            "prefix",
+            "--worker",
+            "3"
+          ],
+          "started": 1796231546.8131413,
+          "log": "work/full_retraining/run_logs/diagnostic_A2_A3_A4_prefix_3.log",
+          "returncode": 0,
+          "ended": 1796241461.3958817
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A2_A3_A4",
+            "prefix",
+            "--worker",
+            "2"
+          ],
+          "started": 1796231546.8125584,
+          "log": "work/full_retraining/run_logs/diagnostic_A2_A3_A4_prefix_2.log",
+          "returncode": 0,
+          "ended": 1796241785.4122686
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A2_A3_A4",
+            "prefix",
+            "--worker",
+            "0"
+          ],
+          "started": 1796231546.8117554,
+          "log": "work/full_retraining/run_logs/diagnostic_A2_A3_A4_prefix_0.log",
+          "returncode": 0,
+          "ended": 1796242201.433376
+        }
+      ],
+      "started": 1796231546.811274,
+      "ended": 1796242201.43339,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "diagnostic_A2_A3_A4_seal",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A2_A3_A4",
+            "seal"
+          ],
+          "started": 1796242201.4461217,
+          "log": "work/full_retraining/run_logs/diagnostic_A2_A3_A4_seal_0.log",
+          "returncode": 0,
+          "ended": 1796242205.446508
+        }
+      ],
+      "started": 1796242201.44552,
+      "ended": 1796242205.446519,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "diagnostic_A2_A3_A4_future",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 1,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A2_A3_A4",
+            "future",
+            "--worker",
+            "1"
+          ],
+          "started": 1796242205.4544764,
+          "log": "work/full_retraining/run_logs/diagnostic_A2_A3_A4_future_1.log",
+          "returncode": 0,
+          "ended": 1796242369.4638093
+        },
+        {
+          "index": 2,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A2_A3_A4",
+            "future",
+            "--worker",
+            "2"
+          ],
+          "started": 1796242205.4548857,
+          "log": "work/full_retraining/run_logs/diagnostic_A2_A3_A4_future_2.log",
+          "returncode": 0,
+          "ended": 1796242371.4640481
+        },
+        {
+          "index": 3,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A2_A3_A4",
+            "future",
+            "--worker",
+            "3"
+          ],
+          "started": 1796242205.4552586,
+          "log": "work/full_retraining/run_logs/diagnostic_A2_A3_A4_future_3.log",
+          "returncode": 0,
+          "ended": 1796242373.4642947
+        },
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/diagnostics.py",
+            "A2_A3_A4",
+            "future",
+            "--worker",
+            "0"
+          ],
+          "started": 1796242205.4540813,
+          "log": "work/full_retraining/run_logs/diagnostic_A2_A3_A4_future_0.log",
+          "returncode": 0,
+          "ended": 1796242387.4651306
+        }
+      ],
+      "started": 1796242205.4536715,
+      "ended": 1796242387.4651396,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "timing",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/timing.py"
+          ],
+          "started": 1796242387.4727876,
+          "log": "work/full_retraining/run_logs/timing_0.log",
+          "returncode": 0,
+          "ended": 1796246727.6939936
+        }
+      ],
+      "started": 1796242387.472421,
+      "ended": 1796246727.694006,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "latency",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/latency.py"
+          ],
+          "started": 1796246727.704122,
+          "log": "work/full_retraining/run_logs/latency_0.log",
+          "returncode": 0,
+          "ended": 1796248805.811937
+        }
+      ],
+      "started": 1796246727.703645,
+      "ended": 1796248805.8119483,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "aggregate",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/aggregate.py"
+          ],
+          "started": 1796248805.8198526,
+          "log": "work/full_retraining/run_logs/aggregate_0.log",
+          "returncode": 0,
+          "ended": 1796248813.8204281
+        }
+      ],
+      "started": 1796248805.8194578,
+      "ended": 1796248813.8204386,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "compare_published",
+      "status": "DIFFERENCES_REQUIRE_REVIEW",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/compare_published.py"
+          ],
+          "started": 1796248813.8289332,
+          "log": "work/full_retraining/run_logs/compare_published_0.log",
+          "returncode": 2,
+          "ended": 1796248819.8294008
+        }
+      ],
+      "started": 1796248813.8284533,
+      "ended": 1796248819.8294091,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "report": {
+        "path": "comparison/published_comparison.json",
+        "sha256": "422508d91da1fb1861d4117b4fe66a4ad5ea2e6e1ea2a3e3403ab326a9133450",
+        "status": "DIFFERENCES_REQUIRE_REVIEW"
+      },
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "figures",
+      "status": "PASS",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/render_fresh.py"
+          ],
+          "started": 1796248819.841851,
+          "log": "work/full_retraining/run_logs/figures_0.log",
+          "returncode": 0,
+          "ended": 1796248855.8438218
+        }
+      ],
+      "started": 1796248819.8413942,
+      "ended": 1796248855.8438337,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "review_publication",
+      "status": "DIFFERENCES_REQUIRE_REVIEW",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/review_publication.py"
+          ],
+          "started": 1796248855.8521185,
+          "log": "work/full_retraining/run_logs/review_publication_0.log",
+          "returncode": 2,
+          "ended": 1796248859.8524747
+        }
+      ],
+      "started": 1796248855.8515954,
+      "ended": 1796248859.8524854,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "report": {
+        "path": "comparison/publication_display_review.json",
+        "sha256": "c347f3b9aa40c2b532d713669963c7a98c75daedcccd588a8d590175dcb8d4f2",
+        "status": "PUBLICATION_REVIEW_REQUIRED"
+      },
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    },
+    {
+      "stage": "audit_complete",
+      "status": "DIFFERENCES_REQUIRE_REVIEW",
+      "commands": [
+        {
+          "index": 0,
+          "command": [
+            "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python",
+            "-u",
+            "-B",
+            "code/full_retraining/audit_complete.py"
+          ],
+          "started": 1796248859.8657174,
+          "log": "work/full_retraining/run_logs/audit_complete_0.log",
+          "returncode": 2,
+          "ended": 1796248895.867675
+        }
+      ],
+      "started": 1796248859.865258,
+      "ended": 1796248895.8677056,
+      "invocation_id": "ba2411e46fd2416ab5e89abb571e784d",
+      "report": {
+        "path": "complete_run_audit.json",
+        "sha256": "38d2e99838c3458e60a553b8c9f1ac4bd9669f5453da9acdcd893b526ba7a0aa",
+        "status": "COVERAGE_COMPLETE_NUMERICAL_DIFFERENCES_REMAIN"
+      },
+      "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80"
+    }
+  ],
+  "context_sha256": "655c7fe7b5d0895265884587b3523c9252864b25aca68e40e89d7d1b57e8dc80",
+  "status": "COMPLETED_WITH_DIFFERENCES",
+  "execution_complete": true,
+  "strict_numeric_comparison_pass": false,
+  "publication_review_pass": false,
+  "exit_code": 2,
+  "current_stage": null,
+  "difference_stages": [
+    "compare_published",
+    "review_publication",
+    "audit_complete"
+  ],
+  "ended": 1796248895.9094129
+}

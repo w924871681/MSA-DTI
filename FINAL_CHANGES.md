@@ -1,30 +1,31 @@
-# Final changes
+# Final changes — v1.1 content refresh
 
-The release keeps the existing v1.1 identifier and the author-confirmed scientific
-manuscript. Prior release assets and the original frozen archives are preserved.
+The release number stays v1.1 and the recommended package stays `MSA-DTI_final_reproduction`. The current publication baseline is `MSA-DTI_current_20261203_ba2411e4`, originating from complete clean invocation `ba2411e46fd2416ab5e89abb571e784d`. Original frozen inputs, historical scientific results and unsuccessful comparison reports remain preserved.
 
-- Added the complete current-paper training/evaluation entry, pinned GPU environment,
-  verified provider downloader and recovered original numerical implementations.
-- Regenerated source models, current-paper baselines, screening, responses, calibration,
-  target predictions, diagnostics, statistics, experimental figures and hardware measurements.
-- Restored the original NAS target backend/RNG progression, LEAD's recorded cache-miss
-  execution branch, R63 causal-input precision (including its timing use), and the original
-  lexicographic sensitivity sampling order. These repair the ports to the original contracts;
-  seeds, hyperparameters, scientific definitions and frozen values were not changed.
-- Added strict comparisons, explicit residual diagnostics, separate printed-value/ranking/CI
-  review, complete coverage/hash auditing and independently verifiable evidence ZIP parts.
-- Aligned fixed table captions, placement and terminology with the confirmed manuscript.
-  Computed result cells and all seven fresh PDFs are unchanged. The auxiliary rounding
-  difference and the original failed presentation checks remain explicitly recorded.
-- Preserved nonzero failures and earlier attempts. Computational completion and numerical
-  equivalence remain separate; no failed strict comparison is relabeled as a pass.
-- Updated README/status/release notes and only the necessary Data Availability text.
-  Existing Figure 6 readability improvements, Figure 8/9 terminology/layout approvals and
-  the minimal CAS front-matter repair are retained. Article conclusions and statistics are unchanged.
-- Kept the repaired A55 public entry. Original stale A22 evidence bytes and historical
-  schema identifiers remain intact as provenance, not as active display labels.
+## Public computation and verification
 
-See FINAL_REPRODUCTION_STATUS.md for actual scope and remaining numerical differences.
-The SHA manifest covers shipped files; audit/FROZEN_INPUTS.json lists 9,885 immutable
-input/evidence files. Full raw historical caches are not all supplied; the separate
-fresh-run evidence assets contain this verification run's complete current output trees.
+- Completed all 50 ordered stages through the public total entry in one clean VM invocation, without claiming a second new full run for integration.
+- Fixed continuation after valid historical comparison differences: figures and audits execute, final exit 2 and original difference reports remain visible. Missing/malformed reports and operational failures still stop execution.
+- Added adopted-current manifest validation, current vector replay, and explicit comparison of another completed run. Source-run self-consistency and current replay are labeled separately from fresh training.
+- Retained the public A55 helper's sealed A-stage selection/checkpoint binding and relative package paths. Its screening comparator role does not reintroduce a fixed reference model into the proposed deployment selector.
+- Preserved fixed-input roles, source/backend/precision contracts, task seeds, normalization and comparison tolerances. Saved-prediction metrics independently passed all six task groups and five summary groups.
+- Compared the current and prior distinct fresh computations. Final choices/metrics/publication data agree within tolerance; internal calibration-search differences, including five ablation-subset winners, remain disclosed.
+
+## Current manuscript and artwork
+
+- Adopted reviewed current results, regenerated the seven experimental PDFs and corresponding tables, and integrated the final main and supplementary sources/PDFs.
+- Updated 21 registered value/context fields: three calibration alpha values and eighteen timing/hardware fields. Timing states the actual shared V100S environment and distinguishes response probing from full live selection.
+- Kept the original direct-margin CI `1.07% [0.35%, 3.35%]` after correcting the audit's mistakenly substituted bootstrap procedure. Kept UFCG `7.50%` and clarified the original mean-per-deployment estimand. These are audit-mapping corrections, not experimental result changes; original audit reports are retained.
+- Limited validation-history attribution to the complete selection/adaptation process; retained the high-loss-task description supported by the saved task contributions. Removed the unsupported standalone `0.00156` routing maximum-absolute-deviation claim without substituting a different metric.
+- Retained Figure 6 readability improvements, Figure 8 vector export/label spacing, Figure 9 “Backbone state selection”, final figure filenames and the minimal CAS front-matter repair. No new scientific threshold or method definition was introduced.
+- Recovered four original V3 Draw.io method sources. Figure 3's old wording is explicitly labeled and its historical PDF kept separately; no complete final Draw.io/Python export chain or Figure S1 editable source is claimed.
+- Main and supplementary compilation/visual review passed: zero errors, overfull boxes, undefined references or missing glyphs. Remaining benign warnings are recorded.
+
+## Packaging and documentation
+
+- Made `README.md` and `FINAL_RELEASE_README.md` identical and gave a single recommended current replay route, complete fixed-input retraining route, explicit current comparator, and separate historical regression route.
+- Removed stale claims that historical differences require manually launching figure stages. Distinguished completed computation, strict historical agreement, current replay, independent calculation and work not run.
+- Updated Data Availability toward the final package while retaining original provider citations and limits. Final upload and anonymous-download acceptance stays outside immutable ZIPs and is not inferred from local preparation.
+- Kept complete emitted current work trees in separately checksummed evidence parts, with an index and member verifier. The clean runnable package omits generated caches/work directories; necessary original inputs, provenance and failure records remain.
+
+`audit/current_run/ARTIFACT_INDEX.json` identifies the exact current reports and hashes. Other historical `audit/` folders are retained provenance and must not be read as current acceptance. Code/results/manuscript source changes are separately bound in the shipped manifest; the final local documentation-edit receipt records file hashes and preserved document backups.

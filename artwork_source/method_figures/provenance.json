@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "status": "READ_ONLY_SOURCE_IDENTITY_REVIEW",
+  "created_utc": "2026-12-02T21:45:31.296622+00:00",
+  "scope": "PDF/source byte identity, PDF page metadata and native Draw.io XML inspection; no rendering experiment/export, source edit, copying, adoption or publication",
+  "source_manifest": {
+    "path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\manifest.json",
+    "sha256": "1b65a19ca83887e588323133cfd474e0ac7ef7514da66a22ec7bf4a80774d719"
+  },
+  "figures": [
+    {
+      "figure": "fig1.pdf",
+      "current": {
+        "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex\\figures\\fig1.pdf",
+        "sha256": "234c0cf9ba23bace86a71494d702389f418bd0511a083db390912a117d9d3eb0",
+        "bytes": 35656,
+        "pages": 1,
+        "dimensions_mm": [
+          164.0,
+          94.0
+        ],
+        "creator": "Matplotlib v3.10.1, https://matplotlib.org",
+        "creationDate": "D:20261124111144Z",
+        "image_objects": 0,
+        "candidate_wording": []
+      },
+      "original_v3": {
+        "path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\v3_original\\pdf\\fig1.pdf",
+        "sha256": "234c0cf9ba23bace86a71494d702389f418bd0511a083db390912a117d9d3eb0",
+        "bytes": 35656,
+        "pages": 1,
+        "dimensions_mm": [
+          164.0,
+          94.0
+        ],
+        "creator": "Matplotlib v3.10.1, https://matplotlib.org",
+        "creationDate": "D:20261124111144Z",
+        "image_objects": 0,
+        "candidate_wording": []
+      },
+      "original_path_from_manifest": "C:\\Users\\92487\\Desktop\\期刊图\\MSA-DTI_figures_final\\fig1.pdf",
+      "source_manifest_status": "V3 original 2026-11-24",
+      "original_path_currently_exists": true,
+      "original_source_sha256_now": "234c0cf9ba23bace86a71494d702389f418bd0511a083db390912a117d9d3eb0",
+      "original_source_still_matches_export": true,
+      "current_matches_original_pdf_bytes": true,
+      "conclusion": "Current PDF is byte-identical to the original V3 PDF co-packaged with the recovered same-named Draw.io. The source-to-PDF export has not been executed or validated."
+    },
+    {
+      "figure": "fig2.pdf",
+      "current": {
+        "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex\\figures\\fig2.pdf",
+        "sha256": "5432a65ec6f06733f7ff6cea8a9848c3d42f74de0bf54110dd446e1063d6f3cb",
+        "bytes": 33680,
+        "pages": 1,
+        "dimensions_mm": [
+          164.0,
+          91.0
+        ],
+        "creator": "Matplotlib v3.10.1, https://matplotlib.org",
+        "creationDate": "D:20261124104348Z",
+        "image_objects": 0,
+        "candidate_wording": []
+      },
+      "original_v3": {
+        "path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\v3_original\\pdf\\fig2.pdf",
+        "sha256": "5432a65ec6f06733f7ff6cea8a9848c3d42f74de0bf54110dd446e1063d6f3cb",
+        "bytes": 33680,
+        "pages": 1,
+        "dimensions_mm": [
+          164.0,
+          91.0
+        ],
+        "creator": "Matplotlib v3.10.1, https://matplotlib.org",
+        "creationDate": "D:20261124104348Z",
+        "image_objects": 0,
+        "candidate_wording": []
+      },
+      "original_path_from_manifest": "C:\\Users\\92487\\Desktop\\期刊图\\MSA-DTI_figures_final\\fig2.pdf",
+      "source_manifest_status": "V3 original 2026-11-24",
+      "original_path_currently_exists": true,
+      "original_source_sha256_now": "5432a65ec6f06733f7ff6cea8a9848c3d42f74de0bf54110dd446e1063d6f3cb",
+      "original_source_still_matches_export": true,
+      "current_matches_original_pdf_bytes": true,
+      "conclusion": "Current PDF is byte-identical to the original V3 PDF co-packaged with the recovered same-named Draw.io. The source-to-PDF export has not been executed or validated."
+    },
+    {
+      "figure": "fig3.pdf",
+      "current": {
+        "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex\\figures\\fig3.pdf",
+        "sha256": "63a52bac58c31a09bf98d599aab6c02a57c1560a03c0d7f456c3352de5271834",
+        "bytes": 42534,
+        "pages": 1,
+        "dimensions_mm": [
+          164.0,
+          68.0
+        ],
+        "creator": "Matplotlib v3.10.1, https://matplotlib.org",
+        "creationDate": "D:20261124111145Z",
+        "image_objects": 0,
+        "candidate_wording": [
+          "Candidate Models"
+        ]
+      },
+      "original_v3": {
+        "path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\v3_original\\pdf\\fig3.pdf",
+        "sha256": "86f3d52c26a72d310038023df3c525248c8852b2a9283a90895355f78476d60b",
+        "bytes": 42534,
+        "pages": 1,
+        "dimensions_mm": [
+          164.0,
+          68.0
+        ],
+        "creator": "Matplotlib v3.10.1, https://matplotlib.org",
+        "creationDate": "D:20261124111145Z",
+        "image_objects": 0,
+        "candidate_wording": [
+          "Feasible Candidates"
+        ]
+      },
+      "original_path_from_manifest": "C:\\Users\\92487\\Desktop\\期刊图\\MSA-DTI_figures_final\\fig3.pdf",
+      "source_manifest_status": "V3 original 2026-11-24",
+      "original_path_currently_exists": true,
+      "original_source_sha256_now": "86f3d52c26a72d310038023df3c525248c8852b2a9283a90895355f78476d60b",
+      "original_source_still_matches_export": true,
+      "current_matches_original_pdf_bytes": false,
+      "submission_variant": {
+        "path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\submission_variant\\fig3.pdf",
+        "sha256": "63a52bac58c31a09bf98d599aab6c02a57c1560a03c0d7f456c3352de5271834",
+        "bytes": 42534,
+        "pages": 1,
+        "dimensions_mm": [
+          164.0,
+          68.0
+        ],
+        "creator": "Matplotlib v3.10.1, https://matplotlib.org",
+        "creationDate": "D:20261124111145Z",
+        "image_objects": 0,
+        "candidate_wording": [
+          "Candidate Models"
+        ]
+      },
+      "current_matches_submission_variant_bytes": true,
+      "conclusion": "Current PDF matches the later Candidate Models wording variant. Recovered original Draw.io says Feasible Candidates and is not an exact current source."
+    },
+    {
+      "figure": "fig4.pdf",
+      "current": {
+        "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex\\figures\\fig4.pdf",
+        "sha256": "d38ad74af230a14abd764b4f9a62f69621e64ce36032660a262d0a3a8b13cd91",
+        "bytes": 35340,
+        "pages": 1,
+        "dimensions_mm": [
+          164.0,
+          58.0
+        ],
+        "creator": "Matplotlib v3.10.1, https://matplotlib.org",
+        "creationDate": "D:20261124111146Z",
+        "image_objects": 0,
+        "candidate_wording": []
+      },
+      "original_v3": {
+        "path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\v3_original\\pdf\\fig4.pdf",
+        "sha256": "d38ad74af230a14abd764b4f9a62f69621e64ce36032660a262d0a3a8b13cd91",
+        "bytes": 35340,
+        "pages": 1,
+        "dimensions_mm": [
+          164.0,
+          58.0
+        ],
+        "creator": "Matplotlib v3.10.1, https://matplotlib.org",
+        "creationDate": "D:20261124111146Z",
+        "image_objects": 0,
+        "candidate_wording": []
+      },
+      "original_path_from_manifest": "C:\\Users\\92487\\Desktop\\期刊图\\MSA-DTI_figures_final\\fig4.pdf",
+      "source_manifest_status": "V3 original 2026-11-24",
+      "original_path_currently_exists": true,
+      "original_source_sha256_now": "d38ad74af230a14abd764b4f9a62f69621e64ce36032660a262d0a3a8b13cd91",
+      "original_source_still_matches_export": true,
+      "current_matches_original_pdf_bytes": true,
+      "conclusion": "Current PDF is byte-identical to the original V3 PDF co-packaged with the recovered same-named Draw.io. The source-to-PDF export has not been executed or validated."
+    },
+    {
+      "figure": "figS_bank.pdf",
+      "current": {
+        "path": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex\\figures\\figS_bank.pdf",
+        "sha256": "37fde1c5e8caa37847eb021a1adf28b34f47b3bc967e28b2680f5c877039fa90",
+        "bytes": 124098,
+        "pages": 1,
+        "dimensions_mm": [
+          164.595,
+          54.865
+        ],
+        "creator": "anonymous",
+        "creationDate": "D:20000101000000+00'00'",
+        "image_objects": 0,
+        "candidate_wording": []
+      },
+      "original_v3": {
+        "path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\v3_original\\pdf\\figS_bank.pdf",
+        "sha256": "37fde1c5e8caa37847eb021a1adf28b34f47b3bc967e28b2680f5c877039fa90",
+        "bytes": 124098,
+        "pages": 1,
+        "dimensions_mm": [
+          164.595,
+          54.865
+        ],
+        "creator": "anonymous",
+        "creationDate": "D:20000101000000+00'00'",
+        "image_objects": 0,
+        "candidate_wording": []
+      },
+      "original_path_from_manifest": "E:\\MSA-DTI\\work\\20261126_v1.1_正式发布_V3_4\\MSA-DTI-v1.1\\paper_figures\\reference\\figures\\figS_bank.pdf",
+      "source_manifest_status": "V3 final supplementary PDF",
+      "original_path_currently_exists": true,
+      "original_source_sha256_now": "37fde1c5e8caa37847eb021a1adf28b34f47b3bc967e28b2680f5c877039fa90",
+      "original_source_still_matches_export": true,
+      "current_matches_original_pdf_bytes": true,
+      "conclusion": "Current PDF matches the final V3 supplemental PDF exactly. No confirmed Draw.io; patch_fig3.py remains an unexecuted provenance candidate."
+    }
+  ],
+  "editable_sources": [
+    {
+      "file": "fig1.drawio",
+      "recovered_path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\v3_original\\editable\\fig1.drawio",
+      "original_path": "C:\\Users\\92487\\Desktop\\期刊图\\MSA-DTI_figures_final\\fig1.drawio",
+      "bytes": 79793,
+      "sha256": "6558b15128c5318f935e7e00cb1f2f6682489e00aa86151aabaa378cd25bb3ad",
+      "matches_existing_source_manifest": true,
+      "native_cells": 238,
+      "image_cells": 0,
+      "candidate_wording": [],
+      "current_corresponding_pdf": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex\\figures\\fig1.pdf",
+      "export_executed": false,
+      "exact_current_source_to_pdf_verified": false,
+      "original_path_currently_exists": true,
+      "original_source_sha256_now": "6558b15128c5318f935e7e00cb1f2f6682489e00aa86151aabaa378cd25bb3ad",
+      "original_source_still_matches_export": true
+    },
+    {
+      "file": "fig2.drawio",
+      "recovered_path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\v3_original\\editable\\fig2.drawio",
+      "original_path": "C:\\Users\\92487\\Desktop\\期刊图\\MSA-DTI_figures_final\\fig2.drawio",
+      "bytes": 117749,
+      "sha256": "5f586354a3b3f8804bd46eda6fca398ca1033865bfa1d62b8a870a55102c1aae",
+      "matches_existing_source_manifest": true,
+      "native_cells": 352,
+      "image_cells": 0,
+      "candidate_wording": [],
+      "current_corresponding_pdf": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex\\figures\\fig2.pdf",
+      "export_executed": false,
+      "exact_current_source_to_pdf_verified": false,
+      "original_path_currently_exists": true,
+      "original_source_sha256_now": "5f586354a3b3f8804bd46eda6fca398ca1033865bfa1d62b8a870a55102c1aae",
+      "original_source_still_matches_export": true
+    },
+    {
+      "file": "fig3.drawio",
+      "recovered_path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\v3_original\\editable\\fig3.drawio",
+      "original_path": "C:\\Users\\92487\\Desktop\\期刊图\\MSA-DTI_figures_final\\fig3.drawio",
+      "bytes": 80110,
+      "sha256": "6e116c005e00aceed410e174a73197511faa84743c6ef808ac39177c879d3177",
+      "matches_existing_source_manifest": true,
+      "native_cells": 242,
+      "image_cells": 0,
+      "candidate_wording": [
+        "Feasible Candidates"
+      ],
+      "current_corresponding_pdf": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex\\figures\\fig3.pdf",
+      "export_executed": false,
+      "exact_current_source_to_pdf_verified": false,
+      "original_path_currently_exists": true,
+      "original_source_sha256_now": "6e116c005e00aceed410e174a73197511faa84743c6ef808ac39177c879d3177",
+      "original_source_still_matches_export": true
+    },
+    {
+      "file": "fig4.drawio",
+      "recovered_path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\v3_original\\editable\\fig4.drawio",
+      "original_path": "C:\\Users\\92487\\Desktop\\期刊图\\MSA-DTI_figures_final\\fig4.drawio",
+      "bytes": 23557,
+      "sha256": "ce6ec35b92837e34a94e0bc46df87fa7ea25e3a48179e12e0ca74b576b0ce70c",
+      "matches_existing_source_manifest": true,
+      "native_cells": 71,
+      "image_cells": 0,
+      "candidate_wording": [],
+      "current_corresponding_pdf": "E:\\MSA-DTI\\work\\20261202_public_entry_clean_acceptance\\candidate_public\\manuscript\\latex\\figures\\fig4.pdf",
+      "export_executed": false,
+      "exact_current_source_to_pdf_verified": false,
+      "original_path_currently_exists": true,
+      "original_source_sha256_now": "ce6ec35b92837e34a94e0bc46df87fa7ea25e3a48179e12e0ca74b576b0ce70c",
+      "original_source_still_matches_export": true
+    }
+  ],
+  "source_archives": [
+    {
+      "path": "E:\\MSA-DTI\\work\\v3_method_figs_export\\v3_method_figs_sources.zip",
+      "exists": true,
+      "payload_extracted": false,
+      "bytes": 898013,
+      "sha256": "2af9cc47717bbf48daced9672581c133c7f4d1561c88d43cf1daedd925e41442"
+    },
+    {
+      "path": "C:\\Users\\92487\\Desktop\\期刊图\\MSA-DTI_figures_final.zip",
+      "exists": true,
+      "payload_extracted": false,
+      "bytes": 157718,
+      "sha256": "752cd39007277f9799b677832417c44f2eb0c76dac06360b4cfc14847f53608d"
+    }
+  ],
+  "limitations": [
+    "Same-package names and identical reference PDFs establish provenance association, not successful Draw.io export to the current PDF.",
+    "Original fig3.drawio has Feasible Candidates; current PDF has Candidate Models.",
+    "No figS_bank.drawio or fully verified final five-figure Python generation chain was found in the documented search.",
+    "Related Python/SVG files are earlier/unverified provenance; do not label or import all of them as current final generators."
+  ],
+  "recommended_minimum_inclusion": [
+    "Four original V3 Draw.io files with original hashes and explicit version labels.",
+    "Original V3 fig3.pdf retained separately from the current Candidate Models PDF.",
+    "A compact source provenance manifest with these exact relations and the untouched source archive identity."
+  ],
+  "protected_from_cleanup": [
+    "v3_original/editable/*.drawio",
+    "v3_method_figs_sources.zip and its checksum",
+    "manifest.json/csv and findings.json",
+    "Original Fig3 distinction and required source provenance"
+  ],
+  "current_candidate_modified": false,
+  "drawio_export_executed": false
+}

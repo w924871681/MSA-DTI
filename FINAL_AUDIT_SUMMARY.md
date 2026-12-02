@@ -1,15 +1,22 @@
 # Final audit summary
 
-- Fresh computational coverage: `COVERAGE_COMPLETE_NUMERICAL_DIFFERENCES_REMAIN`.
-- Strict numerical comparison: `DIFFERENCES_REQUIRE_REVIEW`; thresholds unchanged.
-- Printed values/rankings/interval review: `PUBLICATION_REVIEW_REQUIRED`.
-- Contextual review: `REVIEWED_DISPLAY_CONTEXT_WITH_AUXILIARY_ROUNDING_DIFFERENCE`; actual non-timing table/figure number
-  sequences agree, with the retained auxiliary three-decimal rounding difference.
-- Main/supplementary LaTeX: compiled, 19/11 pages, no overfull hbox or unresolved references.
-- Frozen scientific values and conclusions: preserved; new measurements remain separate.
-- A55 entry: hashed A-stage reference; historical A22 static bytes retained only as evidence.
-- Source/output backup and public evidence integrity: verify the final archive/index receipts.
-- Publication: retain tag v1.1, update its contents; final external receipts establish upload status.
+Current baseline: `MSA-DTI_current_20261203_ba2411e4`; source invocation: `ba2411e46fd2416ab5e89abb571e784d`; release: v1.1.
 
-Read FINAL_REPRODUCTION_STATUS.md for details and explicit limitations. This summary
-does not turn a failed strict comparison into a pass or claim universal reproducibility.
+| Check | Actual outcome and boundary |
+|---|---|
+| Complete fixed-input training/evaluation | 50/50 stages in one clean invocation; `COMPLETED_WITH_DIFFERENCES`, exit 2 |
+| Original source/input integrity | 130 Python sources, 9,885 frozen files and 11,101 original package members rehashed; recorded seals/context checked |
+| Independent saved-prediction metrics | All six prediction groups and five summary groups pass; no new training |
+| Distinct fresh-run stability | Final selections, metrics and publication data agree within tolerance; internal calibration-search differences remain |
+| Historical strict comparison | False / `DIFFERENCES_REQUIRE_REVIEW`; original records retained |
+| Historical display review | Original review-required status retained; one three-decimal Azure gain boundary; checked ordering/directions/CI signs/counts unchanged |
+| Current baseline | ADOPTED and bound by `results/current/BASELINE_MANIFEST.json` |
+| Actual current renderer | 26/26 numeric/derived-data checks and seven visual reviews pass |
+| Formal current CLI replay / source-run comparison | All three commands exit 0; replay 26/26 pass; source-run 18/18 pass, same invocation, independent=false |
+| Manuscript claims | 120 unchanged displays, 21 updates integrated, ten manual items assessed; unsupported wording removed/qualified |
+| Main/supplement | Compile and visual review pass; zero errors or overfull boxes |
+| Publication and anonymous downloads | Separate external receipts against final asset hashes; not certified by this internal summary |
+
+See `audit/current_run/ARTIFACT_INDEX.json`, [FINAL_REPRODUCTION_STATUS.md](FINAL_REPRODUCTION_STATUS.md) and the unmodified original reports under `results/current/audit/`. Source-run consistency is not independent retraining. Historical mismatches were not converted into passes by adopting current results.
+
+The direct-margin gate retains its original 10,000/4319 CI procedure and `[0.35%, 3.35%]`; UFCG retains the original mean per-deployment increase `7.50%`. Their earlier apparent changes were traced to audit mappings and corrected transparently. Provider-level Azure/UFCG ingestion, representative-input reclustering, exclusive hardware timing and complete method-artwork export are not claimed.

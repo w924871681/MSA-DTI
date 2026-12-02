@@ -1,0 +1,307 @@
+{
+  "status": "PASS_REQUIRES_VISUAL_REVIEW",
+  "no_training": true,
+  "final_current_adoption": false,
+  "fixture_status": "VALIDATION_READY",
+  "independent_reproduction_claimed": false,
+  "source_run_id": "ba2411e46fd2416ab5e89abb571e784d",
+  "checks": [
+    {
+      "file": "figures/fig5_overall_comparison.pdf",
+      "same": true,
+      "expected_count": 67,
+      "actual_count": 67
+    },
+    {
+      "file": "figures/fig6_paired_reliability.pdf",
+      "same": true,
+      "expected_count": 64,
+      "actual_count": 64
+    },
+    {
+      "file": "figures/fig7_robustness_forest.pdf",
+      "same": true,
+      "expected_count": 49,
+      "actual_count": 49
+    },
+    {
+      "file": "figures/fig8_budget_feasibility.pdf",
+      "same": true,
+      "expected_count": 47,
+      "actual_count": 47
+    },
+    {
+      "file": "figures/fig9_ablation_coupling.pdf",
+      "same": true,
+      "expected_count": 15,
+      "actual_count": 15
+    },
+    {
+      "file": "figures/fig10_external_adaptation.pdf",
+      "same": true,
+      "expected_count": 10,
+      "actual_count": 10
+    },
+    {
+      "file": "figures/figS3.pdf",
+      "same": true,
+      "expected_count": 39,
+      "actual_count": 39
+    },
+    {
+      "file": "tables/table1_setup.tex",
+      "same": true,
+      "expected_count": 28,
+      "actual_count": 28
+    },
+    {
+      "file": "tables/table2_baselines.tex",
+      "same": true,
+      "expected_count": 1,
+      "actual_count": 1
+    },
+    {
+      "file": "tables/table4_feasibility_cost.tex",
+      "same": true,
+      "expected_count": 44,
+      "actual_count": 44
+    },
+    {
+      "file": "tables/table5_ablation.tex",
+      "same": true,
+      "expected_count": 28,
+      "actual_count": 28
+    },
+    {
+      "file": "tables/table6_external.tex",
+      "same": true,
+      "expected_count": 70,
+      "actual_count": 70
+    },
+    {
+      "file": "tables/art_table_supp_3budgets_bitbrains.tex",
+      "same": true,
+      "expected_count": 181,
+      "actual_count": 181
+    },
+    {
+      "file": "tables/art_table_supp_3budgets_azure.tex",
+      "same": true,
+      "expected_count": 181,
+      "actual_count": 181
+    },
+    {
+      "file": "tables/art_table_supp_ablation_azure.tex",
+      "same": true,
+      "expected_count": 28,
+      "actual_count": 28
+    },
+    {
+      "file": "tables/art_table_supp_hist_sensitivity.tex",
+      "same": true,
+      "expected_count": 43,
+      "actual_count": 43
+    },
+    {
+      "file": "tables/art_table_supp_single_cap.tex",
+      "same": true,
+      "expected_count": 64,
+      "actual_count": 64
+    },
+    {
+      "file": "tables/art_table_supp_routing_fidelity.tex",
+      "same": true,
+      "expected_count": 55,
+      "actual_count": 55
+    },
+    {
+      "file": "tables/sup_bank.tex",
+      "same": true,
+      "expected_count": 201,
+      "actual_count": 201
+    },
+    {
+      "file": "tables/sup_b_subsets_text.tex",
+      "same": true,
+      "expected_count": 6,
+      "actual_count": 6
+    },
+    {
+      "file": "tables/art_table_supp_7x6_coupling.tex",
+      "same": true,
+      "expected_count": 43,
+      "actual_count": 43
+    },
+    {
+      "file": "tables/art_table_supp_ufcg_selectors.tex",
+      "same": true,
+      "expected_count": 29,
+      "actual_count": 29
+    },
+    {
+      "file": "tables/sup_hardware_text.tex",
+      "same": true,
+      "expected_count": 11,
+      "actual_count": 11
+    },
+    {
+      "file": "data/medium_errors_x1000.csv",
+      "same": true,
+      "expected_sha256": "48a2659d2b2b6a147c039e6f1472bb00d9b49b58d7ed61b202b1e8e07d57fd56",
+      "actual_sha256": "48a2659d2b2b6a147c039e6f1472bb00d9b49b58d7ed61b202b1e8e07d57fd56"
+    },
+    {
+      "file": "data/normalized_risk.csv",
+      "same": true,
+      "expected_sha256": "1911e9c9270c275225abd59a7bacb83842484fe0b50b1592717d6e243d2b2a30",
+      "actual_sha256": "1911e9c9270c275225abd59a7bacb83842484fe0b50b1592717d6e243d2b2a30"
+    },
+    {
+      "file": "data/adaptation_pairs.csv",
+      "same": true,
+      "expected_sha256": "69869ddbbd0d3a71aef3d7d239cff7e9bb08f21a96594244521ed231bca80aab",
+      "actual_sha256": "69869ddbbd0d3a71aef3d7d239cff7e9bb08f21a96594244521ed231bca80aab"
+    }
+  ],
+  "renderer_returncode": 0,
+  "original_inputs_unchanged": true,
+  "package_manifest_unchanged": true,
+  "package_plotting_sources_and_fonts_unchanged": true,
+  "reference_outputs_unchanged": true,
+  "workflow_unchanged": true,
+  "workflow_status": "COMPLETED_WITH_DIFFERENCES",
+  "reference_files": [
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/figures/fig5_overall_comparison.pdf",
+      "sha256": "c11dd9901f42c64c43125d2e29533db294b2ead0092a3b1bec7077454a2e0a81",
+      "size": 30652
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/figures/fig6_paired_reliability.pdf",
+      "sha256": "da06e2ecfdb0f1146c502598df54ca2c8fada6a1f85fb8eae4f52404cf381646",
+      "size": 24607
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/figures/fig7_robustness_forest.pdf",
+      "sha256": "c62ec8aa45252e64e18448a37a6b023d56024d760afeeff771f4a5014f82122c",
+      "size": 14626
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/figures/fig8_budget_feasibility.pdf",
+      "sha256": "76a5e42a83d6bca4d68bab89dec990d7cd8712baa7c07a539a0171575b4cb911",
+      "size": 144210
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/figures/fig9_ablation_coupling.pdf",
+      "sha256": "ac32a69eca3093358620a8d1ad559205f02ef6fe5ab1e711557caf01c6f960f7",
+      "size": 25600
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/figures/fig10_external_adaptation.pdf",
+      "sha256": "ec9cdbf087767562ef08d597ffd829392d202a3eb07d5608cf85c7f59ae7fb85",
+      "size": 20356
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/figures/figS3.pdf",
+      "sha256": "f6996dfe0c6e15c06efdc0b76aa455cc7ac497b38b31d9529cf044c5084281f7",
+      "size": 15986
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/table1_setup.tex",
+      "sha256": "5494930a2e729664bdaa2739fe7a0c8fbb0f5c3ea7c9e785d710f204b1da43d0",
+      "size": 1055
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/table2_baselines.tex",
+      "sha256": "8e2fc173fa3d7dda523332a2d1590d1cac7877f70614ec4e42f584e739c952ad",
+      "size": 1345
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/table4_feasibility_cost.tex",
+      "sha256": "556972802391d33f616b94db530801c088f4122e0aa000afda5b8e2548670286",
+      "size": 1343
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/table5_ablation.tex",
+      "sha256": "a6dfb71e93e54f5c40894212a7382b5ad9c4945f920c3fe46cf8ef970807c0a7",
+      "size": 720
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/table6_external.tex",
+      "sha256": "4b5c7a7ff940ea4be1a6927a35dd07d199d6d4d43658375d2f331075cb94d853",
+      "size": 1366
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/art_table_supp_3budgets_bitbrains.tex",
+      "sha256": "009b668d3157a8b22e28e6231ac279744d3374db8fa2a4dbd8234b60622b43fe",
+      "size": 2517
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/art_table_supp_3budgets_azure.tex",
+      "sha256": "d7df23b16b0f00816eb924da598c4b10c037816c5c662e683b0f1cfcdd5c4acb",
+      "size": 2491
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/art_table_supp_ablation_azure.tex",
+      "sha256": "16c9736d8ba84a1ad435d42fbcc1affa80f8e7fda473a058360322b62d21c177",
+      "size": 717
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/art_table_supp_hist_sensitivity.tex",
+      "sha256": "39b11b61ca943994d35c0c358986f31d9b0ae5bd95999088babd9b67871009dc",
+      "size": 882
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/art_table_supp_single_cap.tex",
+      "sha256": "b2e2774c51328ebfea06a7f1a3c67950ba326c71488a52929e39e5bae7d76e36",
+      "size": 1161
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/art_table_supp_routing_fidelity.tex",
+      "sha256": "0f78a5ab2def4768faf6a73239b3e8906809662c70d2680057c8d2333704abb9",
+      "size": 1266
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/sup_bank.tex",
+      "sha256": "61ebcd8e26159245dea3cb658ac6858436552dc69e1d90f82108eee42f452884",
+      "size": 1755
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/sup_b_subsets_text.tex",
+      "sha256": "528039d03a3668773d5e82083f643f3bf37438aea866db2d266f8bc59545bfdd",
+      "size": 351
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/art_table_supp_7x6_coupling.tex",
+      "sha256": "ee802fae87b4db6dc2f1241aefba71da7e2c1e60ddbf02bd3dcdde0f6e7f5a9c",
+      "size": 979
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/art_table_supp_ufcg_selectors.tex",
+      "sha256": "2559a7b76dbd8266e404a6ba2e338ed998ff76a4b7fe3e4d7627142ee1bf686c",
+      "size": 734
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/tables/sup_hardware_text.tex",
+      "sha256": "547259b23d67a28e793dcab4eeecfd423411a69ec7413d45d94f5e60b68444c5",
+      "size": 486
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/publication_data/medium_errors_x1000.csv",
+      "sha256": "48a2659d2b2b6a147c039e6f1472bb00d9b49b58d7ed61b202b1e8e07d57fd56",
+      "size": 1224
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/publication_data/normalized_risk.csv",
+      "sha256": "1911e9c9270c275225abd59a7bacb83842484fe0b50b1592717d6e243d2b2a30",
+      "size": 4745
+    },
+    {
+      "path": "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/MSA-DTI_final_reproduction/work/full_retraining/publication_data/adaptation_pairs.csv",
+      "sha256": "69869ddbbd0d3a71aef3d7d239cff7e9bb08f21a96594244521ed231bca80aab",
+      "size": 5258
+    }
+  ],
+  "time": 1796249388.3447933,
+  "elapsed_seconds": 20.168962717056274
+}

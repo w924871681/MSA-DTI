@@ -1,0 +1,48 @@
+\begin{table}[!htbp]
+\centering
+\supptablefont
+\setlength{\tabcolsep}{5pt}
+\caption{Performance and native feasibility across budgets on Azure.}
+\label{tab:supp_3budgets_azure}
+\begin{tabular}{l c rrrr}
+\toprule
+Method & Feas. & MSE & MAE & Worst-10\% & CVaR-10\% \\
+\midrule
+\multicolumn{6}{l}{\textbf{Tight Budget ($\le 1.5\times 10^6$ Ops, $\le 3\times 10^4$ Params, 10 feasible)}} \\
+\midrule
+PT-FT & 0/120 & N/F & N/F & N/F & N/F \\
+T-NAS & 60/120 & N/F & N/F & N/F & N/F \\
+H-Meta-NAS & 120/120 & 2.507 & 27.093 & 8.177 & 17.074 \\
+Reuse-Aware$^{\dagger}$ & 27/120 & 3.377 & 30.092 & 10.649 & 22.690 \\
+PAVE$^{\dagger}$ & 34/120 & 3.639 & 31.650 & 10.689 & 25.131 \\
+LEAD (Full-NTK)$^{\dagger}$ & 105/120 & 3.336 & 31.234 & 9.939 & 21.928 \\
+Zero-step-Val & 120/120 & 2.103 & 19.085 & 7.624 & 17.778 \\
+Full-Val & 120/120 & 1.854 & 17.705 & 7.109 & 15.528 \\
+\textbf{MSA-DTI (Ours)} & \textbf{120/120} & \textbf{1.267} & \textbf{10.890} & \textbf{6.478} & \textbf{11.229} \\
+\midrule
+\multicolumn{6}{l}{\textbf{Medium Budget ($\le 5.0\times 10^6$ Ops, $\le 10^5$ Params, 17 feasible)}} \\
+\midrule
+PT-FT & 120/120 & 2.438 & 22.532 & 8.861 & 19.497 \\
+T-NAS & 120/120 & 1.939 & 18.510 & 7.539 & 16.317 \\
+H-Meta-NAS & 120/120 & 2.321 & 23.195 & 8.142 & 17.981 \\
+Reuse-Aware$^{\dagger}$ & 102/120 & 3.042 & 28.245 & 10.643 & 22.168 \\
+PAVE$^{\dagger}$ & 87/120 & 3.225 & 30.526 & 10.671 & 23.406 \\
+LEAD (Full-NTK)$^{\dagger}$ & 112/120 & 3.407 & 31.552 & 10.443 & 22.375 \\
+Zero-step-Val & 120/120 & 3.585 & 19.064 & 14.348 & 33.021 \\
+Full-Val & 120/120 & 1.794 & 14.931 & 7.523 & 15.736 \\
+\textbf{MSA-DTI (Ours)} & \textbf{120/120} & \textbf{1.262} & \textbf{11.042} & \textbf{6.373} & \textbf{11.102} \\
+\midrule
+\multicolumn{6}{l}{\textbf{Loose Budget ($\le 20\times 10^6$ Ops, $\le 5\times 10^5$ Params, 19 feasible)}} \\
+\midrule
+PT-FT & 120/120 & 2.438 & 22.532 & 8.861 & 19.497 \\
+T-NAS & 120/120 & 1.939 & 18.510 & 7.539 & 16.317 \\
+H-Meta-NAS & 120/120 & 2.098 & 21.687 & 7.663 & 15.632 \\
+Reuse-Aware$^{\dagger}$ & 120/120 & 3.184 & 30.008 & 11.048 & 22.715 \\
+PAVE$^{\dagger}$ & 120/120 & 3.258 & 30.357 & 10.758 & 23.406 \\
+LEAD (Full-NTK)$^{\dagger}$ & 120/120 & 3.435 & 31.808 & 10.519 & 22.323 \\
+Zero-step-Val & 120/120 & 4.136 & 20.015 & 15.717 & 38.536 \\
+Full-Val & 120/120 & 1.779 & 15.055 & 7.512 & 15.601 \\
+\textbf{MSA-DTI (Ours)} & \textbf{120/120} & \textbf{1.294} & \textbf{11.223} & \textbf{6.383} & \textbf{11.425} \\
+\bottomrule
+\end{tabular}
+\end{table}

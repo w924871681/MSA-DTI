@@ -1,0 +1,33 @@
+{
+  "status": "READ_ONLY_HARD_GATE_AND_BINDING_CHECKS_PASS",
+  "source_run_id": "ba2411e46fd2416ab5e89abb571e784d",
+  "stage_count": 50,
+  "subprocess_count": 129,
+  "source_python_files_rehashed": 130,
+  "frozen_files_rehashed": 9885,
+  "package_members_rehashed": 11101,
+  "audit_checked_records": 23478,
+  "audit_unique_members_bound_to_snapshot": 14966,
+  "anti_leakage_seals_reread": {
+    "responses_C": 80,
+    "responses_D": 80,
+    "responses_E": 120,
+    "responses_azure": 120,
+    "responses_ufcg": 48,
+    "calibration_seals": 4,
+    "evaluation_prefix_seals": 288,
+    "baseline_evaluation_prefix_seals": 240,
+    "diagnostic_B_prefix_seals": 120,
+    "diagnostic_A1_prefix_seals": 120,
+    "diagnostic_A2_A3_A4_prefix_seals": 120
+  },
+  "new_publication_data_files_rehashed": 28,
+  "distinct_local_mirror_members_rehashed_across_two_attempts": 13121,
+  "strict_numeric_comparison_pass": false,
+  "publication_review_pass": false,
+  "snapshot_is_final_archive_freeze": false,
+  "local_review_retry": {
+    "first_attempt": "All 9885 frozen member hash assertions passed; subsequent SHA256SUMS.read_text() used locale GBK and raised UnicodeDecodeError at stdin line 61.",
+    "second_attempt": "Explicit UTF-8 metadata reads. Preserved completed frozen hash checks, continued other package/source/receipt/seal checks; no training or original report modifications."
+  }
+}

@@ -1,133 +1,95 @@
 # MSA-DTI final reproduction package
 
-This package accompanies *Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation*. It uses the author-confirmed manuscript with the final Figure 6, 8 and 9 updates and the minimal CAS front-matter repair. Scientific definitions, thresholds and frozen experimental records are unchanged.
+This package accompanies *Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation*. It provides the current article, supplement, fixed experimental inputs, complete current-paper training/evaluation entry, adopted current results, and separate replay and verification tools.
 
-Repository: https://github.com/w924871681/MSA-DTI
+The release identifier remains **v1.1**. Use [MSA-DTI_final_reproduction.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.1/MSA-DTI_final_reproduction.zip) on the [v1.1 release page](https://github.com/w924871681/MSA-DTI/releases/tag/v1.1). The content is identified by the commit and SHA-256 manifests, not by a new version number. `README.md` and `FINAL_RELEASE_README.md` contain the same recommended instructions.
 
-**Recommended download:** [MSA-DTI_final_reproduction.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.1/MSA-DTI_final_reproduction.zip), on the existing [v1.1 release page](https://github.com/w924871681/MSA-DTI/releases/tag/v1.1). The release version remains **v1.1**; its contents are refreshed for the final reproduction package and recorded fresh-training verification. No v1.2 or parallel final-release tag is introduced. A copy of the previous v1.1 assets and tag/commit metadata was saved before replacement. The full repository tree and release ZIP carry the same source/input content.
+The complete 50-stage workflow finished in one clean VM invocation, `ba2411e46fd2416ab5e89abb571e784d`. It ended with **COMPLETED_WITH_DIFFERENCES, exit 2**: computation and coverage completed, while historical strict comparisons remain false and are preserved. Reviewed current results are adopted as `MSA-DTI_current_20261203_ba2411e4`. Independent saved-prediction metric checks passed all 11 declared groups. This is fixed-input retraining and evaluation, not provider-level data acquisition or a promise of identical results on arbitrary hardware. Read [FINAL_REPRODUCTION_STATUS.md](FINAL_REPRODUCTION_STATUS.md) for the complete distinction.
 
-For the generated run outputs, also download [MSA-DTI_FRESH_RUN_EVIDENCE_INDEX.json](https://github.com/w924871681/MSA-DTI/releases/download/v1.1/MSA-DTI_FRESH_RUN_EVIDENCE_INDEX.json) and every evidence ZIP part it lists. These are independently verifiable output archives, separate from the clean runnable package. Read `FINAL_REPRODUCTION_STATUS.md` for computational coverage, strict numerical differences, publication-display checks and steps not rerun. File integrity is not a claim of numerical equivalence.
-
-## Contents
+## Package contents
 
 | Path | Contents |
 |---|---|
-| `manuscript/latex/` | Main and supplementary LaTeX, compiled PDFs, final figures and tables; one authoritative manuscript |
-| `paper_figures/` | Experimental figure builders, frozen plotting inputs, fonts/licenses and final reference PDFs |
-| `src/plot_fig6_readability.py` | Final Figure 6 typography adapter with numerical-artist equality assertion |
-| `code/` | Full current-paper training/evaluation entry, separate frozen replay entry, selection/adaptation code, tests and reference checkpoints |
-| `FULL_RETRAINING.md` | Pinned GPU runtime, provider download, fixed input roles, complete training command and preservation requirements |
-| `diagnostics/` | Frozen diagnostic inputs and deterministic checks |
-| `evidence/` | Original recovered method sources, raw prediction panels, seals, checksums and prior audit logs, including unsuccessful attempts |
-| `audit/` | This release's checks, actual execution records, immutable-input list and compilation evidence |
-| `environment/` | Core and figure environment specifications |
-| `SHA256SUMS` | Every shipped file except this manifest itself; generated outputs under `work/` are excluded |
+| `manuscript/latex/` | Authoritative article/supplement sources, compiled `main.pdf` and `supplementary.pdf`, final figures and tables |
+| `results/current/` | Adopted current data, parameters, figures, tables and original run receipts; `BASELINE_MANIFEST.json` binds their hashes and originating run |
+| `release_current/` | Recommended current-result replay, comparison and vector rendering tools |
+| `code/` | Full training/evaluation workflow, selection/adaptation algorithms, original statistical definitions, protocols and historical fixtures |
+| `paper_figures/`, `src/plot_fig6_readability.py` | Figure builders, fonts/licenses and original plotting provenance; the current renderer supplies the adopted inputs |
+| `artwork_source/method_figures/` | Four recovered original V3 Draw.io sources and the separately labeled historical Figure 3 PDF; consult its provenance README |
+| `diagnostics/`, `evidence/`, `original_evidence/` | Frozen inputs, recovered original sources, historical evidence, seals and prior failure records |
+| `audit/current_run/` | Current verification, independent metric/cross-run checks, claim review, rendering and compilation evidence; see `ARTIFACT_INDEX.json` |
+| `environment/`, `code/requirements-retraining.txt` | Historical environment descriptions and the pinned runtime used for current training/rendering |
+| `SHA256SUMS` | Shipped-file manifest; generated `work/` outputs are outside the clean package |
 
-## Environment
-
-For fresh training and evaluation, follow [FULL_RETRAINING.md](FULL_RETRAINING.md), including the isolated Linux Python 3.12.3 / PyTorch 2.5.1+cu121 environment and the separately verified cuBLAS 12.4.5.8 runtime. The current verification uses four shared V100S GPUs; no exclusive-GPU timing equivalence is implied. The run's final status, discrepancies and evidence must be read in `FINAL_REPRODUCTION_STATUS.md`.
-
-The following environment and commands describe the earlier frozen-artifact release checks; they are a separate execution scope:
-
-Python 3.12 is recommended for the core environment. The actual release checks use Linux CPU with PyTorch 2.5.1+cu121 (CUDA disabled for these checks). A separate plotting environment uses Matplotlib 3.10.8, NumPy 2.3.5, pandas 2.2.3 and PyMuPDF 1.26.6. Local final plotting used Python 3.13.5. Details and exact commands are in `FINAL_REPRODUCTION_STATUS.md` and `audit/`.
+For complete emitted training outputs, download `MSA-DTI_FRESH_RUN_EVIDENCE_INDEX.json` and **every** ZIP part it lists from the same release. These independent ZIP archives are separate from the clean runnable package. Verify them before extracting into a separate evidence directory:
 
 ```sh
-python -m venv .venv-core
-# Activate .venv-core using your shell, then:
-python -m pip install -r environment/requirements-core.txt
-python -m venv .venv-figures
-# Install using the second environment's python:
-/path/to/figure-python -m pip install -r environment/requirements-figures.txt
+python -B code/verify_fresh_run_evidence.py --index /downloads/MSA-DTI_FRESH_RUN_EVIDENCE_INDEX.json
 ```
 
-Use your installed PyTorch CPU/CUDA wheel appropriate for the machine. These environment files describe the tested versions; a completely new offline-machine installation was not tested. The plotting environment was installed afresh on the VM; its existing core numerical/PyTorch libraries were reused. On systems lacking ensurepip, an existing pip can install into a venv created with `--without-pip` using `python -m pip --python /path/to/venv/python install ...`; the exact successful setup is logged in `audit/public_run/environment_repair.log`. No private project directories are required by the recommended entry points.
+Do not extract archived completed `work/` trees over a new training directory. Historical local paths inside receipts are provenance, not runtime dependencies. The public entry points resolve paths within this package or use explicit input arguments.
 
-## Recommended public entry points
+## Recommended entry points
 
-Run from the extracted package root. Outputs go to `work/`, never to frozen inputs.
+Run from the extracted package root. Follow [FULL_RETRAINING.md](FULL_RETRAINING.md) to install the tested Linux Python 3.12.3 / PyTorch 2.5.1+cu121 environment, `code/requirements-retraining.txt`, and the separate cuBLAS 12.4.5.8 runtime. The same numerical/plotting environment is the recommended current replay environment; `environment/requirements-figures.txt` describes an older figure environment, not the current tested renderer stack.
 
-### Fresh training and evaluation
+### Verify and replay adopted current results
 
-After installing the pinned environment and runtime described in `FULL_RETRAINING.md`:
+```sh
+.venv-retraining/bin/python -B code/verification/verify_release.py
+.venv-retraining/bin/python -B release_current/reproduce.py verify
+.venv-retraining/bin/python -B release_current/reproduce.py all --output-dir work/current_replay
+```
+
+The output directory must not already exist. This route verifies the adopted manifest, regenerates Figures 5–10 and S3 plus their tables, and compares their values with the adopted baseline. It does not train. The formal current CLI was tested in an isolated VM integration directory: verify/all/source-run comparison each exited 0, with 26 replay checks and 18 same-source-run checks passing. This is separate from the 50-stage fresh computation. It refuses a missing or inconsistent baseline and never silently switches to historical data. The final comparison is written to `work/current_replay/audit/current_replay_comparison.json`. Rechecking an existing replay uses `release_current/reproduce.py verify-figures --output-dir work/current_replay`.
+
+Method Figures 1–4 and S1 are supplied as final vector PDFs. Four original V3 Draw.io sources are available; Figure 3's recovered source has older wording, and no verified complete export chain or `figS_bank.drawio` is claimed. The experimental replay does not regenerate these method diagrams.
+
+### Train and evaluate anew, then compare current results
+
+After obtaining the verified Bitbrains input and runtime as documented in `FULL_RETRAINING.md`, use this Bash example. It explicitly permits a **completed** historical-difference exit before the separate current comparison:
 
 ```sh
 .venv-retraining/bin/python -B code/download_bitbrains.py --output inputs/fastStorage.zip
+run_code=0
 .venv-retraining/bin/python -B code/retrain_paper.py \
   --bitbrains "$PWD/inputs/fastStorage.zip" \
   --cublas-dir "$PWD/.runtime-cublas124/nvidia/cublas/lib" \
-  --gpus 0,1,2,3
+  --gpus 0,1,2,3 || run_code=$?
+case "$run_code" in
+  0|2) ;;
+  *) exit "$run_code" ;;
+esac
+.venv-retraining/bin/python -B release_current/compare_current.py \
+  --mode run --candidate-dir "$PWD/work/full_retraining" \
+  --output "$PWD/work/current_run_comparison.json"
 ```
 
-This entry recomputes source and current-paper baseline training, screening, responses, nested calibration, target decisions/adaptation, future predictions, diagnostics and summaries. It retains the original task schedules, normalization, representative indices/weights, Azure/UFCG carriers, seeds and statistical definitions as fixed inputs. It does not initialize training with the supplied final weights or substitute archived predictions for new results. Re-clustering and provider-level Azure/UFCG ingestion are outside this fixed-input run. Numerical differences stop the published-result comparison and are retained for review.
+The run comparator requires complete, consistent 50-stage/context receipts; an argument error returning 2 cannot masquerade as completed computation. `retrain_paper.py` continues through figures and audits after valid historical comparison differences. Missing/malformed reports, operational failures or incomplete coverage remain fatal. Do not restart training merely because the completed historical comparison returns 2.
 
-Use `--list-stages` to inspect the plan. `--resume` is for the same inputs, code and numerical environment, never for mixing results across changed settings. Preserve both generated `work/` trees and the runtime/command records; see `FULL_RETRAINING.md` for the complete preservation requirements.
+The separate current comparator uses `abs(candidate-reference) <= 1e-11 + 1e-6*abs(reference)`. `NEW_RUN_NUMERICAL_AGREEMENT` applies to a distinct completed invocation. `SOURCE_RUN_CONSISTENCY_PASS` checks the adopted source run against its own baseline and is not another independent retraining. `CURRENT_REPLAY_CONSISTENCY_PASS` concerns figure/table replay. None of these labels rewrites the original historical comparison status. Comparison exit 0 passes its stated scope, 2 records numerical differences, and 1 indicates failed prerequisites or exceptions.
 
-### Frozen replay and bounded live checks
+### Historical regressions and A55 compatibility
 
 ```sh
-python code/verification/verify_release.py
-python code/reproduce.py all --strict-verification --verification-device cpu --figure-python /path/to/figure-python --verification-json work/verification_tiers.json
-python code/validate_public.py --figure-python /path/to/figure-python --azure-tasks 1
+.venv-retraining/bin/python -B release_current/reproduce.py verify --historical \
+  --output-dir work/historical_checks --verification-device cpu
 ```
 
-`reproduce.py all` checks frozen results, recomputes 720 cached-response selection decisions, executes three live SPA fixtures, verifies diagnostic summaries, replays all A55 screening panels, rebuilds Figures 5-10 and table data, and checks the final manuscript mapping. `validate_public.py` additionally runs boundary/access/reference tests, checks 38 checkpoints and 120 Azure splits, and executes an explicitly bounded Azure target-instantiation example. The live fixtures and target example start from frozen source weights and cached RGMS responses; neither is source retraining.
+This explicitly checks frozen scientific fixtures, supplementary diagnostics and screening. It does not validate the revised manuscript or render historical figures. Its tier report can be `PARTIAL`; inspect it rather than treating every zero subprocess result as complete coverage. The original `code/reproduce.py` retains its historical meaning; it is not the recommended current publication replay. `code/train.py paper` trains source models only and does not replace the complete workflow.
 
-For a quick numerical run without rendering, use `python code/reproduce.py verify --strict-verification --verification-device cpu`. Without strict mode, missing PyTorch can yield an explicit partial status. The recommended strict command does not silently accept that skip.
+The public A55 screening helper reads the sealed A-stage selection and verifies its source-checkpoint hashes against the resource profiles. It uses bundled relative paths, with no historical private-path dependency or unverified static-reference fallback. A55 is the recorded screening comparator, not an additional fixed reference model required by the proposed deployment selector.
 
-### A55 screening helper
+## Results and boundaries
 
-```sh
-python code/screening.py --output work/screening
-python code/tests/test_screening_reference.py
-```
+The current article uses the reviewed current baseline. Original frozen inputs, historical reference results and their failed strict comparison reports remain unchanged. Cross-run checks of two distinct fresh computations found matching final selected parameters, deployment choices, metrics and publication data within the declared tolerance. Some internal calibration-search records differ, including five internal ablation-subset winners; the report does not claim bitwise equality of all traces.
 
-The public helper resolves the comparator from the sealed `A_fresh/outputs/stage_a_reference.json`, verifies its hash against the original run signature, and verifies both source-checkpoint hashes. This matches the historical execution engine and resolves A55. The archived B protocol contains a stale static A22 entry; its bytes are preserved for provenance and **are not used to choose the public comparator**. A missing/tampered A-stage seal is an error, not a fallback. The aggregation, threshold of 2, all 80 panels/3,728 rows, and 19-member retained bank are unchanged. Generated JSON must equal both frozen bank JSONs field for field. The archived `evidence/.../B_engine/selection/screen.py` is historical evidence with the known faulty static entry, not a recommended command.
+Main paired CIs retain 4,000 draws/seed 20261123; the direct-margin gate retains its original R44 10,000 draws/seed 4319; routing controls retain 10,000 multinomial draws/seed 62011. UFCG's 7.50% is the mean per-deployment relative MSE increase, not the distinct pooled mean ratio. Shared-machine timing is reported as measured, without exclusive-GPU or cross-hardware equality claims.
 
-### Figure generation
+The clean package excludes bulky generated work trees, which belong in the separately indexed execution evidence. Preserve those trees, emitted checkpoints/predictions, seeds, seals, logs, failed attempts and runtime records. No claim is made to provide optimizer states that the original recipe never emitted. Provider-level Azure/UFCG ingestion and reclustering the fixed representative sampling inputs were not rerun. See the status report for all exclusions.
 
-```sh
-/path/to/figure-python paper_figures/render_figures.py work/figures
-/path/to/figure-python paper_figures/verify_figures.py work/figures
-```
+## Availability and license
 
-The unified builder renders Figures 5-10 and then applies the Figure 6 typography adapter. Figure 8 uses the author-confirmed target rendering (its 3D surface is a 600-dpi raster layer; other elements are vector); do not describe all supplied PDFs as pure vector. Figure 9 labels are ordered Standard FT, Backbone state selection, Output calibration, Full adaptation. Frozen internal keys such as `EarlyAdapt` and `early_state_selection_normalized_risk` are preserved as schema identifiers and mapped to the final display terminology.
+The [repository](https://github.com/w924871681/MSA-DTI) and its v1.1 release are the stable distribution locations. The runnable ZIP, LaTeX ZIP, PDFs and evidence parts are identified by deliverable checksums. Publication and anonymous-download verification are recorded outside these immutable ZIPs, avoiding a self-referential rebuild solely to embed an upload receipt.
 
-The full training pipeline separately generates experimental figures from its newly computed `work/full_retraining/publication_data/`, under `work/full_retraining/figures/`. It does not overwrite the archived paper values or reference artwork. A generated figure is not evidence that the numerical comparison passed; consult the corresponding comparison and coverage receipts.
-
-Original editable drawing tools for Figures 1-4 and S1 are not part of this recovered release. Their final PDFs are supplied as fixed artwork; no unlocated drawio source is claimed. Figure S2 and the archived latency evidence are supplied. `paper_figures/verify_inputs.py` independently checks derived plot inputs against the frozen records. Numerical equivalence does not require byte-identical PDF metadata across platforms.
-
-### LaTeX
-
-```sh
-cd manuscript/latex
-pdflatex -interaction=nonstopmode -halt-on-error -no-shell-escape main.tex
-pdflatex -interaction=nonstopmode -halt-on-error -no-shell-escape main.tex
-pdflatex -interaction=nonstopmode -halt-on-error -no-shell-escape supplementary.tex
-pdflatex -interaction=nonstopmode -halt-on-error -no-shell-escape supplementary.tex
-```
-
-Repeat if the log requests another cross-reference pass. The shipped PDFs were built with MiKTeX/pdfLaTeX. The minimal CAS keyword-overlay and first-page note patches remain local to the manuscript; author names, affiliations and email content are unchanged.
-
-## Rerun versus replay
-
-See `FINAL_REPRODUCTION_STATUS.md` for actual completed stages, numerical comparisons, failures and limits. Recomputing summaries from archived predictions or selections is **replay**, not full retraining. The earlier release audit and R14/R28/R34 evidence remain historical records; their statuses must not be presented as results of the new training run. The presence of a complete training entry alone does not establish a successful completed run.
-
-The `code/native` tree includes historical helpers; names alone do not establish equivalence to current-paper baselines. `code/full_retraining/` ports the recovered authoritative implementations and records their provenance. Historical evidence may contain original machine paths as provenance; those are not dependencies of the recommended public commands. Some optional historical audits require larger original archives and report missing inputs explicitly. Historical research variants absent from the current paper are not part of the new pipeline.
-
-## External inputs and optional source training
-
-The full Bitbrains fastStorage archive must be obtained from the [Grid Workloads Archive](https://atlarge-research.com/gwa-t-12/); expected SHA-256: `11313f528a0cbcbe57e63162f8ae5a41a9c7e7c1a79872e294ff3c5bbaa2e671`. Derived Azure series and physical prefix/tail files, frozen UFCG records and recovered seals are included. Provider citations and the original Azure/UFCG dataset locations are in the article bibliography. Preserve provider terms and attribution.
-
-```sh
-python code/train.py paper --bitbrains /path/to/fastStorage.zip
-python code/train.py check-source --weights-dir code/data/checkpoints
-python code/run_targets.py --dataset azure --weights-dir code/data/checkpoints --source-mode frozen --tasks 1 --device cpu --output-dir work/azure_example
-```
-
-`train.py paper` is the source recipe (66 architectures x two horizons, 50 epochs), not an end-to-end regeneration command. Do not use legacy `train.py all` as a substitute for reproducing the paper. Retrained source weights cannot be mixed with frozen RGMS response caches: the public target runner explicitly refuses `--source-mode retrained`. Azure physical prefix/tail separation is required by default. `--allow-azure-logical-fallback` is compatibility-only and gives logical, not physical, separation.
-
-The full large R14/R28/R34 historical caches are not all embedded in this package. Their hashes and member indexes are retained under `evidence/evidence_indexes/`; selected executable fixtures and evidence are bundled. Local historical paths in those indexes are provenance, not public download links. This historical limit is separate from the fresh-run evidence assets, which retain the complete current generated work trees and their emitted checkpoints, predictions, configurations, logs and audit receipts. No claim is made that every historical training cache or every unrecorded internal optimizer state is supplied.
-
-## License
-
-Code follows the included MIT `LICENSE`. Original data provider terms and font licenses continue to apply. The existing v1.1 release is updated in place at the author’s request. Other historical releases are retained; prior v1.1 materials are backed up locally.
+Code uses the included MIT `LICENSE`; original data-provider terms and font licenses continue to apply. Bitbrains is obtained from GWA-T-12 with its required citation. Azure/UFCG frozen carriers retain their source citations and terms. No new release version or parallel final package is introduced.

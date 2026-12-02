@@ -126,10 +126,18 @@ CPU work; `--response-workers-per-gpu 1` reduces memory pressure. Task seeds and
 computations are independent of worker assignment.
 
 ```sh
+run_code=0
 .venv-retraining/bin/python -B code/retrain_paper.py \
-  --bitbrains /absolute/path/fastStorage.zip \
+  --bitbrains "$PWD/inputs/fastStorage.zip" \
   --cublas-dir "$PWD/.runtime-cublas124/nvidia/cublas/lib" \
-  --gpus 0,1,2,3
+  --gpus 0,1,2,3 || run_code=$?
+case "$run_code" in
+  0|2) ;;
+  *) exit "$run_code" ;;
+esac
+.venv-retraining/bin/python -B release_current/compare_current.py \
+  --mode run --candidate-dir "$PWD/work/full_retraining" \
+  --output "$PWD/work/current_run_comparison.json"
 ```
 
 Use `--list-stages` to inspect the ordered stages. Add `--resume` only when
@@ -193,24 +201,29 @@ After verification, extract all parts into the same new evidence directory.
 They are independent ZIPs, not byte-split chunks. Their manifests have unique
 names. Do not extract their completed `work/` trees over a clean training run.
 
-After producing new predictions and summaries, `compare_published` compares
-them with the archived reference results (relative tolerance 1e-6, absolute
-tolerance 1e-11). It verifies the expected current-paper task coverage and
-stops on differences. Reference outcomes are used for post-computation checks,
-never as training targets or replacements for new outputs. Timing values are
-reported as new hardware measurements and are not forced to match old times.
+After producing new predictions and summaries, `compare_published` compares them
+with the preserved historical references at rtol=1e-6 and atol=1e-11. Reference
+outcomes are used only after computation, never as training targets or replacements
+for new outputs. Hardware timings are recorded separately. Valid difference
+reports do not stop the remaining figures/publication review/coverage audit; the
+completed workflow preserves exit 2. Missing or inconsistent reports and operational
+failures remain fatal. Do not rerun training or manually start figure stages just
+because a completed invocation ends with `COMPLETED_WITH_DIFFERENCES`.
 
-If this comparison exits with differences, keep its report and inspect the
-specific records. Do not change the tolerance or copy reference weights into
-the new results. To inspect figures and coverage after a failed comparison,
-the same entry supports explicit individual stages with `--resume --stage
-figures`, then `--resume --stage review_publication`, and finally `--resume
---stage audit_complete` (retain the input/runtime/GPU arguments shown above).
-This does not turn the comparison into a pass. The coverage audit records
-`COVERAGE_COMPLETE_NUMERICAL_DIFFERENCES_REMAIN` and exits nonzero when strict
-numerical differences remain. The separate display review checks printed
-numbers, method order and interval signs; it cannot substitute for full-precision
-equality or independent scientific validation.
+The recommended Bash command above handles the original workflow exit and then
+explicitly compares against the adopted current baseline. The comparator requires
+complete workflow/data receipts and an unused output filename. This catches an exit 2 from argument/setup failure rather than treating
+it as completion. It validates coverage, invocation/context and fixed-input bindings
+before applying `abs(candidate-reference) <= 1e-11 + 1e-6*abs(reference)`.
+Scientific NaN/Inf and invalid missing values fail; only declared infeasible or
+auxiliary-schema omissions are permitted.
+
+Current comparison exit 0 passes its declared scope, 2 records current-baseline
+numerical differences, and 1 means failed prerequisites or an exception. A distinct
+completed invocation can receive `NEW_RUN_NUMERICAL_AGREEMENT`; checking the adopted
+source run itself is `SOURCE_RUN_CONSISTENCY_PASS`, not independent reproduction.
+No current-baseline result rewrites a historical comparison report. Individual
+`--stage` commands remain diagnostic operations, not a complete-workflow receipt.
 
 ## Scope
 
@@ -229,15 +242,29 @@ equality or independent scientific validation.
 - R118-style deployment cost measurements on the current machine. Wall-clock
   timings are hardware measurements, not deterministic scientific constants.
 
-The old `code/reproduce.py` entry remains a frozen-artifact replay/verification
-path. `code/train.py paper` trains source models only. Neither substitutes for
-the complete `code/retrain_paper.py` pipeline.
+`release_current/reproduce.py all --output-dir work/current_replay` is the
+recommended replay of adopted current results and does not retrain. Its output
+directory must not exist. `release_current/reproduce.py verify --historical`
+explicitly selects frozen scientific regression checks. The old `code/reproduce.py`
+retains historical replay semantics, and `code/train.py paper` trains source models
+only. Neither replaces `code/retrain_paper.py`. See `FINAL_REPRODUCTION_STATUS.md`
+for the actually completed run, independent checks and limitations.
 
 ## Statistical fidelity
 
 Aggregation, normalization denominators and task weights retain the original
 definitions. Main paired intervals use 4,000 center bootstrap draws with seed
-20261123. The archived routing-control sensitivity table uses its original
-10,000 multinomial, platform-stratified draws with seed 62011. These protocols
-are kept distinct rather than replacing one with the other. No metric is
-adjusted to match a published value.
+20261123. The direct-margin gate comparison keeps the original R44 procedure:
+10,000 paired-center draws with seed 4319, resetting the RNG at each call. Its
+current result remains 1.07% [0.35%, 3.35%]. The archived routing-control sensitivity
+table uses its original 10,000 multinomial, platform-stratified draws with seed
+62011. These three protocols are distinct. UFCG's reported 7.50% is the mean of
+per-deployment relative MSE increases, not the ratio of pooled means. No metric,
+normalization, CI procedure or threshold is adjusted to force historical agreement.
+The audit-mapping corrections are documented in `audit/current_run/`.
+
+The adopted current publication records live in `results/current`; immutable
+historical results remain in their original reference locations. Replaying the
+current figures supplies current inputs through `release_current/render_current.py`
+without modifying either source. The original historical strict status remains
+false even after current results are reviewed and adopted.

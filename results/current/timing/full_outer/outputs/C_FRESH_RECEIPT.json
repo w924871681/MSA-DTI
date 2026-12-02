@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "cases": 12,
+  "decisions": 36,
+  "zero256_matches": 36,
+  "source": "Freshly trained weights and current-run historical calibration",
+  "exclusive_gpu": false,
+  "timing_scope": "Current VM outer wall clock; GPU co-tenancy is recorded and historical laptop timings are not asserted identical",
+  "hardware": {
+    "time": 1796244466.3855457,
+    "index": "0",
+    "uuid": "GPU-9de4872b-6fe8-2012-d688-37a8e971ead6",
+    "name": "Tesla V100S-PCIE-32GB",
+    "driver": "535.247.01",
+    "memory": "32768 MiB",
+    "visible_compute_processes": [
+      [
+        1929935,
+        "[Not Found]"
+      ],
+      [
+        1974227,
+        "[Not Found]"
+      ],
+      [
+        1974226,
+        "[Not Found]"
+      ],
+      [
+        1974230,
+        "[Not Found]"
+      ],
+      [
+        1983559,
+        "[Not Found]"
+      ],
+      [
+        1983558,
+        "[Not Found]"
+      ],
+      [
+        1988269,
+        "[Not Found]"
+      ],
+      [
+        1993219,
+        "[Not Found]"
+      ],
+      [
+        1993220,
+        "[Not Found]"
+      ],
+      [
+        2025629,
+        "[Not Found]"
+      ],
+      [
+        2025631,
+        "[Not Found]"
+      ],
+      [
+        2026190,
+        "[Not Found]"
+      ],
+      [
+        2026416,
+        "[Not Found]"
+      ],
+      [
+        2026716,
+        "[Not Found]"
+      ],
+      [
+        2026957,
+        "[Not Found]"
+      ],
+      [
+        4041819,
+        "/usr/bin/python3"
+      ],
+      [
+        4041826,
+        "/usr/bin/python3"
+      ],
+      [
+        4041822,
+        "/usr/bin/python3"
+      ],
+      [
+        4041824,
+        "/usr/bin/python3"
+      ],
+      [
+        868602,
+        "/run/user/1004/msa_dti_public_entry_clean_acceptance_20261202/.venv/bin/python"
+      ]
+    ],
+    "exclusive_gpu": false
+  },
+  "torch": "2.5.1+cu121"
+}

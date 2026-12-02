@@ -1,0 +1,20 @@
+{
+  "status": "FORMAL_CURRENT_EXECUTABLE_AND_BASELINE_SCOPE",
+  "baseline_id": "MSA-DTI_current_20261203_ba2411e4",
+  "baseline_manifest_sha256": "b77ef3d9b6009f9ad7576cd6cc24ff579b6f2a04cbd049b4aada42539ec8c220",
+  "source_run_id": "ba2411e46fd2416ab5e89abb571e784d",
+  "package_copy": "11101 original SHA256SUMS members plus original manifest; real copies, no hardlinks; work and caches excluded",
+  "current_additions": "Exact adopted current baseline and four release_current files from reviewed local candidate",
+  "pending_separate_integration": "Final publication documentation and compiled manuscript PDFs are not part of this validation package update; root will check final full release extraction and entry without repeating training/rendering.",
+  "no_independent_training_claim": true,
+  "original_p2_read_only": true,
+  "actual_read_observation": "strace open/openat/openat2 for all child processes plus Python audit open events; initial interpreter reads before sitecustomize are covered by strace. Failed opens and directories stay in raw traces.",
+  "source_snapshot": {
+    "source_run_id": "ba2411e46fd2416ab5e89abb571e784d",
+    "baseline_manifest_sha256": "b77ef3d9b6009f9ad7576cd6cc24ff579b6f2a04cbd049b4aada42539ec8c220",
+    "original_package_manifest_sha256": "127be8593c348eab61d7f229834e3515d6d4d602c6288724144dc3a81d2732b3",
+    "completed_inventory_sha256": "bad0fa57b3685461d73783f0af195f942f10af9e8924bdc0d36c10ab97694014",
+    "inventory_time": 1796249018.7883453,
+    "inventory_files": 74975
+  }
+}

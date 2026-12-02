@@ -1,0 +1,31 @@
+{
+  "device": {
+    "index": "0",
+    "uuid": "GPU-9de4872b-6fe8-2012-d688-37a8e971ead6",
+    "name": "Tesla V100S-PCIE-32GB",
+    "driver": "535.247.01",
+    "memory": "32768 MiB",
+    "exclusive_gpu": false
+  },
+  "python": "3.12.3",
+  "os": "Linux-6.8.0-57-generic-x86_64-with-glibc2.39",
+  "cpu": "x86_64",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "cudnn": 90100,
+  "numpy": "2.2.6",
+  "pandas": "3.0.3",
+  "sklearn": "1.6.1",
+  "torch_threads": 1,
+  "visible": "0",
+  "backend": "gru-native",
+  "script_sha256": "19ee604b92e4fda8faf110ea4e0180518463a6feac278e06fbeab82cad69fd84",
+  "baseline_selectors_source": "Current run selection receipts (comparison only)",
+  "msa_selector_source": "Current run selection receipts",
+  "make": "one measured shared full-bank run per method per case, live selection on all budgets, no cached target scoring",
+  "order": [
+    "zero_step",
+    "full_val",
+    "msa"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-12-02T22:20:31.049449+00:00",
+  "compile_receipt_sha256": "133d8030fdceb873dad6a1864d79b808de105dff169d0cf78c14f22614b52666",
+  "previous_visual_receipt_sha256": "9384001118159ac5fc8e90d9a372d0bcfcd77e6aa5af3dab3e39d27680f9a7bb",
+  "scope": "Re-inspect four pages changed by the minimal CI disclosure; previously reviewed relevant pages inherit review only after exact preview SHA agreement.",
+  "documents": [
+    {
+      "document": "main",
+      "pdf_sha256": "99fc30497ddf69d8001bfb83e46ae45f2ef1c17187ff92abf11a663d069e96f0",
+      "pages": 19,
+      "reviewed_pages": [
+        {
+          "page": 1,
+          "sha256": "f1ee56194a923b01686e376206e8575d496bfaf5bfaeb9df78a50eae7d25ecb7",
+          "mode": "EXACT_PREVIEW_MATCH_TO_REVIEWED_ATTEMPT01",
+          "finding": "CAS title, five author names, affiliations and two-line email block fit without visible overflow."
+        },
+        {
+          "page": 11,
+          "sha256": "3b48297b385414bd5d989796439756316a3e924262f37b0d8408927269b6823b",
+          "mode": "MANUALLY_REVIEWED",
+          "finding": "General bootstrap statement now begins Unless otherwise specified; text fits with continuation on page 12."
+        },
+        {
+          "page": 12,
+          "sha256": "d10469b44f86936939f3ba7928b71019bd251d47b523cd7cd01fa7b55c68f2c9",
+          "mode": "MANUALLY_REVIEWED",
+          "finding": "Continuation of general CI definition and Figure 5 remain readable without overlap."
+        },
+        {
+          "page": 13,
+          "sha256": "e9e109e154fdb3585967aff47320123f9506fb2d4f83eaf499136b8554538abf",
+          "mode": "EXACT_PREVIEW_MATCH_TO_REVIEWED_ATTEMPT01",
+          "finding": "Figure 6 readability and Figure 7 interval labels are preserved."
+        },
+        {
+          "page": 14,
+          "sha256": "8786b3f80516c77d679f496f5410f78e2b595a574f32baab424baf27a69c1519",
+          "mode": "EXACT_PREVIEW_MATCH_TO_REVIEWED_ATTEMPT01",
+          "finding": "Vector Figure 8 retains two-line operation label and spacing; updated timing table is readable and fits."
+        },
+        {
+          "page": 15,
+          "sha256": "5dcea88434c0767b7dd4754c8a7887b70927c4499dd1db4c2ba8df4b5103142b",
+          "mode": "EXACT_PREVIEW_MATCH_TO_REVIEWED_ATTEMPT01",
+          "finding": "Figure 9 legend order/Backbone state selection and Table 4 align without overlap."
+        },
+        {
+          "page": 17,
+          "sha256": "28fa5dcf3b3af60265c4b1d47037f528330e84958cde245a15cae795354d1651",
+          "mode": "EXACT_PREVIEW_MATCH_TO_REVIEWED_ATTEMPT01",
+          "finding": "Data Availability text fits below declarations and before the footer."
+        }
+      ]
+    },
+    {
+      "document": "supplementary",
+      "pdf_sha256": "5b9c186cf98dc1fc8494eea9349aee097557fcb7c53664cdb7aed83263f42019",
+      "pages": 11,
+      "reviewed_pages": [
+        {
+          "page": 1,
+          "sha256": "baa1e1ceefcfb7506f489aacce702d6768a0b73d3b35a2c40bb550c36d05d0c6",
+          "mode": "EXACT_PREVIEW_MATCH_TO_REVIEWED_ATTEMPT01",
+          "finding": "Title and unchanged protocol/window table remain legible."
+        },
+        {
+          "page": 2,
+          "sha256": "5c07b66eda7be5423ee2173d7072afb5a507a753fd4b1b5281833a10efa8218b",
+          "mode": "EXACT_PREVIEW_MATCH_TO_REVIEWED_ATTEMPT01",
+          "finding": "Three updated calibration alpha values retain full printed precision and fit the table."
+        },
+        {
+          "page": 8,
+          "sha256": "56277602f3f1762d7c9f94f663464f974e85eb9f4a5b9648f59aafe049a09504",
+          "mode": "MANUALLY_REVIEWED",
+          "finding": "Direct-margin diagnostic explicitly retains 10000 paired-center draws and seed4319; original displayed CI unchanged and tables fit."
+        },
+        {
+          "page": 9,
+          "sha256": "56e0c62cec7205bee2a6dc22a9deddb388505fc70d4194a7d54077a8fc8b733d",
+          "mode": "MANUALLY_REVIEWED",
+          "finding": "Routing and timing material shifted by one line, still fits and remains readable."
+        },
+        {
+          "page": 10,
+          "sha256": "c933fa85e9ac660c4bde04d4b33929e7d428142d6bb8dbe6e1676828f87b6899",
+          "mode": "EXACT_PREVIEW_MATCH_TO_REVIEWED_ATTEMPT01",
+          "finding": "Latency figure, UFCG table and Data availability section are readable."
+        }
+      ]
+    }
+  ],
+  "warnings_retained": [
+    "epstopdf: shell escape disabled (both documents; all assets are already PDF).",
+    "main: Underfull hbox badness 1466 in unchanged reference entry around source lines 723\u2013724; no overfull, error, undefined reference or missing glyph."
+  ]
+}

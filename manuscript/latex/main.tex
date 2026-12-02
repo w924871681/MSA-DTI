@@ -481,7 +481,7 @@ Standalone-CPU is a linear predictor based on causal CPU averages. It uses suppo
 
 We compute MSE and mean absolute error (MAE) over valid forecast windows and horizon steps. For each task, Worst-10\% averages the largest 10\% of window MSEs, each computed over the $H$ outputs. At each budget, empirical conditional value at risk (CVaR-10\%) is the mean of the largest 10\% of task MSEs in the cohort. Within each budget, MSE, MAE, and Worst-10\% are averaged over the four tasks per center and then across centers with equal weights.
 
-Normalized risk enables aggregation across budgets and workload scales. NTK-Q estimates adapted losses on representative validation windows using a fixed Jacobian. Each deployment MSE is divided by the mean MSE across centers for NTK-Q with standard fine-tuning, computed for the same cohort, horizon, support size, and budget. Ratios are averaged within centers and then across centers with equal weights. Descriptive 95\% confidence intervals (CIs) use 4,000 paired bootstrap draws clustered by center, retaining all tasks or deployments of a sampled center. Normalization denominators remain fixed during resampling.
+Normalized risk enables aggregation across budgets and workload scales. NTK-Q estimates adapted losses on representative validation windows using a fixed Jacobian. Each deployment MSE is divided by the mean MSE across centers for NTK-Q with standard fine-tuning, computed for the same cohort, horizon, support size, and budget. Ratios are averaged within centers and then across centers with equal weights. Unless otherwise specified, descriptive 95\% confidence intervals (CIs) use 4,000 paired bootstrap draws clustered by center, retaining all tasks or deployments of a sampled center. Normalization denominators remain fixed during resampling.
 
 \FloatBarrier
 \subsection{Overall Comparison}
@@ -530,11 +530,11 @@ Figure~\ref{fig:budget-architecture}(a) shows the Gaussian-weighted mean number 
 
 Relaxing either limit cannot reduce the feasible set. Under the tight budget, each single limit admits 14 candidates, compared with 10 under both limits. Enforcing only the operation limit or only the parameter limit leads to 22 parameter-limit violations or 13 operation-limit violations, respectively, among the 120 tasks under standard fine-tuning. Moving from the tight to the loose budget shifts selection toward architectures outside the six most frequently chosen across the three budgets (Other). Their share rises from 18.3\% to 47.5\%, while A32's share falls from 35.8\% to 18.3\%. MSA-DTI meets both limits on all 120 tasks at each budget. The largest fraction of either limit used is 89.3\% at the tight budget and 94.9\% at the medium budget, both for operations. At the loose budget, the maximum is 32.4\% of the parameter limit. By contrast, PT-FT requires 237.6\% of the tight operation limit, and selectors without native filtering violate limits on up to 103/120 tight tasks and 23/120 medium tasks. These comparisons demonstrate the need to enforce both limits rather than relying on a single resource count.
 
-Table~\ref{tab:cost} reports timings and peak GPU memory for 12 cases drawn equally from Bitbrains E and Azure. GPU timings use a Tesla V100S-32GB, and CPU inference uses one thread. GPU latency at batch size 256 is reported per input window. The compliance counts cover all 120 Bitbrains E tasks at each budget.
+Table~\ref{tab:cost} reports timings and peak GPU memory for 12 cases drawn equally from Bitbrains E and Azure. GPU timings use a shared Tesla V100S-PCIE-32GB, and CPU inference uses one thread. GPU latency at batch size 256 is reported per input window. The compliance counts cover all 120 Bitbrains E tasks at each budget.
 
 \input{tables/table4_feasibility_cost.tex}
 
-Across budgets, the recorded MSA-DTI probe takes an average of 40.31--51.27~s, with mean peak GPU memory below 215~MB. These timings cover only the refreshed-response probe segments for feasible candidates. In a separate live selection benchmark on the same 12 cases using an RTX 3060 Laptop GPU after loading and warm-up, MSA-DTI and Full-Val average 109.81~s and 41.32~s per case, respectively, with full-bank computations shared across the three budgets. On the same selected architectures, structure-preserving adaptation takes 8.02~s, compared with 2.21~s for standard fine-tuning. Mean inference latency for one input window was $9.918$~ms on the GPU and $1.605$~ms on the CPU, compared with $9.832$~ms and $1.621$~ms for standard fine-tuning. The additional selection and adaptation computation is incurred during instantiation, while parameter counts and estimated operation counts remain unchanged during adaptation and the measured inference latencies remain close.
+Across budgets, the recorded MSA-DTI probe takes an average of 39.51--50.19~s, with mean peak GPU memory below 215~MB. These timings cover only the refreshed-response probe segments for feasible candidates. In a separate live selection benchmark on the same 12 cases using a shared Tesla V100S-PCIE-32GB after loading and warm-up, MSA-DTI and Full-Val average 115.15~s and 48.86~s per case, respectively, with full-bank computations shared across the three budgets. On the same selected architectures, structure-preserving adaptation takes 7.75~s, compared with 2.12~s for standard fine-tuning. Mean inference latency for one input window was $9.643$~ms on the GPU and $1.505$~ms on the CPU, compared with $9.648$~ms and $1.511$~ms for standard fine-tuning. The additional selection and adaptation computation is incurred during instantiation, while parameter counts and estimated operation counts remain unchanged during adaptation and the measured inference latencies remain close.
 
 \FloatBarrier
 \subsection{Ablation Study}
@@ -610,16 +610,17 @@ reported in this paper.
 \section*{Data Availability}
 The MSA-DTI final reproduction package is available from the
 \href{https://github.com/w924871681/MSA-DTI}{MSA-DTI repository}
-\citep{dataMSADTI}. It contains the article and supplementary sources and PDFs,
-final figures and available plotting scripts, frozen evaluation inputs and
-records, source checkpoints, fresh-training and evaluation code, and
-verification scripts. The accompanying status report records the tested
-environment and distinguishes newly trained and evaluated results,
-frozen-artifact replay, and steps not rerun. The original Bitbrains fastStorage
-trace is available from the Grid Workloads Archive \citep{dataBitbrains},
-Microsoft provides the Azure V2 trace and its schema \citep{dataAzure}, and
-the UFCG OpenStack private cloud dataset is available on Mendeley Data
-\citep{dataUFCG}.
+through its \href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.1}{v1.1 release}
+\citep{dataMSADTI}. It includes the article and supplementary sources and PDFs,
+final figures and available plotting scripts, fixed experimental inputs,
+the adopted result records, training and evaluation code, and verification scripts.
+The accompanying status report distinguishes computation rerun from fixed inputs,
+replay of recorded results, historical numerical differences, and steps not rerun.
+Checksummed execution evidence is provided separately.
+The original Bitbrains trace is obtained from the Grid Workloads Archive
+\citep{dataBitbrains}; the package supplies the declared frozen Azure and UFCG
+input carriers and retains the original provider citations and terms
+\citep{dataAzure,dataUFCG}.
 
 \section*{Acknowledgements}
 The authors acknowledge Bitbrains IT Services Inc.\ and the Grid Workloads
