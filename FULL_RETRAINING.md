@@ -26,6 +26,12 @@ python3.12 -m venv .venv-retraining
 .venv-retraining/bin/python -m pip install --no-deps --target .runtime-cublas124 nvidia-cublas-cu12==12.4.5.8
 ```
 
+On a minimal Linux image without `ensurepip`, create the environment with
+`python3.12 -m venv --without-pip .venv-retraining`, download
+`https://bootstrap.pypa.io/get-pip.py`, and run it with
+`.venv-retraining/bin/python get-pip.py` before the installation commands above.
+Record the downloaded bootstrap file's SHA-256 along with the environment.
+
 The tested official Linux wheel SHA-256 is
 `2fc8da60df463fdefa81e323eef2e36489e1c94335b5358bcb38360adf75ac9b`.
 The entry verifies both shared-library hashes and preloads them for every
@@ -127,10 +133,36 @@ computations are independent of worker assignment.
 ```
 
 Use `--list-stages` to inspect the ordered stages. Add `--resume` only when
-resuming the same input/configuration/environment. Completed stages have
-receipts; failed stages stop the pipeline. Source-worker locks are released by
+resuming the same input/configuration/environment. Source files, package
+manifest, input hash and runtime configuration are recorded in
+`work/full_retraining/run_context.json`; changed contexts are rejected on resume.
+Completed stages have receipts. Operational failures stop the pipeline.
+Source-worker locks are released by
 the operating system if a process exits. Do not mix newly trained source
 models with the frozen response caches used by the replay entry.
+
+Strict numerical differences do not prevent the remaining figures and audit
+from being generated. Only exit code 2 accompanied by a fresh, consistent
+report from `compare_published`, `review_publication` or `audit_complete` is
+treated as a completed check requiring review. Missing/stale/malformed reports,
+contradictory statuses, incomplete coverage and other process failures remain
+fatal. No comparison tolerance is relaxed.
+
+The command exits **0** when every stage/check passes, **2** when all stages
+finish but numerical or publication-review differences remain, and **1** for
+an operational stage failure. Argument/setup errors also remain nonzero;
+read the report, not the exit code alone. `work/full_retraining/workflow_summary.json`
+separately records execution completion, strict numerical comparison and
+publication review. An exit-2 completed run is not a claim of exact numerical
+reproduction or unchanged scientific conclusions. `--stage` writes a separate
+`selected_stage_summary.json` and never claims a complete workflow. A resumed
+run remains explicitly marked as resumed; it is not clean-run acceptance.
+
+The standard-library orchestration regression checks can be run independently:
+
+```sh
+.venv-retraining/bin/python -B code/tests/test_retraining_workflow.py
+```
 
 New files are written under `work/training/original/results/` and
 `work/full_retraining/`. The latter contains per-stage command logs and exit

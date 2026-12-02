@@ -67,33 +67,24 @@ def main():
         with lib.open('rb') as f:actual=hashlib.file_digest(f,'sha256').hexdigest()
         if actual!=digest:p.error('CUDA BLAS binary differs from the tested official wheel: '+str(lib))
     if OUT.exists() and any(OUT.iterdir()) and not a.resume:p.error('Existing outputs found. Use a clean package extraction or explicitly pass --resume.')
-    OUT.mkdir(parents=True,exist_ok=True);logs=OUT/'run_logs';receipts=OUT/'run_receipts';logs.mkdir(exist_ok=True);receipts.mkdir(exist_ok=True)
-    env=os.environ|{'MSADTI_RAW_BITBRAINS':str(raw),'PYTHONDONTWRITEBYTECODE':'1','CUBLAS_WORKSPACE_CONFIG':':4096:8','LD_PRELOAD':':'.join(map(str,libs)),'OMP_NUM_THREADS':'1','OPENBLAS_NUM_THREADS':'1','MKL_NUM_THREADS':'1'}
+    native=ROOT/'work/training'
+    if not a.resume and native.exists() and any(native.iterdir()):
+        p.error('Existing training artifacts found. A fresh run requires a clean package extraction.')
     if a.stage:
         plan=[x for x in plan if x[0]==a.stage]
         if not plan:p.error('Unknown stage')
-    for name,commands,cpu in plan:
-        complete=receipts/(name+'.json')
-        if a.resume and complete.exists() and json.loads(complete.read_text())['status']=='PASS':continue
-        start=time.time();runs=[];pending=list(enumerate(commands));active=[];limit=4 if cpu else len(gpus)*(a.response_workers_per_gpu if name=='responses' else 1)
-        while pending or active:
-            while pending and len(active)<limit:
-                idx,cmd=pending.pop(0);args=[sys.executable,'-u','-B',*cmd];log=logs/f'{name}_{idx}.log';f=log.open('a')
-                occupied={r['slot'] for r in active};slot=next(i for i in range(limit) if i not in occupied)
-                e=env|({'MSADTI_DEVICE':'cpu'} if cpu else {'CUDA_VISIBLE_DEVICES':gpus[slot%len(gpus)],'MSADTI_DEVICE':'cuda'})
-                proc=subprocess.Popen(args,cwd=ROOT,env=e,stdout=f,stderr=subprocess.STDOUT)
-                active.append(dict(process=proc,stream=f,slot=slot,index=idx,command=args,started=time.time(),log=log.relative_to(ROOT).as_posix()))
-            for r in list(active):
-                code=r['process'].poll()
-                if code is None:continue
-                r['stream'].close();runs.append({k:r[k] for k in ('index','command','started','log')}|dict(returncode=code,ended=time.time()));active.remove(r)
-            if any(r['returncode'] for r in runs):
-                for r in active:r['process'].terminate()
-                for r in active:r['process'].wait();r['stream'].close()
-                pending=[];active=[]
-            if pending or active:time.sleep(2)
-        result=dict(stage=name,status='PASS' if len(runs)==len(commands) and all(r['returncode']==0 for r in runs) else 'FAIL',commands=runs,started=start,ended=time.time(),runtime_libraries=dict(zip(map(str,libs),expected)))
-        complete.write_text(json.dumps(result,indent=2));print(name,result['status'],flush=True)
-        if result['status']!='PASS':raise SystemExit('Stage failed; inspect '+str(complete))
+    env=os.environ|{'MSADTI_RAW_BITBRAINS':str(raw),'PYTHONDONTWRITEBYTECODE':'1','CUBLAS_WORKSPACE_CONFIG':':4096:8','LD_PRELOAD':':'.join(map(str,libs)),'OMP_NUM_THREADS':'1','OPENBLAS_NUM_THREADS':'1','MKL_NUM_THREADS':'1'}
+    from full_retraining.workflow import digest,run_plan
+    sources={path.relative_to(ROOT).as_posix():digest(path)
+             for path in sorted((ROOT/'code').rglob('*.py'))}
+    context=dict(schema=1,source_sha256=sources,raw_bitbrains_sha256=digest(raw),
+                 package_manifest_sha256=digest(ROOT/'SHA256SUMS'),
+                 python=sys.version,executable=sys.executable,gpus=gpus,
+                 response_workers_per_gpu=a.response_workers_per_gpu,
+                 runtime_libraries=dict(zip(map(str,libs),expected)),
+                 numerical_environment={key:env[key] for key in
+                     ('CUBLAS_WORKSPACE_CONFIG','OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS')})
+    raise SystemExit(run_plan(ROOT,OUT,plan,env,gpus,a.response_workers_per_gpu,context,
+                             resume=a.resume,full_workflow=a.stage is None))
 
 if __name__=='__main__':main()
