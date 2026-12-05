@@ -1,4 +1,0 @@
-stage,VM,slug,H,K,budget,arch,q_init,q_top,direct_margin,base02_state,source_mode,spa_body,topology_invariant,MSE,MAE,Worst10,status
-azure,Ry/G/hEmbhzUiq6VkmZ2Y+9Jsax+yIh+QR84K7B7Yuh61DbGV+NQUKXA1TlHQJf9,535679516dcffe91_H1_K10,1,10,tight,46,46,46,0.0,bW,frozen,low1,True,0.022333872897232078,0.12151378440704833,0.08814921565297246,deployed
-azure,Ry/G/hEmbhzUiq6VkmZ2Y+9Jsax+yIh+QR84K7B7Yuh61DbGV+NQUKXA1TlHQJf9,535679516dcffe91_H1_K10,1,10,medium,46,46,46,0.0,bW,frozen,low1,True,0.022333872897232078,0.12151378440704833,0.08814921565297246,deployed
-azure,Ry/G/hEmbhzUiq6VkmZ2Y+9Jsax+yIh+QR84K7B7Yuh61DbGV+NQUKXA1TlHQJf9,535679516dcffe91_H1_K10,1,10,loose,46,46,46,0.0,bW,frozen,low1,True,0.022333872897232078,0.12151378440704833,0.08814921565297246,deployed

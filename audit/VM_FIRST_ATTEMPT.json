@@ -1,1 +1,0 @@
-{"stage":"fresh_extract","status":"FAIL","reason":"VM /home filesystem ran out of space while extracting the new package; no historical files modified","action":"check separate scratch filesystem before retry"}

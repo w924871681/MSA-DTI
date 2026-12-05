@@ -1,9 +1,0 @@
-{
-  "status": "PRESERVED",
-  "path": "/run/user/1004/msa_dti_full_retraining_20261201/attempts/reclustered_responses_20261201",
-  "archive": "/run/user/1004/msa_dti_full_retraining_20261201/attempts/reclustered_responses_20261201.tar.gz",
-  "archive_sha256": "394be47210d63665a1e5930b93bd69d7692720bd48d80310671c00d02d9193ad",
-  "archive_bytes": 66254999,
-  "files": 1228,
-  "time": 1796113576.056041
-}

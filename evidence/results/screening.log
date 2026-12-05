@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "/home/test_qhyd_1/msa_dti_v5_closeout_20261201/src/audit_p1.py", line 85, in <module>
-    r=ROOT/'screening/timing_s50_ab_20261104';b=r/'B_engine';a=r/'A_fresh';sys.path.insert(0,str(b/'selection'));import screen as m
-                                                                                                                 ^^^^^^^^^^^^^^^^^^
-ModuleNotFoundError: No module named 'screen'

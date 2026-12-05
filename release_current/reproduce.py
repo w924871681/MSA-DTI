@@ -78,7 +78,7 @@ def main():
         _, integrity = validate_baseline(baseline)
         if args.command == "verify":
             print(json.dumps(integrity, ensure_ascii=False))
-            print("Scope: current baseline integrity and original receipt consistency; no independent rerun claimed.")
+            print("Scope: public adopted file identities and required coverage; no independent rerun claimed.")
             return 0
         require(not output.is_relative_to(baseline) and not baseline.is_relative_to(output),
                 "Current replay output and adopted baseline must be disjoint")

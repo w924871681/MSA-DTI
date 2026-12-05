@@ -1,8 +1,0 @@
-{
-  "time": 1796142371.4345074,
-  "old_sha256": "c3026fbc7615b8099d0615fe3a10f11fffe3a43dc3c0f561a18f6e17446f0b51",
-  "new_sha256": "140fa3677aa64e8bbaf7eec70a666f98453ecc6a205ef2c1451c5266599a7415",
-  "change": "The freshly generated sup_hardware_text.tex is remeasured hardware metadata, like Fig. S3 and the timing table. Both old and new printed tokens remain in the review.",
-  "scientific_values_changed": false,
-  "strict_numeric_tolerances_changed": false
-}

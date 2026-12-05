@@ -56,7 +56,7 @@
 \setlength{\intextsep}{9pt plus 2pt minus 2pt}
 \setlength{\floatsep}{9pt plus 2pt minus 2pt}
 \usepackage{microtype}
-\hypersetup{hypertexnames=false}
+\hypersetup{hypertexnames=false,pdftitle={Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation},pdfauthor={Jianyong Wang, Tie Qiu, Jie Liu, Fengbiao Zan, Tianyi Xu}}
 % Local CAS front-matter fixes; author/affiliation/email content is unchanged.
 \makeatletter
 \ExplSyntaxOn
@@ -148,18 +148,19 @@ Digital twin instantiation \sep Few-shot adaptation \sep Pre-trained model selec
 \end{keywords}
 
 \maketitle
+\hypersetup{pdfauthor={Jianyong Wang, Tie Qiu, Jie Liu, Fengbiao Zan, Tianyi Xu}}
 
 \section{Introduction}
 \label{sec:intro}
 
-A shared digital twin (DT) platform maintains center-specific models for monitoring, prediction, analysis, and decision making \citep{ref1,ref2,ref4,ref3}. In large-scale computing networks, reusing and adapting pre-trained DT models instead of constructing each target model from scratch reduces DT-instantiation cost \citep{refGiannetti,ref11}. Each pre-trained model comprises an architecture and source-trained parameters. The architecture determines the model structure and deployment-related complexity, whereas the parameters provide the initialization for target adaptation. For a new or reconfigured center, differences in resource configurations, monitored-variable availability, workload patterns, and data distributions complicate direct reuse of a source model. The source architecture is therefore not necessarily suitable for the target center. The target provides a small support set for adapting the source-trained weights and a separate validation set for comparison and calibration. In addition, the platform imposes hard per-model limits on the estimated operation count per inference and the number of trainable parameters. DT instantiation for a target center therefore requires selecting a suitable reusable model and adapting its parameters while satisfying both deployment limits. Figure~\ref{fig:scenario} illustrates this setting.
+A shared digital twin (DT) platform maintains center-specific models for monitoring, prediction, analysis, and decision making \citep{ref1,ref2,ref4,ref3}. Reusing and adapting pre-trained DT models can reduce model-construction effort in DT applications \citep{refGiannetti,ref11}. Each pre-trained model comprises an architecture and source-trained parameters. The architecture determines the model structure and deployment-related complexity, whereas the parameters provide the initialization for target adaptation. For a new or reconfigured center, differences in resource configurations, monitored-variable availability, workload patterns, and data distributions complicate direct reuse of a source model. The source architecture is therefore not necessarily suitable for the target center. The target provides a small support set for adapting the source-trained weights and a separate validation set for comparison and calibration. In addition, the platform imposes hard per-model limits on the estimated operation count per inference and the number of trainable parameters. DT instantiation for a target center therefore requires selecting a suitable reusable model and adapting its parameters while satisfying both deployment limits. Figure~\ref{fig:scenario} illustrates this setting.
 
 \paperfig{\linewidth}
 {fig1.pdf}
 {DT instantiation across heterogeneous computing centers.}
 {fig:scenario}
 
-Few-shot adaptation methods reuse pre-trained models \citep{ref10,ref11,ref9}, typically without changing the source architecture. Model selection methods rank reusable candidates \citep{refLEAD,refReuseAware,refPAVE,refLogME,refBTuning} but do not explicitly enforce the two deployment limits considered here. A candidate that ranks highly before adaptation may fall behind others after fine-tuning. With a small support set, fine-tuning can also yield higher error than training solely on target data, a form of negative transfer. Deployment-aware neural architecture search (NAS) considers model performance together with deployment cost \citep{ref12,ref13,ref26}. Methods that jointly consider architecture decisions and few-shot adaptation \citep{ref32,ref31,ref30} typically use target-side search to design an architecture or decide which model components to fine-tune or augment (the adaptation structure). The remaining challenge is therefore to select a suitable reusable DT model under hard deployment limits and adapt its parameters with a small support set while preserving its architecture.
+Few-shot adaptation methods reuse pre-trained models \citep{ref10,ref11,ref9}, typically without changing the source architecture. Model selection methods rank reusable candidates \citep{refLEAD,refReuseAware,refPAVE,refLogME,refBTuning} but do not explicitly enforce the two deployment limits considered here. A candidate that ranks highly before adaptation may fall behind others after fine-tuning. Using source-domain information can also increase target risk relative to the target-only version of the same learning algorithm, a phenomenon known as negative transfer \citep{refNegativeTransfer}. Deployment-aware neural architecture search (NAS) considers model performance together with deployment cost \citep{ref12,ref13,ref26}. Methods that jointly consider architecture decisions and few-shot adaptation \citep{ref32,ref31,ref30} typically use target-side search to design an architecture or decide which model components to fine-tune or augment (the adaptation structure). The remaining challenge is therefore to select a suitable reusable DT model under hard deployment limits and adapt its parameters with a small support set while preserving its architecture.
 
 To address this challenge, we propose Model Selection and Adaptation for Digital Twin Instantiation (MSA-DTI), which selects and adapts reusable DT models under both deployment limits. MSA-DTI first constructs a reusable candidate bank of source-trained models with diverse architectures. For a target center, it filters candidates that violate either deployment limit. Drawing on Reuse-Aware \citep{refReuseAware}, MSA-DTI uses past reuse outcomes to correct estimates of candidate losses after fine-tuning. The feasible candidate with the lowest corrected loss estimate serves as the initial choice, which is refined through pairwise comparisons. The selected model is then adapted within its existing architecture through multi-scale output calibration and optional hidden-channel routing to mitigate negative transfer.
 
@@ -183,9 +184,9 @@ The remainder of this paper is organized as follows. Section~\ref{sec:related} r
 
 Limited-data adaptation leverages source or prior knowledge \citep{ref10,ref24,ref9}. Representative approaches include context modeling and transferable representations for adaptation across tasks and domains \citep{ref23,ref22,ref21,ref20}. Limited-data learning has been applied to DT construction for medical devices \citep{ref11} and cloud workload prediction \citep{ref25}. Parameter adaptation alone retains the source architecture, whose suitability may vary across heterogeneous computing centers.
 
-Two lines of research address the selection of pre-trained models. Transferability estimation methods assess candidate suitability using target data. LogME ranks candidates by estimated transferability before fine-tuning \citep{refLogME}, while LEAD models the evolution of network outputs during fine-tuning \citep{refLEAD}. B-Tuning uses multiple highly ranked pre-trained models to guide target adaptation \citep{refBTuning}. In learnware markets \citep{refLearnware}, Reuse-Aware learns a matching metric from model reuse outcomes \citep{refReuseAware}. PAVE represents model capabilities and user tasks through parameter changes from a shared pre-trained model \citep{refPAVE}. Although both lines advance candidate ranking, they do not enforce hard deployment limits by default.
+Two lines of research address the selection of pre-trained models. Transferability estimation methods assess candidate suitability using target data. LogME ranks candidates by estimated transferability before fine-tuning \citep{refLogME}, while LEAD models the evolution of network outputs during fine-tuning \citep{refLEAD}. B-Tuning uses multiple highly ranked pre-trained models to guide target adaptation \citep{refBTuning}. In learnware markets \citep{refLearnware}, Reuse-Aware learns a matching metric from model reuse outcomes \citep{refReuseAware}. PAVE represents model capabilities and user tasks through parameter changes from a shared pre-trained model \citep{refPAVE}. Although both lines advance candidate ranking, they do not explicitly enforce the two per-model deployment limits considered here.
 
-A candidate's loss on a finite validation set estimates its performance on unseen data. Estimation error can change the ordering of candidates, particularly when their losses are close \citep{ref33,ref34}. Approximating fine-tuning can also introduce systematic bias into loss estimates. These considerations motivate correcting estimated losses and refining model selection through pairwise comparisons among feasible candidates.
+A candidate's loss on a finite validation set estimates its performance on unseen data. Estimation error can change the ordering of candidates, particularly when their losses are close \citep{ref33,ref34}. Approximating fine-tuning can also introduce systematic bias into loss estimates \citep{refLEAD}. These considerations motivate correcting estimated losses and refining model selection through pairwise comparisons among feasible candidates.
 
 \subsection{Digital Twin Deployment and Architecture Selection}
 
@@ -534,7 +535,7 @@ Table~\ref{tab:cost} reports timings and peak GPU memory for 12 cases drawn equa
 
 \input{tables/table4_feasibility_cost.tex}
 
-Across budgets, the recorded MSA-DTI probe takes an average of 39.51--50.19~s, with mean peak GPU memory below 215~MB. These timings cover only the refreshed-response probe segments for feasible candidates. In a separate live selection benchmark on the same 12 cases using a shared Tesla V100S-PCIE-32GB after loading and warm-up, MSA-DTI and Full-Val average 115.15~s and 48.86~s per case, respectively, with full-bank computations shared across the three budgets. On the same selected architectures, structure-preserving adaptation takes 7.75~s, compared with 2.12~s for standard fine-tuning. Mean inference latency for one input window was $9.643$~ms on the GPU and $1.505$~ms on the CPU, compared with $9.648$~ms and $1.511$~ms for standard fine-tuning. The additional selection and adaptation computation is incurred during instantiation, while parameter counts and estimated operation counts remain unchanged during adaptation and the measured inference latencies remain close.
+Across budgets, the recorded MSA-DTI probe takes an average of 39.51--50.19~s, with mean peak GPU memory below 215~MB. These timings cover only the refreshed-response probe segments for feasible candidates. In a separate live selection benchmark on the same 12 cases using a shared Tesla V100S-PCIE-32GB after loading and warm-up, MSA-DTI and Full-Val take $115.15\pm38.99$~s and $48.86\pm3.39$~s per case, respectively (mean $\pm$ sample standard deviation), with full-bank computations shared across the three budgets. On the same selected architectures, structure-preserving adaptation takes 7.75~s, compared with 2.12~s for standard fine-tuning. Mean inference latency for one input window was $9.643$~ms on the GPU and $1.505$~ms on the CPU, compared with $9.648$~ms and $1.511$~ms for standard fine-tuning. The additional selection and adaptation computation is incurred during instantiation, while parameter counts and estimated operation counts remain unchanged during adaptation and the measured inference latencies remain close.
 
 \FloatBarrier
 \subsection{Ablation Study}
@@ -610,7 +611,7 @@ reported in this paper.
 \section*{Data Availability}
 The MSA-DTI final reproduction package is available from the
 \href{https://github.com/w924871681/MSA-DTI}{MSA-DTI repository}
-through its \href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.1}{v1.1 release}
+through its \href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.2}{v1.2 release}
 \citep{dataMSADTI}. It includes the article and supplementary sources and PDFs,
 final figures and available plotting scripts, fixed experimental inputs,
 the adopted result records, training and evaluation code, and verification scripts.
@@ -618,7 +619,7 @@ The accompanying status report distinguishes computation rerun from fixed inputs
 replay of recorded results, historical numerical differences, and steps not rerun.
 Checksummed execution evidence is provided separately.
 The original Bitbrains trace is obtained from the Grid Workloads Archive
-\citep{dataBitbrains}; the package supplies the declared frozen Azure and UFCG
+\citep{dataBitbrains}. The package supplies the declared frozen Azure and UFCG
 input carriers and retains the original provider citations and terms
 \citep{dataAzure,dataUFCG}.
 
@@ -632,7 +633,7 @@ UFCG for making the OpenStack private cloud dataset publicly available
 % AUTHOR CONFIRMATION REQUIRED before submission: verify actual AI tool use and author oversight.
 % Research-code AI assistance requires a separate Methods disclosure if applicable (see review records).
 \section*{Declaration of Generative AI and AI-Assisted Technologies in the Manuscript Preparation Process}
-During manuscript preparation, the authors used ChatGPT and Codex to improve the clarity and organization of the text. The authors reviewed and edited the resulting text and take full responsibility for the published article.
+During manuscript preparation, the authors used ChatGPT and Codex to improve the clarity and language of the manuscript. The authors reviewed and edited the resulting text and take full responsibility for the published article.
 
 \begin{thebibliography}{99}
 
@@ -696,7 +697,10 @@ During manuscript preparation, the authors used ChatGPT and Codex to improve the
 
 \bibitem[Vettoruzzo et~al.(2024)]{ref9}Vettoruzzo, A., Bouguelia, M.-R., Vanschoren, J., R{\"o}gnvaldsson, T., Santosh, K.C., 2024. Advances and challenges in meta-learning: A technical review. \emph{IEEE Trans. Pattern Anal. Mach. Intell.} 46 (7), 4763--4779. \url{https://doi.org/10.1109/TPAMI.2024.3357847}.
 
+
 \bibitem[Wang et~al.(2023)]{ref23}Wang, W., Duan, L., Wang, Y., Fan, J., Zhang, Z., 2023. MMT: Cross domain few-shot learning via meta-memory transfer. \emph{IEEE Trans. Pattern Anal. Mach. Intell.} 45 (12), 15018--15035. \url{https://doi.org/10.1109/TPAMI.2023.3306352}.
+
+\bibitem[Wang et~al.(2019)]{refNegativeTransfer}Wang, Z., Dai, Z., P{\'o}czos, B., Carbonell, J., 2019. Characterizing and avoiding negative transfer. In: \emph{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, pp.~11285--11294. \url{https://doi.org/10.1109/CVPR.2019.01155}.
 
 \bibitem[Wu et~al.(2019)]{ref13}Wu, B., Dai, X., Zhang, P., Wang, Y., Sun, F., Wu, Y., Tian, Y., Vajda, P., Jia, Y., Keutzer, K., 2019. FBNet: Hardware-aware efficient ConvNet design via differentiable neural architecture search. In: \emph{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, pp.~10726--10734. \url{https://doi.org/10.1109/CVPR.2019.01099}.
 

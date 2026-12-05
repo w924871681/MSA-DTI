@@ -5,6 +5,7 @@
 \usepackage[authoryear,round,sort]{natbib}
 \usepackage{booktabs,graphicx,caption,microtype,flafter,placeins}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Supplementary Material: Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation},pdfauthor={Jianyong Wang, Tie Qiu, Jie Liu, Fengbiao Zan, Tianyi Xu}}
 \setlength{\parindent}{1em}
 \setlength{\parskip}{2pt}
 \captionsetup{font=normalsize,labelfont=normalfont,labelsep=colon,hypcap=false}
@@ -171,7 +172,7 @@ Table~\ref{tab:supp_coupling} combines 360 deployments from Bitbrains E and 360 
 \section{Sensitivity to historical pool size, deployment limits, and routing fidelity}
 The following comparisons keep the source models fixed.
 
-On the 120 medium-budget Bitbrains E tasks, we also checked sensitivity to adaptation learning rate, prefix training budget, and validation-set size. In matched-learning-rate comparisons on the same selected architectures, full adaptation reduced mean MSE relative to standard fine-tuning by 12.97\% at learning rate 0.01 and by 13.28\% at 0.02. Using the full observed prefix for 50-step standard fine-tuning still yielded higher mean MSE than MSA-DTI, whereas a higher-budget multi-epoch Adam diagnostic lowered mean MSE by 7.23\% while improving 33 of 120 tasks. Reducing the validation set at a fixed decision time to 300, 100, and 50 windows increased mean MSA-DTI MSE from 0.00387 to 0.01316, 0.06537, and 0.10847, driven primarily by high-loss tasks, indicating that the complete selection and adaptation procedure benefits from an adequate validation history.
+On the 120 medium-budget Bitbrains E tasks, we also checked sensitivity to adaptation learning rate, prefix training budget, and validation-set size. In matched-learning-rate comparisons on the same selected architectures, full adaptation reduced mean MSE relative to standard fine-tuning by 12.97\% at learning rate 0.01 and by 13.28\% at 0.02. Using the full observed prefix for 50-step standard fine-tuning still yielded higher mean MSE than MSA-DTI, whereas a higher-budget multi-epoch Adam diagnostic lowered mean MSE by 7.23\% while improving 33 of 120 tasks. The validation-set sensitivity analysis varies the validation history available to both selection and adaptation. Reducing the validation set at a fixed decision time to 300, 100, and 50 windows increased mean MSA-DTI MSE from 0.00387 to 0.01316, 0.06537, and 0.10847, respectively. The increase was concentrated in a small number of high-loss tasks, indicating that the complete selection and adaptation procedure benefits from an adequate validation history.
 
 Table~\ref{tab:supp_hist_sensitivity} varies the size of the historical pool from group C. For pool sizes of 5, 10, and 15, entries give the mean and standard deviation over five random subsets. The zero-history control, Refreshed-Val, ranks feasible candidates by the refreshed linearized loss $J_c^{\mathrm{lin}}(q)$. All variants use the same feasible sets and standard fine-tuning. With only five historical centers, combined risk rises to $0.9589\pm 0.0047$ from $0.9554$ for Refreshed-Val. Using 10, 15, or 20 historical centers yields lower combined risk than Refreshed-Val, with the full pool attaining the lowest risk ($0.9391$). In a separate comparison on the same 720 deployments under standard fine-tuning, requiring a positive direct margin reduced risk by 1.07\% relative to accepting every consensus proposal (95\% CI [0.35\%, 3.35\%]). This diagnostic retains the original 10,000 paired-center bootstrap draws with random seed 4319. Of the 98 proposals rejected by this rule, 83 would have increased risk and 15 would have reduced it.
 
@@ -205,7 +206,7 @@ Table~\ref{tab:supp_ufcg_selectors} reports normalized risk across all seven can
 \section*{Data availability}
 The MSA-DTI final reproduction package is available from the
 \href{https://github.com/w924871681/MSA-DTI}{MSA-DTI repository}
-through its \href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.1}{v1.1 release}.
+through its \href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.2}{v1.2 release}.
 The package includes fixed experimental inputs, adopted result records,
 training and evaluation code, available plotting scripts, and verification materials.
 The status report distinguishes computation rerun from fixed inputs, recorded-result

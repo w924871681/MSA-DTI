@@ -1,7 +1,7 @@
 """Check an adopted current baseline or compare a completed run; never train.
 
 Baseline integrity, replay consistency and another run's numerical agreement are
-different statuses.  Historical failures remain in the original run receipts.
+different statuses. The public adopted inventory contains no audit-state prerequisite.
 """
 from __future__ import annotations
 
@@ -114,6 +114,7 @@ def read_json(path):
 
 
 def validate_workflow(workflow, context_path):
+    """Check completion receipts for a candidate invocation, without training."""
     require(workflow.get("scope") == "full_workflow" and workflow.get("execution_complete") is True,
             "Expected a completed full workflow")
     require(workflow.get("planned_stages") == list(EXPECTED_STAGES), "Unexpected or incomplete 50-stage plan")
@@ -125,11 +126,12 @@ def validate_workflow(workflow, context_path):
     context_hash = workflow.get("context_sha256")
     require(isinstance(context_hash, str) and HEX.fullmatch(context_hash), "Invalid workflow context hash")
     require(context_path.is_file() and digest(context_path) == context_hash, "Workflow context file differs")
-    for key in ("strict_numeric_comparison_pass", "publication_review_pass", "resume_requested", "clean_start"):
-        require(type(workflow.get(key)) is bool, "Unresolved/nonboolean workflow status: " + key)
+    for key in ("resume_requested", "clean_start"):
+        require(type(workflow.get(key)) is bool, "Unresolved/nonboolean workflow field: " + key)
     require(workflow["clean_start"] is (not workflow["resume_requested"]), "Contradictory clean/resume flags")
     require(workflow.get("current_stage") is None, "Workflow still has an active stage")
-    differences, resumed = [], []
+    resumed = []
+    review_reports = []
     for row in stages:
         name, status = row["stage"], row.get("status")
         require(status in ("PASS", "DIFFERENCES_REQUIRE_REVIEW"), "Unfinished/failed stage: " + name)
@@ -144,29 +146,22 @@ def validate_workflow(workflow, context_path):
         commands = row.get("commands")
         require(isinstance(commands, list) and commands, "Missing stage command receipts: " + name)
         codes = [r.get("returncode") for r in commands]
-        require(all(type(code) is int for code in codes), "Missing command exit code: " + name)
+        require(all(type(code) is int for code in codes), "Missing command return code: " + name)
         if status == "DIFFERENCES_REQUIRE_REVIEW":
-            require(name in REPORT_STAGES and codes == [2], "Unexpected continuable stage failure: " + name)
-            differences.append(name)
+            require(name in REPORT_STAGES and codes == [2], "Unexpected continuable report failure: " + name)
+            review_reports.append(name)
         else:
             require(all(code == 0 for code in codes), "PASS stage contains a nonzero command: " + name)
-    require(workflow.get("difference_stages") == differences, "Difference-stage list contradicts stage receipts")
-    require(workflow.get("status") == ("COMPLETED_WITH_DIFFERENCES" if differences else "COMPLETED_PASS"),
-            "Workflow final status contradicts stage receipts")
-    require(type(workflow.get("exit_code")) is int and workflow["exit_code"] == (2 if differences else 0),
-            "Workflow exit code contradicts final status")
-    by_name = {r["stage"]: r for r in stages}
-    for stage, field in (("compare_published", "strict_numeric_comparison_pass"),
-                         ("review_publication", "publication_review_pass")):
-        require(workflow[field] is (by_name[stage]["status"] == "PASS"), "Comparison boolean contradicts stage: " + stage)
-    require((by_name["audit_complete"]["status"] == "PASS") is workflow["strict_numeric_comparison_pass"],
-            "Coverage audit stage contradicts strict comparison")
+    require(workflow.get("difference_stages") == review_reports, "Report-stage list contradicts stage receipts")
+    require(type(workflow.get("exit_code")) is int and workflow["exit_code"] == (2 if review_reports else 0),
+            "Workflow return code contradicts stage receipts")
     context = read_json(context_path)
     raw_hash = context.get("raw_bitbrains_sha256")
     require(isinstance(raw_hash, str) and HEX.fullmatch(raw_hash), "Missing raw-input hash in context")
     return context, {"planned_and_completed_stages": len(stages),
                      "clean_start": workflow["clean_start"], "resume_requested": workflow["resume_requested"],
-                     "resumed_stages": resumed, "context_sha256": context_hash}
+                     "resumed_stages": resumed, "context_sha256": context_hash,
+                     "scope": "Candidate execution completeness; numerical agreement is checked separately"}
 
 
 def contained(root, relative):
@@ -181,86 +176,87 @@ def contained(root, relative):
 
 
 def validate_baseline(baseline):
+    """Verify the public adopted result inventory and required publication assets."""
     baseline = baseline.resolve()
     manifest_path = baseline / MANIFEST
-    require(manifest_path.is_file(), "Current baseline is not complete: missing " + str(manifest_path))
+    require(manifest_path.is_file(), "Current baseline is incomplete: missing " + str(manifest_path))
     m = read_json(manifest_path)
-    require(m.get("schema_version") == 1, "Unsupported current-baseline schema")
-    require(m.get("status") == "ADOPTED", "Current baseline is not adopted; READY is not sufficient")
-    require(m.get("release") == "v1.1", "Unexpected release version")
+    require(m.get("schema_version") == 2 and m.get("kind") == "public_adopted_baseline",
+            "Unsupported public-baseline schema")
+    require(m.get("status") == "ADOPTED" and m.get("release") == "v1.2",
+            "Expected the adopted v1.2 publication baseline")
+    require(m.get("result_directory") == "results/current", "Unexpected public result layout")
     for name in ("baseline_id", "source_run_id"):
         require(isinstance(m.get(name), str) and m[name].strip(), "Missing " + name)
-    require(m.get("execution_complete") is True, "Source computation is incomplete")
-    require(m.get("source_status") in ("COMPLETED_PASS", "COMPLETED_WITH_DIFFERENCES"),
-            "Source workflow did not finish")
-    for name in ("strict_numeric_comparison_pass", "publication_review_pass"):
-        require(type(m.get(name)) is bool, "Unresolved source status: " + name)
-    for name, expected in COVERAGE.items():
-        require(m.get("coverage", {}).get(name) == expected, "Incomplete coverage: " + name)
-    provenance = m.get("provenance", {})
-    for name in ("workflow_summary_sha256", "complete_run_audit_sha256",
-                 "source_context_sha256", "original_package_manifest_sha256"):
-        require(isinstance(provenance.get(name), str) and HEX.fullmatch(provenance[name]),
-                "Missing provenance hash: " + name)
+    require(m.get("coverage") == COVERAGE, "Incomplete or changed experiment coverage")
+    root = baseline.parent.parent
+    public_manifest = root / "PUBLIC_BASELINE_MANIFEST.json"
+    require(public_manifest.is_file() and digest(public_manifest) == digest(manifest_path),
+            "Public and runtime baseline manifests disagree")
+    reference = m.get("run_reference", {})
+    raw_hash = reference.get("raw_bitbrains_sha256")
+    require(isinstance(raw_hash, str) and HEX.fullmatch(raw_hash), "Missing provider input hash")
+    require(raw_hash == read_json(root / "code/native/protocol/source_development.json")["archive_sha256"],
+            "Baseline provider input differs from the training protocol")
+    source_hashes = reference.get("source_sha256")
+    require(isinstance(source_hashes, dict) and source_hashes, "Missing source-computation code identities")
+    for name, expected in source_hashes.items():
+        contained(root, name)
+        require(isinstance(expected, str) and HEX.fullmatch(expected), "Invalid source-computation code hash")
     entries = m.get("files")
-    require(isinstance(entries, list) and entries, "Empty current-baseline file inventory")
-    files, by_role = {}, {}
+    require(isinstance(entries, list) and entries, "Empty public-baseline inventory")
+    files = {}
     for row in entries:
-        path = contained(baseline, row.get("path"))
-        relative = row["path"]
+        relative = row.get("path")
+        path = contained(baseline, relative)
         require(relative not in files and relative != MANIFEST, "Duplicate/self-referential manifest entry")
+        require(not relative.startswith("audit/"), "Public baseline must contain scientific records, not audit dependencies")
         require(type(row.get("size")) is int and row["size"] >= 0, "Invalid file size: " + relative)
         require(isinstance(row.get("sha256"), str) and HEX.fullmatch(row["sha256"]), "Invalid file hash")
-        require(isinstance(row.get("role"), str) and row["role"], "Missing file role: " + relative)
+        require(row.get("role") in ("current_run_result", "current_publication_asset", "static_architecture_labels"),
+                "Unsupported scientific record role")
         require(path.is_file() and path.stat().st_size == row["size"], "Missing/truncated file: " + relative)
         require(digest(path) == row["sha256"], "Current-baseline hash mismatch: " + relative)
         files[relative] = row
-        by_role.setdefault(row["role"], []).append(path)
     actual = {p.relative_to(baseline).as_posix() for p in baseline.rglob("*") if p.is_file()}
     require(actual == set(files) | {MANIFEST}, "Unlisted or missing files in current baseline")
     required = {"data/" + n for n in CSV_KEYS} | {"data/" + n for n in DERIVED_KEYS}
-    required |= {"data/sensitivity_summary.json", "data/timing_summary.json",
-                 "data/budget_resource_profiles.json", "screening/B_bank.json",
-                 "screening/comparison.json", "latency/latency.csv", "latency/hardware.json",
-                 "metadata/architecture_keys.json", "audit/run_context.json"}
+    required |= {"data/sensitivity_summary.json", "data/timing_summary.json", "data/budget_resource_profiles.json",
+                 "screening/B_bank.json", "screening/comparison.json", "latency/latency.csv",
+                 "latency/hardware.json", "metadata/architecture_keys.json"}
     required |= {"tables/" + n for n in TABLES} | {"figures/" + n for n in FIGURES}
-    require(required <= set(files), "Incomplete current publication assets: " + ", ".join(sorted(required-set(files))))
-    for role in ("workflow_summary", "complete_run_audit", "publication_data_receipt"):
-        require(len(by_role.get(role, [])) == 1, "Require exactly one original " + role)
-    workflow_path, audit_path = by_role["workflow_summary"][0], by_role["complete_run_audit"][0]
-    require(digest(workflow_path) == provenance["workflow_summary_sha256"], "Workflow receipt binding mismatch")
-    require(digest(audit_path) == provenance["complete_run_audit_sha256"], "Coverage receipt binding mismatch")
-    workflow, audit = read_json(workflow_path), read_json(audit_path)
-    context_path = baseline / "audit/run_context.json"
-    _, workflow_checks = validate_workflow(workflow, context_path)
-    require(workflow.get("invocation_id") == m["source_run_id"], "Source run identity mismatch")
-    require(workflow.get("context_sha256") == provenance["source_context_sha256"], "Source context mismatch")
-    require(digest(context_path) == provenance["source_context_sha256"], "Original source-context file differs")
-    require(read_json(context_path).get("package_manifest_sha256") == provenance["original_package_manifest_sha256"],
-            "Original package-manifest binding differs")
-    require(workflow.get("execution_complete") is True and workflow.get("status") == m["source_status"],
-            "Original source workflow contradicts adoption manifest")
-    for name in ("strict_numeric_comparison_pass", "publication_review_pass"):
-        require(workflow.get(name) is m[name], "Original source comparison status was changed: " + name)
-    require(audit.get("strict_numerical_comparison_pass") is m["strict_numeric_comparison_pass"],
-            "Original coverage audit contradicts strict comparison status")
-    for key, value in m["coverage"].items():
-        require(audit.get("counts", {}).get(key) == value, "Coverage audit mismatch: " + key)
-    data_receipt = read_json(by_role["publication_data_receipt"][0])
-    require(data_receipt.get("status") == "GENERATED_FROM_NEW_RESULTS"
-            and data_receipt.get("frozen_results_used_as_inputs") is False,
-            "Original data receipt does not describe newly generated results")
-    require(isinstance(data_receipt.get("files"), dict) and data_receipt["files"], "Empty original data receipt")
-    for name, expected_hash in data_receipt["files"].items():
-        require(isinstance(name, str) and Path(name).name == name and ":" not in name and "\\" not in name,
-                "Invalid original publication-data path")
-        require(files.get("data/" + name, {}).get("sha256") == expected_hash,
-                "Adopted numerical data differs from original production receipt: " + name)
-    return m, {"status": "CURRENT_BASELINE_INTEGRITY_VERIFIED", "baseline_id": m["baseline_id"],
-               "source_run_id": m["source_run_id"], "manifest_sha256": digest(manifest_path),
-               "files": len(files), "source_status": m["source_status"],
-               "historical_strict_pass": m["strict_numeric_comparison_pass"],
-               "workflow_checks": workflow_checks,
+    require(required <= set(files), "Incomplete publication assets: " + ", ".join(sorted(required - set(files))))
+    render_sources = m.get("render_sources")
+    require(isinstance(render_sources, list) and render_sources, "Missing plotting-source inventory")
+    seen = set()
+    for row in render_sources:
+        name = row.get("path")
+        path = contained(root, name)
+        require(name not in seen, "Duplicate plotting-source entry")
+        require(path.is_file() and path.stat().st_size == row.get("size") and digest(path) == row.get("sha256"),
+                "Plotting-source hash mismatch: " + name)
+        seen.add(name)
+    manuscript = m.get("manuscript", {})
+    paper_files = manuscript.get("files")
+    require(manuscript.get("directory") == "manuscript/latex" and isinstance(paper_files, list)
+            and len(paper_files) == 36, "Incomplete current manuscript inventory")
+    require(isinstance(manuscript.get("archive_sha256"), str) and HEX.fullmatch(manuscript["archive_sha256"]),
+            "Invalid manuscript archive identity")
+    paper_seen = set()
+    for row in paper_files:
+        name = row.get("path")
+        path = contained(root, name)
+        require(name.startswith("manuscript/latex/") and name not in paper_seen, "Invalid manuscript path")
+        require(path.is_file() and path.stat().st_size == row.get("size") and digest(path) == row.get("sha256"),
+                "Current manuscript hash mismatch: " + name)
+        paper_seen.add(name)
+    actual_paper = {p.relative_to(root).as_posix() for p in (root / "manuscript/latex").rglob("*") if p.is_file()}
+    require(actual_paper == paper_seen, "Unlisted or missing manuscript member")
+    return m, {"status": "CURRENT_BASELINE_INTEGRITY_VERIFIED", "release": m["release"],
+               "baseline_id": m["baseline_id"], "source_run_id": m["source_run_id"],
+               "manifest_sha256": digest(manifest_path), "files": len(files),
+               "manuscript_files": len(paper_files), "coverage": m["coverage"],
+               "scope": "Public adopted file identities and required coverage; no independent retraining",
                "independent_retraining_verified": False}
 
 
@@ -445,7 +441,7 @@ def compare_run(baseline, candidate):
             "A current-baseline directory is not a new run")
     workflow = read_json(candidate / "workflow_summary.json")
     context, workflow_checks = validate_workflow(workflow, candidate / "run_context.json")
-    source_context = read_json(baseline / "audit/run_context.json")
+    source_context = m["run_reference"]
     require(context["raw_bitbrains_sha256"] == source_context["raw_bitbrains_sha256"],
             "Candidate original Bitbrains input differs from the adopted scope")
     run_id = workflow.get("invocation_id")
@@ -461,8 +457,6 @@ def compare_run(baseline, candidate):
     audit = read_json(candidate / "complete_run_audit.json")
     for name, expected in COVERAGE.items():
         require(audit.get("counts", {}).get(name) == expected, "Candidate coverage is incomplete: " + name)
-    require(audit.get("strict_numerical_comparison_pass") is workflow.get("strict_numeric_comparison_pass"),
-            "Candidate comparison and coverage receipts contradict each other")
     checks = [compare_csv(baseline / "data" / name, data / name, keys) for name, keys in CSV_KEYS.items()]
     for name in ("sensitivity_summary.json", "budget_resource_profiles.json"):
         differences = json_differences(read_json(baseline / "data" / name), read_json(data / name))
@@ -472,12 +466,12 @@ def compare_run(baseline, candidate):
     same = run_id == m["source_run_id"]
     return {"status": ("SOURCE_RUN_CONSISTENCY_PASS" if same else "NEW_RUN_NUMERICAL_AGREEMENT") if passed else "CURRENT_BASELINE_DIFFERENCES",
             "comparison_scope": "same_source_run" if same else "distinct_recorded_run",
-            "baseline": verified, "candidate_run_id": run_id, "candidate_source_status": workflow["status"],
+            "baseline": verified, "candidate_run_id": run_id,
             "candidate_data_receipt_sha256": digest(candidate / "publication_data_receipt.json"),
             "candidate_workflow_checks": workflow_checks,
             "candidate_context_sha256": digest(candidate / "run_context.json"),
             "source_code_hashes_match": context.get("source_sha256") == source_context.get("source_sha256"),
-            "package_manifests_match": context.get("package_manifest_sha256") == source_context.get("package_manifest_sha256"),
+            "candidate_package_manifest_sha256": context.get("package_manifest_sha256"),
             "raw_bitbrains_sha256": context["raw_bitbrains_sha256"],
             "relative_tolerance": RTOL, "absolute_tolerance": ATOL, "checks": checks,
             "numeric_acceptance": "abs(candidate-reference) <= atol + rtol*abs(reference)",

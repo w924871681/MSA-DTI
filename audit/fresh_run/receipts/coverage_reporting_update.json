@@ -1,9 +1,0 @@
-{
-  "time": 1796136691.6810722,
-  "old_waiter": 3118459,
-  "new_waiter": 3579046,
-  "strict_comparison_thresholds_changed": false,
-  "nonzero_numerical_failure_exit_retained": true,
-  "old_source_sha256": "bbe0f608b076bafe293dd28328ed327bf61b4ef9d4fc88cd1057eefd1fe437b0",
-  "new_source_sha256": "5385c4bebaf57b5daf2a6c65d934fdc9af8f15d46262dfcc4ce1208522c0b5ff"
-}

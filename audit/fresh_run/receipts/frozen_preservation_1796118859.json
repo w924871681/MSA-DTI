@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "files": 9885,
-  "bytes": 920160149,
-  "differences": [],
-  "reference_manifest_sha256": "66bfe692e910681fab175eddf408dbefd4fc1a0091d539a96d5774b56e6d909d",
-  "time": 1796118859.9468012
-}

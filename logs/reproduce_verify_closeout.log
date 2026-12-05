@@ -1,6 +1,0 @@
-[Tier 1 PASS] 21 frozen artifacts, 720 Bitbrains E/Azure and 144 UFCG deployments, and benchmark metrics verified.
-[Tier 2 PASS] Live RGMS selection matched 720/720 dev deployments (q_init=720/720, q_top=720/720, pick=720/720, max|margin_diff|=6.11e-16, 18.87s).
-[Tier 3 PASS] Live SPA adaptation matched 3/3 frozen Bitbrains E instances on cpu (exact j*, body, families, actions, topology invariance +0/+0, MSE rel<1e-4, 2.82s).
-ALL VERIFICATION TIERS PASSED.
-Supplementary diagnostic verification PASS (A, B, C, D).
-Publication mapping PASS: main 10 figures and 5 tables, supplement 2 figures and 10 tables.

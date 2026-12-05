@@ -1,5 +1,5 @@
-# Final manuscript figures
+# Experimental plotting implementation
 
-Use `render_figures.py OUTPUT_DIRECTORY` in the pinned environment from `../environment/requirements-figures.txt`. It includes the final Figure 6 readability adapter and final Figure 8/9 labels. Verify using `verify_figures.py OUTPUT_DIRECTORY`; validate inputs with `verify_inputs.py ..`.
+For the current adopted paper results, use `../release_current/reproduce.py all` from the package root as documented in `../FINAL_REPRODUCTION_GUIDE.md`. This uses the original plotting functions with sealed current inputs and an isolated output directory.
 
-All generated figures go outside `reference/`. `reference/figures/` contains the final manuscript PDFs. Figures 1-4 and S1 are supplied as frozen artwork; editable drawing source was not recovered in this package. Figure 8 retains the author-confirmed raster surface layer. See the root README and reproduction status for exact limits.
+This directory also retains the compatibility renderer, verifier, input CSVs, fonts and fixed PDF fixtures required by their unchanged implementations. Their reference directory is not an additional current manuscript. Current Figure 1–4 sources are in `../artwork_source/fig1_to_fig4/`.

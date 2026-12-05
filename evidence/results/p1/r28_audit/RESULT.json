@@ -1,6 +1,0 @@
-{
-  "status": "PASS",
-  "shards": 4,
-  "source_sha256": "94c25ec6a81a60fde63dfa1f1f6c0824266bea1afbf82a035690798b6300296a",
-  "level": "full saved-cache and source hash replay"
-}

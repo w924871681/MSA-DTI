@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "transport": "existing SSH key + known_hosts",
-  "remote": "/dev/shm/msa_dti_paper1_r18_20261116/r119_external_confirm_20261123",
-  "bytes": 110520320,
-  "sha256": "15d9b8aaffd2bec2b479373ed1daa796d04ee38e0ddfed51227eaa5368020b40"
-}

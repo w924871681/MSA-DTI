@@ -1,0 +1,121 @@
+{
+  "assets": [
+    {
+      "source": "inputs\\teacher\\figure_sources\\fig1_to_fig4\\source_code\\generate_fig1_to_fig4.py",
+      "destination": "artwork_source\\fig1_to_fig4\\source_code\\generate_fig1_to_fig4.py",
+      "sha256": "27feccee1009793b80c6b8be830e6a8ebd2e67d9c6500df5e6ded70a97a6d9b4",
+      "bytes": 61444,
+      "inspection": "AST/XML parsed, textual/structural inspection; not executed"
+    },
+    {
+      "source": "inputs\\teacher\\figure_sources\\fig1_to_fig4\\source_code\\generate_fig4.py",
+      "destination": "artwork_source\\fig1_to_fig4\\source_code\\generate_fig4.py",
+      "sha256": "151b9850682147282a981cb638b106ba374e28ba7f613f1a23c646bc1df3fea4",
+      "bytes": 28660,
+      "inspection": "AST/XML parsed, textual/structural inspection; not executed"
+    },
+    {
+      "source": "inputs\\teacher\\figure_sources\\fig1_to_fig4\\editable_svg\\fig1.svg",
+      "destination": "artwork_source\\fig1_to_fig4\\editable_svg\\fig1.svg",
+      "sha256": "a4748b5409de3e511c0a7f55f878fd92756b6161efc91cfe0196f4cf83429514",
+      "bytes": 114040,
+      "inspection": "AST/XML parsed, textual/structural inspection; not executed"
+    },
+    {
+      "source": "inputs\\teacher\\figure_sources\\fig1_to_fig4\\editable_svg\\fig2.svg",
+      "destination": "artwork_source\\fig1_to_fig4\\editable_svg\\fig2.svg",
+      "sha256": "4b3a9ace2ae14e07b47389624746fae58a307ca14558eb9a88a4d0da6683924e",
+      "bytes": 92375,
+      "inspection": "AST/XML parsed, textual/structural inspection; not executed"
+    },
+    {
+      "source": "inputs\\teacher\\figure_sources\\fig1_to_fig4\\editable_svg\\fig3.svg",
+      "destination": "artwork_source\\fig1_to_fig4\\editable_svg\\fig3.svg",
+      "sha256": "81f207067f8750d1c8c67b5bc0f81010ec7f6438b42359b2955d080723eac8cc",
+      "bytes": 105548,
+      "inspection": "AST/XML parsed, textual/structural inspection; not executed"
+    },
+    {
+      "source": "inputs\\teacher\\figure_sources\\fig1_to_fig4\\editable_svg\\fig4.svg",
+      "destination": "artwork_source\\fig1_to_fig4\\editable_svg\\fig4.svg",
+      "sha256": "1f59523c420b06b23068d0a7ab9e921ba12cd76f915313a94de42d9110c1a288",
+      "bytes": 37490,
+      "inspection": "AST/XML parsed, textual/structural inspection; not executed"
+    },
+    {
+      "source": "inputs\\teacher\\figure_sources\\fig1_to_fig4\\editable_drawio\\fig1.drawio",
+      "destination": "artwork_source\\fig1_to_fig4\\editable_drawio\\fig1.drawio",
+      "sha256": "d0b65bdddb9ddc9bc67d3ae28736fdf2a117c3c21874f6a92fece7a9a54ce654",
+      "bytes": 19121,
+      "inspection": "AST/XML parsed, textual/structural inspection; not executed"
+    },
+    {
+      "source": "inputs\\teacher\\figure_sources\\fig1_to_fig4\\editable_drawio\\fig2.drawio",
+      "destination": "artwork_source\\fig1_to_fig4\\editable_drawio\\fig2.drawio",
+      "sha256": "1d5d94049fc72dd46d6ea9c384e3595be60ce2f17185e28ad4abd7ddbaea6b94",
+      "bytes": 32089,
+      "inspection": "AST/XML parsed, textual/structural inspection; not executed"
+    },
+    {
+      "source": "inputs\\teacher\\figure_sources\\fig1_to_fig4\\editable_drawio\\fig3.drawio",
+      "destination": "artwork_source\\fig1_to_fig4\\editable_drawio\\fig3.drawio",
+      "sha256": "65b6ba7babe6dd3e7608738b50f64eef821ec59bf203ad8da55453fa481eaa5a",
+      "bytes": 33643,
+      "inspection": "AST/XML parsed, textual/structural inspection; not executed"
+    },
+    {
+      "source": "inputs\\teacher\\figure_sources\\fig1_to_fig4\\editable_drawio\\fig4.drawio",
+      "destination": "artwork_source\\fig1_to_fig4\\editable_drawio\\fig4.drawio",
+      "sha256": "60013566741d0beca19db019099d82c299f6fee95c37b5bd7df487a74de370b7",
+      "bytes": 33310,
+      "inspection": "AST/XML parsed, textual/structural inspection; not executed"
+    }
+  ],
+  "figures": [
+    {
+      "figure": 1,
+      "sha256": "3a0fa3c3ea64755d47542f05c2d8397733cbf2e9010bc746f09aac6aa24bc1ad",
+      "teacher_pdf_identical": true,
+      "width_mm": 164.0000025431315,
+      "height_mm": 98.00000440809461,
+      "producer": "Matplotlib pdf backend v3.6.0",
+      "embedded_images": 0,
+      "text": "Shared DT Platform\nHeterogeneous Computing Centers\nReusable DT Model Bank\nOps\nPar\nDT Model 1\nOps\nPar\nDT Model 2\nOps\nPar\nDT Model N\n...\nTarget DT\nInstantiation\nTarget-Specific\nDT Model\nDeployment Limits\nEstimated\noperations\nTrainable\nparameters\nSource Data\nSource Center 1\nSource Data\nSource Center M\n...\nTarget Data\nFew-Shot Support\nValidation Set\nMasked unavailable metrics\nNew Target Center\nArchitecture\nsuitability\nParameter\nadaptation\nSource training\n",
+      "source_export_rerun": false
+    },
+    {
+      "figure": 2,
+      "sha256": "3ad4c903f428cbbb06231dfa0bcd31c37e90afecb49e3d3230cb215ae4eefed1",
+      "teacher_pdf_identical": true,
+      "width_mm": 164.0000025431315,
+      "height_mm": 100.00000076293945,
+      "producer": "Matplotlib pdf backend v3.6.0",
+      "embedded_images": 0,
+      "text": "Deployment Limits\nSource & Historical Data\nTarget Data\nTrain &\nscreen\nProfile\nNO\nYES\nEstimated\noperations\nTrainable\nparameters\nFew-Shot\nSupport\nValidation\nSet\nCandidate model\nHistorical records\nInstantiated DT\nCandidate Bank & Historical Profiling\nArchitecture\nSpace\n...\nCandidate Bank\nSource weights\n...\nHistorical\nRecords\nFT losses &\nval. responses\nDual-Limit Candidate Filtering\nDual-Limit\nFilter\nFeasible Candidate Set\n...\nResponse-Guided Model Selection\nAll-Bank Response Profiling\nDynamic Anchor & Bias Correction\nFeasible initial choice & reachable set\nConsensus ≠ Initial\n& Margin > 0?\nRetain\nInitial\nSwitch to Consensus Top\nStructure-Preserving Adaptation\nSame Architecture\nBackbone\nState\nSelection\nUnmodified Backbone\nOptional Hidden-Channel\nRouting\n+ Response Reconstruction\nMulti-Scale\nOutput\nCalibration\nTarget-Specific DT Model\n...\n1\n2\n3\n4\nFull bank\n",
+      "source_export_rerun": false
+    },
+    {
+      "figure": 3,
+      "sha256": "6ac63cddcfa55d9a624a463ca93ec0f7acaa63130936d82e5443f82ed5b71408",
+      "teacher_pdf_identical": true,
+      "width_mm": 164.0000025431315,
+      "height_mm": 76.00000144110784,
+      "producer": "Matplotlib pdf backend v3.6.0",
+      "embedded_images": 0,
+      "text": "Refreshed probe\nresponse & blocks\nFixed-Jacobian probe\ncross-center scale\nCandidate Models\nChronological validation blocks\n(a) Candidate response profiling\nNearest\nHistorical\nCenters\nLoss estimate (lower is better)\nRefreshed\nCorrected\n(b) Historical bias correction\nConsensus Top (\n)\nDirect margin vs. Initial (\n)\n0\n≤ 0: Retain \n> 0: Switch to \n(c) Pairwise consensus & direct guard\nTarget Support & Validation\nReachable Subset\n0\n+\n−\n−\n0\n−\n+\n+\n0\nSelected Model (\n)\nInitial Choice\nAnchor\n(unchanged)\n",
+      "source_export_rerun": false
+    },
+    {
+      "figure": 4,
+      "sha256": "dafec939d3d1814cf02ec5dee99e701eadca78eb3f7429d9ad1139af3e172de8",
+      "teacher_pdf_identical": true,
+      "width_mm": 164.0000025431315,
+      "height_mm": 67.99999987284342,
+      "producer": "Matplotlib pdf backend v3.6.0",
+      "embedded_images": 0,
+      "text": "Validation loss (conceptual)\nSource init\nStep 0\nStep 10 Step 25 Step 50\nParameter\nmidpoint\nCandidate backbone state\n(a) Backbone state selection\nInput window\nUnmodified backbone\nExisting hidden layer\n* =\n( )\nOptional hidden-channel routing\nOutput layer\nTarget DT\nModel\n+0 trainable\nparameters\n+0 estimated\noperations\n(b) Optional hidden-channel routing and multi-scale output calibration\nParameter midpoint\n(steps 0 and 50)\nLoad\n′ =\nChannel\nimportance ( )\nLoad summary scales\n1-step\n5-step\n20-step\n96-step\nMulti-scale\noutput calibration\nSelect best path\n& output rows\nFolded into weights\nSelected backbone state\n*\nReconstruct\n′ from \n",
+      "source_export_rerun": false
+    }
+  ],
+  "scope": "STATIC_CORRESPONDENCE_ONLY; no regeneration"
+}

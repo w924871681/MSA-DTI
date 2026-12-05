@@ -1,14 +1,14 @@
 \begin{table}[pos=!htbp]
 \centering
 \footnotesize
-\setlength{\tabcolsep}{4.5pt}
-\caption{Remeasured single-center onboarding segments and deployed inference latency on the current Tesla V100S-32GB GPU and single-thread CPU. Exclusive GPU ownership is not claimed (mean over 12 center and task cases).}
+\setlength{\tabcolsep}{3.5pt}
+\caption{Remeasured selection-probe and adaptation segments, and deployed inference latency on a shared Tesla V100S-PCIE-32GB GPU and a single-thread CPU (means over 12 cases).}
 \label{tab:cost}
 \begin{tabular}{lrrrrr}
 \toprule
-\multicolumn{6}{l}{\textbf{Part A: One-time model selection cost by budget (wall-clock time and peak GPU VRAM)}} \\
+\multicolumn{6}{l}{\textbf{Part A: Selection-related computation segments by budget (wall-clock time and peak GPU VRAM)}} \\
 \midrule
-Budget (Feasible) & Zero-step-Val (s) & Full-Val (s) & \textbf{MSA-DTI Sel.\ (s)} & \textbf{Peak VRAM (MB)} & \textbf{Compliant} \\
+Budget (Feasible) & Zero-step-Val (s) & Full-Val (s) & \textbf{MSA-DTI probe (s)} & \textbf{Peak VRAM (MB)} & \textbf{Compliant} \\
 \midrule
 Tight (10 cand.) & 7.47 & 33.60 & \textbf{39.51} & \textbf{124.4} & \textbf{120/120} \\
 Medium (17 cand.) & 9.64 & 48.48 & \textbf{49.95} & \textbf{156.5} & \textbf{120/120} \\
@@ -16,7 +16,7 @@ Loose (19 cand.) & 9.66 & 48.79 & \textbf{50.19} & \textbf{214.7} & \textbf{120/
 \midrule
 \multicolumn{6}{l}{\textbf{Part B: One-time adaptation cost and deployed inference latency}} \\
 \midrule
-Adaptation Rule & Onboard (s) & Peak VRAM (MB) & $\Delta$Params / $\Delta$Ops & GPU 1-win / b=256 (ms) & CPU 1-win (ms) \\
+Adaptation Rule & Adaptation (s) & Peak VRAM (MB) & $\Delta$Params / $\Delta$Ops & GPU 1-win / b=256 (ms) & CPU 1-win (ms) \\
 \midrule
 Standard FT & 2.12 & 102.4 & 0 / 0 & 9.648 / 0.499 & 1.511 \\
 \textbf{MSA-DTI} & \textbf{7.75} & \textbf{106.6} & \textbf{+0 / +0} & \textbf{9.643 / 0.499} & \textbf{1.505} \\

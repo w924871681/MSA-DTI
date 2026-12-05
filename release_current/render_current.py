@@ -23,6 +23,8 @@ import sys
 import time
 from types import ModuleType, SimpleNamespace
 
+from compare_current import validate_baseline
+
 sys.dont_write_bytecode = True
 
 DATA_FILES = (
@@ -90,14 +92,7 @@ def validate_inputs(root, data, *, validation_only=False):
     if data.name != "data":
         raise ValueError("Use CURRENT/data; the current baseline has a fixed portable layout")
     manifest_path = baseline / "BASELINE_MANIFEST.json"
-    manifest = read(manifest_path)
-    if manifest.get("schema_version") != 1 or manifest.get("release") != "v1.1":
-        raise ValueError("Unsupported baseline manifest schema/release")
-    if not validation_only and (manifest.get("status") != "ADOPTED"
-                                or manifest.get("execution_complete") is not True):
-        raise ValueError("Formal current replay requires an ADOPTED completed baseline")
-    if not manifest.get("baseline_id") or not manifest.get("source_run_id"):
-        raise ValueError("Missing baseline/run provenance")
+    manifest, _ = validate_baseline(baseline)
     listed = manifest["files"]
     indexed = {row["path"]: row for row in listed}
     if len(indexed) != len(listed):
@@ -125,9 +120,11 @@ def validate_inputs(root, data, *, validation_only=False):
             raise ValueError("Missing public plotting source: " + str(path))
         sources.append(dict(path=path.relative_to(root).as_posix(), size=path.stat().st_size,
                             sha256=sha(path)))
+    if {row["path"]: row for row in sources} != {row["path"]: row for row in manifest["render_sources"]}:
+        raise ValueError("Plotting sources differ from the adopted public inventory")
     return dict(baseline_id=manifest["baseline_id"], source_run_id=manifest["source_run_id"],
                 baseline_status=manifest["status"], manifest_sha256=sha(manifest_path),
-                source_status=manifest.get("source_status"), inputs=selected, sources=sources,
+                publication_release=manifest["release"], inputs=selected, sources=sources,
                 adapter_sha256=sha(Path(__file__)), validation_only=validation_only)
 
 
@@ -386,7 +383,7 @@ def main():
     parser.add_argument("--root", "--package-root", dest="root", type=Path, required=True)
     parser.add_argument("--data-dir", type=Path, required=True, help="Adopted current baseline's data directory")
     parser.add_argument("--output-dir", type=Path, required=True, help="New directory; existing output is never overwritten")
-    parser.add_argument("--validation-only", action="store_true", help="Allow an unadopted hashed fixture for adapter validation; never claim formal current replay")
+    parser.add_argument("--validation-only", action="store_true", help="Mark output as validation-only; the adopted public baseline is still required")
     parser.add_argument("--check-inputs-only", action="store_true", help="Verify required baseline/source bytes without rendering or creating output")
     parser.add_argument("--worker", choices=("prepare", "5", "6", "7", "8", "9", "10", "S3", "tables"), help=argparse.SUPPRESS)
     args = parser.parse_args()
@@ -458,7 +455,7 @@ def main():
     write(output / "CURRENT_RENDER_RECEIPT.json", dict(
         status="VALIDATION_RENDER_COMPLETE" if args.validation_only else "CURRENT_BASELINE_RENDER_COMPLETE",
         created_at=time.time(), baseline_id=receipt["baseline_id"], source_run_id=receipt["source_run_id"],
-        manifest_sha256=receipt["manifest_sha256"], source_status=receipt["source_status"],
+        manifest_sha256=receipt["manifest_sha256"], publication_release=receipt["publication_release"],
         adapter_sha256=receipt["adapter_sha256"],
         environment=dict(python=sys.version, platform=platform.platform(),
                          packages={name: importlib.metadata.version(name)

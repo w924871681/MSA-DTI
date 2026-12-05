@@ -1,7 +1,0 @@
-{
-  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
-  "torch": "2.5.1+cu121",
-  "numpy": "2.2.6",
-  "gpu": "Tesla V100S-PCIE-32GB",
-  "source_tasks": 80
-}

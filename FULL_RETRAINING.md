@@ -1,23 +1,16 @@
-# From-scratch training and evaluation
+# Fixed-input source training and evaluation
 
-This entry rebuilds the current paper's source models, screening, responses,
-calibration, baselines, target adaptation, diagnostics, and result tables.
-It uses the fixed task definitions and frozen evaluation inputs supplied with
-the package. It does not initialize training from the supplied final model
-weights or use archived predictions as newly computed results.
+This entry rebuilds source models, screening, responses, calibration, comparison methods, target adaptation, diagnostics and result tables from the package's fixed experimental inputs. Supplied final weights and predictions are not substituted for newly computed outputs. The scientific reference is the author-adopted baseline indexed by `PUBLIC_BASELINE_MANIFEST.json`.
 
-The execution status and observed discrepancies belong in
-`FINAL_REPRODUCTION_STATUS.md`; the existence of this script is not itself a
-claim that a run passed. Historical research variants absent from the current
-article are not part of the paper pipeline.
+This preparation did not run this route. Use the final current-baseline comparator to assess a new completed invocation, and preserve its complete receipts and outputs.
 
 ## Tested training environment
 
 Linux x86_64, Python 3.12.3, NVIDIA V100S, PyTorch 2.5.1+cu121.
 Use a new virtual environment. The numerical dependencies are pinned in
 `code/requirements-retraining.txt`. The CUDA BLAS runtime is a separate,
-essential pin: **12.4.5.8**. PyTorch's default cuBLAS 12.1.3.1 produced different
-weights for some MLPs despite identical PyTorch versions and seeds.
+essential pin: **12.4.5.8**. Pin and preload the runtime explicitly; matching
+PyTorch versions and seeds alone does not establish identical numerical execution.
 
 ```sh
 python3.12 -m venv .venv-retraining
@@ -55,9 +48,8 @@ those 24 newly fitted states (19 target cases) is recorded in
 `code/protocol/lead_target_execution.json`. The new pipeline trains these states
 anew from its own source models; it never loads their archived target weights.
 The remaining filtered LEAD states use the freshly regenerated U50 responses.
-This preserves the recorded historical execution instead of silently replacing
-its two backend/RNG paths with one. Native, unfiltered baseline reporting retains
-its original separate evaluation path.
+These method-specific backend/RNG paths are part of the fixed protocol. Native,
+unfiltered baseline reporting retains its separate evaluation path.
 
 The main R63/R117 causal-load inputs also retain their original precision:
 compute the four means from carried raw CPU values, divide by 100, export
@@ -91,11 +83,8 @@ artifact hashes. The entry reconstructs their window data from the input
 prefixes and verifies the published input hashes; source-model predictions,
 response features, fitted calibration values and final predictions are computed
 anew. It does not copy those quantities from reference results. This follows
-the original portable entry's `frozen_cutoff_spec` mode. Running MiniBatchKMeans
-again under a different numerical stack can change these frozen sampling inputs;
-even the original recorded package versions did not reproduce every assignment
-across Windows and Linux in the diagnostic check. Re-clustering is therefore
-not counted as a newly reproduced step of this fixed-input training run.
+the original portable entry's `frozen_cutoff_spec` mode. Re-clustering is outside this fixed-input training scope; the supplied
+representative indices and weights remain unchanged.
 
 The separate reduced-validation-window diagnostic retains its original live
 clustering procedure on the last 50/100/300 windows, with scikit-learn 1.6.1 as
@@ -149,22 +138,16 @@ Source-worker locks are released by
 the operating system if a process exits. Do not mix newly trained source
 models with the frozen response caches used by the replay entry.
 
-Strict numerical differences do not prevent the remaining figures and audit
-from being generated. Only exit code 2 accompanied by a fresh, consistent
-report from `compare_published`, `review_publication` or `audit_complete` is
-treated as a completed check requiring review. Missing/stale/malformed reports,
-contradictory statuses, incomplete coverage and other process failures remain
-fatal. No comparison tolerance is relaxed.
+The driver writes `work/full_retraining/workflow_summary.json` and per-stage
+receipts. The Bash guard above accepts only the driver's documented completed-run
+codes before invoking the current-baseline comparator; it does not declare either
+code a numerical success. Missing, stale or contradictory receipts, incomplete
+coverage and operational failures must be treated as errors. The comparator
+validates completion, invocation identity and fixed-input bindings before comparing
+against the adopted baseline. Preserve the actual process return values and reports.
 
-The command exits **0** when every stage/check passes, **2** when all stages
-finish but numerical or publication-review differences remain, and **1** for
-an operational stage failure. Argument/setup errors also remain nonzero;
-read the report, not the exit code alone. `work/full_retraining/workflow_summary.json`
-separately records execution completion, strict numerical comparison and
-publication review. An exit-2 completed run is not a claim of exact numerical
-reproduction or unchanged scientific conclusions. `--stage` writes a separate
-`selected_stage_summary.json` and never claims a complete workflow. A resumed
-run remains explicitly marked as resumed; it is not clean-run acceptance.
+`--stage` is a selected-stage operation, not a full-workflow receipt. `--resume`
+continues the same sealed context and is not an independently started clean run.
 
 The standard-library orchestration regression checks can be run independently:
 
@@ -188,42 +171,18 @@ complete SHA-256 inventory and verify the archive before deleting any copy.
 `complete_run_audit.json` verifies experiment coverage but does not by itself
 prove that a separate backup or upload is complete.
 
-The accompanying fresh-run evidence ZIPs are separate from the clean runnable
-package and its historical reference results. Download every part listed in
-`MSA-DTI_FRESH_RUN_EVIDENCE_INDEX.json` into the same directory, then verify the
-archive hashes and every archived file with the standard-library-only command:
+The current comparator applies
+`abs(candidate-reference) <= 1e-11 + 1e-6*abs(reference)` after validating the
+run receipts. Non-finite scientific values and invalid missing values fail; only
+declared infeasible or auxiliary-schema omissions are permitted. Its return codes
+are 0 for agreement in the declared scope, 2 for numerical differences requiring
+review, and 1 for failed prerequisites or an exception. These semantics apply to
+the newly requested comparison, not to packaging approval.
 
-```sh
-python3.12 -B code/verify_fresh_run_evidence.py --index /downloads/MSA-DTI_FRESH_RUN_EVIDENCE_INDEX.json
-```
-
-After verification, extract all parts into the same new evidence directory.
-They are independent ZIPs, not byte-split chunks. Their manifests have unique
-names. Do not extract their completed `work/` trees over a clean training run.
-
-After producing new predictions and summaries, `compare_published` compares them
-with the preserved historical references at rtol=1e-6 and atol=1e-11. Reference
-outcomes are used only after computation, never as training targets or replacements
-for new outputs. Hardware timings are recorded separately. Valid difference
-reports do not stop the remaining figures/publication review/coverage audit; the
-completed workflow preserves exit 2. Missing or inconsistent reports and operational
-failures remain fatal. Do not rerun training or manually start figure stages just
-because a completed invocation ends with `COMPLETED_WITH_DIFFERENCES`.
-
-The recommended Bash command above handles the original workflow exit and then
-explicitly compares against the adopted current baseline. The comparator requires
-complete workflow/data receipts and an unused output filename. This catches an exit 2 from argument/setup failure rather than treating
-it as completion. It validates coverage, invocation/context and fixed-input bindings
-before applying `abs(candidate-reference) <= 1e-11 + 1e-6*abs(reference)`.
-Scientific NaN/Inf and invalid missing values fail; only declared infeasible or
-auxiliary-schema omissions are permitted.
-
-Current comparison exit 0 passes its declared scope, 2 records current-baseline
-numerical differences, and 1 means failed prerequisites or an exception. A distinct
-completed invocation can receive `NEW_RUN_NUMERICAL_AGREEMENT`; checking the adopted
-source run itself is `SOURCE_RUN_CONSISTENCY_PASS`, not independent reproduction.
-No current-baseline result rewrites a historical comparison report. Individual
-`--stage` commands remain diagnostic operations, not a complete-workflow receipt.
+An independently completed new invocation and a check of the adopted source
+invocation have different meanings. Same-source consistency is not independent
+reproduction. Keep every generated report unchanged; adoption is not a substitute
+for checking the output of a new invocation.
 
 ## Scope
 
@@ -244,11 +203,9 @@ No current-baseline result rewrites a historical comparison report. Individual
 
 `release_current/reproduce.py all --output-dir work/current_replay` is the
 recommended replay of adopted current results and does not retrain. Its output
-directory must not exist. `release_current/reproduce.py verify --historical`
-explicitly selects frozen scientific regression checks. The old `code/reproduce.py`
-retains historical replay semantics, and `code/train.py paper` trains source models
-only. Neither replaces `code/retrain_paper.py`. See `FINAL_REPRODUCTION_STATUS.md`
-for the actually completed run, independent checks and limitations.
+directory must not exist. `code/train.py paper` trains source models only; it is
+not the full pipeline. Use the root README and FINAL_REPRODUCTION_GUIDE.md for the
+current publication scope.
 
 ## Statistical fidelity
 
@@ -259,12 +216,11 @@ definitions. Main paired intervals use 4,000 center bootstrap draws with seed
 current result remains 1.07% [0.35%, 3.35%]. The archived routing-control sensitivity
 table uses its original 10,000 multinomial, platform-stratified draws with seed
 62011. These three protocols are distinct. UFCG's reported 7.50% is the mean of
-per-deployment relative MSE increases, not the ratio of pooled means. No metric,
-normalization, CI procedure or threshold is adjusted to force historical agreement.
-The audit-mapping corrections are documented in `audit/current_run/`.
+per-deployment relative MSE increases, not the ratio of pooled means. These metric,
+normalization, CI and threshold definitions remain fixed.
+The source invocation identity, code identities and required input hash are recorded in the public adopted-baseline manifest. A new invocation must retain its own complete execution receipts.
 
-The adopted current publication records live in `results/current`; immutable
-historical results remain in their original reference locations. Replaying the
-current figures supplies current inputs through `release_current/render_current.py`
-without modifying either source. The original historical strict status remains
-false even after current results are reviewed and adopted.
+The adopted publication records live in `results/current/`. Replay supplies
+these inputs through `release_current/render_current.py` without modifying them.
+The schema-v2 runtime inventory is identical to `PUBLIC_BASELINE_MANIFEST.json`;
+both identify the v1.2 publication, required coverage and unchanged scientific records.
