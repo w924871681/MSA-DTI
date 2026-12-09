@@ -1,0 +1,158 @@
+{
+  "1": {
+    "0": {
+      "parameters": 77921,
+      "operations": 155712
+    },
+    "6": {
+      "parameters": 78977,
+      "operations": 157760
+    },
+    "8": {
+      "parameters": 162049,
+      "operations": 323712
+    },
+    "13": {
+      "parameters": 80033,
+      "operations": 159808
+    },
+    "27": {
+      "parameters": 12609,
+      "operations": 2383936
+    },
+    "31": {
+      "parameters": 1825,
+      "operations": 337936
+    },
+    "32": {
+      "parameters": 2865,
+      "operations": 537616
+    },
+    "35": {
+      "parameters": 5569,
+      "operations": 1044512
+    },
+    "40": {
+      "parameters": 30657,
+      "operations": 5836864
+    },
+    "45": {
+      "parameters": 3521,
+      "operations": 660496
+    },
+    "46": {
+      "parameters": 7137,
+      "operations": 1339424
+    },
+    "47": {
+      "parameters": 7137,
+      "operations": 1339424
+    },
+    "50": {
+      "parameters": 25025,
+      "operations": 4743232
+    },
+    "54": {
+      "parameters": 2081,
+      "operations": 377888
+    },
+    "55": {
+      "parameters": 2081,
+      "operations": 377888
+    },
+    "57": {
+      "parameters": 5697,
+      "operations": 1050688
+    },
+    "58": {
+      "parameters": 17537,
+      "operations": 3281024
+    },
+    "61": {
+      "parameters": 3713,
+      "operations": 672800
+    },
+    "63": {
+      "parameters": 12033,
+      "operations": 2230336
+    }
+  },
+  "4": {
+    "0": {
+      "parameters": 78020,
+      "operations": 155904
+    },
+    "6": {
+      "parameters": 79076,
+      "operations": 157952
+    },
+    "8": {
+      "parameters": 162244,
+      "operations": 324096
+    },
+    "13": {
+      "parameters": 80132,
+      "operations": 160000
+    },
+    "27": {
+      "parameters": 12708,
+      "operations": 2384128
+    },
+    "31": {
+      "parameters": 1852,
+      "operations": 337984
+    },
+    "32": {
+      "parameters": 2892,
+      "operations": 537664
+    },
+    "35": {
+      "parameters": 5620,
+      "operations": 1044608
+    },
+    "40": {
+      "parameters": 30756,
+      "operations": 5837056
+    },
+    "45": {
+      "parameters": 3548,
+      "operations": 660544
+    },
+    "46": {
+      "parameters": 7188,
+      "operations": 1339520
+    },
+    "47": {
+      "parameters": 7188,
+      "operations": 1339520
+    },
+    "50": {
+      "parameters": 25124,
+      "operations": 4743424
+    },
+    "54": {
+      "parameters": 2132,
+      "operations": 377984
+    },
+    "55": {
+      "parameters": 2132,
+      "operations": 377984
+    },
+    "57": {
+      "parameters": 5796,
+      "operations": 1050880
+    },
+    "58": {
+      "parameters": 17732,
+      "operations": 3281408
+    },
+    "61": {
+      "parameters": 3764,
+      "operations": 672896
+    },
+    "63": {
+      "parameters": 12132,
+      "operations": 2230528
+    }
+  }
+}

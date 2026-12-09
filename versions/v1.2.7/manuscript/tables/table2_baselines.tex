@@ -1,0 +1,24 @@
+\begin{table}[pos=!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Comparison methods.}
+\label{tab:baselines}
+\begin{tabularx}{\linewidth}{lllY}
+\toprule
+Method & Category & Native Limit Filter & Selection and Adaptation Rule \\
+\midrule
+PT-FT & Fixed-backbone transfer & No & Fixed source backbone with standard fine-tuning \\
+T-NAS & Differentiable Meta-NAS & No & Meta-initialized weights and architecture decoding on support \\
+H-Meta-NAS & Hardware-aware Meta-NAS & Yes & Shared supernet with limit-filtered evolutionary search \\
+Reuse-Aware & Reusable model market & No (also filtered) & Rank by distances between encoded specifications \\
+PAVE & Proxy model valuation & No (also filtered) & Rank by cosine similarity of probe parameter differences \\
+LEAD (Full-NTK) & Transferability estimation & No (also filtered) & Rank estimated responses using the NTK of the backbone and added head \\
+Zero-step-Val & Pre-adaptation validation & Yes & Rank feasible candidates on 256 (all on UFCG) validation windows before fine-tuning \\
+NTK-Q & Linearized query ranking & Yes & Rank feasible candidates by fixed-Jacobian loss on representative validation windows \\
+Ref-Margin & Reference-margin selection & Yes & Keep A57 unless best feasible candidate cuts post-FT validation MSE by $\ge 20\%$ \\
+Full-Val & Post-adaptation validation & Yes & Fine-tune all feasible candidates and pick lowest validation MSE \\
+\textbf{MSA-DTI (Ours)} & Selection and adaptation & Yes & Response-guided selection and structure-preserving adaptation \\
+\bottomrule
+\end{tabularx}
+\end{table}

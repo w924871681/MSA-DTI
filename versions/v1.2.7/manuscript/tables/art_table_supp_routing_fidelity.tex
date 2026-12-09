@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering
+\supptablefont
+\setlength{\tabcolsep}{3.6pt}
+\caption{Routing fidelity and channel selection controls.}
+\label{tab:supp_routing_fidelity}
+\begin{tabular}{l r rrrr}
+\toprule
+\multicolumn{6}{l}{\textbf{(a) Per-family routing MSE and bit-exact physical forward checks}} \\
+\midrule
+Family & States & Med.\ Route MSE & Max Route MSE & Deployed & Bit-Exact \\
+\midrule
+MLP & 210 & 0.00e+00 & 0.00e+00 & 81 & 81/81 \\
+TCN & 636 & 0.00e+00 & 0.00e+00 & 241 & 241/241 \\
+GRU & 236 & 1.00e-14 & 2.93e-07 & 86 & 86/86 \\
+\midrule
+\multicolumn{6}{l}{\textbf{(b) Channel-selection and reconstruction controls (720 deployments)}} \\
+\midrule
+Control Variant & Ctrl.\ Risk & MSA-DTI & Gain (\%) & \multicolumn{2}{r}{95\% CI (\%)} \\
+\midrule
+Output Calib. only (w/o channel) & 0.7556 & 0.7489 & +0.89 & \multicolumn{2}{r}{[+0.32, +1.40]} \\
+No response reconstruction & 0.7418 & 0.7489 & -0.96 & \multicolumn{2}{r}{[-2.39, +0.23]} \\
+Fixed channel index 0 & 0.7432 & 0.7489 & -0.78 & \multicolumn{2}{r}{[-2.12, +0.33]} \\
+Marginal-variance channel & 0.7500 & 0.7489 & +0.14 & \multicolumn{2}{r}{[+0.004, +0.35]} \\
+External bypass (+params/ops) & 0.7538 & 0.7489 & +0.64 & \multicolumn{2}{r}{[-0.004, +1.04]} \\
+\bottomrule
+\end{tabular}
+\end{table}
