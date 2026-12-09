@@ -4,4 +4,4 @@ The [v1.2.8 release](https://github.com/w924871681/MSA-DTI/releases/tag/v1.2.8) 
 
 Obtain the original Bitbrains traces through the Grid Workloads Archive as described in the [v1.2 reproduction guide](https://github.com/w924871681/MSA-DTI/blob/v1.2/FINAL_REPRODUCTION_GUIDE.md). The baseline package includes the declared frozen Azure and UFCG input carriers. Original provider citations and license terms apply. The [training guide](https://github.com/w924871681/MSA-DTI/blob/v1.2/FULL_RETRAINING.md) documents the required runtime and complete fixed-input workflow. This publication update used the existing scientific records.
 
-Both manuscript data-availability statements cite the [v1.2.8 release](https://github.com/w924871681/MSA-DTI/releases/tag/v1.2.8).
+Both data-availability statements in the clean-v3 manuscript project cite the [v1.2.8 release](https://github.com/w924871681/MSA-DTI/releases/tag/v1.2.8).

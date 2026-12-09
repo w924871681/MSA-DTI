@@ -470,7 +470,7 @@ For each prediction horizon, we train 66 architecture configurations spanning mu
 
 Structure-preserving adaptation and standard fine-tuning each use $T=50$ stochastic gradient descent (SGD) updates on the support set with MSE loss and a gradient norm limit of 1. Their learning rates are 0.02 and 0.01, respectively. Structure-preserving adaptation compares five parameter states.
 
-Among the baselines in Table~\ref{tab:baselines}, pre-training and fine-tuning (PT-FT) uses a fixed TCN backbone (A39) selected on group C. We adapt T-NAS \citep{ref31}, H-Meta-NAS \citep{ref30}, Reuse-Aware \citep{refReuseAware}, PAVE \citep{refPAVE}, and LEAD \citep{refLEAD} to time-series regression, retaining their principal selection or adaptation mechanisms and using group D for baseline development checks. The LEAD variant uses the neural tangent kernel (NTK). All neural methods share an input representation.
+Among the baselines in Table~\ref{tab:baselines}, pre-training and fine-tuning (PT-FT) uses a fixed TCN backbone (A39) selected on group C. We adapt T-NAS \citep{ref31}, H-Meta-NAS \citep{ref30}, Reuse-Aware \citep{refReuseAware}, PAVE \citep{refPAVE}, and LEAD \citep{refLEAD} to time-series regression, retaining their principal selection or adaptation mechanisms. Group D is used to select the Reuse-Aware checkpoint and LEAD evolution time. The LEAD variant uses the neural tangent kernel (NTK). All neural methods share an input representation.
 
 Standalone-CPU is a linear predictor based on causal CPU averages. It uses support labels for fitting and validation labels for selection, without any pre-trained network. It provides a target-only CPU prediction baseline. All comparisons use the same information cutoffs and resource definitions.
 
@@ -570,7 +570,7 @@ Full adaptation lowers risk for 29 of 30 Azure subscriptions and 11 of 12 UFCG p
 
 On both platforms, we compare four adaptation settings for Zero-step-Val, Ref-Margin, Full-Val, and MSA-DTI selection. The fifth selector is Reuse-Aware on Azure and NTK-Q on UFCG. On Azure, normalized risk with full adaptation ranges from $0.672$ to $0.706$, below Standalone-CPU ($0.756$) for all five selectors. Across the 360 Azure deployments, MSA-DTI achieves lower MSE than Standalone-CPU on 260 deployments.
 
-On UFCG, full adaptation lowers normalized risk for each of the five selectors from $0.981$--$1.047$ with standard fine-tuning to $0.791$--$0.830$, moving every selector below Standalone-CPU. With MSA-DTI selection fixed, full adaptation also reduces aggregate risk by 1.7\% relative to output calibration alone (8 project wins, 3 losses, and 1 tie). With full adaptation fixed, Zero-step-Val achieves the lowest normalized risk ($0.7913$), compared with $0.8299$ for MSA-DTI selection. Overall, across the three platforms, response-guided selection provides consistent gains on Bitbrains E and Azure, while structure-preserving adaptation delivers the primary accuracy improvements across all three cohorts without adding parameters or counted operations.
+On UFCG, full adaptation lowers normalized risk for each of the five selectors from $0.981$--$1.047$ with standard fine-tuning to $0.791$--$0.830$, moving every selector below Standalone-CPU. With MSA-DTI selection fixed, full adaptation also reduces aggregate risk by 1.7\% relative to output calibration alone (8 project wins, 3 losses, and 1 tie). With full adaptation fixed, Zero-step-Val achieves the lowest normalized risk ($0.7913$), compared with $0.8299$ for MSA-DTI selection.
 
 \FloatBarrier
 

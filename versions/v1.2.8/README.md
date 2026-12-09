@@ -1,12 +1,12 @@
 # MSA-DTI v1.2.8
 
-This folder accompanies the v1.2.8 manuscript of *Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation*. The manuscript and the experimental baseline have separate version identifiers.
+This folder accompanies the clean-v3 revision of the v1.2.8 manuscript of *Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation*. The manuscript and the experimental baseline have separate version identifiers.
 
 The article and supplement both cite the [v1.2.8 release](https://github.com/w924871681/MSA-DTI/releases/tag/v1.2.8), which provides this manuscript revision and the complete reproduction bundle.
 
 ## Read the paper
 
-`manuscript/` contains the 34 files used to build this release, including the final figure PDFs. `main.pdf` (19 pages) and `supplementary.pdf` (10 pages) were built from those sources with pdfLaTeX. To rebuild, run pdfLaTeX three times for each of `main.tex` and `supplementary.tex` from the manuscript directory. The [release source archive](https://github.com/w924871681/MSA-DTI/releases/download/v1.2.8/MSA-DTI_LaTeX_v1.2.8_V5_clean.zip) has SHA-256 `aa0edf431c5a4c062556ac204357278988284a392984a61f0c9fdf43fe3f9e3f`.
+`manuscript/` contains the 34 files used to build this release, including the final figure PDFs. `main.pdf` (19 pages) and `supplementary.pdf` (10 pages) were built from those sources with pdfLaTeX. To rebuild, run pdfLaTeX three times for each of `main.tex` and `supplementary.tex` from the manuscript directory. The [release source archive](https://github.com/w924871681/MSA-DTI/releases/download/v1.2.8/MSA-DTI_LaTeX_v1.2.8_V5_clean.zip) has SHA-256 `289d1f12742b147142ebbb61b858c0cecc83071871e7a3bceb23d32bebe8b9d9`.
 
 ## Reconstruct Figure 8
 
