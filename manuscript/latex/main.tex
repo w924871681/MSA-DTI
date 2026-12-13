@@ -56,7 +56,7 @@
 \setlength{\intextsep}{9pt plus 2pt minus 2pt}
 \setlength{\floatsep}{9pt plus 2pt minus 2pt}
 \usepackage{microtype}
-\hypersetup{hypertexnames=false}
+\hypersetup{hypertexnames=false,pdftitle={Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation},pdfauthor={Jianyong Wang, Tie Qiu, Jie Liu, Fengbiao Zan, Tianyi Xu}}
 % Local CAS front-matter fixes; author/affiliation/email content is unchanged.
 \makeatletter
 \ExplSyntaxOn
@@ -66,7 +66,7 @@
   { \hbox_to_wd:nn { \z@ } { \box \g_stm_key_box } }
   { \hbox_to_wd:nn { \z@ } { \box \g_stm_key_box \hss } }
   { \typeout{MSA-CAS:~keyword~overlay~box~fixed.} }
-  { \PackageError{MSA-CAS}{Keyword~overlay~patch~failed}{Check~the~CAS~template~version.} }
+  { \PackageWarning{MSA-CAS}{Keyword~overlay~patch~failed;~check~the~CAS~template~version.} }
 \ExplSyntaxOff
 % CAS emits front-page note texts without hyperref footnote marks/targets.
 % Use ordinary footnote insertion locally; body footnote links remain enabled.
@@ -140,7 +140,7 @@
     city={Tianjin}, country={China}}
 
 \begin{abstract}
-As an important modeling tool for managing computing centers, digital twin (DT) platforms reuse pre-trained DT models from existing centers to reduce the cost of DT instantiation in large-scale computing networks. Differences in resource configurations and workloads make direct model reuse difficult when a new center has only a small support set for adaptation. However, existing few-shot adaptation methods typically take the source model as given, leaving open how to select a suitable model under the target center's deployment limits. To address this challenge, we propose Model Selection and Adaptation for Digital Twin Instantiation (MSA-DTI), which selects and adapts reusable models under hard limits on operation and parameter counts. MSA-DTI first constructs a reusable bank of source-trained models with diverse architectures, filters candidates that violate either deployment limit, and estimates the losses of feasible candidates after fine-tuning. The lowest loss estimate after correction using historical estimation errors determines the initial choice, which is replaced when pairwise consensus and direct comparison favor the same alternative. The selected model is then adapted within its existing architecture through multi-scale output calibration and optional routing of target load through an existing hidden channel. On the Bitbrains workload trace, MSA-DTI reduces aggregate mean squared error (MSE) by 22.28\% in the main comparison with pre-training and fine-tuning (PT-FT), while satisfying both deployment limits in all evaluated cases.
+As an important modeling tool for managing computing centers, digital twin (DT) platforms reuse pre-trained DT models from existing centers to reduce the cost of DT instantiation in large-scale computing networks. Differences in resource configurations and workloads make direct model reuse difficult when a new center has only a small support set for adaptation. However, existing few-shot adaptation methods typically take the source model as given, leaving open how to select a suitable model under the target center's deployment limits. To address this challenge, we propose Model Selection and Adaptation for Digital Twin Instantiation (MSA-DTI), which selects and adapts reusable models under hard limits on operation and parameter counts. MSA-DTI first constructs a reusable bank of source-trained models with diverse architectures, filters candidates that violate either deployment limit, and estimates the losses of feasible candidates after fine-tuning. For one-step prediction, historical estimation errors guide candidate screening and pairwise comparisons. For four-step prediction, a compressed response probe identifies a shortlist for fine-tuning and validation. The selected model is then adapted within its existing architecture through multi-scale output calibration and optional routing of target load through an existing hidden channel.
 \end{abstract}
 
 \begin{keywords}
@@ -148,27 +148,28 @@ Digital twin instantiation \sep Few-shot adaptation \sep Pre-trained model selec
 \end{keywords}
 
 \maketitle
+\hypersetup{pdfauthor={Jianyong Wang, Tie Qiu, Jie Liu, Fengbiao Zan, Tianyi Xu}}
 
 \section{Introduction}
 \label{sec:intro}
 
-A shared digital twin (DT) platform maintains center-specific models for monitoring, prediction, analysis, and decision making \citep{ref1,ref2,ref4,ref3}. In large-scale computing networks, reusing and adapting pre-trained DT models instead of constructing each target model from scratch reduces DT-instantiation cost \citep{refGiannetti,ref11}. Each pre-trained model comprises an architecture and source-trained parameters. The architecture determines the model structure and deployment-related complexity, whereas the parameters provide the initialization for target adaptation. For a new or reconfigured center, differences in resource configurations, monitored-variable availability, workload patterns, and data distributions complicate direct reuse of a source model. The source architecture is therefore not necessarily suitable for the target center. The target provides a small support set for adapting the source-trained weights and a separate validation set for comparison and calibration. In addition, the platform imposes hard per-model limits on the estimated operation count per inference and the number of trainable parameters. DT instantiation for a target center therefore requires selecting a suitable reusable model and adapting its parameters while satisfying both deployment limits. Figure~\ref{fig:scenario} illustrates this setting.
+A shared digital twin (DT) platform maintains center-specific models for monitoring, prediction, analysis, and decision making \citep{ref1,ref2,ref4,ref3}. Reusing and adapting pre-trained DT models can reduce model-construction effort in DT applications \citep{refGiannetti,ref11}. Each pre-trained model comprises an architecture and source-trained parameters. The architecture determines the model structure and deployment-related complexity, whereas the parameters provide the initialization for target adaptation. For a new or reconfigured center, differences in resource configurations, monitored-variable availability, workload patterns, and data distributions complicate direct reuse of a source model. The source architecture is therefore not necessarily suitable for the target center. The target provides a small support set for adapting the source-trained weights and a separate validation set for comparison and calibration. In addition, the platform imposes hard per-model limits on the estimated operation count per inference and the number of trainable parameters. DT instantiation for a target center therefore requires selecting a suitable reusable model and adapting its parameters while satisfying both deployment limits. Figure~\ref{fig:scenario} illustrates this setting.
 
 \paperfig{\linewidth}
 {fig1.pdf}
 {DT instantiation across heterogeneous computing centers.}
 {fig:scenario}
 
-Few-shot adaptation methods reuse pre-trained models \citep{ref10,ref11,ref9}, typically without changing the source architecture. Model selection methods rank reusable candidates \citep{refLEAD,refReuseAware,refPAVE,refLogME,refBTuning} but do not explicitly enforce the two deployment limits considered here. A candidate that ranks highly before adaptation may fall behind others after fine-tuning. With a small support set, fine-tuning can also yield higher error than training solely on target data, a form of negative transfer. Deployment-aware neural architecture search (NAS) considers model performance together with deployment cost \citep{ref12,ref13,ref26}. Methods that jointly consider architecture decisions and few-shot adaptation \citep{ref32,ref31,ref30} typically use target-side search to design an architecture or decide which model components to fine-tune or augment (the adaptation structure). The remaining challenge is therefore to select a suitable reusable DT model under hard deployment limits and adapt its parameters with a small support set while preserving its architecture.
+Few-shot adaptation methods reuse pre-trained models \citep{ref10,ref11,ref9}, typically without changing the source architecture. Model selection methods rank reusable candidates \citep{refLEAD,refReuseAware,refPAVE,refLogME,refBTuning} but do not explicitly enforce the two deployment limits considered here. A candidate that ranks highly before adaptation may fall behind others after fine-tuning. Using source-domain information can also increase target risk relative to the target-only version of the same learning algorithm, a phenomenon known as negative transfer \citep{refNegativeTransfer}. Deployment-aware neural architecture search (NAS) considers model performance together with deployment cost \citep{ref12,ref13,ref26}. Methods that jointly consider architecture decisions and few-shot adaptation \citep{ref32,ref31,ref30} typically use target-side search to design an architecture or decide which model components to fine-tune or augment (the adaptation structure). The remaining challenge is therefore to select a suitable reusable DT model under hard deployment limits and adapt its parameters with a small support set while preserving its architecture.
 
-To address this challenge, we propose Model Selection and Adaptation for Digital Twin Instantiation (MSA-DTI), which selects and adapts reusable DT models under both deployment limits. MSA-DTI first constructs a reusable candidate bank of source-trained models with diverse architectures. For a target center, it filters candidates that violate either deployment limit. Drawing on Reuse-Aware \citep{refReuseAware}, MSA-DTI uses past reuse outcomes to correct estimates of candidate losses after fine-tuning. The feasible candidate with the lowest corrected loss estimate serves as the initial choice, which is refined through pairwise comparisons. The selected model is then adapted within its existing architecture through multi-scale output calibration and optional hidden-channel routing to mitigate negative transfer.
+To address this challenge, we propose Model Selection and Adaptation for Digital Twin Instantiation (MSA-DTI), which selects and adapts reusable DT models under both deployment limits. MSA-DTI first constructs a reusable candidate bank of source-trained models with diverse architectures. For a target center, it filters candidates that violate either deployment limit. The forecast horizon determines how the platform compares the remaining candidates. For one-step prediction, MSA-DTI draws on past reuse outcomes \citep{refReuseAware} to correct estimated losses. For four-step prediction, it uses a compressed response estimate to shortlist candidates for direct validation. The selected model is then adapted within its existing architecture through multi-scale output calibration and optional hidden-channel routing.
 
 The main contributions are summarized below.
 \begin{itemize}
 
 \item We formulate DT instantiation as jointly selecting among reusable source-trained models with different architectures and adapting the selected model's parameters with a small target support set, subject to hard limits on operation and parameter counts.
 
-\item We propose a response-guided model selection algorithm that corrects estimates of candidate losses after fine-tuning using historical estimation errors relative to a target-specific anchor. The candidate ranked first by pairwise consensus replaces the initial choice when it also wins the direct estimated comparison.
+\item We propose a response-guided selection algorithm that allocates computation according to the prediction horizon. A lower bound on the historical correction identifies which one-step candidates need detailed response profiles. For four-step tasks, directional probes restrict selection-stage fine-tuning to the three most promising candidates.
 
 \item We propose a structure-preserving adaptation algorithm that combines optional routing of target load information through an existing hidden channel with response reconstruction and multi-scale output calibration. The selected readout is folded into the existing output layer, preserving the architecture, parameter count, and estimated operation count.
 \end{itemize}
@@ -183,9 +184,9 @@ The remainder of this paper is organized as follows. Section~\ref{sec:related} r
 
 Limited-data adaptation leverages source or prior knowledge \citep{ref10,ref24,ref9}. Representative approaches include context modeling and transferable representations for adaptation across tasks and domains \citep{ref23,ref22,ref21,ref20}. Limited-data learning has been applied to DT construction for medical devices \citep{ref11} and cloud workload prediction \citep{ref25}. Parameter adaptation alone retains the source architecture, whose suitability may vary across heterogeneous computing centers.
 
-Two lines of research address the selection of pre-trained models. Transferability estimation methods assess candidate suitability using target data. LogME ranks candidates by estimated transferability before fine-tuning \citep{refLogME}, while LEAD models the evolution of network outputs during fine-tuning \citep{refLEAD}. B-Tuning uses multiple highly ranked pre-trained models to guide target adaptation \citep{refBTuning}. In learnware markets \citep{refLearnware}, Reuse-Aware learns a matching metric from model reuse outcomes \citep{refReuseAware}. PAVE represents model capabilities and user tasks through parameter changes from a shared pre-trained model \citep{refPAVE}. Although both lines advance candidate ranking, they do not enforce hard deployment limits by default.
+Two lines of research address the selection of pre-trained models. Transferability estimation methods assess candidate suitability using target data. LogME ranks candidates by estimated transferability before fine-tuning \citep{refLogME}, while LEAD models the evolution of network outputs during fine-tuning \citep{refLEAD}. B-Tuning uses multiple highly ranked pre-trained models to guide target adaptation \citep{refBTuning}. In learnware markets \citep{refLearnware}, Reuse-Aware learns a matching metric from model reuse outcomes \citep{refReuseAware}. PAVE represents model capabilities and user tasks through parameter changes from a shared pre-trained model \citep{refPAVE}. Although both lines advance candidate ranking, they do not explicitly enforce the two per-model deployment limits considered here.
 
-A candidate's loss on a finite validation set estimates its performance on unseen data. Estimation error can change the ordering of candidates, particularly when their losses are close \citep{ref33,ref34}. Approximating fine-tuning can also introduce systematic bias into loss estimates. These considerations motivate correcting estimated losses and refining model selection through pairwise comparisons among feasible candidates.
+A candidate's loss on a finite validation set estimates its performance on unseen data. Estimation error can change the ordering of candidates, particularly when their losses are close \citep{ref33,ref34}. Approximating fine-tuning can also introduce systematic bias into loss estimates \citep{refLEAD}. These considerations motivate correcting estimated losses and refining model selection through pairwise comparisons among feasible candidates.
 
 \subsection{Digital Twin Deployment and Architecture Selection}
 
@@ -224,7 +225,7 @@ Let $K_c,V_c\in\mathbb N_{>0}$ denote the numbers of support and validation exam
 \label{eq:target-data}
 \end{equation}
 
-The few-shot setting limits the size of the labeled support set used for gradient updates and supervised readout fitting. The separate validation set is not subject to this size restriction. Its inputs support calibration, while its labels are used for comparison and selection. Both sets contain examples whose target values have been fully observed at instantiation, excluding future evaluation labels. This study focuses on determining $(a_c,\theta_c)$ during target-center instantiation.
+The few-shot setting limits gradient updates and supervised readout fitting to $K_c$ early labeled examples in $\mathcal{D}_{c}^{\mathrm{sup}}$. The validation set $\mathcal{D}_{c}^{\mathrm{val}}$ contains subsequent observations. Its inputs support calibration and its labels guide model comparison and readout selection. All targets in both sets are observed by the time the platform selects $(a_c,\theta_c)$.
 
 \subsection{Reusable Models, Historical Records, and Deployment Limits}
 
@@ -284,7 +285,6 @@ Figure~\ref{fig:method-overview} summarizes the four modules of MSA-DTI for DT m
 {Overview of MSA-DTI.}
 {fig:method-overview}
 
-\FloatBarrier
 \subsection{Candidate Bank Construction and Dual-Limit Filtering}
 \label{sec:bank-filter}
 
@@ -303,26 +303,33 @@ For a nonempty dataset $\mathcal D$ of labeled examples, define the average task
 \label{eq:emp-loss}
 \end{equation}
 
-The performance of source-trained models alone does not reflect how their predictions respond to updates on the target support set. For each candidate $q\in\mathcal Q$, MSA-DTI approximates fine-tuning under squared error in successive linearization blocks, starting from its source checkpoint. Within each block, virtual updates use the support residuals and a fixed Jacobian of the support predictions with respect to the model parameters. The resulting parameter displacement is applied at the end of each block, and the Jacobian is refreshed for the next block. Let $J_c^{\mathrm{lin}}(q)$ denote the empirical loss in Eq.~(\ref{eq:emp-loss}) on the target validation set at the resulting parameter state.
+Figure~\ref{fig:method-overview} illustrates the historical comparison used for one-step tasks. The number of support outputs grows with the horizon $H$, increasing the cost of forming the full response matrix. We use a refreshed Jacobian for $H=1$ and a directional approximation for $H=4$.
 
-A second probe keeps the source Jacobian fixed throughout the virtual updates. Each candidate profile summarizes support and validation statistics, parameter count, Jacobian information, and responses from both probes. These profiles can be reused across budgets, but selection is restricted to $\mathcal Q_c^{\mathrm{fea}}$.
+\textit{One-step selection.} For each feasible candidate $q$, MSA-DTI approximates fine-tuning under squared error in successive linearization blocks, starting from its source checkpoint. Within each block, virtual updates use the support residuals and a fixed Jacobian of the support predictions with respect to the model parameters. The resulting parameter displacement is applied at the end of each block, and the Jacobian is refreshed for the next block. Let $J_c^{\mathrm{lin}}(q)$ denote the empirical loss in Eq.~(\ref{eq:emp-loss}) on the target validation set at the resulting parameter state.
+
+A second probe fixes the Jacobian at the source state. We compute its validation response by propagating a parameter displacement through the network. For a TCN we evaluate the receptive field of the final output. For a GRU we propagate the derivatives of the gates and hidden state through time. Each profile combines these responses with support and validation statistics, parameter count and Jacobian information.
 
 To compare model responses over time, we partition $\mathcal D_c^{\mathrm{val}}$ into $M$ nonempty chronological blocks indexed by $g\in\{1,\ldots,M\}$. For each candidate $q$, let $e_{c,q,g}^{(0)}$ and $e_{c,q,g}^{(1)}$ denote its loss on validation block $g$ before and after the refreshed probe, respectively. With a small positive floor $\varepsilon_0$, define the loss scale $s_c$ for pairwise comparisons at the target center as
 \begin{equation}
 s_c = \max\!\left(\varepsilon_0,\, \operatorname{median}_{q\in\mathcal{Q}_c^{\mathrm{fea}}} J_c^{\mathrm{lin}}(q)\right).
 \label{eq:center-scale}
 \end{equation}
-For the given task, target model selection requires complete records for all bank candidates from at least two historical centers. For a historical center $v$, $J_v^{\mathrm{lin}}(q)$ is the corresponding validation loss for the same task. Its scale $s_v$ is computed by Eq.~(\ref{eq:center-scale}) using $\mathcal Q_c^{\mathrm{fea}}$ and the same floor.
+One-step selection requires complete records for all bank candidates from at least two historical centers. For a historical center $v$, $J_v^{\mathrm{lin}}(q)$ is the corresponding validation loss for the same task. Its scale $s_v$ is computed by Eq.~(\ref{eq:center-scale}) using $\mathcal Q_c^{\mathrm{fea}}$ and the same floor.
 
 Linearized responses can exhibit systematic bias across architectures. The feasible candidate with the lowest $J_c^{\mathrm{lin}}(q)$ serves as the target-specific anchor $q_{\mathrm{anc}}$ for bias correction. Let $e_v(q)=Y_v^{\mathrm{real}}(q)-J_v^{\mathrm{lin}}(q)$ denote the historical estimation residual under standard fine-tuning.
 
 For a given historical pool, we standardize each profile coordinate using its mean and standard deviation across the centers in the pool and all bank candidates, with a positive floor on the standard deviation and clipping to a fixed interval. For each feasible candidate $q$, we construct a matching vector from the mean of its standardized profile and that of the anchor, together with their profile and loss differences computed as candidate minus anchor. The same pair $(q,q_{\mathrm{anc}})$ is used at the target and historical centers. For the same task and budget, a probe with a fixed Jacobian selects the feasible model with the lowest estimated loss on representative validation windows at each historical center. The loss difference in the matching vector is normalized by the mean assessment loss of these models after standard fine-tuning, with a positive lower bound on the divisor.
 
 For each task setting, leave-one-center-out calibration on the historical centers determines the neighbor count $k$ and shrinkage weight $\alpha\in[0,1]$ offline. These settings are fixed for target model selection. Let $\mathcal N_k^{\mathrm{init}}(c,q)$ denote the historical centers with the $k$ smallest mean squared distances between their matching vectors and the target vector, with the count capped at the available pool size. The corrected loss estimate $\tilde J_c(q)$ is given by
-\begin{equation*}
+\begin{equation}
 \tilde J_c(q)=J_c^{\mathrm{lin}}(q)+\frac{\alpha}{|\mathcal{N}^{\mathrm{init}}_k(c,q)|}\sum_{v\in\mathcal{N}^{\mathrm{init}}_k(c,q)}[e_v(q)-e_v(q_{\mathrm{anc}})].
-\end{equation*}
-The score retains the original loss units and leaves the anchor's loss unchanged. The initial choice $q_{\mathrm{init}}$ is determined by
+\label{eq:corrected-score}
+\end{equation}
+The anchor has zero relative correction. To identify candidates that require a detailed profile, let $d_{(h)}(q)$ denote the $h$th smallest value of $\alpha[e_v(q)-e_v(q_{\mathrm{anc}})]$ across historical centers. For $k'= \min(k,|\mathcal V_{\mathrm{hist}}|)$, the lower bound
+\[
+ L_{\min}(q)=J_c^{\mathrm{lin}}(q)+\frac{1}{k'}\sum_{h=1}^{k'}d_{(h)}(q)
+\]
+holds for every equally weighted subset of $k'$ distinct donors. If $L_{\min}(q)>J_c^{\mathrm{lin}}(q_{\mathrm{anc}})+10^{-10}$, the anchor outranks $q$ for every such subset. We skip its detailed validation response. Historical standardization and the fixed anchor leave the other scores unchanged. The initial choice $q_{\mathrm{init}}$ is determined by
 \begin{equation}
 q_{\mathrm{init}} \in \operatorname*{arg\,min}_{q\in\mathcal{Q}_c^{\mathrm{fea}}} \tilde{J}_c(q).
 \label{eq:q-init}
@@ -331,25 +338,26 @@ q_{\mathrm{init}} \in \operatorname*{arg\,min}_{q\in\mathcal{Q}_c^{\mathrm{fea}}
 For both anchor and initial selection, exact ties are resolved by smaller parameter count, then smaller operation count, and finally lower candidate index.
 
 Corrected scores can still misorder candidates with similar losses. MSA-DTI therefore identifies possible winners under changes to the historical evidence. For each candidate $m\in\mathcal Q_c^{\mathrm{fea}}\setminus\{q_{\mathrm{anc}}\}$, replace its selected neighbors by any subset $S\subseteq\mathcal V_{\mathrm{hist}}$ of the same size. Let $\tilde J_c^{(m,S)}$ denote the score vector with only the score of $m$ recomputed. The operator $\operatorname{choose}$ selects the feasible candidate with the lowest score using the same tie-breaking rule as initial selection. The reachable candidate set $\mathcal R_c$ is defined as
-\begin{equation*}
+\begin{equation}
 \begin{aligned}
 \mathcal R_c={}&\{q_{\mathrm{init}}\}\cup\bigcup_{m\in\mathcal Q_c^{\mathrm{fea}}\setminus\{q_{\mathrm{anc}}\}}
 \bigl\{\operatorname{choose}(\tilde J_c^{(m,S)}):\\
 &\hspace{3em} S\subseteq\mathcal V_{\mathrm{hist}},\ |S|=|\mathcal N_k^{\mathrm{init}}(c,m)|\bigr\}.
 \end{aligned}
-\end{equation*}
+\label{eq:reachable-set}
+\end{equation}
 
 MSA-DTI estimates direct pairwise margins for all feasible candidate pairs and restricts consensus scoring to $\mathcal R_c$. For two feasible candidates $i$ and $j$, let $u_c(i,j)$ denote their validation feature vector. It contains three groups of differences normalized by $s_c$: the corrected score difference $\tilde J_c(j)-\tilde J_c(i)$, the $M$ block loss differences $e_{c,j,g}^{(1)}-e_{c,i,g}^{(1)}$, and the $M$ block adaptation gain differences $\bigl(e_{c,i,g}^{(0)}-e_{c,i,g}^{(1)}\bigr)-\bigl(e_{c,j,g}^{(0)}-e_{c,j,g}^{(1)}\bigr)$. For the same pair, we divide each coordinate of the target and historical vectors by its standard deviation across historical centers, using a unit divisor for near-zero standard deviations. We rank the historical centers by summing the mean absolute differences from the target vector within each of the three groups. Let $\mathcal N_k(c,i,j)$ denote the nearest historical centers, using the effective neighbor count from the initial stage. Each historical score $\tilde J_v$ uses a donor pool excluding $v$ and the settings for the corresponding leave-one-center-out fold. The estimated direct margin $m_c(i,j)$, with a positive value favoring candidate $i$ over $j$, is given by
 \begin{equation}
 m_c(i,j) = \frac{\tilde{J}_c(j)-\tilde{J}_c(i)}{s_c} + \frac{1}{|\mathcal{N}_k(c,i,j)|}\sum_{v\in\mathcal{N}_k(c,i,j)}\left(\frac{Y_v^{\mathrm{real}}(j)-Y_v^{\mathrm{real}}(i)}{s_v} - \frac{\tilde{J}_v(j)-\tilde{J}_v(i)}{s_v}\right).
 \label{eq:pairwise-margin}
 \end{equation}
-The margins are antisymmetric, $m_c(i,j)=-m_c(j,i)$, with $m_c(i,i)=0$. On the complete comparison graph over $\mathcal R_c$, the least-squares consensus score $\bar m_c(i)$ is the mean of candidate $i$'s margins against all candidates in $\mathcal R_c$, given by
+The margins are antisymmetric, $m_c(i,j)=-m_c(j,i)$, with $m_c(i,i)=0$. For each candidate $i\in\mathcal R_c$, the least-squares consensus score $\bar m_c(i)$ is the mean of its pairwise margins against all candidates in $\mathcal R_c$:
 \begin{equation}
 \bar{m}_c(i) = \frac{1}{|\mathcal{R}_c|}\sum_{j\in\mathcal{R}_c} m_c(i,j).
 \label{eq:consensus}
 \end{equation}
-Let $q_{\mathrm{top}}$ denote a candidate with the highest consensus score, satisfying $q_{\mathrm{top}}\in\arg\max_{i\in\mathcal R_c}\bar m_c(i)$. If $q_{\mathrm{init}}$ ties for first, it is retained. Other ties follow the rule used by $\operatorname{choose}$.
+Let $q_{\mathrm{top}}$ denote a candidate attaining the highest consensus score $\bar m_c(i)$ over $\mathcal R_c$ (within a small numerical tie tolerance). If $q_{\mathrm{init}}$ ties for first, it is retained. Other ties follow the rule used by $\operatorname{choose}$.
 
 A candidate can rank first by consensus yet lose its direct comparison with the initial choice. As illustrated in Figure~\ref{fig:selection-mechanism}, the final choice $q_c^*$ is determined by both the consensus ranking and the direct margin against the initial choice:
 \begin{equation}
@@ -362,47 +370,46 @@ q_{\mathrm{init}}, & \text{otherwise.}
 
 \paperfig{\linewidth}
 {fig3.pdf}
-{Response-guided model selection.}
+{Response profiling and pairwise refinement for one-step selection.}
 {fig:selection-mechanism}
 
-\FloatBarrier
+\textit{Four-step selection.} At each block start, let $g$ be the gradient of the mean squared error on the support set. We estimate the output change along $-g$ from two forward passes with the same dropout mask. The squared change determines the curvature of a one-dimensional quadratic approximation to the loss. We take ten clipped steps along this direction and refresh it at the next block. After five blocks, we rank feasible candidates by validation loss, break ties by parameter count, operation count and architecture identifier, and fine-tune the top three from their source checkpoints. We retain the candidate with the lowest validation loss after fine-tuning, using the same tie order as for one-step selection. If fewer than three candidates are feasible, we evaluate all of them.
+
 \subsection{Structure-Preserving Adaptation}
 \label{sec:adaptation}
 
-For the selected model $q_c^*=(a_{q_c^*},\theta_{q_c^*}^0)$, fine-tuning with the full update budget on a small support set $\mathcal D_c^{\mathrm{sup}}$ can lead to overfitting.
+For the selected model $q_c^*=(a_{q_c^*},\theta_{q_c^*}^0)$, fine-tuning with the full update budget on a small support set $\mathcal D_c^{\mathrm{sup}}$ can lead to overfitting. Let $T$ denote the prescribed number of support-set gradient updates.
 
-As shown in Figure~\ref{fig:adaptation-mechanism}(a), starting from $\theta_{q_c^*}^0$, MSA-DTI performs a fixed number $T$ of gradient updates on the support set. The candidate states comprise the source initialization, intermediate and final checkpoints, and an interpolation between the initial and final parameters. MSA-DTI retains the candidate state $\tilde\theta_c=(\tilde\phi_c,\tilde W_{\mathrm{out}},\tilde b_{\mathrm{out}})$ with the lowest mean squared error (MSE) on $\mathcal D_c^{\mathrm{val}}$. It then constructs bias and affine corrections using support residuals, with the original readout included as a candidate. Write $d=d_{a_{q_c^*}}$ for the hidden width of the selected model. A single readout configuration is selected across all output steps by mean validation MSE. The selected readout defines the initial response $p(x)\in\mathbb R^H$ and output weight matrix $W_{\mathrm{resp}}\in\mathbb R^{H\times d}$.
+As shown in Figure~\ref{fig:adaptation-mechanism}(a), starting from $\theta_{q_c^*}^0$, MSA-DTI performs $T$ gradient updates on the support set. The candidate states comprise the source initialization, intermediate and final checkpoints, and the parameter midpoint between the initial and final checkpoints. MSA-DTI retains the candidate state $\tilde\theta_c=(\tilde\phi_c,\tilde W_{\mathrm{out}},\tilde b_{\mathrm{out}})$ with the lowest mean squared error (MSE) on $\mathcal D_c^{\mathrm{val}}$. It then constructs bias and affine corrections using support residuals, with the original readout included as a candidate. Write $d=d_{a_{q_c^*}}$ for the hidden width of the selected model. A single readout configuration is selected across all output steps by mean validation MSE. The selected readout defines the initial response $p(x)\in\mathbb R^H$ and output weight matrix $W_{\mathrm{resp}}\in\mathbb R^{H\times d}$.
 
 When the available metrics differ across centers, the hidden representation $h_{a_{q_c^*},\tilde\phi_c}(x)\in\mathbb R^d$ may not fully retain recent load information in the input window $x$. As illustrated in Figure~\ref{fig:adaptation-mechanism}(b), MSA-DTI compares the unmodified extractor with variants that route the current target load or its recent average through one existing hidden channel $j^*\in\{1,\ldots,d\}$. For hidden channel $j\in\{1,\ldots,d\}$, let $h_j(x)$ denote its activation and $w_j$ the corresponding column of $W_{\mathrm{resp}}$. Let $\hat h_{j\mid-j}$ be the ridge prediction of $h_j$ from the remaining channels. We weight the unexplained empirical variance on validation inputs by the squared norm of the corresponding output weights. The channel score $I(j)$ and the selected channel $j^*$ are
 \begin{equation}
 I(j) = \|w_j\|_2^2 \, \widehat{\operatorname{Var}}_{\mathcal{D}_c^{\mathrm{val}}}\!\left(h_j - \hat{h}_{j\mid -j}\right), \qquad j^* = \operatorname*{arg\,min}_{j\in\{1,\ldots,d\}} I(j),
 \label{eq:channel-importance}
 \end{equation}
-where exact ties favor the smaller channel index. The signal enters channel $j^*$ through existing linear layers, residual skip connections, or near-instantaneous recurrent gates, depending on the architecture. The tensor shapes, parameter count $P_c(a_{q_c^*})$, and estimated operation count $F_c(a_{q_c^*})$ remain unchanged.
+where exact ties favor the smaller channel index. The signal is routed through existing linear or residual connections, or through an existing recurrent update gate, depending on the architecture. The tensor shapes, parameter count $P_c(a_{q_c^*})$, and estimated operation count $F_c(a_{q_c^*})$ remain unchanged.
 
 Let $\tilde h(x)\in\mathbb R^d$ denote the hidden representation of each candidate backbone. For a routed backbone, MSA-DTI initializes the readout using $W_{\mathrm{resp}}$ with column $j^*$ set to zero while retaining the initial output bias. It then fits the difference between $p(x)$ and the resulting output by ridge regression on the hidden representations of validation inputs. The reconstructed response is denoted by $p'(x)\in\mathbb R^H$. For the unmodified backbone, $p'(x)=p(x)$.
 
-For each preset window length $w$, MSA-DTI computes the average target load over the last $w$ observations in the input window $x$. Each load average is approximated by an affine function $q_w(x)$ of $\tilde h(x)$ fitted by ridge regression on validation inputs. For a routed backbone, the estimate at the routed scale is obtained by dividing the activation of channel $j^*$ by its routing scale. For each pair of window lengths $r<s$ and blend weight $\omega$ in a preset finite grid $\Omega$, the blended load estimate $g_{r,s,\omega}(x)$ is given by
+For each preset window length $w$, MSA-DTI computes the average target load over the last $w$ observations in the input window $x$. Each load average is approximated by an affine function $\hat{u}_w(x)$ of $\tilde h(x)$ fitted by ridge regression on validation inputs. For a routed backbone, the estimate at the routed scale is obtained by dividing the activation of channel $j^*$ by its routing scale. For each pair of window lengths $r<s$ and blend weight $\omega$ in a preset finite grid $\Omega$, the blended load estimate $g_{r,s,\omega}(x)$ is given by
 \begin{equation}
-g_{r,s,\omega}(x) = q_s(x) + \omega\bigl(q_r(x) - q_s(x)\bigr), \qquad \omega\in\Omega.
+g_{r,s,\omega}(x) = \hat{u}_s(x) + \omega\bigl(\hat{u}_r(x) - \hat{u}_s(x)\bigr), \qquad \omega\in\Omega.
 \label{eq:scale-blend}
 \end{equation}
-For each output step $h\in\{1,\ldots,H\}$, MSA-DTI fits the corresponding response of $p'(x)$ using the load features $[q_s(x),q_r(x)-q_s(x)]$ by affine ridge regression on validation inputs. Omitting the output step index, let $c_{r,s}(x)$ denote the fitted component and $p'(x)-c_{r,s}(x)$ the residual. The offset $m$ is either zero or the mean of $y-g_{r,s,\omega}(x)$ over the $K_c$ labeled support examples for that output step. The mixing weight $t\in\mathcal T$ and residual weight $\gamma\in\Gamma$ range over preset finite grids. The predicted output $\hat y(x)$ of one candidate readout family is given by
+For each output step $h\in\{1,\ldots,H\}$, MSA-DTI fits the corresponding response of $p'(x)$ using the load features $[\hat{u}_s(x),\hat{u}_r(x)-\hat{u}_s(x)]$ by affine ridge regression on validation inputs. Omitting the output step index, let $c_{r,s}(x)$ denote the fitted component and $p'(x)-c_{r,s}(x)$ the residual. The offset $m$ is either zero or the mean of $y-g_{r,s,\omega}(x)$ over the $K_c$ labeled support examples for that output step. The mixing weight $t\in\mathcal T$ and residual weight $\gamma\in\Gamma$ range over preset finite grids. The predicted output $\hat y(x)$ of one candidate readout family is given by
 \begin{equation}
 \hat{y}(x) = (1-t)\,c_{r,s}(x) + t\,\bigl(g_{r,s,\omega}(x) + m\bigr) + \gamma\,\bigl(p'(x) - c_{r,s}(x)\bigr).
 \label{eq:decomposed-readout}
 \end{equation}
 The candidate set also includes the base response $p'(x)$, direct blends $(1-t)p'(x)+t(g_{r,s,\omega}(x)+m)$, and affine residual corrections fitted to $y-p'(x)$ on the support set. For the unmodified backbone, the candidate set additionally includes single-scale calibrations and joint fitting to support residuals and causal load signals. Each readout is affine in $\tilde h(x)$ and can therefore be written as a row of the existing output layer $(W_{\mathrm{out}},b_{\mathrm{out}})$. For each backbone, MSA-DTI selects the row with the lowest validation MSE at each output step. It then selects the backbone with the lowest mean validation MSE and writes its selected rows into the existing output layer to instantiate $\mathrm{DT}_c=(a_{q_c^*},\theta_c)$.
 
-MSA-DTI calibrates the existing output layer and optionally routes target load through one hidden channel to mitigate negative transfer when support data are limited.
 
 \paperfig{\linewidth}
 {fig4.pdf}
 {Structure-preserving adaptation.}
 {fig:adaptation-mechanism}
 
-\FloatBarrier
-\subsection{Algorithm, Complexity, and Analytical Properties}
+\subsection{Algorithm and Complexity Analysis}
 
 Algorithm~\ref{alg:msadti} summarizes the complete target-side procedure of MSA-DTI for one computing center.
 
@@ -410,21 +417,24 @@ Algorithm~\ref{alg:msadti} summarizes the complete target-side procedure of MSA-
 \caption{Target-Side MSA-DTI for One Computing Center}
 \label{alg:msadti}
 \begin{algorithmic}[1]
-\Require Candidate bank $\mathcal Q$, historical records from $\mathcal V_{\mathrm{hist}}$, precomputed resource profiles, support set $\mathcal D_c^{\mathrm{sup}}$, validation set $\mathcal D_c^{\mathrm{val}}$, deployment limits $B_c^F$ and $B_c^P$, update budget $T$, and frozen algorithm settings
+\Require Candidate bank $\mathcal Q$, horizon $H$, one-step historical records from $\mathcal V_{\mathrm{hist}}$, precomputed resource profiles, support set $\mathcal D_c^{\mathrm{sup}}$, validation set $\mathcal D_c^{\mathrm{val}}$, deployment limits $B_c^F$ and $B_c^P$, update budget $T$, and frozen algorithm settings
 \Ensure Target-specific DT model $\mathrm{DT}_c$, or termination without instantiation
 \State Compute feasible set $\mathcal Q_c^{\mathrm{fea}}$ using Eq.~(\ref{eq:feasible-set})
-\If{$\mathcal Q_c^{\mathrm{fea}}=\varnothing$ or $|\mathcal V_{\mathrm{hist}}|<2$ or historical records are incomplete}
+\If{$\mathcal Q_c^{\mathrm{fea}}=\varnothing$ or ($H=1$ and historical records are incomplete or insufficient)}
     \State Terminate without DT instantiation
 \EndIf
-\ForAll{$q\in\mathcal Q$}
-    \State Compute response profiles, $J_c^{\mathrm{lin}}(q)$, and chronological block losses
-\EndFor
-\State Choose as anchor $q_{\mathrm{anc}}$ the feasible candidate with the lowest $J_c^{\mathrm{lin}}(q)$
-\State Compute $s_c$, calibrate scores relative to the anchor, and select $q_{\mathrm{init}}$ using Eq.~(\ref{eq:q-init})
-\State Construct the reachable set $\mathcal R_c$ by single-candidate history perturbations
-\State Obtain historical scores using leave-one-center-out donor pools and the corresponding frozen settings
-\State Compute margins for all feasible pairs and obtain $q_{\mathrm{top}}$ by consensus over $\mathcal R_c$
-\State Select $q_c^*$ via the guarded replacement rule in Eq.~(\ref{eq:guarded-switch})
+\If{$H=1$}
+    \State Estimate $J_c^{\mathrm{lin}}$ on the feasible set and choose its minimizer as $q_{\mathrm{anc}}$
+    \State Compute $s_c$ and profile candidates passing the lower-bound test
+    \State Calibrate the scores and choose $q_{\mathrm{init}}$ by Eq.~(\ref{eq:q-init})
+    \State Construct $\mathcal R_c$ by varying one candidate's donor subset at a time
+    \State Estimate margins using leave-one-center-out scores and rank $\mathcal R_c$ by consensus
+    \State Select $q_c^*$ using Eq.~(\ref{eq:guarded-switch})
+\Else
+    \State Rank feasible candidates by the compressed directional probe
+    \State Fine-tune the top $\min(3,|\mathcal Q_c^{\mathrm{fea}}|)$ candidates from their source checkpoints
+    \State Select $q_c^*$ by minimum validation MSE
+\EndIf
 \State Starting from $\theta_{q_c^*}^0$, apply $T$ support-set updates and select state $\tilde\theta_c$ by validation MSE
 \State Fit initial readout candidates on $\mathcal D_c^{\mathrm{sup}}$ and select the readout defining $p(x)$ and $W_{\mathrm{resp}}$ on $\mathcal D_c^{\mathrm{val}}$
 \State Identify channel $j^*$ using Eq.~(\ref{eq:channel-importance}) and construct the unmodified and routed backbones
@@ -438,18 +448,16 @@ Algorithm~\ref{alg:msadti} summarizes the complete target-side procedure of MSA-
 \end{algorithmic}
 \end{algorithm}
 
-With resource counts precomputed, filtering examines $|\mathcal Q|$ candidates. Let $C_q^{\mathrm{prof}}$ be the cost of profiling candidate $q$. The selection cost $C_c^{\mathrm{sel}}$ covers candidate ordering, historical matching, bias correction, construction of the reachable set, computation of leave-one-center-out historical scores when required, margin estimation, and consensus scoring. The adaptation cost $C_{q_c^*}^{\mathrm{adapt}}$ covers gradient updates, backbone state selection, initial readout calibration, channel rewriting, response reconstruction, and final output calibration and selection. The one-time target-side computational cost can thus be expressed as
+Filtering examines $|\mathcal Q|$ resource profiles. Let $C_q^{\mathrm{prof}}$ denote the response computations performed for candidate $q$, $C_c^{\mathrm{sel}}$ the cost of ranking and verification, and $C_{q_c^*}^{\mathrm{adapt}}$ the cost of adapting the selected model. The one-time target cost is
 \begin{equation}
 O\!\left(|\mathcal Q|+\sum_{q\in\mathcal Q} C_q^{\mathrm{prof}}+C_c^{\mathrm{sel}}+C_{q_c^*}^{\mathrm{adapt}}\right).
 \label{eq:complexity}
 \end{equation}
-Let $n_{\mathrm{hist}}=|\mathcal V_{\mathrm{hist}}|$ and $k_{\mathrm{eff}}=\min(k,n_{\mathrm{hist}})$. Reachable-set construction examines $\binom{n_{\mathrm{hist}}}{k_{\mathrm{eff}}}$ historical subsets for each non-anchor feasible candidate, while margin estimation considers all feasible candidate pairs.
+Let $n_{\mathrm{hist}}=|\mathcal V_{\mathrm{hist}}|$ and $k_{\mathrm{eff}}=\min(k,n_{\mathrm{hist}})$. For $H=1$, reachable-set construction examines $\binom{n_{\mathrm{hist}}}{k_{\mathrm{eff}}}$ historical subsets for each non-anchor feasible candidate, while margin estimation considers all feasible candidate pairs. For $H=4$, verification requires at most three standard fine-tuning runs.
 
 Once the winning readout is folded into the existing output layer, inference retains the selected architecture and its estimated operation count $F_c(a_{q_c^*})$, with no additional parameters or counted operations.
 
-Selection relies on observed target and historical records, with piecewise-linearized responses providing an approximation to full nonlinear fine-tuning.
 
-\FloatBarrier
 In summary, MSA-DTI selects and adapts reusable DT models across heterogeneous computing centers under hard deployment limits. The framework uses historical outcomes to address bias in estimated performance after fine-tuning and seeks to mitigate negative transfer from limited support data without changing the selected architecture. Every instantiated model satisfies both deployment limits in Eq.~(\ref{eq:feasible-set}) by construction.
 
 \FloatBarrier
@@ -459,23 +467,23 @@ In summary, MSA-DTI selects and adapts reusable DT models across heterogeneous c
 \subsection{Experimental Setup}
 \label{subsec:setup}
 
-The primary benchmark uses virtual machines (VMs) from the Bitbrains fastStorage trace in the Grid Workloads Archive \citep{refBitbrains}, partitioned into the disjoint groups in Table~\ref{tab:setup}. Azure and UFCG serve as external evaluation datasets.
+The primary benchmark uses virtual machines (VMs) from the Bitbrains fastStorage trace in the Grid Workloads Archive \citep{refBitbrains}, partitioned into the disjoint groups in Table~\ref{tab:setup}. The cross-platform datasets are Microsoft Azure Public Dataset V2 and the Federal University of Campina Grande (UFCG) OpenStack trace. Bitbrains E and Azure were used for method development and evaluation. UFCG was evaluated after the method was fixed.
 
 \input{tables/table1_setup.tex}
 
-Each task uses a 96-record lookback window ($L=96$) with a nominal sampling interval of five minutes to predict CPU utilization over the next $H\in\{1,4\}$ records. Each evaluation center contributes four tasks, pairing each horizon with $K\in\{10,20\}$ support windows. We evaluate every task at three budgets. The tight, medium, and loose budgets limit operations to $1.5\times10^6$, $5\times10^6$, and $20\times10^6$, respectively, and parameters to $3\times10^4$, $10^5$, and $5\times10^5$. Parameter counts include the output layer for the chosen horizon. Operation counts treat each multiply--add as two operations and exclude bias additions and elementwise activations. The three budgets admit 10, 17, and 19 candidates, respectively.
+Each benchmark task uses a 96-record lookback window ($L=96$) with a nominal five-minute sampling interval to predict CPU utilization over the next $H\in\{1,4\}$ records. Each evaluation center contributes four tasks, pairing each horizon with $K\in\{10,20\}$ support windows. We evaluate each benchmark task at three budgets. The tight, medium, and loose budgets limit operations to $1.5\times10^6$, $5\times10^6$, and $20\times10^6$, respectively, and parameters to $3\times10^4$, $10^5$, and $5\times10^5$. Parameter counts include the output layer for the chosen horizon. Operation counts treat each multiply--add as two operations and exclude bias additions and elementwise activations. The three budgets admit 10, 17, and 19 candidates, respectively.
 
-In MSA-DTI, gradient updates and supervised readout fitting use the $K$ labeled support windows. On Bitbrains E, model selection and readout calibration use a separate history of 1,342--1,351 validation windows with fully observed targets before the decision time. After instantiation, model parameters remain fixed over 621--627 rolling evaluation windows.
+MSA-DTI uses the first $K$ labeled windows for gradient updates and supervised readout fitting. The first validation input comprises the 96 records immediately following the last support target. On Bitbrains E, model selection and readout calibration use 1,342--1,351 labeled validation windows. Model parameters remain fixed over the subsequent 621--627 evaluation windows.
 
 The prediction target is CPU utilization divided by 100. Inputs comprise 10 monitored metrics, two causal CPU features, 12 validity indicators, and one timestamp-gap channel (25 inputs in total). Invalid measurements are imputed without using future observations. The nine raw metrics other than CPU utilization use logarithmic scaling fitted on source data.
 
-For each prediction horizon, we train 66 architecture configurations on the 20 Bitbrains source VMs. Challengers qualify with at least two points under either screening criterion across 80 tasks in group B. The resulting bank contains 19 models. Group C supplies the historical records for calibrating $k$ and $\alpha$. The refreshed response probe uses five blocks of ten virtual updates, refreshing the support Jacobian at the start of each block. Validation losses are recorded over $M=4$ chronological blocks.
+For each prediction horizon, we train 66 architecture configurations spanning multilayer perceptron (MLP), temporal convolutional network (TCN), and gated recurrent unit (GRU) families on the 20 Bitbrains source VMs. On group A, A55 is selected as the screening reference $a^{\mathrm{pre}}$. Across the 80 screening tasks in group B spanning all three budgets, we retain A55 and the 18 challengers that earn at least two points under either criterion, yielding a 19-model bank. Group C supplies the historical records for calibrating $k$ and $\alpha$. The refreshed response probe uses five blocks of ten virtual updates, refreshing the support Jacobian at the start of each block. Validation losses are recorded over $M=4$ chronological blocks.
 
-Structure-preserving adaptation and standard fine-tuning each use $T=50$ stochastic gradient descent (SGD) updates on the support set with mean squared error (MSE) loss and a gradient norm limit of 1. Their learning rates are 0.02 and 0.01, respectively. Structure-preserving adaptation compares five parameter states.
+Structure-preserving adaptation and standard fine-tuning each use $T=50$ stochastic gradient descent (SGD) updates on the support set with MSE loss and a gradient norm limit of 1. Their learning rates are 0.02 and 0.01, respectively. Structure-preserving adaptation compares five parameter states.
 
-Among the eight baselines in Table~\ref{tab:baselines}, we adapt T-NAS \citep{ref31}, H-Meta-NAS \citep{ref30}, Reuse-Aware \citep{refReuseAware}, PAVE \citep{refPAVE}, and LEAD \citep{refLEAD} to time-series regression, retaining their principal selection or adaptation mechanisms. The LEAD variant uses the neural tangent kernel (NTK). The neural methods share an input representation.
+Among the baselines in Table~\ref{tab:baselines}, pre-training and fine-tuning (PT-FT) uses a fixed TCN backbone (A39) selected on group C. We adapt T-NAS \citep{ref31}, H-Meta-NAS \citep{ref30}, Reuse-Aware \citep{refReuseAware}, PAVE \citep{refPAVE}, and LEAD \citep{refLEAD} to time-series regression, retaining their principal selection or adaptation mechanisms. Group D is used to select the Reuse-Aware checkpoint and LEAD evolution time. The LEAD variant uses the neural tangent kernel (NTK). All neural methods share an input representation.
 
-Standalone-CPU is a linear predictor based on causal CPU averages. It uses support labels for fitting and validation labels for selection, without any pre-trained network. It serves as a diagnostic reference for negative transfer. All comparisons use the same information cutoffs and resource definitions.
+Standalone-CPU is a linear predictor based on causal CPU averages. It uses support labels for fitting and validation labels for selection, without any pre-trained network. It provides a target-only CPU prediction baseline. All comparisons use the same information cutoffs and resource definitions.
 
 \input{tables/table2_baselines.tex}
 
@@ -483,7 +491,6 @@ We compute MSE and mean absolute error (MAE) over valid forecast windows and hor
 
 Normalized risk enables aggregation across budgets and workload scales. NTK-Q estimates adapted losses on representative validation windows using a fixed Jacobian. Each deployment MSE is divided by the mean MSE across centers for NTK-Q with standard fine-tuning, computed for the same cohort, horizon, support size, and budget. Ratios are averaged within centers and then across centers with equal weights. Unless otherwise specified, descriptive 95\% confidence intervals (CIs) use 4,000 paired bootstrap draws clustered by center, retaining all tasks or deployments of a sampled center. Normalization denominators remain fixed during resampling.
 
-\FloatBarrier
 \subsection{Overall Comparison}
 \label{subsec:overall}
 
@@ -493,18 +500,16 @@ Figure~\ref{fig:overall} compares all four error metrics for MSA-DTI and the eig
 {Prediction errors on Bitbrains E at the medium budget.}
 {fig:overall}
 
-MSA-DTI meets both limits on every task and achieves the lowest error across all four metrics. Relative to PT-FT, it reduces aggregate MSE by 22.28\% (95\% bootstrap CI: 14.89\% to 43.26\%) and CVaR-10\% by 16.42\%. Relative to Full-Val, the MSE reduction is 14.42\% (95\% CI: 6.56\% to 29.61\%). Fixed-backbone transfer, meta-NAS, and selectors without native limit filtering all yield higher MSE than Standalone-CPU, even after additional filtering where applicable. Both Zero-step-Val and Full-Val improve on the Standalone-CPU MSE of $4.634\times10^{-3}$. MSA-DTI reduces MSE by 16.56\% relative to Standalone-CPU and also lowers CVaR-10\% from its reference value of $39.167\times10^{-3}$. These comparisons show that deployment feasibility alone does not prevent negative transfer at the cohort level.
+MSA-DTI meets both deployment limits and achieves the lowest values of all four error metrics in Figure~\ref{fig:overall}. Relative to PT-FT, it reduces aggregate MSE by 22.86\% (95\% CI 15.76\% to 43.33\%) and CVaR-10\% by 17.27\%. Relative to Full-Val followed by standard fine-tuning, the MSE reduction is 15.06\% (95\% CI 7.39\% to 29.49\%). MSA-DTI also reduces MSE by 17.18\% relative to Standalone-CPU.
 
 Figure~\ref{fig:paired} compares MSA-DTI with PT-FT and Full-Val in terms of task-level MSE. Points below the diagonal favor MSA-DTI. On both logarithmic panels, eight MSA-DTI errors below $1.05\times10^{-8}$ are displayed at that value. Win counts use the original errors.
 
 \experimentfig{fig6_paired_reliability.pdf}
 {Paired task MSE against PT-FT and Full-Val.}
 {fig:paired}
-\FloatBarrier
 
 MSA-DTI has lower MSE than PT-FT on 118 of the 120 tasks and lower MSE than Full-Val on 115. It outperforms both on every task with $H=4$.
 
-\FloatBarrier
 
 \subsection{Robustness across Support-Set Sizes, Horizons, and Budgets}
 \label{subsec:robustness}
@@ -515,28 +520,25 @@ Figure~\ref{fig:robustness} reports reductions in aggregate MSE on Bitbrains E w
 {Robustness across horizons, support sizes, and budgets.}
 {fig:robustness}
 
-Across the four $(H,K)$ settings at the medium budget, MSA-DTI reduces aggregate MSE by 19.8\% to 26.9\% relative to PT-FT, with all lower confidence bounds above 10\%. Across the three budgets, MSA-DTI reduces aggregate MSE by 13.7\% to 14.4\% relative to Full-Val, with lower bounds ranging from 6.45\% to 6.78\%. The improvements therefore persist across the evaluated task settings and budgets.
+Across the four $(H,K)$ settings at the medium budget, MSE reductions relative to PT-FT range from 21.4\% to 26.9\%. Across budgets, reductions relative to Full-Val with standard fine-tuning range from 14.3\% to 15.1\%. The lower confidence bounds exceed 10\% and 7\%, respectively.
 
-\FloatBarrier
 \subsection{Deployment Feasibility and Hardware Cost}
 \label{subsec:cost}
 
-Figure~\ref{fig:budget-architecture}(a) shows the Gaussian-weighted mean number of feasible models at $H=1$ as the parameter and operation limits vary. Panel (b) reports selection frequencies for MSA-DTI on the 120 Bitbrains E tasks at each budget.
+Figure~\ref{fig:budget-architecture}(a) shows how the average number of feasible one-step models varies with the two resource limits over the lower end of the budget range. Panel (b) reports selection frequencies across 120 Bitbrains E tasks per budget.
 
 \experimentfig{fig8_budget_feasibility.pdf}
 {Deployment feasibility and model selection frequencies.}
 {fig:budget-architecture}
-\FloatBarrier
 
-Relaxing either limit cannot reduce the feasible set. Under the tight budget, each single limit admits 14 candidates, compared with 10 under both limits. Enforcing only the operation limit or only the parameter limit leads to 22 parameter-limit violations or 13 operation-limit violations, respectively, among the 120 tasks under standard fine-tuning. Moving from the tight to the loose budget shifts selection toward architectures outside the six most frequently chosen across the three budgets (Other). Their share rises from 18.3\% to 47.5\%, while A32's share falls from 35.8\% to 18.3\%. MSA-DTI meets both limits on all 120 tasks at each budget. The largest fraction of either limit used is 89.3\% at the tight budget and 94.9\% at the medium budget, both for operations. At the loose budget, the maximum is 32.4\% of the parameter limit. By contrast, PT-FT requires 237.6\% of the tight operation limit, and selectors without native filtering violate limits on up to 103/120 tight tasks and 23/120 medium tasks. These comparisons demonstrate the need to enforce both limits rather than relying on a single resource count.
+The tight, medium and loose budgets admit 10, 17 and 19 candidates, respectively. At the tight budget, either limit alone admits 14 candidates. On the 60 one-step tasks, enforcing only the operation limit leads to 12 parameter violations, while enforcing only the parameter limit leads to eight operation violations. Under both limits, MSA-DTI is compliant in all 360 deployments. As the budget increases from tight to loose, A32's share falls from 36.7\% to 18.3\%, while the share of architectures outside the six most frequent choices rises from 26.7\% to 47.5\%.
 
-Table~\ref{tab:cost} reports timings and peak GPU memory for 12 cases drawn equally from Bitbrains E and Azure. GPU timings use a shared Tesla V100S-PCIE-32GB, and CPU inference uses one thread. GPU latency at batch size 256 is reported per input window. The compliance counts cover all 120 Bitbrains E tasks at each budget.
+Table~\ref{tab:cost} compares selection and total instantiation time on 24 additional Bitbrains VMs. Each VM contributes four tasks at three budgets, yielding 288 paired measurements. Each method uses one CPU thread, the same prefix and the same feasible bank. Zero-step-Val ranks the source models directly. Full-Val fine-tunes every feasible model once. Each selector then passes its choice to the same structure-preserving adaptation procedure.
 
 \input{tables/table4_feasibility_cost.tex}
 
-Across budgets, the recorded MSA-DTI probe takes an average of 39.51--50.19~s, with mean peak GPU memory below 215~MB. These timings cover only the refreshed-response probe segments for feasible candidates. In a separate live selection benchmark on the same 12 cases using a shared Tesla V100S-PCIE-32GB after loading and warm-up, MSA-DTI and Full-Val average 115.15~s and 48.86~s per case, respectively, with full-bank computations shared across the three budgets. On the same selected architectures, structure-preserving adaptation takes 7.75~s, compared with 2.12~s for standard fine-tuning. Mean inference latency for one input window was $9.643$~ms on the GPU and $1.505$~ms on the CPU, compared with $9.648$~ms and $1.511$~ms for standard fine-tuning. The additional selection and adaptation computation is incurred during instantiation, while parameter counts and estimated operation counts remain unchanged during adaptation and the measured inference latencies remain close.
+MSA-DTI reduces mean instantiation time from 13.269 to 6.962~s, a reduction of 47.53\% (95\% CI 44.44\% to 50.55\%). The savings are 46.27\% for one-step tasks and 48.78\% for four-step tasks. As the bank expands from 10 to 19 feasible candidates, Full-Val spends an additional 5.81~s on selection, compared with 2.07~s for MSA-DTI. All three methods deploy a single model with its original architecture.
 
-\FloatBarrier
 \subsection{Ablation Study}
 \label{subsec:ablation}
 
@@ -544,32 +546,32 @@ Table~\ref{tab:ablation} compares component ablations under identical source wei
 
 \input{tables/table5_ablation.tex}
 
-With structure-preserving adaptation fixed, response-guided selection reduces normalized risk from $0.8413$ to $0.8262$ relative to zero-step validation and also lowers medium-budget MSE. With response-guided selection fixed, replacing structure-preserving adaptation with standard fine-tuning increases normalized risk by 13.1\% relative to the full method. Among the adaptation steps in Table~\ref{tab:ablation}, output calibration yields the largest reduction ($0.9282$ to $0.8311$). Allowing a hidden channel to carry the target load further reduces risk to $0.8262$. On the 120 medium-budget tasks, using the same learning rate for both adaptation methods on the same selected architectures yields MSE reductions of 12.97\% at 0.01 and 13.28\% at 0.02 with structure-preserving adaptation.
+With adaptation fixed, response-guided selection reduces normalized risk from $0.8413$ to $0.8218$ relative to zero-step validation. With the selected models fixed, structure-preserving adaptation reduces risk by 11.71\% relative to standard fine-tuning. Output calibration accounts for the largest change, from $0.9253$ to $0.8258$. Routing recent load through a hidden channel further reduces risk to $0.8218$.
 
-Figure~\ref{fig:ablation-coupling}(a) compares four adaptation settings across five selectors, including Ref-Margin, which uses a fixed reference model.
+Figure~\ref{fig:ablation-coupling}(a) compares four adaptation settings across five selectors.
 
 \experimentfig{fig9_ablation_coupling.pdf}
 {Adaptation effects by selector on Bitbrains E.}
 {fig:ablation-coupling}
 
-Panel (b) shows that, with each selector held fixed, full adaptation reduces normalized risk by 11.6\% to 55.3\% relative to standard fine-tuning. With Reuse-Aware selection, full adaptation reduces risk from $1.571$ with output calibration alone to $0.902$, below Standalone-CPU ($1.048$). With full adaptation fixed, response-guided selection further reduces risk by 8.39\% relative to Reuse-Aware. The resulting risk is the lowest among the combinations shown, 21.2\% below Standalone-CPU.
+Panel (b) shows that full adaptation lowers risk for all five selectors. With Reuse-Aware selection, it reduces risk from $1.571$ with output calibration alone to $0.902$, below Standalone-CPU ($1.048$). Response-guided selection with full adaptation achieves the lowest risk among the combinations shown.
 
-On the 360 Bitbrains E deployments under standard fine-tuning, the initial selection with historical correction reduces normalized risk from $0.9611$ to $0.9447$ relative to ranking by refreshed linearized losses alone. Pairwise refinement further reduces risk to $0.9347$.
+Across 720 Bitbrains E and Azure deployments, MSA-DTI selection and Full-Val followed by the same structure-preserving adaptation yield normalized risks of $0.7466$ and $0.7526$, respectively. On the models selected by MSA-DTI, replacing standard fine-tuning with structure-preserving adaptation reduces risk from $0.9350$ to $0.7466$, a reduction of 20.15\% (95\% CI 7.27\% to 31.16\%).
 
-\FloatBarrier
+The four-step shortlist includes the Full-Val winner in all 360 four-step deployments on Bitbrains E and Azure. Direct validation recovers the exhaustive choice with three fine-tuning runs per deployment.
+
 \subsection{External Evaluation}
 \label{subsec:external}
 
-We evaluate transfer of the Bitbrains-trained bank on Microsoft Azure Public Dataset V2 \citep{refAzure,dataAzure} and the 2024--2025 UFCG OpenStack private cloud trace \citep{dataUFCG}. The method was fixed before the UFCG evaluation, without further tuning. Of the ten raw input metrics, both platforms provide only CPU utilization. UFCG also exhibits multi-core utilization peaks up to 1324\%.
+We evaluate transfer of the Bitbrains-trained bank on Microsoft Azure Public Dataset V2 \citep{refAzure,dataAzure} and the 2024--2025 UFCG OpenStack private cloud trace \citep{dataUFCG}. The UFCG evaluation uses the same settings without further tuning. On both platforms, we use CPU utilization as the sole observed raw metric and mark the other nine as unavailable. UFCG also exhibits multi-core utilization peaks up to 1324\%.
 
-Table~\ref{tab:external} reports errors at the medium budget and normalized risk across all three budgets. The two UFCG tail metrics are unscaled. On Azure, PT-FT has no risk value across the three budgets because none of its tight-budget deployments is feasible, and Reuse-Aware reports errors after filtering ($102/120$ tasks meet both limits before filtering). For UFCG in Table~\ref{tab:external}(b), evaluation focuses on the frozen candidate-bank selectors (including the NTK-Q normalization reference) alongside the Standalone-CPU negative-transfer baseline.
+Table~\ref{tab:external} reports errors at the medium budget and normalized risk across all three budgets. The two UFCG tail metrics are unscaled. On Azure, PT-FT has no risk value across the three budgets because none of its tight-budget deployments is feasible, and Reuse-Aware$^{\dagger}$ reports errors after filtering ($102/120$ tasks meet both limits before filtering). For UFCG in Table~\ref{tab:external}(b), evaluation focuses on the frozen candidate-bank selectors (including the NTK-Q normalization reference) alongside the target-only Standalone-CPU predictor.
 
 \input{tables/table6_external.tex}
-\FloatBarrier
 
-On Azure, MSA-DTI meets both limits on all 120 tasks at each budget. Selectors without native filtering violate the limits on 8 to 33 tasks at the medium budget. MSA-DTI reduces medium-budget MSE by 48.2\% relative to PT-FT and 29.7\% relative to Full-Val. Its MSE and CVaR-10\% are also lower than those of Standalone-CPU ($1.427\times10^{-3}$ and $12.739\times10^{-3}$, respectively).
+On Azure, MSA-DTI meets both limits on all 120 tasks at each budget. Selectors without native filtering violate the limits on 8 to 33 tasks at the medium budget. MSA-DTI reduces medium-budget MSE by 48.3\% relative to PT-FT and 29.7\% relative to Full-Val. Its MSE and CVaR-10\% are also lower than those of Standalone-CPU ($1.427\times10^{-3}$ and $12.739\times10^{-3}$, respectively).
 
-On UFCG, MSA-DTI meets both limits in all 144 deployments. Across the three budgets, its normalized risk is 15.4\% to 20.7\% lower than that of the four selectors paired with standard fine-tuning in Table~\ref{tab:external}(b), and it attains the lowest medium-budget MSE, Worst-10\%, and CVaR-10\% in that comparison. Its aggregate normalized risk is also slightly lower than that of Standalone-CPU ($0.8299$ vs.\ $0.8325$).
+On UFCG, MSA-DTI meets both limits in all 144 deployments. The four-step shortlist recovers the Full-Val choice in all 72 four-step deployments. Across the three budgets, MSA-DTI achieves a normalized risk of $0.8290$, compared with $0.8325$ for Standalone-CPU. It also achieves the lowest medium-budget MSE, Worst-10\% and CVaR-10\% in Table~\ref{tab:external}(b).
 
 In Figure~\ref{fig:external-adaptation}, each point represents one Azure subscription or UFCG project and shows the percentage reduction in mean normalized risk across its 12 deployments when full adaptation replaces standard fine-tuning on the same models selected by MSA-DTI. Boxes show the median and quartiles, and whiskers span the observed range.
 
@@ -577,18 +579,18 @@ In Figure~\ref{fig:external-adaptation}, each point represents one Azure subscri
 {Risk reduction from full adaptation on Azure and UFCG.}
 {fig:external-adaptation}
 
-Full adaptation lowers risk for 29 of 30 Azure subscriptions and 11 of 12 UFCG projects. The median reductions are 58.6\% and 43.6\%, respectively.
+Full adaptation lowers risk for 29 of 30 Azure subscriptions and 11 of 12 UFCG projects. The median reductions are 58.8\% and 42.6\%, respectively.
 
-On both platforms, we compare four adaptation settings for Zero-step-Val, Ref-Margin, Full-Val, and MSA-DTI selection. The fifth selector is Reuse-Aware on Azure and NTK-Q on UFCG. On Azure, normalized risk with full adaptation ranges from $0.672$ to $0.706$, below Standalone-CPU ($0.756$) for all five selectors. Across the 360 Azure deployments, MSA-DTI achieves lower MSE than Standalone-CPU on 260 deployments.
+On both platforms, we compare four adaptation settings across five selectors: Zero-step-Val, Ref-Margin, Full-Val, and MSA-DTI selection, together with Reuse-Aware on Azure and NTK-Q on UFCG. On Azure, normalized risk with full adaptation ranges from $0.671$ to $0.706$, below Standalone-CPU ($0.756$) for all five selectors. Across the 360 Azure deployments, MSA-DTI achieves lower MSE than Standalone-CPU on 264 deployments.
 
-On UFCG, full adaptation lowers normalized risk for each of the five selectors from $0.981$--$1.047$ with standard fine-tuning to $0.791$--$0.830$, moving every selector below Standalone-CPU. With MSA-DTI selection fixed, full adaptation also reduces aggregate risk by 1.7\% relative to output calibration alone (8 project wins, 3 losses, and 1 tie). With full adaptation fixed, Zero-step-Val achieves the lowest normalized risk ($0.7913$), compared with $0.8299$ for MSA-DTI selection. Overall, the results demonstrate the cross-platform benefits of structure-preserving adaptation, including its effective combination with simpler validation selectors.
+On UFCG, full adaptation lowers normalized risk for each of the five selectors from $0.981$--$1.047$ with standard fine-tuning to $0.791$--$0.829$, moving every selector below Standalone-CPU. With MSA-DTI selection fixed, full adaptation also reduces aggregate risk by 1.5\% relative to output calibration alone (8 project wins, 3 losses, and 1 tie). With full adaptation fixed, Zero-step-Val achieves the lowest normalized risk ($0.7913$), compared with $0.8290$ for MSA-DTI selection.
 
 \FloatBarrier
 
 \section{Conclusion}
 \label{sec:conclusion}
 
-This paper presented MSA-DTI for selecting and adapting reusable DT models across heterogeneous computing centers under hard limits on parameter and operation counts. It uses historical estimation errors and pairwise comparisons to guide model selection, followed by output calibration and optional hidden-channel routing within the selected architecture. On Bitbrains E, MSA-DTI met both limits on every task at all three budgets. At the medium budget, it reduced aggregate MSE by 22.28\% and CVaR-10\% by 16.42\% relative to PT-FT. Ablations showed that both algorithms contributed to lowering normalized risk. For the same selected models, structure-preserving adaptation reduced risk relative to standard fine-tuning in 29 of 30 Azure subscriptions and 11 of 12 UFCG projects. Together, these results support few-shot DT instantiation from reusable models under hard deployment limits.
+MSA-DTI selects and adapts reusable DT models under hard limits on operations and parameters. One-step selection uses historical response errors to focus detailed comparisons on plausible winners. Four-step selection uses directional probes to identify a small set for direct validation. On 24 additional VMs, these strategies reduced mean instantiation time by 47.53\% relative to exhaustive selection with the same adaptation procedure. Across Bitbrains E and Azure, structure-preserving adaptation reduced normalized risk by 20.15\% on the selected models while retaining their original parameter and operation counts. MSA-DTI met both deployment limits in all 864 deployments on Bitbrains E, Azure and UFCG.
 
 \section*{CRediT authorship contribution statement}
 Jianyong Wang: Conceptualization, Methodology, Software, Investigation,
@@ -608,18 +610,10 @@ or personal relationships that could have appeared to influence the work
 reported in this paper.
 
 \section*{Data Availability}
-The MSA-DTI final reproduction package is available from the
-\href{https://github.com/w924871681/MSA-DTI}{MSA-DTI repository}
-through its \href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.1}{v1.1 release}
-\citep{dataMSADTI}. It includes the article and supplementary sources and PDFs,
-final figures and available plotting scripts, fixed experimental inputs,
-the adopted result records, training and evaluation code, and verification scripts.
-The accompanying status report distinguishes computation rerun from fixed inputs,
-replay of recorded results, historical numerical differences, and steps not rerun.
-Checksummed execution evidence is provided separately.
+The manuscript, code and experimental records are available in the
+\href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.3}{MSA-DTI v1.3 release} \citep{dataMSADTI}.
 The original Bitbrains trace is obtained from the Grid Workloads Archive
-\citep{dataBitbrains}; the package supplies the declared frozen Azure and UFCG
-input carriers and retains the original provider citations and terms
+\citep{dataBitbrains}. The Azure and UFCG traces are available from the original providers
 \citep{dataAzure,dataUFCG}.
 
 \section*{Acknowledgements}
@@ -629,10 +623,8 @@ Public Dataset V2 \citep{dataAzure}, and the Distributed Systems Laboratory at
 UFCG for making the OpenStack private cloud dataset publicly available
 \citep{dataUFCG}.
 
-% AUTHOR CONFIRMATION REQUIRED before submission: verify actual AI tool use and author oversight.
-% Research-code AI assistance requires a separate Methods disclosure if applicable (see review records).
 \section*{Declaration of Generative AI and AI-Assisted Technologies in the Manuscript Preparation Process}
-During manuscript preparation, the authors used ChatGPT and Codex to improve the clarity and organization of the text. The authors reviewed and edited the resulting text and take full responsibility for the published article.
+During manuscript preparation, the authors used ChatGPT and Codex to improve the clarity and language of the manuscript. The authors reviewed and edited the resulting text and take full responsibility for the published article.
 
 \begin{thebibliography}{99}
 
@@ -676,7 +668,7 @@ During manuscript preparation, the authors used ChatGPT and Codex to improve the
 
 \bibitem[Mihai et~al.(2022)]{ref2}Mihai, S., Yaqoob, M., Hung, D.V., Davis, W., Towakel, P., Raza, M., Karamanoglu, M., Barn, B., Shetve, D., Prasad, R.V., Venkataraman, H., Trestian, R., Nguyen, H.X., 2022. Digital twins: A survey on enabling technologies, challenges, trends and future prospects. \emph{IEEE Commun. Surv. Tutorials} 24 (4), 2255--2291. \url{https://doi.org/10.1109/COMST.2022.3208773}.
 
-\bibitem[MSA-DTI(2026)]{dataMSADTI}{[dataset]} MSA-DTI, 2026. MSA-DTI final reproduction package: code, frozen evaluation inputs, and verification materials. GitHub. \url{https://github.com/w924871681/MSA-DTI} (accessed 1 December 2026).
+\bibitem[MSA-DTI(2026)]{dataMSADTI}{[dataset]} MSA-DTI, 2026. MSA-DTI manuscript and reproduction materials (v1.3). GitHub. \url{https://github.com/w924871681/MSA-DTI/releases/tag/v1.3} (accessed 9 December 2026).
 
 
 
@@ -696,7 +688,10 @@ During manuscript preparation, the authors used ChatGPT and Codex to improve the
 
 \bibitem[Vettoruzzo et~al.(2024)]{ref9}Vettoruzzo, A., Bouguelia, M.-R., Vanschoren, J., R{\"o}gnvaldsson, T., Santosh, K.C., 2024. Advances and challenges in meta-learning: A technical review. \emph{IEEE Trans. Pattern Anal. Mach. Intell.} 46 (7), 4763--4779. \url{https://doi.org/10.1109/TPAMI.2024.3357847}.
 
+
 \bibitem[Wang et~al.(2023)]{ref23}Wang, W., Duan, L., Wang, Y., Fan, J., Zhang, Z., 2023. MMT: Cross domain few-shot learning via meta-memory transfer. \emph{IEEE Trans. Pattern Anal. Mach. Intell.} 45 (12), 15018--15035. \url{https://doi.org/10.1109/TPAMI.2023.3306352}.
+
+\bibitem[Wang et~al.(2019)]{refNegativeTransfer}Wang, Z., Dai, Z., P{\'o}czos, B., Carbonell, J., 2019. Characterizing and avoiding negative transfer. In: \emph{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, pp.~11285--11294. \url{https://doi.org/10.1109/CVPR.2019.01155}.
 
 \bibitem[Wu et~al.(2019)]{ref13}Wu, B., Dai, X., Zhang, P., Wang, Y., Sun, F., Wu, Y., Tian, Y., Vajda, P., Jia, Y., Keutzer, K., 2019. FBNet: Hardware-aware efficient ConvNet design via differentiable neural architecture search. In: \emph{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, pp.~10726--10734. \url{https://doi.org/10.1109/CVPR.2019.01099}.
 

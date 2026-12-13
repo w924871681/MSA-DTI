@@ -1,0 +1,20 @@
+\begin{table}[pos=!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.7pt}
+\caption{Mean CPU time on 24 VMs. Savings compare total MSA-DTI time with Full-Val.}
+\label{tab:cost}
+\begin{tabular}{lrrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Selection (s)} & \multicolumn{3}{c}{Selection and adaptation (s)} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Budget & Zero-step & Full-Val & MSA-DTI & Zero-step & Full-Val & MSA-DTI & Saving (95\% CI) \\
+\midrule
+Tight & 0.888 & 8.435 & 4.428 & 2.532 & 9.836 & 5.832 & 40.71\% [37.29, 44.54] \\
+Medium & 1.498 & 13.578 & 6.231 & 2.849 & 14.640 & 7.400 & 49.45\% [46.06, 52.70] \\
+Loose & 1.702 & 14.244 & 6.501 & 3.085 & 15.332 & 7.654 & 50.08\% [47.05, 52.98] \\
+\midrule
+Overall & 1.363 & 12.086 & 5.720 & 2.822 & 13.269 & 6.962 & 47.53\% [44.44, 50.55] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,3 +1,14 @@
+# MSA-DTI v1.3
+
+The v1.3 article and supplement document response-guided selection under two deployment limits and structure-preserving adaptation. The reproduction package includes the horizon-specific selectors, 24 four-step UFCG tasks, paired CPU measurements, and the scripts and records for Figures 5–10 and the updated tables.
+
+Download MSA-DTI_LaTeX_v1.3.zip for the 34-file manuscript project or MSA-DTI_Reproduction_v1.3.zip for the code, records, manuscript and compiled PDFs. The two PDFs are also available separately. Verify downloaded files against MSA-DTI_v1.3_SHA256SUMS.txt.
+
+[Reproduction instructions](https://github.com/w924871681/MSA-DTI/blob/v1.3/versions/v1.3/README.md)
+
+
+## Historical release notes
+
 # MSA-DTI final reproduction — refreshed v1.1 content
 
 The release identifier remains **v1.1**. This content refresh provides one recommended `MSA-DTI_final_reproduction` package with the current article/supplement, fixed inputs, complete public training/evaluation workflow, adopted current baseline, current vector replay and checksummed execution evidence.

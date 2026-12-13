@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\supptablefont
+\setlength{\tabcolsep}{5pt}
+\caption{Component ablation on Azure (errors $\times 10^{-3}$).}
+\label{tab:supp_ablation_azure}
+\begin{tabular}{l rrrr r}
+\toprule
+Variant & MSE & MAE & Worst-10\% & CVaR-10\% & Norm.\ Risk \\
+\midrule
+\textbf{MSA-DTI} & \textbf{1.261} & \textbf{11.034} & 6.371 & \textbf{11.102} & \textbf{0.6714} \\
+w/o Response-guided selection & 1.329 & 11.394 & 6.215 & 11.783 & 0.6927 \\
+w/o Hidden-channel routing & 1.279 & 11.377 & \textbf{6.157} & 11.210 & 0.6801 \\
+w/o Output calibration and channel routing & 1.712 & 14.166 & 7.044 & 15.161 & 0.8949 \\
+w/o Structure-preserving adaptation & 1.782 & 15.347 & 7.348 & 15.542 & 0.9393 \\
+\bottomrule
+\end{tabular}
+\end{table}

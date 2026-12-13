@@ -1,25 +1,20 @@
 \begin{table}[pos=!htbp]
 \centering
 \footnotesize
-\setlength{\tabcolsep}{4.5pt}
-\caption{Remeasured single-center onboarding segments and deployed inference latency on the current Tesla V100S-32GB GPU and single-thread CPU. Exclusive GPU ownership is not claimed (mean over 12 center and task cases).}
+\setlength{\tabcolsep}{2.7pt}
+\caption{Mean CPU time on 24 VMs. Savings compare total MSA-DTI time with Full-Val.}
 \label{tab:cost}
-\begin{tabular}{lrrrrr}
+\begin{tabular}{lrrrrrrr}
 \toprule
-\multicolumn{6}{l}{\textbf{Part A: One-time model selection cost by budget (wall-clock time and peak GPU VRAM)}} \\
+& \multicolumn{3}{c}{Selection (s)} & \multicolumn{3}{c}{Selection and adaptation (s)} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Budget & Zero-step & Full-Val & MSA-DTI & Zero-step & Full-Val & MSA-DTI & Saving (95\% CI) \\
 \midrule
-Budget (Feasible) & Zero-step-Val (s) & Full-Val (s) & \textbf{MSA-DTI Sel.\ (s)} & \textbf{Peak VRAM (MB)} & \textbf{Compliant} \\
+Tight & 0.888 & 8.435 & 4.428 & 2.532 & 9.836 & 5.832 & 40.71\% [37.29, 44.54] \\
+Medium & 1.498 & 13.578 & 6.231 & 2.849 & 14.640 & 7.400 & 49.45\% [46.06, 52.70] \\
+Loose & 1.702 & 14.244 & 6.501 & 3.085 & 15.332 & 7.654 & 50.08\% [47.05, 52.98] \\
 \midrule
-Tight (10 cand.) & 7.47 & 33.60 & \textbf{39.51} & \textbf{124.4} & \textbf{120/120} \\
-Medium (17 cand.) & 9.64 & 48.48 & \textbf{49.95} & \textbf{156.5} & \textbf{120/120} \\
-Loose (19 cand.) & 9.66 & 48.79 & \textbf{50.19} & \textbf{214.7} & \textbf{120/120} \\
-\midrule
-\multicolumn{6}{l}{\textbf{Part B: One-time adaptation cost and deployed inference latency}} \\
-\midrule
-Adaptation Rule & Onboard (s) & Peak VRAM (MB) & $\Delta$Params / $\Delta$Ops & GPU 1-win / b=256 (ms) & CPU 1-win (ms) \\
-\midrule
-Standard FT & 2.12 & 102.4 & 0 / 0 & 9.648 / 0.499 & 1.511 \\
-\textbf{MSA-DTI} & \textbf{7.75} & \textbf{106.6} & \textbf{+0 / +0} & \textbf{9.643 / 0.499} & \textbf{1.505} \\
+Overall & 1.363 & 12.086 & 5.720 & 2.822 & 13.269 & 6.962 & 47.53\% [44.44, 50.55] \\
 \bottomrule
 \end{tabular}
 \end{table}
