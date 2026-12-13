@@ -1,3 +1,14 @@
+# MSA-DTI v1.3.1
+
+This manuscript revision restores the primary Bitbrains comparison in the abstract, aligns Figure 2 with the two selection rules and labels Figure 4 by training stage. Section 5.1 specifies the horizon assignments, probe budgets and adaptation settings. The supplement describes how the UFCG selections were matched to the recorded evaluations. The v1.3 task records, model checkpoints, result figures and numerical tables are unchanged.
+
+The reproduction package includes the vector diagram generator, the recorded-data workflow and the 34-file LaTeX project. Descriptive names replace internal readout identifiers in the adaptation helper.
+
+[Reproduction instructions](https://github.com/w924871681/MSA-DTI/blob/v1.3.1/versions/v1.3.1/README.md)
+
+
+## Historical release notes
+
 # MSA-DTI v1.3
 
 The v1.3 article and supplement document response-guided selection under two deployment limits and structure-preserving adaptation. The reproduction package includes the horizon-specific selectors, 24 four-step UFCG tasks, paired CPU measurements, and the scripts and records for Figures 5–10 and the updated tables.

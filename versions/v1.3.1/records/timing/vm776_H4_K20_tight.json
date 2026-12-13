@@ -1,0 +1,41 @@
+{
+  "slug": "vm776_H4_K20",
+  "H": 4,
+  "K": 20,
+  "budget": "tight",
+  "worker": 3,
+  "prefix": "b95c3f890cb59b747a48cd8a06c5d21cda79737f4666c51d6d5790eaca0cdcf6",
+  "result": {
+    "full": {
+      "arch": 61,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.870969988405704,
+      "adapt": 3.9521523863077164,
+      "total": 12.82312237471342,
+      "identity": "d8d54fcbded500648894ab9bf0a9db0ccb8b564dbf02a6e520ca00f86e670a96"
+    },
+    "proposed": {
+      "arch": 61,
+      "ids": [
+        61,
+        54,
+        31
+      ],
+      "select": 6.024559460580349,
+      "adapt": 3.9379078298807144,
+      "total": 9.962467290461063,
+      "identity": "d8d54fcbded500648894ab9bf0a9db0ccb8b564dbf02a6e520ca00f86e670a96"
+    }
+  }
+}

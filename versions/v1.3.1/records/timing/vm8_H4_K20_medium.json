@@ -1,0 +1,48 @@
+{
+  "slug": "vm8_H4_K20",
+  "H": 4,
+  "K": 20,
+  "budget": "medium",
+  "worker": 14,
+  "prefix": "111bd5312cc0ace87d09348bab6a7a7df05528f95dd4edc6c3d93c1c4fe1e1b7",
+  "result": {
+    "proposed": {
+      "arch": 57,
+      "ids": [
+        57,
+        55,
+        54
+      ],
+      "select": 6.784633316099644,
+      "adapt": 1.9214032515883446,
+      "total": 8.706036567687988,
+      "identity": "2ef828eadea24dd6759bf21b47895e92869bfc34f7efcee3e96d65421da2a373"
+    },
+    "full": {
+      "arch": 57,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47,
+        63,
+        27,
+        58,
+        50,
+        0,
+        6,
+        13
+      ],
+      "select": 14.12415236979723,
+      "adapt": 1.9694839790463448,
+      "total": 16.093636348843575,
+      "identity": "2ef828eadea24dd6759bf21b47895e92869bfc34f7efcee3e96d65421da2a373"
+    }
+  }
+}

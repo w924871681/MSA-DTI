@@ -24,9 +24,9 @@
 \section{Task chronology, cohort roles, and measurement}
 The 130 virtual machines (VMs) selected from the Bitbrains fastStorage trace form six disjoint groups. We use 20 VMs for source training, 20 for reference selection (A), 20 for candidate screening (B), 20 as historical centers $\mathcal{V}_{\mathrm{hist}}$ (C), 20 for development checks (D), and 30 for primary evaluation (E). Each center in groups A--E contributes four tasks combining a forecast horizon of $H\in\{1,4\}$ steps with $K\in\{10,20\}$ labeled support windows.
 
-After iterative development on Bitbrains E and Azure, the final method was fixed before the Federal University of Campina Grande (UFCG) evaluation. For UFCG, the roster of 27 projects and task clocks were fixed from administrative metadata before utilization traces were downloaded. Eligibility required a valid prefix endpoint, $K$ valid support windows, and at least 50 valid validation windows, leaving 12 projects.
+We transferred the settings developed on Bitbrains E and Azure to the Federal University of Campina Grande (UFCG). The roster of 27 projects and task clocks were fixed from administrative metadata before utilization traces were downloaded. Eligibility required a valid prefix endpoint, $K$ valid support windows, and at least 50 valid validation windows, leaving 12 projects.
 
-Selection and adaptation used only observations available by the decision time, and preprocessing did not alter the eligible UFCG task set or scaling factor. Model selections and adapted states were saved and hash-sealed in the task manifest before evaluation workers accessed future data for a single scoring pass without further tuning.
+For UFCG, selection and adaptation use only observations available at the decision time. Each four-step task yields a shortlist for each budget. The selected architecture matched the Full-Val choice in all 72 deployments. We verified the task, budget and architecture before using the corresponding evaluation record for each adaptation method. Repeated choices of the same architecture across budgets share one fit per task.
 
 An input contains the 96 records ending at its forecast origin, with a nominal sampling interval of five minutes. The target is CPU utilization over the next $H$ records. The zero-based support origins run from 95 to $K+94$, with targets spanning records 96 through $K+94+H$. The first validation input starts at record $K+95+H$. Table~\ref{tab:sup_windows} lists the decision time $t_{\mathrm{dec}}$ and nominal validation and forecast origins. Validation and evaluation retain only windows whose $H$ CPU targets are finite and nonnegative. The valid window ranges on Azure match those on Bitbrains E. On UFCG, there are 1,329--1,351 validation windows and 326--627 future evaluation windows.
 
@@ -67,10 +67,10 @@ $H$ & $K$ & $k$ (full pool) & $\alpha$ (full pool)\\
 \end{tabular}
 \end{center}
 
-The margin matrix has zero diagonal. In pairwise feature scaling, a historical standard deviation at or below $10^{-10}$ is replaced by 1. Anchor and initial score ties use exact equality. Consensus scores within $10^{-12}$ of the maximum are treated as tied, following the priority in Section 4.3 of the main article.
+The lower-bound screen uses $\tau=10^{-10}$. The margin matrix has zero diagonal. In pairwise feature scaling, a historical standard deviation at or below $10^{-10}$ is replaced by 1. Anchor and initial score ties use exact equality. Consensus scores within $10^{-12}$ of the maximum are treated as tied, following the priority in Section 4.3 of the main article.
 
 \subsection*{Experimental environment}
-The experiments use PyTorch 2.5.1 \citep{refTorchPaper,refTorchSoftware}. The plotting scripts use Matplotlib 3.10 \citep{refMatplotlib,refHunter}.
+The experiments use PyTorch 2.5.1 \citep{refTorchPaper,refTorchSoftware}. For the CPU timing study, we run 16 single-threaded workers on 32 logical CPUs. The plotting scripts use Matplotlib 3.10 \citep{refMatplotlib,refHunter}.
 
 \subsection*{Four-step directional probe}
 At the start of each block, let $\theta$ denote the current parameters, $f$ the support predictions and $g$ the gradient of support MSE. With the same dropout mask in both evaluations, compute
@@ -82,7 +82,7 @@ Starting at $t_0=0$, take ten scalar steps with $u_l=1-\lambda t_l$ and
 \[
  t_{l+1}=t_l+0.01u_l\min\left(1,\frac{1}{|u_l|\|g\|+10^{-6}}\right).
 \]
-Set $\theta\leftarrow\theta-t_{10}g$ and refresh the direction for the next block. Rank candidates by validation MSE after five blocks. Reset each shortlisted model to its source weights and run 50 steps of standard fine-tuning. Validation MSE determines the winner, with ties resolved by parameter count, operation count and architecture identifier.
+Set $\theta\leftarrow\theta-t_{10}g$ and refresh the direction for the next block. Rank candidates by validation MSE after five blocks. Reset the three candidates with the lowest validation MSE ($B_{\mathrm{ver}}=3$) to their source weights and run 50 steps of standard fine-tuning on each. Validation MSE determines the winner, with ties resolved by parameter count, operation count and architecture identifier.
 
 \subsection*{One-step response profiling and anchor-relative matching}
 For candidate $q=(a_q,\theta_q^0)$ at center $c$, let $X^{\rm sup}$ and $X^{\rm val}$ denote the support and validation inputs and let $y^{\rm sup}$ and $y^{\rm val}$ denote their labels. Flatten the outputs from the $K_c$ support windows into a vector of length $n=K_c H$. At the start of each linearization block, compute the Jacobian $J$ of the support outputs with respect to all parameters at the current state and its Gram matrix $G=JJ^\top$. Let $r=y^{\rm sup}-f(X^{\rm sup})$. At virtual step $l$, $v_l\in\mathbb R^n$ gives the coefficients of the parameter displacement $J^\top v_l$ within the block. Starting from $v_0=0$, compute the prediction residual $e_l$, the gradient clipping factor $\chi_l$, and the next coefficient vector as follows.
@@ -94,7 +94,7 @@ v_{l+1}&=v_l-(0.02/n)\chi_l e_l.
 \end{aligned}
 \end{equation*}
 
-After each block, update the parameters by $J^\top v_l$ at the block endpoint and refresh the Jacobian for the next block. We use five blocks of ten steps and evaluate the final model on validation inputs to obtain $J_c^{\rm lin}(q)$. A second probe uses the same recurrence but keeps the source Jacobian fixed for all 50 virtual steps. Its prediction increment $z^{\rm ntk}$ on validation inputs is the product of the validation Jacobian at the source state and the resulting parameter displacement. The actual change in predictions after applying that displacement is $z^{\rm end}$. Let $z^{\rm joint}$ denote the validation prediction increment from the refreshed-block probe, and $p_0$ the source prediction. Define $r_0=y^{\rm val}-p_0-z^{\rm ntk}$, $d_j=z^{\rm joint}-z^{\rm ntk}$ and $d_e=z^{\rm end}-z^{\rm ntk}$. For the following five response statistics, the overline denotes the mean over validation outputs. The statistics are $\overline{r_0^2}, -2\overline{r_0d_j},\overline{d_j^2},-2\overline{r_0d_e},\overline{d_e^2}$. The first three sum to the refreshed-block validation MSE. For the fixed-Jacobian prediction increment, we carry directional derivatives through the TCN receptive field or through the GRU gates and hidden state. The bank-wide kernel scale is shared by candidates. Detailed validation responses are evaluated only for candidates that pass the historical lower-bound test.
+After each block, update the parameters by $J^\top v_l$ at the block endpoint and refresh the Jacobian for the next block. We use five blocks of ten steps and evaluate the final model on validation inputs to obtain $J_c^{\rm lin}(q)$. A second probe uses the same recurrence but keeps the source Jacobian fixed for all 50 virtual steps. Its prediction increment $z^{\rm ntk}$ on validation inputs is the product of the validation Jacobian at the source state and the resulting parameter displacement. The actual change in predictions after applying that displacement is $z^{\rm end}$. Let $z^{\rm joint}$ denote the validation prediction increment from the refreshed-block probe, and $p_0$ the source prediction. Define $r_0=y^{\rm val}-p_0-z^{\rm ntk}$, $d_j=z^{\rm joint}-z^{\rm ntk}$ and $d_e=z^{\rm end}-z^{\rm ntk}$. For the following five response statistics, the overline denotes the mean over validation outputs. The statistics are $\overline{r_0^2}, -2\overline{r_0d_j},\overline{d_j^2},-2\overline{r_0d_e},\overline{d_e^2}$. The first three sum to the refreshed-block validation MSE. For the fixed-Jacobian prediction increment, we carry directional derivatives through the TCN receptive field or through the GRU gates and hidden state. A common kernel scale is computed over the full bank. Detailed validation responses are evaluated only for candidates that pass the historical lower-bound test.
 
 For the neural tangent kernel (NTK) query score, denoted by NTK-Q, select representative windows from the validation inputs using MiniBatchKMeans on flattened inputs. The settings are 50 clusters, three initializations, batch size 256, at most 50 iterations and the frozen seed for each task. Each nonempty cluster contributes the observed window nearest its center, with weight $\beta_j$ equal to its fraction of all validation windows. Let $x_j,y_j$ denote the representative input and label, and $J_j$ the Jacobian of its $H$ outputs at the source state. With $J$ at the source state and $v_{50}$ from the fixed Jacobian recurrence, the score is
 \begin{equation*}
@@ -204,7 +204,7 @@ Parameter counts include the horizon-specific linear output layer. Operation est
 
 Figure~\ref{fig:figS3} reports single-window inference latency for the 19 unmodified candidate models. On the logarithmic axes, symbols mark medians and lines extend to the 95th percentile.
 
-Table 3 of the main article measures wall time from a prepared prefix to a selected model and then to the fitted output layer. We use 24 additional Bitbrains VMs, each with two horizons, two support sizes and three budgets. Each process uses one CPU thread. Zero-step-Val evaluates source weights on all validation windows. Full-Val fine-tunes each candidate once. Four-step selection verifies the three shortlisted candidates. Structure-preserving adaptation starts from the selected source weights and uses its own learning rate of 0.02. We pair times by task and resample whole VMs in 4,000 draws.
+Table 3 of the main article measures wall time from a prepared prefix to a selected model and then to the fitted output layer. We use 24 additional Bitbrains VMs, each with two horizons, two support sizes and three budgets. Each process uses one CPU thread. The separate Zero-step-Val timing run uses all validation windows on the same tasks. The Bitbrains accuracy benchmark uses 256 windows for this baseline. Full-Val fine-tunes each candidate once. Four-step selection verifies the three shortlisted candidates. Structure-preserving adaptation starts from the selected source weights and uses its own learning rate of 0.02. We pair times by task and resample whole VMs in 4,000 draws.
 
 \suppfig{figS3}{Inference latency of the retained candidate models.}
 
@@ -215,7 +215,7 @@ Table~\ref{tab:supp_ufcg_selectors} reports normalized risk across all seven can
 \input{tables/art_table_supp_ufcg_selectors.tex}
 \section*{Data availability}
 The archived manuscript, supplementary material, and reproduction package are available in the
-\href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.3}{MSA-DTI v1.3 release}.
+\href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.1}{MSA-DTI v1.3.1 release}.
 The package includes the adopted experimental records, code, and verification materials.
 
 \begin{thebibliography}{4}

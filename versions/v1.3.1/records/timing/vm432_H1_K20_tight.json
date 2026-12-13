@@ -1,0 +1,39 @@
+{
+  "slug": "vm432_H1_K20",
+  "H": 1,
+  "K": 20,
+  "budget": "tight",
+  "worker": 8,
+  "prefix": "07656507d9fd68baf70fe2000e63683eb140e1bc3cb1605b6b7af52348cd799f",
+  "result": {
+    "full": {
+      "arch": 32,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.970200017094612,
+      "adapt": 0.8542988747358322,
+      "total": 9.824498891830444,
+      "identity": "f5c01d112e9bc9c6d45a1ca40c50ed1bad4f113f723f1ece7104ccc32f770398"
+    },
+    "proposed": {
+      "arch": 32,
+      "ids": [
+        32
+      ],
+      "select": 3.0122847706079483,
+      "adapt": 0.8274824544787407,
+      "total": 3.839767225086689,
+      "identity": "f5c01d112e9bc9c6d45a1ca40c50ed1bad4f113f723f1ece7104ccc32f770398"
+    }
+  }
+}

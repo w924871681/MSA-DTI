@@ -1,0 +1,41 @@
+{
+  "slug": "vm248_H4_K10",
+  "H": 4,
+  "K": 10,
+  "budget": "tight",
+  "worker": 5,
+  "prefix": "6d2e97d709d9b1b9dcee7323ffa5543463e5f3cf9a1fd04fd51d782c1ab47981",
+  "result": {
+    "full": {
+      "arch": 54,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 7.971866138279438,
+      "adapt": 1.9532730728387833,
+      "total": 9.925139211118221,
+      "identity": "9d8bd8de6b80b28d6e853c374472a8a835ac6fbc3a003dfa49ed4f99f130c1e5"
+    },
+    "proposed": {
+      "arch": 54,
+      "ids": [
+        54,
+        55,
+        61
+      ],
+      "select": 6.663794323801994,
+      "adapt": 1.9251725599169731,
+      "total": 8.588966883718967,
+      "identity": "9d8bd8de6b80b28d6e853c374472a8a835ac6fbc3a003dfa49ed4f99f130c1e5"
+    }
+  }
+}
