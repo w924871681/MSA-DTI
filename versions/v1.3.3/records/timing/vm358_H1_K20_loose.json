@@ -1,0 +1,54 @@
+{
+  "slug": "vm358_H1_K20",
+  "H": 1,
+  "K": 20,
+  "budget": "loose",
+  "worker": 10,
+  "prefix": "1d9bcf88a154f28fa760a01aecf8323dd72ae89ae59e3dab158b7b45f8f5debc",
+  "result": {
+    "proposed": {
+      "arch": 40,
+      "ids": [
+        32,
+        45,
+        35,
+        27,
+        40,
+        0,
+        6
+      ],
+      "select": 5.159964241087437,
+      "adapt": 1.8640823736786842,
+      "total": 7.024046614766121,
+      "identity": "4e7cea4bb77edb75da88ef6c57a0d247b1a31ee9876f8e3a37df4e9897dc03ca"
+    },
+    "full": {
+      "arch": 40,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47,
+        63,
+        27,
+        58,
+        50,
+        40,
+        0,
+        6,
+        13,
+        8
+      ],
+      "select": 15.319956958293915,
+      "adapt": 1.9090266302227974,
+      "total": 17.228983588516712,
+      "identity": "4e7cea4bb77edb75da88ef6c57a0d247b1a31ee9876f8e3a37df4e9897dc03ca"
+    }
+  }
+}

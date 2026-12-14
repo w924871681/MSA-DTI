@@ -3,6 +3,8 @@
 % References and mathematics
 \usepackage[authoryear,round,sort]{natbib}
 \usepackage{amsmath,amssymb}
+\usepackage{amsthm}
+\newtheorem{proposition}{Proposition}
 
 % Figures
 \usepackage{graphicx}
@@ -162,14 +164,14 @@ A shared digital twin (DT) platform maintains center-specific models for monitor
 
 Few-shot adaptation methods reuse pre-trained models \citep{ref10,ref11,ref9}, typically without changing the source architecture. Pre-trained model selection methods rank reusable candidates \citep{refLEAD,refReuseAware,refPAVE,refLogME,refBTuning} but typically do not explicitly enforce the two deployment limits considered here. A candidate that ranks highly before adaptation may fall behind others after fine-tuning. Standard fine-tuning can also lead to overfitting when the target support set is small. Deployment-aware neural architecture search (NAS) considers model performance together with deployment cost \citep{ref12,ref13,ref26}. Methods that jointly consider architecture decisions and few-shot adaptation \citep{ref32,ref31,ref30} typically use target-side search to design an architecture or decide which model components to fine-tune or augment (the adaptation structure). The remaining challenge is therefore to select a suitable reusable DT model under hard deployment limits and adapt its parameters with a small support set while preserving its architecture.
 
-To address this challenge, we propose Model Selection and Adaptation for Digital Twin Instantiation (MSA-DTI), which selects and adapts reusable DT models under both deployment limits. MSA-DTI first constructs a reusable candidate bank of source-trained models with diverse architectures. For a target center, it filters candidates that violate either deployment limit and probes how feasible models respond to target support updates. For shorter forecast horizons, MSA-DTI draws on Reuse-Aware \citep{refReuseAware} by using past model reuse outcomes to calibrate post-fine-tuning loss estimates. It then refines the initial choice through pairwise comparisons. For longer horizons, a directional probe shortlists candidates for standard fine-tuning and validation. The selected model is then adapted within its existing architecture through multi-scale output calibration and optional hidden-channel routing.
+To address this challenge, we propose Model Selection and Adaptation for Digital Twin Instantiation (MSA-DTI), which selects and adapts reusable DT models under both deployment limits. MSA-DTI first constructs a reusable candidate bank of source-trained models with diverse architectures. For a target center, it filters candidates that violate either deployment limit and probes how feasible models respond to target support updates. Drawing on Reuse-Aware \citep{refReuseAware}, MSA-DTI uses past reuse outcomes to screen candidates, correct post-fine-tuning loss estimates, and refine the initial choice through pairwise comparisons. At larger forecast horizons, it switches to a directional response probe that shortlists candidates for direct validation. The selected model is then adapted within its existing architecture through multi-scale output calibration and optional hidden-channel routing to mitigate negative transfer.
 
 The main contributions are summarized below.
 \begin{itemize}
 
 \item We formulate DT instantiation as jointly selecting among reusable source-trained models with different architectures and adapting the selected model's parameters with a small target support set, subject to hard limits on operation and parameter counts.
 
-\item We propose a response-guided model selection algorithm. For shorter horizons, it uses a lower bound on historically corrected scores to screen candidates before detailed response profiling, then calibrates loss estimates relative to a target-specific anchor. The initial choice is replaced only when the pairwise consensus winner has a positive estimated margin against it. For longer horizons, a directional response probe shortlists leading candidates for standard fine-tuning and validation.
+\item We propose a response-guided model selection algorithm derived from block-wise linearized support updates. For small horizons, it builds on historical reuse outcomes to screen candidates via a lower bound, correct loss estimates relative to a target-specific anchor, and replace the initial choice only when the pairwise-consensus winner also wins the direct estimated comparison. For larger horizons, a directional response probe shortlists promising candidates for direct fine-tuning and validation.
 
 \item We propose a structure-preserving adaptation algorithm that combines optional routing of target load information through an existing hidden channel with response reconstruction and multi-scale output calibration. The selected readout is folded into the existing output layer, preserving the architecture, parameter count, and estimated operation count.
 \end{itemize}
@@ -278,7 +280,7 @@ The selection excess loss is nonnegative by the definition of $q_c^{\mathrm{opt}
 
 \subsection{Overview}
 
-Figure~\ref{fig:method-overview} summarizes the four modules of MSA-DTI for DT model instantiation. The first module constructs a bank of source-trained models and records their performance after standard fine-tuning at historical centers. The second module identifies candidates satisfying both deployment limits at the target center. The third module ranks feasible models by their estimated response to standard fine-tuning. It uses either historical calibration and pairwise comparisons or direct validation of a shortlist, depending on the forecast horizon. The fourth module adapts the selected model within its existing architecture through backbone state selection, optional hidden-channel routing, and multi-scale output calibration. Together, these modules instantiate a target-specific DT model under both deployment limits.
+Figure~\ref{fig:method-overview} summarizes the four modules of MSA-DTI for DT model instantiation. The first module constructs a bank of source-trained models and records their performance after standard fine-tuning at historical centers. The second module identifies candidates satisfying both deployment limits at the target center. The third module ranks feasible models through block-wise linearized support responses. It pairs historical calibration and pairwise comparisons at small horizons with directional-probe shortlisting and direct validation at larger horizons. The fourth module adapts the selected model within its existing architecture through backbone state selection, optional hidden-channel routing, and multi-scale output calibration. Together, these modules instantiate a target-specific DT model under both deployment limits.
 
 \paperfig{\linewidth}
 {fig2.pdf}
@@ -303,11 +305,44 @@ For a nonempty dataset $\mathcal D$ of labeled examples, define the average task
 \label{eq:emp-loss}
 \end{equation}
 
-The support set contains $K_cH$ scalar outputs. Let $J$ be the Jacobian of the support predictions with respect to the model parameters. It has $K_cH$ rows, so $JJ^\top$ has $(K_cH)^2$ entries. MSA-DTI therefore fixes a selection rule for each horizon before examining the target data. Historical calibration uses detailed response profiles to correct the ranking. Shortlist verification uses a directional probe to rank candidates and reserves standard fine-tuning for the leading candidates.
+To estimate how a feasible candidate $q \in \mathcal{Q}_c^{\mathrm{fea}}$ responds to support-set updates, MSA-DTI approximates fine-tuning under mean squared error (MSE) in successive linearization blocks. Let $n = K_c H$ denote the number of scalar support outputs and $P=P_c(a_q)$ the parameter count. At the start of a block with parameters $\theta$, let $r\in\mathbb R^n$ be the stacked support labels minus the corresponding predictions and $J\in\mathbb R^{n\times P}$ the Jacobian of these predictions with respect to $\theta$. The block uses the linearized support loss
+\[
+\widehat{\mathcal L}(\delta)=\frac{1}{n}\lVert r-J\delta\rVert_2^2
+\]
+over parameter displacements $\delta\in\mathbb R^P$. The support MSE gradient $g=-2J^\top r/n$ lies in $\mathcal S_{\mathrm{full}}=\operatorname{row}(J)$. We consider updates in this row space and updates restricted to $\mathcal S_1=\operatorname{span}(g)$.
 
-\textit{Historical calibration.} For each feasible candidate $q$, MSA-DTI approximates fine-tuning under squared error in successive linearization blocks, starting from its source checkpoint. Within each block, virtual updates use the support residuals and hold $J$ fixed. The resulting parameter displacement is applied at the end of each block, and the Jacobian is refreshed for the next block. Let $J_c^{\mathrm{lin}}(q)$ denote the empirical loss in Eq.~(\ref{eq:emp-loss}) on the target validation set at the resulting parameter state.
+\begin{proposition}[Subspace scaling and projection gap]
+\label{prop:subspace}
+Let $g\ne 0$, $G=JJ^\top$, and let $\Pi$ and $\Pi_1$ be the orthogonal projections onto $\operatorname{col}(J)$ and $\operatorname{span}(Jg)$, respectively.
+\par\noindent\textup{(i)} Given $J$, forming the $n\times n$ matrix $G$ by dense row inner products takes $\Theta(n^2P)$ arithmetic operations. Restricting the displacement to $-tg$ gives the scalar quadratic
+\[
+\widehat{\mathcal L}(-tg)=\widehat{\mathcal L}(0)-t\lVert g\rVert_2^2+\tfrac12\lambda t^2\lVert g\rVert_2^2,\qquad
+\lambda=\frac{2\lVert Jg\rVert_2^2}{n\lVert g\rVert_2^2},\quad t\in\mathbb R.
+\]
+\noindent\textup{(ii)} The optimal linearized losses satisfy
+\[
+\min_{\delta\in\mathcal S_1}\widehat{\mathcal L}(\delta)-
+\min_{\delta\in\mathcal S_{\mathrm{full}}}\widehat{\mathcal L}(\delta)
+=\frac{1}{n}\lVert(\Pi-\Pi_1)r\rVert_2^2\ge 0,
+\]
+with equality if and only if $\Pi r$ is an eigenvector of $G$.
+\end{proposition}
 
-A second probe fixes the Jacobian at the source state. For the resulting parameter displacement, we compute both the linearized validation prediction change and the actual change after applying the displacement. Each profile combines these responses and the refreshed-probe response with support and validation statistics, parameter count, and Jacobian information.
+\begin{proof}
+Each entry of $G$ is an inner product of two rows of length $P$. Expanding $\lVert r+tJg\rVert_2^2/n$ and using $r^\top Jg=-n\lVert g\rVert_2^2/2$ gives (i). For (ii), $J$ maps $\mathcal S_{\mathrm{full}}$ onto $\operatorname{col}(J)$ because it annihilates the orthogonal complement of its row space. It maps $\mathcal S_1$ onto $\operatorname{span}(Jg)$. The two least-squares residuals therefore satisfy
+\[
+r-\Pi_1 r=(r-\Pi r)+(\Pi-\Pi_1)r.
+\]
+The terms on the right are orthogonal, which gives the gap by the Pythagorean theorem. Since $g\ne 0$, both $\Pi r$ and $Jg=-2G\Pi r/n$ are nonzero. The gap vanishes exactly when $\Pi r$ is parallel to $G\Pi r$.
+\end{proof}
+
+Proposition~\ref{prop:subspace} identifies the part of the linearized response lost by restricting a block to one direction. To compare arithmetic costs, assume a forward or reverse pass on one example costs $O(F_c(a_q))$. Computing the Jacobian rows separately and forming the dense Gram matrix then costs $O(nF_c(a_q)+n^2P)$. The directional probe uses two forward passes and one backward pass on the support set per block, with cost $O(K_cF_c(a_q)+P+n)$ including vector operations.
+
+MSA-DTI fixes the selection rule for each horizon before observing target data. At shorter horizons, it retains the full row space for historical calibration and pairwise comparisons. At longer horizons, it avoids the $(K_cH)^2$ Gram entries by using the directional response to nominate candidates. Standard fine-tuning then checks their ranking within the shortlist.
+
+\textit{Historical calibration.} Each feasible candidate starts from its source checkpoint. Within a block, virtual updates in $\mathcal S_{\mathrm{full}}$ use the fixed Jacobian $J$ and the initial residual $r$. We apply the resulting displacement at the block endpoint and refresh both quantities for the next block. Let $J_c^{\mathrm{lin}}(q)$ denote the empirical loss in Eq.~(\ref{eq:emp-loss}) on the target validation set at the resulting parameter state.
+
+A second probe fixes the Jacobian at the source state. For the same displacement, it compares the linearized change in validation predictions with the actual change after applying the displacement. Each profile combines these responses and the refreshed-probe response with support and validation statistics, parameter count, and Jacobian information.
 
 To compare model responses over time, we partition $\mathcal D_c^{\mathrm{val}}$ into $M$ nonempty chronological blocks indexed by $g\in\{1,\ldots,M\}$. For each candidate $q$, let $e_{c,q,g}^{(0)}$ and $e_{c,q,g}^{(1)}$ denote its loss on validation block $g$ before and after the refreshed probe, respectively. With a small positive floor $\varepsilon_0$, define the loss scale $s_c$ for pairwise comparisons at the target center as
 \begin{equation}
@@ -325,15 +360,15 @@ For each task setting, leave-one-center-out calibration on the historical center
 \tilde J_c(q)=J_c^{\mathrm{lin}}(q)+\frac{\alpha}{|\mathcal{N}^{\mathrm{init}}_k(c,q)|}\sum_{v\in\mathcal{N}^{\mathrm{init}}_k(c,q)}[e_v(q)-e_v(q_{\mathrm{anc}})].
 \label{eq:corrected-score}
 \end{equation}
-The anchor has zero relative correction. We can therefore screen candidates before computing their detailed validation responses. Let $k_{\mathrm{eff}}=\min(k,|\mathcal V_{\mathrm{hist}}|)$ and let $d_{(r)}(q)$ denote the $r$th smallest value of $\alpha[e_v(q)-e_v(q_{\mathrm{anc}})]$ across historical centers. The lower bound
+The anchor has zero relative correction. Let $k_{\mathrm{eff}} = \min(k, |\mathcal{V}_{\mathrm{hist}}|)$ and let $d_{(r)}(q)$ denote the $r$th smallest value of $\alpha[e_v(q) - e_v(q_{\mathrm{anc}})]$ across $v \in \mathcal{V}_{\mathrm{hist}}$. The lower bound
 \[
- L_{\min}(q)=J_c^{\mathrm{lin}}(q)+\frac{1}{k_{\mathrm{eff}}}\sum_{r=1}^{k_{\mathrm{eff}}}d_{(r)}(q)
+L_{\min}(q) = J_c^{\mathrm{lin}}(q) + \frac{1}{k_{\mathrm{eff}}}\sum_{r=1}^{k_{\mathrm{eff}}} d_{(r)}(q)
 \]
-applies to the corrected score in Eq.~(\ref{eq:corrected-score}) for any equally weighted subset of $k_{\mathrm{eff}}$ distinct historical centers. For a nonnegative tolerance $\tau$, the active set is
+holds for every equally weighted subset of $k_{\mathrm{eff}}$ distinct historical centers. For a nonnegative tolerance $\tau$, define the active candidate set
 \[
- \mathcal{Q}_c^{\mathrm{act}}=\left\{q\in\mathcal{Q}_c^{\mathrm{fea}}\mid L_{\min}(q)\le J_c^{\mathrm{lin}}(q_{\mathrm{anc}})+\tau\right\}.
+\mathcal{Q}_c^{\mathrm{act}} = \{q \in \mathcal{Q}_c^{\mathrm{fea}} \mid L_{\min}(q) \le J_c^{\mathrm{lin}}(q_{\mathrm{anc}}) + \tau\},
 \]
-Since the anchor has zero correction, $q_{\mathrm{anc}}\in\mathcal{Q}_c^{\mathrm{act}}$. The anchor outranks every excluded candidate for every such subset, so no excluded candidate can win the initial selection or enter the reachable set. With the anchor and historical scaling fixed, we skip detailed validation responses for excluded candidates without changing the remaining scores. The initial choice $q_{\mathrm{init}}$ is determined by
+which contains $q_{\mathrm{anc}}$. MSA-DTI skips detailed validation profiling for candidates outside $\mathcal{Q}_c^{\mathrm{act}}$ and determines the initial choice $q_{\mathrm{init}}$ by
 \begin{equation}
 q_{\mathrm{init}} \in \operatorname*{arg\,min}_{q\in\mathcal{Q}_c^{\mathrm{act}}} \tilde{J}_c(q).
 \label{eq:q-init}
@@ -351,7 +386,7 @@ Corrected scores can still misorder candidates with similar losses. MSA-DTI ther
 \label{eq:reachable-set}
 \end{equation}
 
-If $\mathcal R_c$ contains only the initial choice, MSA-DTI returns it directly. Otherwise, MSA-DTI estimates direct pairwise margins over $\mathcal R_c$ for consensus scoring and guarded comparison. For $i,j\in\mathcal R_c$, let $u_c(i,j)$ denote their validation feature vector. It contains three groups of differences normalized by $s_c$: the corrected score difference $\tilde J_c(j)-\tilde J_c(i)$, the $M$ block loss differences $e_{c,j,g}^{(1)}-e_{c,i,g}^{(1)}$, and the $M$ block adaptation gain differences $\bigl(e_{c,i,g}^{(0)}-e_{c,i,g}^{(1)}\bigr)-\bigl(e_{c,j,g}^{(0)}-e_{c,j,g}^{(1)}\bigr)$. For the same pair, we divide each coordinate of the target and historical vectors by its standard deviation across historical centers, using a unit divisor for near-zero standard deviations. We rank the historical centers by summing the mean absolute differences from the target vector within each of the three groups. Let $\mathcal N_k(c,i,j)$ denote the nearest historical centers, using the effective neighbor count from the initial stage. Each historical score $\tilde J_v$ uses a donor pool excluding $v$ and the settings for the corresponding leave-one-center-out fold. The estimated direct margin $m_c(i,j)$, with a positive value favoring candidate $i$ over $j$, is given by
+If $\mathcal{R}_c$ contains only the initial choice, MSA-DTI returns it directly. Otherwise, MSA-DTI estimates direct pairwise margins over $\mathcal{R}_c$ for consensus scoring and guarded comparison. For $i, j \in \mathcal{R}_c$, let $u_c(i,j)$ denote their validation feature vector. It contains three groups of differences normalized by $s_c$: the corrected score difference $\tilde J_c(j)-\tilde J_c(i)$, the $M$ block loss differences $e_{c,j,g}^{(1)}-e_{c,i,g}^{(1)}$, and the $M$ block adaptation gain differences $\bigl(e_{c,i,g}^{(0)}-e_{c,i,g}^{(1)}\bigr)-\bigl(e_{c,j,g}^{(0)}-e_{c,j,g}^{(1)}\bigr)$. For the same pair, we divide each coordinate of the target and historical vectors by its standard deviation across historical centers, using a unit divisor for near-zero standard deviations. We rank the historical centers by summing the mean absolute differences from the target vector within each of the three groups. Let $\mathcal N_k(c,i,j)$ denote the nearest historical centers, using the effective neighbor count from the initial stage. Each historical score $\tilde J_v$ uses a donor pool excluding $v$ and the settings for the corresponding leave-one-center-out fold. The estimated direct margin $m_c(i,j)$, with a positive value favoring candidate $i$ over $j$, is given by
 \begin{equation}
 m_c(i,j) = \frac{\tilde{J}_c(j)-\tilde{J}_c(i)}{s_c} + \frac{1}{|\mathcal{N}_k(c,i,j)|}\sum_{v\in\mathcal{N}_k(c,i,j)}\left(\frac{Y_v^{\mathrm{real}}(j)-Y_v^{\mathrm{real}}(i)}{s_v} - \frac{\tilde{J}_v(j)-\tilde{J}_v(i)}{s_v}\right).
 \label{eq:pairwise-margin}
@@ -377,7 +412,20 @@ q_{\mathrm{init}}, & \text{otherwise.}
 {Response profiling, historical calibration, and pairwise refinement.}
 {fig:selection-mechanism}
 
-\textit{Shortlist verification.} Each feasible candidate starts from its source checkpoint. At the start of each probe block, let $g$ denote the gradient of the mean squared error (MSE) on the support set with respect to the model parameters. Two forward passes with the same dropout mask estimate the change in output along $-g$. Its squared norm determines the curvature of a quadratic approximation to the support loss along this direction. We take clipped scalar steps on this quadratic and refresh the direction at the next block. After the last block, we rank feasible candidates by validation MSE. Given a verification budget $B_{\mathrm{ver}}\in\mathbb N_{>0}$, we reset the leading $\min(B_{\mathrm{ver}},|\mathcal Q_c^{\mathrm{fea}}|)$ candidates to their source weights, apply standard fine-tuning on the support set, and select the candidate with the lowest validation MSE. Both rankings break ties by parameter count, operation count, and candidate index.
+\begin{proposition}[Invariance of lower-bound screening]
+\label{prop:screening}
+With the anchor, historical standardization, and shared scales fixed, skipping detailed validation responses for candidates in $\mathcal Q_c^{\mathrm{fea}}\setminus\mathcal Q_c^{\mathrm{act}}$ preserves the initial choice in Eq.~(\ref{eq:q-init}), the reachable set in Eq.~(\ref{eq:reachable-set}), and the final choice in Eq.~(\ref{eq:guarded-switch}).
+\end{proposition}
+
+\begin{proof}
+The anchor has zero relative correction and remains active. Let $\tilde J_c(q\mid S)$ denote the score in Eq.~(\ref{eq:corrected-score}) for a subset $S$ of $k_{\mathrm{eff}}$ distinct historical centers. Its correction is at least the mean of the $k_{\mathrm{eff}}$ smallest corrections. Thus every excluded candidate satisfies
+\[
+\tilde J_c(q\mid S)\ge L_{\min}(q)>J_c^{\mathrm{lin}}(q_{\mathrm{anc}})+\tau\ge\tilde J_c(q_{\mathrm{anc}}).
+\]
+An excluded candidate cannot win, and varying its donors alone leaves the winner unchanged. Each active candidate matches donors using its own profile and the fixed anchor, so its scores under all donor choices are unchanged. This preserves the initial choice and the reachable set. Each margin between reachable candidates uses only that pair and the fixed scales. Hence the consensus scores, direct comparison, and final choice are unchanged.
+\end{proof}
+
+\textit{Shortlist verification.} Each candidate starts from its source checkpoint. In each block, the directional probe computes the support MSE gradient $g$ and estimates $-Jg$ by a forward difference along $-g$ using the same dropout mask in both evaluations. The squared norm of this estimate gives an approximation to $\lambda$ in Proposition~\ref{prop:subspace}. We take clipped scalar steps on the resulting quadratic and refresh the direction at the next block. A zero gradient gives zero displacement. After the last block, we rank feasible candidates by validation MSE. For a verification budget $B_{\mathrm{ver}}\in\mathbb N_{>0}$, we reset the leading $\min(B_{\mathrm{ver}},|\mathcal Q_c^{\mathrm{fea}}|)$ candidates to their source weights, apply standard fine-tuning on the support set, and select the one with the lowest validation MSE. Both rankings break ties by parameter count, operation count, and candidate index.
 
 \subsection{Structure-Preserving Adaptation}
 \label{sec:adaptation}
@@ -457,11 +505,11 @@ Filtering examines $|\mathcal Q|$ resource profiles. Let $C_q^{\mathrm{prof}}$ d
 O\!\left(|\mathcal Q|+\sum_{q\in\mathcal Q_c^{\mathrm{fea}}} C_q^{\mathrm{prof}}+C_c^{\mathrm{sel}}+C_{q_c^*}^{\mathrm{adapt}}\right).
 \label{eq:complexity}
 \end{equation}
-Let $n_{\mathrm{hist}}=|\mathcal V_{\mathrm{hist}}|$. Historical calibration computes a shared kernel scale over the full bank and enumerates $\binom{n_{\mathrm{hist}}}{k_{\mathrm{eff}}}$ subsets for each feasible candidate other than the anchor. When $|\mathcal R_c|>1$, it computes margins for all feasible pairs and uses the submatrix for $\mathcal R_c$ to determine consensus and the final choice. Shortlist verification requires at most $B_{\mathrm{ver}}$ standard fine-tuning runs.
+Let $n_{\mathrm{hist}}=|\mathcal V_{\mathrm{hist}}|$. Historical calibration computes a shared kernel scale over the bank. The implementation examines $\binom{n_{\mathrm{hist}}}{k_{\mathrm{eff}}}$ donor subsets per non-anchor candidate in $\mathcal Q_c^{\mathrm{fea}}$. When $|\mathcal R_c|>1$, it computes margins for all feasible pairs and uses the reachable submatrix for consensus and direct comparison. Shortlist verification requires at most $B_{\mathrm{ver}}$ standard fine-tuning runs.
 
 Once the winning readout is folded into the existing output layer, inference retains the selected architecture and its estimated operation count $F_c(a_{q_c^*})$, with no additional parameters or counted operations.
 
-In summary, MSA-DTI selects and adapts reusable DT models across heterogeneous computing centers under hard deployment limits. The framework pairs a response-guided selection rule for each forecast horizon with output calibration and optional channel routing within the selected architecture. Every instantiated model satisfies both deployment limits in Eq.~(\ref{eq:feasible-set}) by construction.
+In summary, MSA-DTI selects and adapts reusable DT models across heterogeneous computing centers under hard deployment limits. The framework pairs horizon-aware response-guided selection with structure-preserving adaptation to mitigate negative transfer from limited support data without changing the selected architecture. Every instantiated model satisfies both deployment limits in Eq.~(\ref{eq:feasible-set}) by construction.
 
 
 \FloatBarrier
@@ -483,7 +531,7 @@ We divide CPU utilization by 100 and scale the other nine metrics logarithmicall
 
 For each horizon, we train 66 multilayer perceptron (MLP), temporal convolutional network (TCN), and gated recurrent unit (GRU) configurations on 20 Bitbrains source VMs. Group A selects the A55 source-trained model as the screening reference. Each group B VM is assigned one of the three budgets for all four tasks. Across the 80 tasks, 18 challengers earn at least two points under either criterion and join A55 in the 19-model bank.
 
-The probe that refreshes the Jacobian and the directional probe each use five blocks of ten virtual updates. For $H=1$, we refresh the support Jacobian at each block and use historical calibration with $k$ and $\alpha$ fitted on group C. We divide the validation sequence into $M=4$ blocks. For $H=4$, we refresh the gradient direction at each block and fine-tune the three leading candidates ($B_{\mathrm{ver}}=3$).
+Following the two selection regimes in Section~\ref{sec:selection}, both probes use five blocks of ten virtual updates. For $H = 1$, we use full-subspace historical calibration with $k$ and $\alpha$ fitted on group C and divide the validation sequence into $M = 4$ blocks. For $H = 4$, we use the rank-one directional probe and fine-tune the three leading candidates ($B_{\mathrm{ver}} = 3$).
 
 Both adaptation methods use $T=50$ support-set updates by stochastic gradient descent (SGD) with MSE loss and gradient norm clipping at 1. Standard fine-tuning (FT) uses a learning rate of 0.01. Structure-preserving adaptation uses 0.02 and compares the initial state, checkpoints at updates 10, 25, and 50, and the midpoint of the initial and final parameters. Load averages span 1, 5, 20, and 96 records.
 
@@ -601,7 +649,7 @@ On UFCG, full adaptation lowers normalized risk for each of the five selectors f
 \section{Conclusion}
 \label{sec:conclusion}
 
-MSA-DTI selects reusable DT models under hard limits on operations and parameters and adapts them within their original architectures. It met both limits in all 864 evaluated deployments on Bitbrains E, Azure, and UFCG. At the medium budget on Bitbrains E, MSA-DTI reduced aggregate MSE by 22.86\% and CVaR-10\% by 17.27\% relative to PT-FT. On 24 additional Bitbrains VMs, selection and adaptation together reduced mean instantiation time by 47.53\% relative to exhaustive selection with the same adaptation procedure. Across Bitbrains E and Azure, structure-preserving adaptation reduced normalized risk by 20.15\% relative to standard fine-tuning on the same selected models with no increase in parameter or operation counts. On external platforms, it lowered risk in 29 of 30 Azure subscriptions and 11 of 12 UFCG projects. Together, these results support few-shot DT instantiation from reusable models under hard deployment limits.
+MSA-DTI selects reusable DT models under hard operation and parameter limits, adapting each chosen model within its original architecture. It met both limits in all 864 deployments on Bitbrains E, Azure, and UFCG. At the medium budget on Bitbrains E, MSA-DTI reduced aggregate MSE by 22.86\% and CVaR-10\% by 17.27\% relative to PT-FT. Averaged over both selection regimes, instantiation time fell by 47.53\% relative to exhaustive selection with the same adaptation procedure on 24 additional Bitbrains VMs. Across Bitbrains E and Azure, structure-preserving adaptation lowered normalized risk by 20.15\% relative to standard fine-tuning on the same selected models without increasing parameter or inference operation counts. It lowered risk in 29 of 30 Azure subscriptions and 11 of 12 UFCG projects. Together, these results support few-shot DT instantiation from reusable models under hard deployment limits.
 
 \section*{CRediT authorship contribution statement}
 Jianyong Wang: Conceptualization, Methodology, Software, Investigation,
@@ -621,7 +669,7 @@ or personal relationships that could have appeared to influence the work
 reported in this paper.
 
 \section*{Data Availability}
-The \href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.2}{MSA-DTI v1.3.2 release} provides the archived manuscript, code, and experimental records \citep{dataMSADTI}.
+The \href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.3}{MSA-DTI v1.3.3 release} provides the archived manuscript, code, and experimental records \citep{dataMSADTI}.
 The original Bitbrains trace is obtained from the Grid Workloads Archive
 \citep{dataBitbrains}. The Azure and UFCG traces are available from the original providers
 \citep{dataAzure,dataUFCG}.
@@ -678,7 +726,7 @@ During manuscript preparation, the authors used ChatGPT and Codex to improve the
 
 \bibitem[Mihai et~al.(2022)]{ref2}Mihai, S., Yaqoob, M., Hung, D.V., Davis, W., Towakel, P., Raza, M., Karamanoglu, M., Barn, B., Shetve, D., Prasad, R.V., Venkataraman, H., Trestian, R., Nguyen, H.X., 2022. Digital twins: A survey on enabling technologies, challenges, trends and future prospects. \emph{IEEE Commun. Surv. Tutorials} 24 (4), 2255--2291. \url{https://doi.org/10.1109/COMST.2022.3208773}.
 
-\bibitem[MSA-DTI(2026)]{dataMSADTI}{[dataset]} MSA-DTI, 2026. MSA-DTI manuscript and reproduction materials (v1.3.2). GitHub. \url{https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.2} (accessed 14 December 2026).
+\bibitem[MSA-DTI(2026)]{dataMSADTI}{[dataset]} MSA-DTI, 2026. MSA-DTI manuscript and reproduction materials (v1.3.3). GitHub. \url{https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.3} (accessed 14 December 2026).
 
 
 
