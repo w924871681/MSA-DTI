@@ -4,11 +4,13 @@ Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot
 
 ## Current manuscript
 
+[Final manuscript v1.3.8](https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.8) includes the paired confidence intervals in Section S5 and links to both study archives.
+
 [Main PDF](manuscript/latex/main.pdf) · [Supplementary PDF](manuscript/latex/supplementary.pdf) · [Download LaTeX and both PDFs](manuscript/MSA-DTI_LaTeX_and_PDF.zip) · [LaTeX sources](manuscript/latex/)
 
 [Figure 2](manuscript/Figure2/fig2.svg) shows the selection rules for different output dimensions. To regenerate it, run `python manuscript/Figure2/method_figures.py build` from the repository root with NumPy and Matplotlib installed.
 
-[Replay the paired comparison in Section S5](manuscript/paired_replay/). The script computes the four mean normalized risks from recorded decisions and outcomes for 720 deployments. This comparison and the revised manuscript postdate the archived release.
+[Replay the paired comparison in Section S5](manuscript/paired_replay/). The script computes the four mean normalized risks from recorded decisions and outcomes for 720 deployments. The paired records and replay script were first published in [v1.3.7](https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.7) and are included unchanged in v1.3.8.
 
 ## Archived release v1.3.6
 
