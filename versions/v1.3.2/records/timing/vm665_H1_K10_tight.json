@@ -1,0 +1,45 @@
+{
+  "slug": "vm665_H1_K10",
+  "H": 1,
+  "K": 10,
+  "budget": "tight",
+  "worker": 14,
+  "prefix": "7996217139970b9377002aa66d4b58a8de6270b17da0694b8e1209b6e8d05c2f",
+  "result": {
+    "proposed": {
+      "arch": 32,
+      "ids": [
+        31,
+        55,
+        32,
+        45,
+        61,
+        57,
+        46
+      ],
+      "select": 3.994696334004402,
+      "adapt": 0.759170837700367,
+      "total": 4.753867171704769,
+      "identity": "7d396bf1f4baf545b6c1beba0d329d6f6e69617adecc7b9d576d71b29ec8ff16"
+    },
+    "full": {
+      "arch": 32,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.036834642291069,
+      "adapt": 0.714130811393261,
+      "total": 8.75096545368433,
+      "identity": "7d396bf1f4baf545b6c1beba0d329d6f6e69617adecc7b9d576d71b29ec8ff16"
+    }
+  }
+}

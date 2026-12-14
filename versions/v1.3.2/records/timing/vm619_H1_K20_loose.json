@@ -1,0 +1,48 @@
+{
+  "slug": "vm619_H1_K20",
+  "H": 1,
+  "K": 20,
+  "budget": "loose",
+  "worker": 6,
+  "prefix": "60d5a3f24cc36efec883cc9ddaff339c54a8d925b18680cde4306492a805492b",
+  "result": {
+    "proposed": {
+      "arch": 63,
+      "ids": [
+        63
+      ],
+      "select": 5.313182912766933,
+      "adapt": 3.8051234260201454,
+      "total": 9.118306338787079,
+      "identity": "1cd90b6f9b2d5e9ff2a8a5be44e9d1f061ec422da7f83192d41538c5ae05053c"
+    },
+    "full": {
+      "arch": 35,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47,
+        63,
+        27,
+        58,
+        50,
+        40,
+        0,
+        6,
+        13,
+        8
+      ],
+      "select": 15.090550348162651,
+      "adapt": 0.9513786360621452,
+      "total": 16.041928984224796,
+      "identity": "ce4e9757bf359b21a4b2ecbd85b3a8af8d4922d83b9cec90ca8dfe92dfd5294e"
+    }
+  }
+}

@@ -1,3 +1,13 @@
+# MSA-DTI v1.3.2
+
+This release aligns the article, supplement, and reproduction package. Figure 8(a) now computes exact counts from the 19 one-step resource profiles on logarithmic axes. The tight, medium, and loose budgets admit 10, 17, and 19 models. Figure 8(b) uses the same 120 Bitbrains E tasks per budget. Figure 10 has additional space for the cohort labels.
+
+The selection and adaptation code, model checkpoints, deployment records, timing measurements, and numerical results are unchanged from v1.3.1. The article clarifies the relation to Reuse-Aware and the two selection paths. The supplement documents the implementation and updated model-bank diagram.
+
+[Reproduction instructions](https://github.com/w924871681/MSA-DTI/blob/v1.3.2/versions/v1.3.2/README.md) · [Download checksums](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.2/MSA-DTI_v1.3.2_SHA256SUMS.txt)
+
+## Historical release notes
+
 # MSA-DTI v1.3.1
 
 This manuscript revision restores the primary Bitbrains comparison in the abstract, aligns Figure 2 with the two selection rules and labels Figure 4 by training stage. Section 5.1 specifies the horizon assignments, probe budgets and adaptation settings. The supplement describes how the UFCG selections were matched to the recorded evaluations. The v1.3 task records, model checkpoints, result figures and numerical tables are unchanged.
@@ -7,8 +17,6 @@ The reproduction package includes the vector diagram generator, the recorded-dat
 [Reproduction instructions](https://github.com/w924871681/MSA-DTI/blob/v1.3.1/versions/v1.3.1/README.md)
 
 
-## Historical release notes
-
 # MSA-DTI v1.3
 
 The v1.3 article and supplement document response-guided selection under two deployment limits and structure-preserving adaptation. The reproduction package includes the horizon-specific selectors, 24 four-step UFCG tasks, paired CPU measurements, and the scripts and records for Figures 5–10 and the updated tables.
@@ -17,8 +25,6 @@ Download MSA-DTI_LaTeX_v1.3.zip for the 34-file manuscript project or MSA-DTI_Re
 
 [Reproduction instructions](https://github.com/w924871681/MSA-DTI/blob/v1.3/versions/v1.3/README.md)
 
-
-## Historical release notes
 
 # MSA-DTI final reproduction — refreshed v1.1 content
 
