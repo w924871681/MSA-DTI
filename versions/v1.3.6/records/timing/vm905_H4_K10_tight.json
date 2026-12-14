@@ -1,0 +1,41 @@
+{
+  "slug": "vm905_H4_K10",
+  "H": 4,
+  "K": 10,
+  "budget": "tight",
+  "worker": 1,
+  "prefix": "3f8bdbc39793f644baff766d9de28295a619bf98d34d3e8358eaae87fd209963",
+  "result": {
+    "full": {
+      "arch": 47,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.151267856359482,
+      "adapt": 1.1093957871198654,
+      "total": 9.260663643479347,
+      "identity": "09d5fed1b2fc105a4135f4fefad7d4f7be7f939a05319139dec8737796fa0563"
+    },
+    "proposed": {
+      "arch": 47,
+      "ids": [
+        47,
+        61,
+        46
+      ],
+      "select": 4.862606979906559,
+      "adapt": 1.100704401731491,
+      "total": 5.96331138163805,
+      "identity": "09d5fed1b2fc105a4135f4fefad7d4f7be7f939a05319139dec8737796fa0563"
+    }
+  }
+}

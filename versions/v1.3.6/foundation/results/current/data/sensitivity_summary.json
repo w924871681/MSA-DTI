@@ -1,0 +1,274 @@
+{
+  "hist_sensitivity": [
+    {
+      "n_hist": 0,
+      "runs": 1,
+      "E_risk": [
+        0.9610952874219941,
+        0.0
+      ],
+      "A_risk": [
+        0.9496787490807967,
+        0.0
+      ],
+      "dev_risk": [
+        0.9553870182513955,
+        0.0
+      ],
+      "E_med_mse": [
+        4.540076477253118,
+        0.0
+      ]
+    },
+    {
+      "n_hist": 5,
+      "runs": 5,
+      "E_risk": [
+        0.95458248678062,
+        0.005718918529056477
+      ],
+      "A_risk": [
+        0.9631535783498787,
+        0.011559443014491843
+      ],
+      "dev_risk": [
+        0.9588680325652492,
+        0.004698303105631506
+      ],
+      "E_med_mse": [
+        4.5157010215488755,
+        0.025229632438679168
+      ]
+    },
+    {
+      "n_hist": 10,
+      "runs": 5,
+      "E_risk": [
+        0.9510031096551221,
+        0.009931573251718746
+      ],
+      "A_risk": [
+        0.9528789137298354,
+        0.006871784733779918
+      ],
+      "dev_risk": [
+        0.9519410116924787,
+        0.005233822568076665
+      ],
+      "E_med_mse": [
+        4.504370168646444,
+        0.033666450044201324
+      ]
+    },
+    {
+      "n_hist": 15,
+      "runs": 5,
+      "E_risk": [
+        0.9333249042401077,
+        0.0013653026951130796
+      ],
+      "A_risk": [
+        0.9497519159886298,
+        0.004830413996462237
+      ],
+      "dev_risk": [
+        0.9415384101143687,
+        0.002516247462144251
+      ],
+      "E_med_mse": [
+        4.441997885326833,
+        0.009027821060378144
+      ]
+    },
+    {
+      "n_hist": 20,
+      "runs": 1,
+      "E_risk": [
+        0.9346694733837182,
+        0.0
+      ],
+      "A_risk": [
+        0.9435108847187561,
+        0.0
+      ],
+      "dev_risk": [
+        0.9390901790512372,
+        0.0
+      ],
+      "E_med_mse": [
+        4.45741166658949,
+        0.0
+      ]
+    }
+  ],
+  "single_cap": [
+    {
+      "budget": "Tight",
+      "mode": "Both limits",
+      "feas": 10,
+      "compliant": 120,
+      "viol_p": 0,
+      "viol_f": 0,
+      "changed": 0,
+      "mse": 4.452110168137592
+    },
+    {
+      "budget": "Tight",
+      "mode": "Operations limit only",
+      "feas": 14,
+      "compliant": 98,
+      "viol_p": 22,
+      "viol_f": 0,
+      "changed": 26,
+      "mse": 4.448991765821057
+    },
+    {
+      "budget": "Tight",
+      "mode": "Parameters limit only",
+      "feas": 14,
+      "compliant": 107,
+      "viol_p": 0,
+      "viol_f": 13,
+      "changed": 16,
+      "mse": 4.460730870325474
+    },
+    {
+      "budget": "Medium",
+      "mode": "Both limits",
+      "feas": 17,
+      "compliant": 120,
+      "viol_p": 0,
+      "viol_f": 0,
+      "changed": 0,
+      "mse": 4.45741166658949
+    },
+    {
+      "budget": "Medium",
+      "mode": "Operations limit only",
+      "feas": 18,
+      "compliant": 115,
+      "viol_p": 5,
+      "viol_f": 0,
+      "changed": 6,
+      "mse": 4.457713176389529
+    },
+    {
+      "budget": "Medium",
+      "mode": "Parameters limit only",
+      "feas": 18,
+      "compliant": 104,
+      "viol_p": 0,
+      "viol_f": 16,
+      "changed": 21,
+      "mse": 4.4709175936370205
+    },
+    {
+      "budget": "Loose",
+      "mode": "Both limits",
+      "feas": 19,
+      "compliant": 120,
+      "viol_p": 0,
+      "viol_f": 0,
+      "changed": 0,
+      "mse": 4.470835628994757
+    },
+    {
+      "budget": "Loose",
+      "mode": "Operations limit only",
+      "feas": 19,
+      "compliant": 120,
+      "viol_p": 0,
+      "viol_f": 0,
+      "changed": 0,
+      "mse": 4.470835628994757
+    },
+    {
+      "budget": "Loose",
+      "mode": "Parameters limit only",
+      "feas": 19,
+      "compliant": 120,
+      "viol_p": 0,
+      "viol_f": 0,
+      "changed": 0,
+      "mse": 4.470835628994757
+    }
+  ],
+  "family_fidelity": [
+    {
+      "family": "MLP",
+      "n_geom": 210,
+      "med_route_mse": 0.0,
+      "max_route_mse": 0.0,
+      "med_rep_err": 2.701718658519342e-12,
+      "n_phys": 81,
+      "max_delta": 0.0,
+      "bitwise": 81
+    },
+    {
+      "family": "TCN",
+      "n_geom": 636,
+      "med_route_mse": 0.0,
+      "max_route_mse": 0.0,
+      "med_rep_err": 2.4612343023279633e-09,
+      "n_phys": 241,
+      "max_delta": 0.0,
+      "bitwise": 241
+    },
+    {
+      "family": "GRU",
+      "n_geom": 236,
+      "med_route_mse": 1.0014186284828097e-14,
+      "max_route_mse": 2.9259520685594616e-07,
+      "med_rep_err": 2.580112997335695e-10,
+      "n_phys": 86,
+      "max_delta": 0.0,
+      "bitwise": 86
+    }
+  ],
+  "channel_criteria": [
+    {
+      "label": "Output Calib. only (w/o channel)",
+      "ctrl_risk": 0.755634810953443,
+      "ours_risk": 0.7489375982435296,
+      "gain_pct": 0.886302829466401,
+      "lo": 0.3175189837803391,
+      "hi": 1.4025305843072864
+    },
+    {
+      "label": "No response reconstruction",
+      "ctrl_risk": 0.74181112827339,
+      "ours_risk": 0.7489375982435296,
+      "gain_pct": -0.9606852335481753,
+      "lo": -2.388738642817228,
+      "hi": 0.22758090819565777
+    },
+    {
+      "label": "Fixed channel index 0",
+      "ctrl_risk": 0.7431582152780507,
+      "ours_risk": 0.7489375982435296,
+      "gain_pct": -0.7776786755047116,
+      "lo": -2.115196866775897,
+      "hi": 0.32767466897244796
+    },
+    {
+      "label": "Marginal-variance channel",
+      "ctrl_risk": 0.7499526230556783,
+      "ours_risk": 0.7489375982435296,
+      "gain_pct": 0.13534519127529343,
+      "lo": 0.004475228106863294,
+      "hi": 0.35359891358940654
+    },
+    {
+      "label": "External bypass (+params/ops)",
+      "ctrl_risk": 0.7537757764429864,
+      "ours_risk": 0.7489375982435296,
+      "gain_pct": 0.6418590714453387,
+      "lo": -0.004187906160008633,
+      "hi": 1.0386889861672859
+    }
+  ],
+  "CI_protocol": {
+    "main": "4000 paired center bootstrap, seed 20261123",
+    "routing_controls": "Original 10000 multinomial stratified center bootstrap, seed 62011"
+  }
+}

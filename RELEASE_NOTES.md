@@ -1,3 +1,13 @@
+# MSA-DTI v1.3.6
+
+MSA-DTI v1.3.6 integrates the current study and the archived training foundation in one reproduction ZIP. The paper and supplement update only the release references. Study data, figures, tables and reported results are unchanged.
+
+The package includes the response and probe checks, a CPU path for fitting and scoring all three cohorts, and a separate source-training launcher. The recorded replay reproduces the published statistics. A separate Windows CPU check rescored 864 deployments. Two budget decisions on one Bitbrains task differed from the study. Full-Val on the same CPU stream agreed with both new decisions. The full Linux CUDA training workflow was prepared but not run in this check. See the verification notes for input reuse and numerical differences.
+
+[Start here](https://github.com/w924871681/MSA-DTI/blob/v1.3.6/versions/v1.3.6/README.md) · [Experiment index](https://github.com/w924871681/MSA-DTI/blob/v1.3.6/versions/v1.3.6/EXPERIMENTS.md) · [Verification notes](https://github.com/w924871681/MSA-DTI/blob/v1.3.6/versions/v1.3.6/VERIFICATION.md) · [Checksums](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.6/MSA-DTI_v1.3.6_SHA256SUMS.txt)
+
+## Historical release notes
+
 # MSA-DTI v1.3.5
 
 MSA-DTI v1.3.5 replaces Figure 8 with the output of the published reproduction script. Panel (a) uses the exact resource breakpoints for the feasible counts and the 5-, 10-, and 15-candidate frontiers. The three budget counts remain 10, 17, and 19. Panel (b) retains all 21 selection percentages.
@@ -5,8 +15,6 @@ MSA-DTI v1.3.5 replaces Figure 8 with the output of the published reproduction s
 The article and supplement now link to v1.3.5. All other figures, tables, code, model checkpoints, and experimental records are unchanged from v1.3.4.
 
 [Reproduction instructions](https://github.com/w924871681/MSA-DTI/blob/v1.3.5/versions/v1.3.5/README.md) · [Download checksums](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.5/MSA-DTI_v1.3.5_SHA256SUMS.txt)
-
-## Historical release notes
 
 # MSA-DTI v1.3.4
 

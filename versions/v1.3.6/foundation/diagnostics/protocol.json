@@ -1,0 +1,247 @@
+{
+  "schema": "msa_dti_final_review_closure_stage2_config/1.0",
+  "frozen_before_execution": true,
+  "date": "2026-11-25",
+  "hardware_note": "A and B: Tesla V100S 32 GB, Linux, PyTorch 2.5.1+cu121. C: RTX 3060 Laptop GPU, Windows 11, PyTorch 2.13.0+cu126.",
+  "common_constraints": {
+    "cohort_A_B": "Bitbrains E (30 VMs x 4 H/K = 120 tasks), Medium budget (ops <= 5e6, params <= 1e5, 17 feasible candidates)",
+    "cohort_C": "Exact 12 R118 cases (3 Bitbrains E VMs + 3 Azure subscriptions x {H1_K10, H4_K20}) across 3 budgets (tight/medium/loose)",
+    "candidate_bank": [
+      0,
+      6,
+      8,
+      13,
+      27,
+      31,
+      32,
+      35,
+      40,
+      45,
+      46,
+      47,
+      50,
+      54,
+      55,
+      57,
+      58,
+      61,
+      63
+    ],
+    "gru_backend": "gru-native",
+    "normscale_source": "Fixed R117 Bitbrains E medium-budget NTK-Q__U50 normscale per (H, K); denominators never altered"
+  },
+  "task_A": {
+    "A1_validation_size_sensitivity": {
+      "V_grid": [
+        50,
+        100,
+        300,
+        "full"
+      ],
+      "truncation_rule": "Last V valid validation windows chronologically immediately preceding t_dec, preserving chronological order and 4 contiguous blocks via np.array_split(arange(V), 4).",
+      "ntk_q_clusters": 50,
+      "selectors": [
+        "Zero-step-Val",
+        "Full-Val",
+        "MSA-DTI"
+      ],
+      "adaptations_evaluated": [
+        "StdFT_U50 (lr=0.01, 50 steps)",
+        "Full_SPA (lr=0.02, validation restricted to V)"
+      ],
+      "fixed_model_control": "Frozen full-V R44 medium-budget architecture evaluated under StdFT_U50 and Full_SPA(V) to separate selection vs adaptation sensitivity to V.",
+      "full_spec": "Original R01 archived representatives; recovered 360/360 R44 decisions before the sensitivity run. Truncated arms use fresh clustering. VM709 H1/K10 at V=100 and V=300 used direct residual squaring after a floating-point guard."
+    },
+    "A2_full_prefix_standard_ft": {
+      "pre_decision_pool": "All valid labeled windows with origin in [95, t_dec - H] and finite nonnegative H-step CPU targets.",
+      "chronological_split": "80/20 by valid origin count with strict label boundary: train_origins = O[:n_tr], split_boundary = train_origins[-1] + H, val_origins = [o in O[n_tr:] if o >= split_boundary] (zero label overlap; every train label <= split_boundary, every internal-val label > split_boundary and <= t_dec).",
+      "architectures": [
+        "frozen_R44_medium",
+        "PT_FT_A39"
+      ],
+      "budgets": [
+        {
+          "name": "FP_SGD50_lr01",
+          "description": "Matched compute budget: 50 full-batch SGD steps, lr=0.01, grad_clip=1.0, last step (step 50)",
+          "optimizer": "SGD",
+          "lr": 0.01,
+          "steps": 50,
+          "batch_size": "full",
+          "grad_clip": 1.0,
+          "selection": "step50"
+        },
+        {
+          "name": "FP_SGD50_lr01_es",
+          "description": "Matched compute budget with internal-val early stopping over steps {0,10,25,50}",
+          "optimizer": "SGD",
+          "lr": 0.01,
+          "steps": 50,
+          "batch_size": "full",
+          "grad_clip": 1.0,
+          "selection": "internal_val_best_in_{0,10,25,50}"
+        },
+        {
+          "name": "FP_Adam20ep_es",
+          "description": "Higher-budget diagnostic (explicitly labeled non-matched compute): Adam lr=0.001, batch_size=64, grad_clip=1.0, up to 20 epochs with internal-val early stopping (matching source-training optimizer)",
+          "optimizer": "Adam",
+          "lr": 0.001,
+          "epochs": 20,
+          "batch_size": 64,
+          "grad_clip": 1.0,
+          "selection": "internal_val_best_epoch"
+        }
+      ]
+    },
+    "A3_full_prefix_lightweight_target_only": {
+      "pre_decision_pool": "Identical 80/20 chronological split as A2 (zero label overlap, strictly <= t_dec).",
+      "ridge_grid": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0,
+        1000.0
+      ],
+      "models": [
+        "FP_Ridge_CPU4: ridge regression on 4 causal CPU load summaries (u1, u5, u20, u96) + intercept, per-horizon lambda chosen on internal 20% val",
+        "FP_AR96_Ridge: causal AR(96) ridge regression on all 96 lagged CPU utilization steps x[:, :, 3] + intercept, per-horizon lambda chosen on internal 20% val",
+        "FP_StandaloneCPU_FullPrefix: exact Standalone-CPU menu fitted on the 80% prefix train split and selected on the 20% internal val split"
+      ]
+    },
+    "A4_support_recency_control": {
+      "fixed_elements": "Same frozen R44 medium-budget architecture, same t_dec, same future test set, same support size K.",
+      "recent_support_rule": "Last K valid origins immediately preceding t_dec (with o + H <= t_dec; nominal [t_dec - H - K + 1 .. t_dec - H]).",
+      "disjoint_validation_rule": "Executed: validation targets end before the first input index in the recent support block. Validation and support have disjoint inputs and labels.",
+      "arms": [
+        "StdFT_lr01",
+        "Full_SPA_lr02"
+      ]
+    }
+  },
+  "task_B": {
+    "description": "Matched-LR 2x2 controlled ablation on frozen R44 medium-budget selected models (Bitbrains E, 120 tasks)",
+    "cells": [
+      {
+        "name": "StdFT_lr01",
+        "adaptation": "Standard_FT",
+        "lr": 0.01,
+        "steps": 50,
+        "grad_clip": 1.0
+      },
+      {
+        "name": "StdFT_lr02",
+        "adaptation": "Standard_FT",
+        "lr": 0.02,
+        "steps": 50,
+        "grad_clip": 1.0
+      },
+      {
+        "name": "SPA_lr01",
+        "adaptation": "Full_SPA",
+        "lr": 0.01,
+        "steps": 50,
+        "grad_clip": 1.0
+      },
+      {
+        "name": "SPA_lr02",
+        "adaptation": "Full_SPA",
+        "lr": 0.02,
+        "steps": 50,
+        "grad_clip": 1.0
+      }
+    ],
+    "auxiliary_diagnostics": [
+      "EarlyStop5_lr01",
+      "EarlyStop5_lr02"
+    ]
+  },
+  "task_C": {
+    "cases": "Exact 12 cases from R118 selection_timing.csv (3 Bitbrains E VMs + 3 Azure subs x {H1_K10, H4_K20})",
+    "methods": [
+      "Zero-step-Val",
+      "Full-Val",
+      "MSA-DTI"
+    ],
+    "timing_boundary": "Warm-up completed; prefix binary, source weights, and C20 historical donor arrays pre-loaded into RAM (I/O excluded and reported separately); outer wall-clock wrapped with torch.cuda.synchronize() from start of candidate scoring/probing to final selected architecture decision.",
+    "reporting_modes": [
+      "Full-bank shared profiling (19 candidates: MiniBatchKMeans 50 + kernels/NTK-Q + 1-block NTK JVP/end + 5x10 refreshed probe + 17D/4-block) + per-budget Stage A/B live selection (tight/medium/loose)",
+      "Single-budget diagnostic (feasible-only subset probe + note on full-bank NTK-Q scale dependency)",
+      "Full instantiation timing (selection + SPA adaptation for MSA-DTI; selection + U50 reuse for Full-Val; selection + U50 for Zero-step-Val)"
+    ],
+    "parity_assertion": "R16 zero-step and full-validation architecture records used by R117, and R49 R44 decisions. Original zero-step also measured in isolation with 256 evenly spaced validation windows."
+  },
+  "task_D": {
+    "cohort": "UFCG OpenStack 2024–2025",
+    "rows": 144,
+    "project_prefix_peak_pct": 413.8,
+    "baseline": "Output calibration on the unmodified backbone (orig_full_rows)",
+    "route_filter": "family == GRU and is_routed_gru == 1",
+    "comparison_unit": "deployment",
+    "reported_pct_definition": "Arithmetic mean of six deployment-level percent MSE changes. Ratio of pooled mean MSEs is separately reported.",
+    "physical_forward_replay": "unavailable from the retained artifacts"
+  },
+  "sources": {
+    "A_SUMMARY.csv": {
+      "closure_artifact": "A_SUMMARY.csv",
+      "source_sha256": "870dd9ab4a305499b880b8dd7f85a0d10e243d67c867cf7813d75a34c4ab14ca",
+      "transformation": "byte-for-byte"
+    },
+    "B_SUMMARY.csv": {
+      "closure_artifact": "B_SUMMARY.csv",
+      "source_sha256": "6fd37b15af4bbbaf0b4b265c57a43334dd0ecafa24b0432b2021770ea82e60a7",
+      "transformation": "byte-for-byte"
+    },
+    "B_PAIRED_COMPARISONS.csv": {
+      "closure_artifact": "B_PAIRED_COMPARISONS.csv",
+      "source_sha256": "e2f257ca3b00208d54374a46c3a06bff1f745892562b83fdeb2f159e59b5d5a7",
+      "transformation": "byte-for-byte"
+    },
+    "C_TIMING_CASES.csv": {
+      "closure_artifact": "C_TIMING_CASES.csv",
+      "source_sha256": "0fa420a14873915bd5e1971f46d401bc0aee3b624972cb8c88e19f6fdc96398e",
+      "transformation": "byte-for-byte"
+    },
+    "C_TIMING_RAW.csv": {
+      "closure_artifact": "C_TIMING_RAW.csv",
+      "source_sha256": "5519c2367f74e952a90300528ef85e9e7d20a00f78771c293b9167a891e3e39c",
+      "transformation": "byte-for-byte"
+    },
+    "C_TIMING_SUMMARY.csv": {
+      "closure_artifact": "C_TIMING_SUMMARY.csv",
+      "source_sha256": "389947b8a78f2cabdfd7cae0152183ecf55398514b352dfdd72d19df6ee51c16",
+      "transformation": "byte-for-byte"
+    },
+    "C_ZERO256_RAW.csv": {
+      "closure_artifact": "C_ZERO256_RAW.csv",
+      "source_sha256": "75f912a163020cba12f6a074c95c36b9ecc09b1dbe521ab98dad2a99f51e9e02",
+      "transformation": "byte-for-byte"
+    },
+    "C_FROZEN_SELECTORS.csv": {
+      "closure_artifact": "C_FROZEN_SELECTORS.csv",
+      "source_sha256": "a62e27b4afde0a869824f3c4a96d4f6434527913dc45ff887b794185e2b79f76",
+      "transformation": "byte-for-byte"
+    },
+    "A_TASK_RESULTS.csv.gz": {
+      "closure_artifact": "A_TASK_RESULTS.csv",
+      "source_sha256": "a1a3e7ec1de350d8e71e00a12c5ff98fb6420dabe3e8858169ae0d279c1078b5",
+      "transformation": "gzip only"
+    },
+    "B_TASK_RESULTS.csv": {
+      "closure_artifact": "B_TASK_RESULTS.csv",
+      "source_sha256": "19d4280db68b518c7f7c697aa92a8e7216ad0328a9e2ad4651c00647818ccac1",
+      "transformation": "byte-for-byte"
+    },
+    "D_UFCG_ROUTING.csv": {
+      "closure_artifact": "D_ROUTING_FIDELITY.csv",
+      "source_sha256": "21d6e10136dd855439bf90a5aacc6359f537b63512963d5db7e178c14b7c0ad5",
+      "transformation": "publication cohort and columns only"
+    },
+    "D_SUPPORT_CHRONOLOGY.csv": {
+      "closure_artifact": "D_SUPPORT_CHRONOLOGY.csv",
+      "source_sha256": "45c7bb3e91ce07e4702e79a2f975aee396ac67055efe2103df9e953efe4d7324",
+      "transformation": "publication cohort and columns only"
+    }
+  }
+}

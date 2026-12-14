@@ -1,0 +1,98 @@
+[
+  {
+    "file": "original_vm_sources/r14_20261116/src/common.py",
+    "function": "weights_query",
+    "original_file_sha256": "7b4f0123a7c2ebb6acbcb743b2056506ecab9d2ed37e4e3484b435fe28a8f2b6",
+    "ast_sha256": "4cb8a09c130f677454a004b80a3beef6a350bebd842f0a8b7598cec8a38e7df7"
+  },
+  {
+    "file": "original_vm_sources/r14_20261116/src/common.py",
+    "function": "extract_groups",
+    "original_file_sha256": "7b4f0123a7c2ebb6acbcb743b2056506ecab9d2ed37e4e3484b435fe28a8f2b6",
+    "ast_sha256": "0955fa94382eaa0802dafe39651dbbcdfc6e11137c9b834fccc44680e1843ecf"
+  },
+  {
+    "file": "original_vm_sources/r14_20261116/src/common.py",
+    "function": "response",
+    "original_file_sha256": "7b4f0123a7c2ebb6acbcb743b2056506ecab9d2ed37e4e3484b435fe28a8f2b6",
+    "ast_sha256": "eb86038f9450e51369c5167d7e500967dfb0fc3f8379380195cbbf376f22fc65"
+  },
+  {
+    "file": "original_vm_sources/r14_20261116/src/common.py",
+    "function": "scores",
+    "original_file_sha256": "7b4f0123a7c2ebb6acbcb743b2056506ecab9d2ed37e4e3484b435fe28a8f2b6",
+    "ast_sha256": "9eafd546e8ebfe2fc416f31d0d9bae193246f8677208c07fd3ece213f8ca4822"
+  },
+  {
+    "file": "original_vm_sources/r14_20261116/src/build_cache.py",
+    "function": "jacobian_blocks",
+    "original_file_sha256": "6c854eea32904f7f3e5c7399d475f1700af4106f9a7eaa650fc0e972497804a0",
+    "ast_sha256": "7dd3a6f28e52a23c46ac148647842609a3b644e38eb31a1901d7d0e66a35ed21"
+  },
+  {
+    "file": "original_vm_sources/r27_20261117/src/directional.py",
+    "function": "dual",
+    "original_file_sha256": "70ba13a64c48cc50488ff79ce43cb9962786f8ec50cf8bffe7b588a3337e9d69",
+    "ast_sha256": "2fef7093b41cd1ccc4d158eb2aa1418ae80b597d8d7bdafb76da42854c1e4fd6"
+  },
+  {
+    "file": "original_vm_sources/r27_20261117/src/directional.py",
+    "function": "directions",
+    "original_file_sha256": "70ba13a64c48cc50488ff79ce43cb9962786f8ec50cf8bffe7b588a3337e9d69",
+    "ast_sha256": "745da24e1052e38ad562e126cb70d24143d4c88fbe17a2954f4672becf8296c6"
+  },
+  {
+    "file": "original_vm_sources/r27_20261117/src/directional.py",
+    "function": "jvp_many",
+    "original_file_sha256": "70ba13a64c48cc50488ff79ce43cb9962786f8ec50cf8bffe7b588a3337e9d69",
+    "ast_sha256": "fbf10e89fef7eab0d85a4191ad8744b135016035a7c4786e4109dcdc797a2aa8"
+  },
+  {
+    "file": "original_vm_sources/r27_20261117/src/directional.py",
+    "function": "explicit_check",
+    "original_file_sha256": "70ba13a64c48cc50488ff79ce43cb9962786f8ec50cf8bffe7b588a3337e9d69",
+    "ast_sha256": "f60235e1481de0d11654191924b4cead1cb1507b8df2c86d15b425e1a34249e8"
+  },
+  {
+    "file": "original_vm_sources/r28_20261117/src/path28.py",
+    "function": "virtual_block",
+    "original_file_sha256": "97650c7be86ca7795841c8562b601ae02a0b031fd23df4e1183c7561fb9654dc",
+    "ast_sha256": "48d8c86e9bac90a1b8fbead3ccd519b7d75b18a18175948e544121c0d904bcb9"
+  },
+  {
+    "file": "original_vm_sources/r28_20261117/src/path28.py",
+    "function": "joint_path",
+    "original_file_sha256": "97650c7be86ca7795841c8562b601ae02a0b031fd23df4e1183c7561fb9654dc",
+    "ast_sha256": "a87c0ef6adefbc3a7a70d584d42c1b20af3dbb3caa2fa9ddbbd9b380a2d556b8"
+  },
+  {
+    "file": "original_vm_sources/r28_20261117/src/path28.py",
+    "function": "ntk_parts",
+    "original_file_sha256": "97650c7be86ca7795841c8562b601ae02a0b031fd23df4e1183c7561fb9654dc",
+    "ast_sha256": "dacdfd708bd03a68e7901382778f3cbc5590663b83a46dde4b674d18b55b97b2"
+  },
+  {
+    "file": "original_vm_sources/r28_20261117/src/path28.py",
+    "function": "candidate",
+    "original_file_sha256": "97650c7be86ca7795841c8562b601ae02a0b031fd23df4e1183c7561fb9654dc",
+    "ast_sha256": "df03afac04152389965b2213f4ae5d870d99294763238de3b652cdb514b41556"
+  },
+  {
+    "file": "original_vm_sources/r28_20261117/src/path28.py",
+    "function": "stats",
+    "original_file_sha256": "97650c7be86ca7795841c8562b601ae02a0b031fd23df4e1183c7561fb9654dc",
+    "ast_sha256": "24c8815cb452aab9ca52063a94b72f54022cc412ab3e718dab34fd07684bcf46"
+  },
+  {
+    "file": "original_portable/src/portable78.py",
+    "function": "spec_weights",
+    "original_file_sha256": "61444a985b6e690efaf97159490512117d858142a6f632e2420e851b792d7ea9",
+    "ast_sha256": "2cf81311e2e8212405e844b697021dd35c286dfa52f69e02cc33148578739233"
+  },
+  {
+    "file": "original_portable/src/portable78.py",
+    "function": "kernels",
+    "original_file_sha256": "61444a985b6e690efaf97159490512117d858142a6f632e2420e851b792d7ea9",
+    "ast_sha256": "653a9b6b7513facd1897270f704c35516b39ef02fa5612b260e6a305db8d4df0"
+  }
+]

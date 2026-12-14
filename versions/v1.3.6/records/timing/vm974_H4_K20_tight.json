@@ -1,0 +1,41 @@
+{
+  "slug": "vm974_H4_K20",
+  "H": 4,
+  "K": 20,
+  "budget": "tight",
+  "worker": 3,
+  "prefix": "3d86234978e6e44aad2116a1f6a6297d7cbc6a6ed0ff706597a8f5766bb8a2a2",
+  "result": {
+    "proposed": {
+      "arch": 32,
+      "ids": [
+        32,
+        61,
+        47
+      ],
+      "select": 4.983611643314362,
+      "adapt": 0.8188612386584282,
+      "total": 5.80247288197279,
+      "identity": "dd96cebd754e83a80eeab51c2c46692195fec97bd869398b24f8fecfe954d456"
+    },
+    "full": {
+      "arch": 32,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.431813590228558,
+      "adapt": 0.8132374733686447,
+      "total": 9.245051063597202,
+      "identity": "dd96cebd754e83a80eeab51c2c46692195fec97bd869398b24f8fecfe954d456"
+    }
+  }
+}
