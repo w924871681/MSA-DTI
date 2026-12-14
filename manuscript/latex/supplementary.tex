@@ -177,6 +177,9 @@ Tables~\ref{tab:supp_3budgets_bitbrains} and~\ref{tab:supp_3budgets_azure} compa
 \section{Complete cross-coupling matrix and Azure ablation}
 Table~\ref{tab:supp_coupling} combines 360 deployments from Bitbrains E and 360 from Azure, giving the cohorts equal weight. Standalone-CPU has a normalized risk of $0.9022$. EarlyAdapt selects among the five backbone parameter states prior to readout calibration, whereas External-Bypass adds a branch outside the existing architecture, unlike the structure-preserving adaptation in MSA-DTI Full. The last column gives the percentage change in risk from standard fine-tuning to MSA-DTI Full for each selector. NTK-P applies the fixed Jacobian approximation to the full validation set. Pairwise-KNN uses anchor-relative correction before consensus refinement at both horizons. Ref-Margin replaces A57 if the best feasible candidate reduces validation MSE by at least 20\% after standard fine-tuning. With structure-preserving adaptation, normalized risk is $0.0060$ lower for MSA-DTI selection than for Full-Val. Table~\ref{tab:supp_ablation_azure} reports medium-budget errors and normalized risk across all three budgets for the Azure ablation.
 
+\paragraph{Selection by output dimension.}
+We compared the two selection rules on the same 720 deployments using a common set of recomputed outcomes after structure-preserving adaptation. We replayed historical calibration from stored response features and used three candidates per shortlist. Mean normalized risk for historical calibration and shortlist verification was $0.7696$ and $0.7833$, respectively, for one-step tasks and $0.7282$ and $0.7234$ for four-step tasks.
+
 \input{tables/art_table_supp_7x6_coupling.tex}
 \input{tables/art_table_supp_ablation_azure.tex}
 
