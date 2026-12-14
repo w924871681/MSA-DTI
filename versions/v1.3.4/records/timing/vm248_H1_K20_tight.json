@@ -1,0 +1,40 @@
+{
+  "slug": "vm248_H1_K20",
+  "H": 1,
+  "K": 20,
+  "budget": "tight",
+  "worker": 8,
+  "prefix": "34cd561717d534151ff32ec618c4d0b51ef59aa46b0071c8dba8bb237fc76dad",
+  "result": {
+    "proposed": {
+      "arch": 55,
+      "ids": [
+        55,
+        47
+      ],
+      "select": 3.2189260125160217,
+      "adapt": 2.042372412979603,
+      "total": 5.2612984254956245,
+      "identity": "9d5ed4a6812b9083bbeef216745ac346295aa5bb475cfdda1d4f15fe3b3d9950"
+    },
+    "full": {
+      "arch": 55,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.77396460622549,
+      "adapt": 1.9837117344141006,
+      "total": 10.757676340639591,
+      "identity": "9d5ed4a6812b9083bbeef216745ac346295aa5bb475cfdda1d4f15fe3b3d9950"
+    }
+  }
+}

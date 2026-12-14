@@ -1,0 +1,39 @@
+{
+  "slug": "vm619_H1_K10",
+  "H": 1,
+  "K": 10,
+  "budget": "tight",
+  "worker": 2,
+  "prefix": "da65f65c47c247c74e817454f0ca658aad8dc27445ac6aa44003e5822ff9a537",
+  "result": {
+    "proposed": {
+      "arch": 35,
+      "ids": [
+        35
+      ],
+      "select": 2.6126185059547424,
+      "adapt": 0.9030387327075005,
+      "total": 3.515657238662243,
+      "identity": "6bf67c72d434f8aea451a137d79c057311acb60c78ac36b6b30102062c3b5beb"
+    },
+    "full": {
+      "arch": 35,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.13035436719656,
+      "adapt": 0.877280205488205,
+      "total": 9.007634572684765,
+      "identity": "6bf67c72d434f8aea451a137d79c057311acb60c78ac36b6b30102062c3b5beb"
+    }
+  }
+}

@@ -1,3 +1,13 @@
+# MSA-DTI v1.3.4
+
+MSA-DTI v1.3.4 synchronizes the final article, supplement, LaTeX sources, and reproduction package. The article includes the revised wording and final Figures 2–4. The package includes the plotting scripts for these three figures.
+
+The selection and adaptation code, source checkpoints, experimental records, numerical tables, and Figures 5–10 are unchanged from v1.3.3.
+
+[Reproduction instructions](https://github.com/w924871681/MSA-DTI/blob/v1.3.4/versions/v1.3.4/README.md) · [Download checksums](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.4/MSA-DTI_v1.3.4_SHA256SUMS.txt)
+
+## Historical release notes
+
 # MSA-DTI v1.3.3
 
 The article derives both response probes from the linearized support loss. Proposition 1 quantifies the gap between the optimal linearized losses in the Jacobian row space and along the initial gradient. Proposition 2 establishes that lower-bound screening preserves the initial choice, reachable set, and final selection under fixed shared scales and historical standardization.
@@ -5,8 +15,6 @@ The article derives both response probes from the linearized support loss. Propo
 The release updates the manuscript and archive references. The selection and adaptation implementations, source checkpoints, experimental records, figures, and numerical tables are unchanged from v1.3.2.
 
 [Reproduction instructions](https://github.com/w924871681/MSA-DTI/blob/v1.3.3/versions/v1.3.3/README.md) · [Download checksums](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.3/MSA-DTI_v1.3.3_SHA256SUMS.txt)
-
-## Historical release notes
 
 # MSA-DTI v1.3.2
 
