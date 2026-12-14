@@ -4,6 +4,10 @@ Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot
 
 [Current release v1.3.6](https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.6) · [Reproduction guide](versions/v1.3.6/README.md) · [LaTeX project](manuscript/latex/)
 
+**Revised supplement** · [PDF](manuscript/latex/supplementary.pdf) · [LaTeX](manuscript/latex/supplementary.tex)
+
+Sections S1 and S7 clarify UFCG eligibility and what the CPU timings include. The archived v1.3.6 files below are unchanged.
+
 ## Download v1.3.6
 
 - [MSA-DTI_LaTeX_v1.3.6.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.6/MSA-DTI_LaTeX_v1.3.6.zip)
