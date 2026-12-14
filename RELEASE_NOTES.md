@@ -1,3 +1,13 @@
+# MSA-DTI v1.3.5
+
+MSA-DTI v1.3.5 replaces Figure 8 with the output of the published reproduction script. Panel (a) uses the exact resource breakpoints for the feasible counts and the 5-, 10-, and 15-candidate frontiers. The three budget counts remain 10, 17, and 19. Panel (b) retains all 21 selection percentages.
+
+The article and supplement now link to v1.3.5. All other figures, tables, code, model checkpoints, and experimental records are unchanged from v1.3.4.
+
+[Reproduction instructions](https://github.com/w924871681/MSA-DTI/blob/v1.3.5/versions/v1.3.5/README.md) · [Download checksums](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.5/MSA-DTI_v1.3.5_SHA256SUMS.txt)
+
+## Historical release notes
+
 # MSA-DTI v1.3.4
 
 MSA-DTI v1.3.4 synchronizes the final article, supplement, LaTeX sources, and reproduction package. The article includes the revised wording and final Figures 2–4. The package includes the plotting scripts for these three figures.
@@ -5,8 +15,6 @@ MSA-DTI v1.3.4 synchronizes the final article, supplement, LaTeX sources, and re
 The selection and adaptation code, source checkpoints, experimental records, numerical tables, and Figures 5–10 are unchanged from v1.3.3.
 
 [Reproduction instructions](https://github.com/w924871681/MSA-DTI/blob/v1.3.4/versions/v1.3.4/README.md) · [Download checksums](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.4/MSA-DTI_v1.3.4_SHA256SUMS.txt)
-
-## Historical release notes
 
 # MSA-DTI v1.3.3
 

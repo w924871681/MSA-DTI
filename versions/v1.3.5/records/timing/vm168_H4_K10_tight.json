@@ -1,0 +1,41 @@
+{
+  "slug": "vm168_H4_K10",
+  "H": 4,
+  "K": 10,
+  "budget": "tight",
+  "worker": 9,
+  "prefix": "7d6234fcbe7f1cfac4a2393aab6e6d242ccc6111dd205bf89811211e71af9463",
+  "result": {
+    "proposed": {
+      "arch": 31,
+      "ids": [
+        31,
+        54,
+        55
+      ],
+      "select": 4.470528528094292,
+      "adapt": 0.7198883220553398,
+      "total": 5.1904168501496315,
+      "identity": "c7451fa5ed46152c75e865eed02bcc2a00c134a461d93949f9168e429afaba7e"
+    },
+    "full": {
+      "arch": 31,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.13307622820139,
+      "adapt": 0.7430474907159805,
+      "total": 8.87612371891737,
+      "identity": "c7451fa5ed46152c75e865eed02bcc2a00c134a461d93949f9168e429afaba7e"
+    }
+  }
+}
