@@ -1,0 +1,39 @@
+[
+  {
+    "source": "E:\\MSA-DTI\\work\\FINAL_REVIEW_CLOSURE\\scripts\\closure_common.py",
+    "sha256": "37ad53ff4e461d2e8942e80e9c55fa1938e3aafb7431df2e12bf1f03539fb03e",
+    "functions": [
+      "spec_weights_kmeans",
+      "infer_model",
+      "run_sgd_trajectory",
+      "choose_feasible_argmin",
+      "fit_standalone_cpu_menu"
+    ]
+  },
+  {
+    "source": "E:\\MSA-DTI\\work\\FINAL_REVIEW_CLOSURE\\scripts\\run_task_A1_frozen_specs.py",
+    "sha256": "ad57d6e5a1a5f62a9cfed6f81dceb301b11cd322475e239c0fc372ceacf5b427",
+    "functions": [
+      "score_validation_slice",
+      "decision_policies",
+      "prepare_adaptation",
+      "choose_spa"
+    ]
+  },
+  {
+    "source": "E:\\MSA-DTI\\work\\FINAL_REVIEW_CLOSURE\\scripts\\run_task_A2_A3_A4.py",
+    "sha256": "ded3901b3e3712329e176e22c57ecb4b1320559cbd495fb46044dab67b1b9de1",
+    "functions": [
+      "fit_ridge_val_select",
+      "run_a2_budgets_on_arch"
+    ]
+  },
+  {
+    "transformations": [
+      "Verbatim equation functions, fresh source-state loader",
+      "A2 returns the three fitted states where the original computed three future metrics; training equations, seeds, optimizer and checkpoint choice unchanged",
+      "Ridge returns fitted affine parameters instead of applying them to future inputs"
+    ],
+    "destination_sha256": "a7fbb8a085b63e1f94c8a2c2bea7a7e2687e457c5339df0851b6a1962f203ee6"
+  }
+]

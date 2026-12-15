@@ -1,0 +1,40 @@
+{
+  "original_sources": [
+    {
+      "source": "original_vm_sources/r06_20261115/src/common.py",
+      "bundled_path": "evidence/recovered/NAS_original_training/src/common.py",
+      "sha256": "c7f2cd15bcdc2f3f472eb2b84dd7f7670e4102c9ce30972b2219d56cca2122d3"
+    },
+    {
+      "source": "original_vm_sources/r06_20261115/src/run_target.py",
+      "bundled_path": "evidence/recovered/NAS_original_training/src/run_target.py",
+      "sha256": "c7995d6e57a1816c79d411998a0f61616ebc881cd20992f0205bf55c544f5b6b"
+    },
+    {
+      "source": "original_vm_sources/r06_20261115/src/selection.py",
+      "bundled_path": "evidence/recovered/NAS_original_training/src/selection.py",
+      "sha256": "6fd1d8d79404eab41b50053a747417bce4bf40601f2c26eaaec104a352b14aa9"
+    },
+    {
+      "source": "original_vm_sources/r06_20261115/src/train.py",
+      "bundled_path": "evidence/recovered/NAS_original_training/src/train.py",
+      "sha256": "983ecf737ad6e5184708dd7ac2916f2ff6eb559a42aa80a3b138f08182c654c9"
+    },
+    {
+      "source": "original_vm_sources/r06_20261115/src/supernet.py",
+      "bundled_path": "evidence/recovered/NAS_original_training/src/supernet.py",
+      "sha256": "bab6fc5c136ad18412a9c53c4e181dc125fbc84d21bea0e34b39e72a09800b87"
+    },
+    {
+      "source": "original_vm_sources/r06_20261115/src/ntk_exact.py",
+      "bundled_path": "evidence/recovered/NAS_original_training/src/ntk_exact.py",
+      "sha256": "b14468c388100f4b775a77719a747da435fbf884649fcfe80ce66b66e04cb46a"
+    }
+  ],
+  "adaptation_body_AST_identical": true,
+  "public_adapter": "code/full_retraining/evaluate_baselines.py",
+  "public_adapter_sha256": "728fd42a7371eeba3c5444db119d679aa3d1948fe50a7d294b75555ae73fca60",
+  "contract": "R06 target(): build with task seed; call original adapt() without reseeding or a native-GRU override; infer with the original native-GRU context.",
+  "source_training_and_architecture_search_changed": false,
+  "source_frozen_files_modified": false
+}

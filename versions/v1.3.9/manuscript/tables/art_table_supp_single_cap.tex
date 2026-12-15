@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\supptablefont
+\setlength{\tabcolsep}{4.4pt}
+\caption{Individual deployment limits on one-step Bitbrains E tasks (MSE $\times 10^{-3}$).}
+\label{tab:supp_single_cap}
+\begin{tabular}{ll r r r r r}
+\toprule
+Budget & Enforced Constraint & Feas.\ Cand. & Compliant (Both) & Param / Ops Viol. & Changed Tasks & MSE \\
+\midrule
+\textbf{Tight} & Both limits & 10 & 60/60 & 0 / 0 & 0 & 2.239 \\
+Tight & Operations limit only & 14 & 48/60 & 12 / 0 & 13 & 2.236 \\
+Tight & Parameters limit only & 14 & 52/60 & 0 / 8 & 11 & 2.241 \\
+\midrule
+\textbf{Medium} & Both limits & 17 & 60/60 & 0 / 0 & 0 & 2.242 \\
+Medium & Operations limit only & 18 & 55/60 & 5 / 0 & 6 & 2.243 \\
+Medium & Parameters limit only & 18 & 50/60 & 0 / 10 & 14 & 2.243 \\
+\midrule
+\textbf{Loose} & Both limits & 19 & 60/60 & 0 / 0 & 0 & 2.243 \\
+Loose & Operations limit only & 19 & 60/60 & 0 / 0 & 0 & 2.243 \\
+Loose & Parameters limit only & 19 & 60/60 & 0 / 0 & 0 & 2.243 \\
+\bottomrule
+\end{tabular}
+\end{table}

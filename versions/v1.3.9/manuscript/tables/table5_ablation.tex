@@ -1,0 +1,18 @@
+\begin{table}[pos=!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\caption{Component ablation on Bitbrains E (errors $\times 10^{-3}$).}
+\label{tab:ablation}
+\begin{tabular}{l rrrr r}
+\toprule
+Variant & MSE & MAE & Worst-10\% & CVaR-10\% & Norm.\ Risk \\
+\midrule
+\textbf{MSA-DTI} & \textbf{3.838} & \textbf{15.334} & 25.337 & \textbf{32.006} & \textbf{0.8218} \\
+w/o Response-guided selection & 3.914 & 15.466 & 25.620 & 32.550 & 0.8413 \\
+w/o Hidden-channel routing & 3.858 & 15.772 & \textbf{25.250} & 32.147 & 0.8258 \\
+w/o Output calibration and channel routing & 4.410 & 18.675 & 28.153 & 36.483 & 0.9253 \\
+w/o Structure-preserving adaptation & 4.436 & 19.066 & 28.217 & 36.675 & 0.9307 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,5 +1,5 @@
 # Data and code availability
 
-The two papers cite [v1.3.6](https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.6). The [reproduction guide](versions/v1.3.6/README.md) covers the recorded results, CPU model evaluation and source training. The [verification report](versions/v1.3.6/VERIFICATION.md) distinguishes completed checks from the training plan.
+The two papers cite [v1.3.9](https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.9). The [reproduction guide](versions/v1.3.9/README.md) covers the recorded results, CPU model evaluation and source training. The [verification report](versions/v1.3.9/VERIFICATION.md) distinguishes completed checks from the training plan.
 
-The reproduction ZIP includes the original public foundation files, frozen Azure and UFCG inputs, current model checkpoints and study records. Obtain the original Bitbrains trace from the [Grid Workloads Archive](https://atlarge-research.com/gwa-t-12/) using the [included downloader](versions/v1.3.6/foundation/code/download_bitbrains.py). Original provider citations and license terms apply.
+The reproduction ZIP includes the original public foundation files, frozen Azure and UFCG inputs, current model checkpoints and study records. Obtain the original Bitbrains trace from the [Grid Workloads Archive](https://atlarge-research.com/gwa-t-12/) using the [included downloader](versions/v1.3.9/foundation/code/download_bitbrains.py). Original provider citations and license terms apply.

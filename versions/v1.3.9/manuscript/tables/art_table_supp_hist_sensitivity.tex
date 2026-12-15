@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\supptablefont
+\setlength{\tabcolsep}{4.8pt}
+\caption{Sensitivity to the historical pool size for one-step selection.}
+\label{tab:supp_hist_sensitivity}
+\begin{tabular}{l rrrr}
+\toprule
+Historical Centers $|\mathcal{V}_{\mathrm{hist}}|$ & Bitbrains E Risk & Azure Risk & Combined Risk & E Medium-Budget MSE ($\times 10^{-3}$) \\
+\midrule
+0 (Refreshed-Val) & 0.9398 & 0.9808 & 0.9603 & 2.450 \\
+5 (5 random subsets) & 0.9235 $\pm$ 0.0120 & 0.9947 $\pm$ 0.0267 & 0.9591 $\pm$ 0.0109 & 2.386 $\pm$ 0.053 \\
+10 (5 random subsets) & 0.9193 $\pm$ 0.0217 & 0.9759 $\pm$ 0.0103 & 0.9476 $\pm$ 0.0136 & 2.378 $\pm$ 0.071 \\
+15 (5 random subsets) & 0.8816 $\pm$ 0.0023 & 0.9723 $\pm$ 0.0026 & 0.9270 $\pm$ 0.0024 & 2.247 $\pm$ 0.008 \\
+\textbf{20 (Full Group C, frozen)} & \textbf{0.8791} & \textbf{0.9637} & \textbf{0.9214} & \textbf{2.242} \\
+\bottomrule
+\end{tabular}
+\end{table}

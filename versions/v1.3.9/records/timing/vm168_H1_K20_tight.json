@@ -1,0 +1,39 @@
+{
+  "slug": "vm168_H1_K20",
+  "H": 1,
+  "K": 20,
+  "budget": "tight",
+  "worker": 12,
+  "prefix": "fa2d30771ced3cf556ea153793bf7463178742bfe0cc0f2cfd7649435b2018b9",
+  "result": {
+    "full": {
+      "arch": 32,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.78076983243227,
+      "adapt": 0.7838394790887833,
+      "total": 9.564609311521053,
+      "identity": "7ef57d4cd51ef76ecd50d38933fd7d67b30ea32ca0b18bb6977d620ceed0e594"
+    },
+    "proposed": {
+      "arch": 32,
+      "ids": [
+        32
+      ],
+      "select": 2.8832302689552307,
+      "adapt": 0.7886629998683929,
+      "total": 3.6718932688236237,
+      "identity": "7ef57d4cd51ef76ecd50d38933fd7d67b30ea32ca0b18bb6977d620ceed0e594"
+    }
+  }
+}

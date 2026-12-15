@@ -1,30 +1,42 @@
-# MSA-DTI
+# MSA-DTI v1.3.9
 
 Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation
 
-## Current manuscript
+[Article](manuscript/latex/main.pdf) · [Supplement](manuscript/latex/supplementary.pdf) · [LaTeX sources](manuscript/latex/) · [Release](https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.9)
 
-[Final manuscript v1.3.8](https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.8) includes the paired confidence intervals in Section S5 and links to both study archives.
+## Downloads
 
-[Main PDF](manuscript/latex/main.pdf) · [Supplementary PDF](manuscript/latex/supplementary.pdf) · [Download LaTeX and both PDFs](manuscript/MSA-DTI_LaTeX_and_PDF.zip) · [LaTeX sources](manuscript/latex/)
+- [MSA-DTI_LaTeX_and_PDF_v1.3.9.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_LaTeX_and_PDF_v1.3.9.zip)
+- [MSA-DTI_main_v1.3.9.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_main_v1.3.9.pdf)
+- [MSA-DTI_Reproduction_v1.3.9.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_Reproduction_v1.3.9.zip)
+- [MSA-DTI_S5_paired_replay_v1.3.9.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_S5_paired_replay_v1.3.9.zip)
+- [MSA-DTI_supplementary_v1.3.9.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_supplementary_v1.3.9.pdf)
+- [MSA-DTI_v1.3.9_SHA256SUMS.txt](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_v1.3.9_SHA256SUMS.txt)
 
-[Figure 2](manuscript/Figure2/fig2.svg) shows the selection rules for different output dimensions. To regenerate it, run `python manuscript/Figure2/method_figures.py build` from the repository root with NumPy and Matplotlib installed.
+The reproduction ZIP contains both papers, the LaTeX sources, the adopted study records, model code, verification scripts and the paired comparison in Section S5. The smaller LaTeX ZIP includes the editable [Figure 2](manuscript/Figure2/fig2.svg). The standalone S5 ZIP contains the same three files as `paired_replay/` in the reproduction package.
 
-[Replay the paired comparison in Section S5](manuscript/paired_replay/). The script computes the four mean normalized risks from recorded decisions and outcomes for 720 deployments. The paired records and replay script were first published in [v1.3.7](https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.7) and are included unchanged in v1.3.8.
+## Verify and replay
 
-## Archived release v1.3.6
+Check the files you downloaded against the SHA-256 manifest. Use `Get-FileHash -Algorithm SHA256` on Windows or `sha256sum` on Linux. Extract the reproduction ZIP to a short path or use [versions/v1.3.9](versions/v1.3.9/). Run all commands below from that directory. Use Python 3.13.5 for the article replay and pdfLaTeX for the last step.
 
-[Release page](https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.6) · [Reproduction guide](versions/v1.3.6/README.md)
+```sh
+python -B audit.py check
+python -m pip install -r requirements-replay.txt
+python -B audit.py replay
+python -B audit.py papers
+```
 
+The replay uses frozen decisions, errors and measured times. It regenerates tables and figures in local build directories. The papers in `build/papers/` use those regenerated inputs. The supplied PDFs use the approved figure files.
 
-- [MSA-DTI_LaTeX_v1.3.6.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.6/MSA-DTI_LaTeX_v1.3.6.zip)
-- [MSA-DTI_main_v1.3.6.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.6/MSA-DTI_main_v1.3.6.pdf)
-- [MSA-DTI_Reproduction_v1.3.6.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.6/MSA-DTI_Reproduction_v1.3.6.zip)
-- [MSA-DTI_supplementary_v1.3.6.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.6/MSA-DTI_supplementary_v1.3.6.pdf)
-- [MSA-DTI_v1.3.6_SHA256SUMS.txt](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.6/MSA-DTI_v1.3.6_SHA256SUMS.txt)
+For the paired comparison, use a separate Python 3.12 environment with NumPy 2.2.6. This step recomputes risks and paired confidence intervals for 720 deployments.
 
-## Reproducing the archived study
+```sh
+python -m pip install numpy==2.2.6
+python -B paired_replay/replay.py
+```
 
-Download the reproduction ZIP or start in [versions/v1.3.6](versions/v1.3.6/README.md). This single directory includes the historical training inputs and the v1.3.6 implementation. Follow the [experiment index](versions/v1.3.6/EXPERIMENTS.md) to locate every figure, table and verification entry point. The [independent CPU comparison](versions/v1.3.6/VERIFICATION.md) reports the differences from the frozen study. The Linux CUDA training plan has a separate execution path.
+Follow the [reproduction guide](versions/v1.3.9/README.md) for the CPU method checks, target fitting and optional Linux CUDA retraining. The [experiment index](versions/v1.3.9/EXPERIMENTS.md) maps the paper to its inputs. The [verification report](versions/v1.3.9/VERIFICATION.md) records observed CPU differences. Fresh evaluation of Bitbrains requires the [provider archive](DATA_AVAILABILITY.md).
 
-The earlier code and reports at the repository root document the [original study](https://github.com/w924871681/MSA-DTI/releases/tag/v1.2). For the archived experiments, use the versioned directory above. Provider instructions are in [Data availability](DATA_AVAILABILITY.md).
+## Earlier releases
+
+Older version directories, root-level research files and audit logs preserve published evidence. The current workflow is self-contained in `versions/v1.3.9/`. Use the [release history](https://github.com/w924871681/MSA-DTI/releases) for earlier snapshots.

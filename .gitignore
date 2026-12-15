@@ -7,3 +7,11 @@ __pycache__/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+*.abs
+*.log
+*.out
+*.bbl
+*.blg
+/versions/v1.3.9/build/
+/versions/v1.3.9/rerun/
+/versions/v1.3.9/method_figures/

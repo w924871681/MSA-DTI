@@ -1,0 +1,41 @@
+{
+  "slug": "vm500_H4_K20",
+  "H": 4,
+  "K": 20,
+  "budget": "tight",
+  "worker": 7,
+  "prefix": "109fc8f263cf19d2f26e490bb496f3c8c6703d3736ee80288fde31f573e7549c",
+  "result": {
+    "full": {
+      "arch": 46,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.873531132936478,
+      "adapt": 1.2429195269942284,
+      "total": 10.116450659930706,
+      "identity": "e7ccdb74023cae7646ea5c0e4be293c3f56a19f24c2a33d73dccb74bfd276a20"
+    },
+    "proposed": {
+      "arch": 46,
+      "ids": [
+        46,
+        45,
+        61
+      ],
+      "select": 5.344404198229313,
+      "adapt": 1.2310938611626625,
+      "total": 6.575498059391975,
+      "identity": "e7ccdb74023cae7646ea5c0e4be293c3f56a19f24c2a33d73dccb74bfd276a20"
+    }
+  }
+}

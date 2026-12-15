@@ -1,0 +1,39 @@
+{
+  "slug": "vm259_H1_K20",
+  "H": 1,
+  "K": 20,
+  "budget": "tight",
+  "worker": 4,
+  "prefix": "b7c630fe4d9055341950b72ceec5b92a2dd01669a6c04e46a08bd1121e77f2d1",
+  "result": {
+    "full": {
+      "arch": 55,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.789432972669601,
+      "adapt": 1.97311981767416,
+      "total": 10.762552790343761,
+      "identity": "1d607eb73dc55063824b13143e767df3da95d8e1b164baec61d9feabb182148f"
+    },
+    "proposed": {
+      "arch": 55,
+      "ids": [
+        55
+      ],
+      "select": 3.0303486734628677,
+      "adapt": 1.9401722326874733,
+      "total": 4.970520906150341,
+      "identity": "1d607eb73dc55063824b13143e767df3da95d8e1b164baec61d9feabb182148f"
+    }
+  }
+}

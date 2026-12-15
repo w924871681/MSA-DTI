@@ -3,7 +3,7 @@
     "document": "main",
     "pass_number": 1,
     "command": [
-      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "%USERPROFILE%\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "-file-line-error",
@@ -19,7 +19,7 @@
     "document": "main",
     "pass_number": 2,
     "command": [
-      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "%USERPROFILE%\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "-file-line-error",
@@ -35,7 +35,7 @@
     "document": "main",
     "pass_number": 3,
     "command": [
-      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "%USERPROFILE%\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "-file-line-error",
@@ -51,7 +51,7 @@
     "document": "supplementary",
     "pass_number": 1,
     "command": [
-      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "%USERPROFILE%\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "-file-line-error",
@@ -67,7 +67,7 @@
     "document": "supplementary",
     "pass_number": 2,
     "command": [
-      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "%USERPROFILE%\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "-file-line-error",
@@ -83,7 +83,7 @@
     "document": "supplementary",
     "pass_number": 3,
     "command": [
-      "C:\\Users\\92487\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
+      "%USERPROFILE%\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.exe",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "-file-line-error",
