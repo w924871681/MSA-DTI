@@ -1,0 +1,41 @@
+{
+  "slug": "vm139_H4_K10",
+  "H": 4,
+  "K": 10,
+  "budget": "tight",
+  "worker": 13,
+  "prefix": "93f0c43253b48c18519b5af0b1e48eb7b98f41329c9934fcb5421e4d9a51c57e",
+  "result": {
+    "full": {
+      "arch": 46,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 7.958665944635868,
+      "adapt": 1.1038124412298203,
+      "total": 9.062478385865688,
+      "identity": "e2861b9c35f45c30ff8a96600cf7fab0f47cc4f2f7fbf001fbc3af75e3dd5ca1"
+    },
+    "proposed": {
+      "arch": 46,
+      "ids": [
+        46,
+        45,
+        47
+      ],
+      "select": 2.8936948627233505,
+      "adapt": 1.1181793585419655,
+      "total": 4.011874221265316,
+      "identity": "e2861b9c35f45c30ff8a96600cf7fab0f47cc4f2f7fbf001fbc3af75e3dd5ca1"
+    }
+  }
+}

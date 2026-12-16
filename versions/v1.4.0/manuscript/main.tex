@@ -1,0 +1,646 @@
+\documentclass[a4paper,fleqn]{cas-sc}
+
+% References and mathematics
+\usepackage[authoryear,round,sort]{natbib}
+\usepackage{amsmath,amssymb}
+\usepackage{amsthm}
+\newtheorem{proposition}{Proposition}
+
+% Figures
+\usepackage{graphicx}
+\usepackage[export]{adjustbox}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{needspace}
+\usepackage{flafter}
+\usepackage{capt-of}
+
+% Tables
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{multirow}
+
+% Algorithms
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+% Figure paths
+\graphicspath{{figures/}{./figures/}{./}}
+\DeclareGraphicsExtensions{.pdf,.png,.jpg,.jpeg}
+
+% Table column types
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{Z}[1]{>{\centering\arraybackslash}p{#1}}
+
+% Consistent figure placement: artwork centered, captions below.
+\newcommand{\paperfig}[5][]{%
+  \begin{figure}[pos=!htbp,align=\centering]
+  \centering
+  \includegraphics[width=#2,keepaspectratio,#1]{#3}%
+  \caption{#4}\label{#5}
+  \end{figure}
+}
+\newcommand{\experimentfig}[3]{%
+  \begin{figure}[pos=!htbp,align=\centering]
+  \centering\includegraphics{#1}%
+  \caption{#2}\label{#3}
+  \end{figure}
+}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\renewcommand{\topfraction}{0.93}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.8}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
+\setlength{\floatsep}{9pt plus 2pt minus 2pt}
+\usepackage{microtype}
+\hypersetup{hypertexnames=false,pdftitle={Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation},pdfauthor={Jianyong Wang, Tie Qiu, Jie Liu, Fengbiao Zan, Tianyi Xu}}
+% Local CAS front-matter fixes; author/affiliation/email content is unchanged.
+\makeatletter
+\ExplSyntaxOn
+% The keyword column intentionally protrudes from a zero-width overlay box.
+% Add shrinkable glue, as in \rlap, without moving or resizing the column.
+\exp_args:Nc \patchcmd { environment~Abstract~code }
+  { \hbox_to_wd:nn { \z@ } { \box \g_stm_key_box } }
+  { \hbox_to_wd:nn { \z@ } { \box \g_stm_key_box \hss } }
+  { \typeout{MSA-CAS:~keyword~overlay~box~fixed.} }
+  { \PackageWarning{MSA-CAS}{Keyword~overlay~patch~failed;~check~the~CAS~template~version.} }
+\ExplSyntaxOff
+% CAS emits front-page note texts without hyperref footnote marks/targets.
+% Use ordinary footnote insertion locally; body footnote links remain enabled.
+\NewCommandCopy\MSAOriginalFirstPageNotes\printFirstPageNotes
+\RenewDocumentCommand\printFirstPageNotes{}{%
+  \begingroup
+  \let\@footnotetext\H@@footnotetext
+  \MSAOriginalFirstPageNotes
+  \endgroup
+}
+\makeatother
+
+% Match the single-line centered captions used by the reference manuscript.
+\makeatletter
+\ExplSyntaxOn
+\cs_new_eq:NN \__reference_article_caption:nn \@makecaption
+\cs_set:Npn \__make_tbl_caption:nn #1#2
+  {
+    \group_begin:
+    \normalfont\normalsize
+    \__reference_article_caption:nn {#1}{#2}
+    \group_end:
+  }
+\cs_set:Npn \__make_fig_caption:nn #1#2
+  {
+    \group_begin:
+    \normalfont\normalsize
+    \setlength{\abovecaptionskip}{4pt}
+    \setlength{\belowcaptionskip}{0pt}
+    \__reference_article_caption:nn {#1}{#2}
+    \group_end:
+  }
+\ExplSyntaxOff
+\makeatother
+\shortauthors{}
+\ExplSyntaxOn
+\cs_set:Npn \__first_footerline:
+{\group_begin:\small\rmfamily\itshape Preprint~submitted~to~Elsevier\group_end:}
+\ExplSyntaxOff
+\let\printorcid\relax
+
+\begin{document}
+
+\setlength{\abovedisplayskip}{0pt plus 1pt minus 0pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{0pt plus 1pt minus 0pt}
+\setlength{\belowdisplayshortskip}{5pt plus 1pt minus 1pt}
+
+\shorttitle{Few-Shot DT Instantiation}
+
+\title[mode=title]{Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation}
+
+\ExplSyntaxOn
+\bool_gset_true:N \g_stm_nologo_bool
+\ExplSyntaxOff
+\author[1]{Jianyong Wang}
+\ead{13854646019@163.com}
+\author[2]{Tie Qiu}
+\ead{qiutie@ieee.org}
+\author[1]{Jie Liu}
+\ead{710457613@qq.com}
+\author[1]{Fengbiao Zan}
+\ead{zanfb@163.com}
+\author[2]{Tianyi Xu}\cormark[1]
+\ead{tianyi.xu@tju.edu.cn}
+\cortext[1]{Corresponding author.}
+
+\affiliation[1]{organization={School of Intelligence Science and Engineering, Qinghai Minzu University},
+    city={Xining}, state={Qinghai}, country={China}}
+\affiliation[2]{organization={College of Intelligence and Computing, Tianjin University},
+    city={Tianjin}, country={China}}
+
+\begin{abstract}
+A shared digital twin (DT) platform must select a reusable model that meets the deployment limits of a new computing center and performs well after local adaptation. Ranking pre-trained models by initial error can overlook differences in how they respond to local updates, while fine-tuning every feasible model is costly. Moreover, fitting a selected model to a small labeled support set risks overfitting. We propose Model Selection and Adaptation for Digital Twin Instantiation (MSA-DTI), a framework operating under hard limits on inference operations and trainable parameters. After removing infeasible models, MSA-DTI probes how each remaining candidate responds to support updates. For lower-dimensional outputs, it corrects probed losses using historical errors relative to a target anchor and resolves close rankings through direct comparisons. For higher-dimensional outputs, a directional probe limits fine-tuning during selection to a shortlist. The selected model is then adapted within its original architecture through multi-scale output calibration and optional routing through an existing hidden channel, preserving both resource counts. In CPU utilization forecasting on Bitbrains at the medium budget, MSA-DTI reduces aggregate mean squared error (MSE) by 22.86\% over pre-training and fine-tuning (PT-FT) and satisfies both deployment limits in all 864 evaluated deployments across three platforms.
+\end{abstract}
+
+\begin{keywords}
+Digital twin instantiation \sep Few-shot adaptation \sep Pre-trained model selection \sep Structure-preserving adaptation \sep Deployment constraints
+\end{keywords}
+
+\maketitle
+\hypersetup{pdfauthor={Jianyong Wang, Tie Qiu, Jie Liu, Fengbiao Zan, Tianyi Xu}}
+
+\section{Introduction}
+\label{sec:intro}
+
+A shared digital twin (DT) platform maintains models for computing centers with different resources, workloads, and monitored variables \citep{ref1,ref2,ref4,ref3}. When a center joins the platform or changes its configuration, reusing a pre-trained model can reduce instantiation costs \citep{refGiannetti,ref11}. The platform must choose an architecture that meets the center's limits on operations per inference and trainable parameters. It must also adapt the source weights using a small labeled support set. A separate validation set is available for comparison and calibration. Figure~\ref{fig:scenario} illustrates this setting.
+
+\paperfig{\linewidth}
+{fig1.pdf}
+{DT instantiation across heterogeneous computing centers.}
+{fig:scenario}
+
+Few-shot adaptation typically retains a predefined architecture \citep{ref10,ref11,ref9}. Deployment-aware neural architecture search (NAS) \citep{ref12,ref13,ref26} and methods that jointly optimize architecture and adaptation \citep{ref32,ref31,ref30} allow greater flexibility through target-side search. A platform that already maintains a bank of trained models can instead rank the available candidates \citep{refLEAD,refReuseAware,refPAVE,refLogME,refBTuning}. Two feasible models with similar initial errors, however, may benefit quite differently from the same local updates. Fine-tuning every candidate to compare these gains becomes costly as the bank grows. Even after selection, fitting a model to a few labeled windows can lead to overfitting, while its hidden features may miss recent changes in load.
+
+We propose Model Selection and Adaptation for Digital Twin Instantiation (MSA-DTI). After enforcing both deployment limits, the platform probes each feasible model by approximating local training. The key question is whether errors in these approximations could change which model wins. We address this question using evidence from past adaptations or by fine-tuning a small set of contenders at the target center. The platform then adapts the selected model from its source weights and calibrates its outputs using recent load measurements over several time scales.
+
+\Needspace{4\baselineskip}
+We make three contributions.
+\begin{itemize}
+
+\item We formulate joint model selection and adaptation under hard limits on operations and parameters.
+
+\item For lower-dimensional outputs, we correct estimated losses relative to a target-specific anchor and directly compare candidates that can win under alternative matches to historical centers. For higher-dimensional outputs, a directional probe limits full fine-tuning during selection to a shortlist.
+
+\item We combine multi-scale output calibration with optional routing through an existing hidden channel. The calibrated readout fits the original output layer, preserving the parameter and estimated operation counts.
+\end{itemize}
+
+\FloatBarrier
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Limited-Data Model Adaptation and Model Selection}
+
+Limited-data adaptation leverages source or prior knowledge \citep{ref10,ref24,ref9}. Representative approaches include context modeling and transferable representations for adaptation across tasks and domains \citep{ref23,ref22,ref21,ref20}. Limited-data learning has been applied to DT construction for medical devices \citep{ref11} and cloud workload prediction \citep{ref25}. Parameter adaptation alone retains the source architecture, whose suitability may vary across heterogeneous computing centers.
+
+Two lines of research address the selection of pre-trained models. Transferability estimation methods assess candidate suitability using target data. LogME ranks candidates by estimated transferability before fine-tuning \citep{refLogME}, while LEAD models the evolution of network outputs during fine-tuning \citep{refLEAD}. B-Tuning uses multiple highly ranked pre-trained models to guide target adaptation \citep{refBTuning}. In learnware markets \citep{refLearnware}, Reuse-Aware learns a matching metric from model reuse outcomes \citep{refReuseAware}. PAVE represents model capabilities and user tasks through parameter changes from a shared pre-trained model \citep{refPAVE}. These methods advance candidate ranking but do not explicitly enforce both deployment limits. In addition, Reuse-Aware learns a general matching metric from past reuse outcomes, whereas MSA-DTI uses historical errors relative to a target anchor to correct each candidate's estimated loss after fine-tuning and resolves close rankings by direct pairwise comparison.
+
+A candidate's loss on a finite validation set estimates its performance on unseen data. Estimation error can change the ordering of candidates, particularly when their losses are close \citep{ref33,ref34}. Loss estimates can also be inaccurate when the approximation fails to capture the evolution of model outputs during fine-tuning \citep{refLEAD}. These considerations motivate correcting estimated losses and refining model selection through pairwise comparisons among feasible candidates.
+
+\subsection{Digital Twin Deployment and Architecture Selection}
+
+In communication and computing systems, digital twins represent system states and services while supporting model updates \citep{ref6,ref8,ref5,ref7}. At the deployment level, related work considers service orchestration and computation offloading under resource constraints \citep{ref27,ref28}. Together, these strands motivate jointly considering model suitability and deployment feasibility in target-specific DT instantiation.
+
+Deployment-aware NAS evaluates model performance together with deployment cost \citep{ref12,ref13,ref26}. Few-shot, zero-shot, and training-free NAS variants reduce the cost of architecture evaluation during search \citep{ref15,ref16,ref14}. In \citet{ref14}, each of a few networks evaluates a subset of candidate architectures. In this paper, ``few-shot'' refers to the small labeled support set used for target adaptation.
+
+Among meta-learning NAS methods, T-NAS transfers architecture knowledge across tasks \citep{ref31}, and H-Meta-NAS incorporates hardware constraints into this search \citep{ref30}. Neural fine-tuning search instead begins from a pre-trained backbone and searches for components to fine-tune or augment \citep{ref32}. Although these methods jointly consider architecture or adaptation structure, they rely on target-side search rather than reusing a fixed architecture from an existing model bank under hard limits on operations and parameters.
+
+\section{System Model and Problem Formulation}
+\label{sec:problem}
+
+\subsection{System Setting and Target Model}
+
+A new or reconfigured center $c$ supplies windows $x$ from an input space $\mathcal X$ with a common metric schema. A binary mask indicates available variables. Let $\mathcal A$ be the set of architectures and $\Theta(a)$ the parameter space of architecture $a\in\mathcal A$. The feature extractor $h_{a,\phi}$ with parameters $\phi$ produces $d_a$ hidden activations. For $H$ scalar outputs, the output layer has weights $W_{\rm out}\in\mathbb R^{H\times d_a}$ and bias $b_{\rm out}\in\mathbb R^H$. The parameter vector $\theta=(\phi,W_{\rm out},b_{\rm out})\in\Theta(a)$ defines the model $f_{a,\theta}(x)=W_{\rm out}h_{a,\phi}(x)+b_{\rm out}$. This affine output layer lets the platform write each calibrated predictor into one row and its bias.
+
+The available data $\mathcal D_c^{\rm tar}$ consist of two disjoint sets of labeled windows $(x,y)$ with $y\in\mathbb R^H$. The first $K_c$ examples, in $\mathcal D_c^{\rm sup}$, supply the labels for gradient updates and supervised readout fitting in MSA-DTI. The next $V_c$ examples form $\mathcal D_c^{\rm val}$. Their inputs support calibration and their labels guide model and readout selection. Both sets precede the evaluation period.
+
+\subsection{Reusable Models, Historical Records, and Deployment Limits}
+
+The platform stores a bank $\mathcal Q$ of $N$ candidates $q=(a_q,\theta_q^0)$, each with an architecture and its source weights. For each historical center $v\in\mathcal V_{\rm hist}$, excluding $c$, it records probe responses on validation windows and the loss $Y_v^{\rm real}(q)$ on held-out observations after standard fine-tuning of each candidate.
+
+Center $c$ limits the estimated operations per inference $F_c(a)$ and trainable parameters $P_c(a)$ to $B_c^F$ and $B_c^P$, respectively. Both limits must hold before adaptation, which preserves these counts. The feasible bank is
+\begin{equation}
+\mathcal Q_c^{\rm fea}=\{q\in\mathcal Q\mid F_c(a_q)\le B_c^F,\ P_c(a_q)\le B_c^P\}.
+\label{eq:feasible-set}
+\end{equation}
+
+\subsection{DT Model Instantiation Problem}
+
+For task loss $\mathcal L_{\rm task}$ and target distribution $\mathbb P_c$, define the future risk as $R_c(a,\theta)=\mathbb E_{(x,y)\sim\mathbb P_c}[\mathcal L_{\rm task}(f_{a,\theta}(x),y)]$. The adaptation rule $\mathcal U_c$ maps a candidate and the available data to parameters in $\Theta(a_q)$. For a nonempty feasible bank, the ideal choice is
+\begin{equation}
+q_c^\dagger\in\operatorname*{arg\,min}_{q\in\mathcal Q_c^{\rm fea}}
+R_c\!\left(a_q,\mathcal U_c(q,\mathcal D_c^{\rm tar})\right).
+\label{eq:ideal-problem}
+\end{equation}
+Future risk is unknown at instantiation, and applying the final adaptation rule to every feasible model is costly. We use performance after standard fine-tuning as a common reference for selection. Once we select $q_c^*$, we restart from its source weights and compute $\theta_c=\mathcal U_c(q_c^*,\mathcal D_c^{\rm tar})$. The deployed model $\mathrm{DT}_c=(a_{q_c^*},\theta_c)$ thus depends on both the source choice and the final adaptation.
+
+\Needspace{11\baselineskip}
+
+\section{The Proposed MSA-DTI Framework}
+\label{sec:method}
+
+\subsection{Overview}
+
+Figure~\ref{fig:method-overview} shows the four modules. \textit{Bank construction} retains reusable source models and records their adaptation outcomes at historical centers. When a target center joins, \textit{dual-limit filtering} removes models that exceed either resource limit. \textit{Response-guided selection} estimates the effect of local training on each feasible candidate and chooses one source model. \textit{Structure-preserving adaptation} calibrates this model using the target data and writes the resulting parameters into its existing architecture.
+
+\paperfig{\linewidth}
+{fig2.pdf}
+{MSA-DTI overview. The directional probe determines the shortlist. Validation after fine-tuning determines its winner.}
+{fig:method-overview}
+
+\subsection{Candidate Bank Construction and Dual-Limit Filtering}
+\label{sec:bank-filter}
+
+We train a pool of architectures on source data. Among models feasible under all supported budgets, the one with the lowest validation loss after adaptation on a development group serves as the reference. We average tasks within each center and weight centers equally.
+
+On a disjoint screening group, challengers can qualify in two ways. A check win requires the lowest feasible check loss and a strict improvement over the reference. A validation win requires the lowest feasible validation loss and a strict improvement over the reference on both validation and subsequent check data. We count these wins separately and retain the reference and any challenger reaching either threshold. Each retains its source weights. A separate historical group supplies the records used for selection.
+
+At center $c$, the platform applies Eq.~(\ref{eq:feasible-set}) using stored resource profiles. An empty feasible bank ends instantiation.
+
+\subsection{Response-Guided Model Selection}
+\label{sec:selection}
+
+\textit{Estimating responses to local updates.} We use a probe to estimate how well each feasible model will perform after standard fine-tuning. The probe starts from a copy of the source weights. It approximates a block of updates on the support set, applies the accumulated parameter change to the copy, and refreshes the approximation for the next block. After the last block, we evaluate the updated copy by its validation mean squared error (MSE).
+
+\paperfig{\linewidth}
+{fig3.pdf}
+{Historical calibration and pairwise comparison for a bank of four feasible models.}
+{fig:selection-mechanism}
+
+For a feasible candidate $q\in\mathcal Q_c^{\rm fea}$, each block $b$ contains $L_b$ updates indexed by $\ell=0,\ldots,L_b-1$. Let $n=K_cH$ count the scalar support outputs and $P=P_c(a_q)$ the trainable parameters. At the block start, let $\mathbf r$ be the stacked support labels minus the predictions and $J\in\mathbb R^{n\times P}$ the Jacobian of the predictions with respect to the parameters. For a parameter displacement $\delta\in\mathbb R^P$ from this state, the local approximation to the support MSE is
+\begin{equation}
+\widehat{\mathcal L}(\delta)=\frac{1}{n}\|\mathbf r-J\delta\|_2^2.
+\label{eq:block}
+\end{equation}
+The gradient at zero is $g=-2J^\top\mathbf r/n$. Each row of $J$ describes how one support output changes with the parameters. To combine all these directions, the first probe uses the Gram matrix $G=JJ^\top$. Given $J$, forming $G$ costs $\Theta(n^2P)$ operations. This cost grows quadratically with $H$ for fixed $K_c$ and $P$. Restricting each block to the direction $-g$ avoids this cost but can increase the minimum attainable local loss and change the ranking. We therefore specify the probe in advance by output dimension, using all support directions for lower-dimensional outputs and one direction per block for higher-dimensional outputs.
+
+\textit{Historical calibration for fewer outputs.} The rows of $J$ stay fixed within a block, but their contributions to the update can change. The vector $\mathbf v_\ell\in\mathbb R^n$ holds one coefficient per row after $\ell$ steps. The displacement is $J^\top\mathbf v_\ell$. Since $J(J^\top\mathbf v_\ell)=G\mathbf v_\ell$, we update only these coefficients and form the parameter displacement at the block boundary. With $\mathbf v_0=0$, step size $\eta$, and gradient-clipping factor $\chi_\ell\in(0,1]$, we obtain
+\begin{equation}
+\mathbf v_{\ell+1}=\mathbf v_\ell-\frac{2\eta}{n}\chi_\ell(G\mathbf v_\ell-\mathbf r),
+\qquad \delta=J^\top \mathbf v_{L_b}.
+\label{eq:refresh}
+\end{equation}
+Let $J_c^{\rm lin}(q)$ denote the final validation MSE of the probe for $q$. The feasible model with the lowest value is the anchor $q_{\rm anc}$. If the probe underestimates the anchor's loss more than a challenger's, their ranking may reverse after fine-tuning.
+
+At historical center $v$, define the probe error $e_v(q)=Y_v^{\rm real}(q)-J_v^{\rm lin}(q)$. Subtracting the anchor's error cancels any component common to both models. We match each candidate and its anchor to the same pair at historical centers by response profiles and loss gaps. The profiles describe source errors and how the refreshed response departs from a prediction with the source Jacobian fixed (Figure~\ref{fig:selection-mechanism}(a)). Let $\mathcal N_q$ contain the $k$ closest matches, capped by the available history. With shrinkage $\alpha\in[0,1]$, the corrected score is
+\begin{equation}
+\tilde J_c(q)=J_c^{\rm lin}(q)+\frac{\alpha}{|\mathcal N_q|}\sum_{v\in\mathcal N_q}
+  [e_v(q)-e_v(q_{\rm anc})].
+\label{eq:corrected-score}
+\end{equation}
+We set $k$ and $\alpha$ offline by leaving out one historical center at a time, requiring complete bank records at two or more historical centers. The anchor's correction is zero. To avoid unnecessary profiling, we first compute a bank-wide normalization scale and bound each challenger's corrected score from below using the $|\mathcal N_q|$ smallest scaled relative errors $\alpha[e_v(q)-e_v(q_{\rm anc})]$. Keeping the anchor, feature standardization, and shared scales fixed, we skip detailed profiling for any challenger whose lower bound exceeds $J_c^{\rm lin}(q_{\rm anc})$ by more than the screening tolerance.
+
+For each remaining candidate, a fixed-Jacobian probe compares its linearized change in validation outputs with the actual change obtained after applying that probe's displacement to the source model, completing the response profile for Eq.~(\ref{eq:corrected-score}). The lowest corrected score gives the initial choice $q_{\rm init}$. For both anchor and initial selection, exact ties favor fewer parameters, then fewer operations, and finally the smaller candidate index.
+
+\textit{Checking whether the initial choice should change.} Different challengers can draw on different historical centers in Eq.~(\ref{eq:corrected-score}). When scores are close, changing those matches can reverse the ranking. We vary the neighbor set of one remaining non-anchor candidate at a time, keeping its size fixed. The initial choice and all winners obtainable this way form the reachable set $\mathcal R_c$. If only the initial choice can win, we select it.
+
+For distinct $i,j\in\mathcal R_c$, we now compare the two models directly. Let $s_c$ be the median probe loss over the feasible bank, floored at a small positive value. The normalized advantage of $i$ over $j$ is $\Delta_c(i,j)=(\tilde J_c(j)-\tilde J_c(i))/s_c$. At historical center $v$, we compute $s_v$ and $\Delta_v(i,j)$ analogously using the target's feasible bank and excluding $v$ from its own calibration pool. In each chronological block of validation windows, we compare their losses after probing and their improvements over the source predictions. We form $\mathcal N_{ij}$ from up to $k$ historical centers with similar differences on both measures and a similar normalized gap. Their observed loss gaps give the corrected margin
+\begin{equation}
+m_c(i,j)=\Delta_c(i,j)+\frac{1}{|\mathcal N_{ij}|}\sum_{v\in\mathcal N_{ij}}
+\left[\frac{Y_v^{\rm real}(j)-Y_v^{\rm real}(i)}{s_v}-\Delta_v(i,j)\right].
+\label{eq:pairwise-margin}
+\end{equation}
+A positive margin favors $i$. Reversing the pair reverses the sign, and self-comparisons have margin zero. The candidate $q_{\rm top}$ with the largest mean margin over $\mathcal R_c$ may still lose directly to $q_{\rm init}$. We retain $q_{\rm init}$ if it ties for first or the leader fails to beat it directly. Other ties follow the anchor priority. In Figure~\ref{fig:selection-mechanism}(b)--(c), $q_2$ overtakes the anchor $q_3$ after correction. Model $q_4$ then replaces $q_2$ because it leads on average and wins their direct comparison.
+
+\textit{Shortlist verification for more outputs.} To avoid forming $G$, we keep the direction $-g$ fixed within a block and estimate how far to move along it. Let $X$ collect the support inputs and $\theta$ denote the current parameters. We omit the fixed architecture index in $f_\theta$. For $g\ne0$ and a difference step $\epsilon>0$, two forward passes with the same dropout mask and stacked outputs yield the directional difference $d_g$ and the estimated curvature $\widehat\lambda$ along the unit gradient direction,
+\begin{equation}
+d_g=\frac{f_{\theta-\epsilon g}(X)-f_\theta(X)}{\epsilon},
+\qquad \widehat\lambda=\frac{2\|d_g\|_2^2}{n\|g\|_2^2}.
+\label{eq:curve}
+\end{equation}
+Let $\xi$ denote the cumulative step along $-g$ within a block. Since $d_g$ approximates $-Jg$, the slope of $\widehat{\mathcal L}(-\xi g)$ with respect to $\xi$, divided by $\|g\|_2^2$, is approximately $\widehat\lambda\xi-1$. Starting each block at $\xi_0=0$, we apply the directional clipping factor $\chi_\ell^{\rm dir}$ and accumulate
+\begin{equation}
+\xi_{\ell+1}=\xi_\ell+\eta\chi_\ell^{\rm dir}(1-\widehat\lambda\xi_\ell),
+\qquad\delta=-\xi_{L_b}g.
+\label{eq:direction}
+\end{equation}
+A zero gradient gives zero displacement. Each new block refreshes the direction.
+
+Because the directional restriction can change the ranking, we use the probe only to form a shortlist by validation MSE. Given a verification budget $B_{\rm ver}$, we restore the leading $\min(B_{\rm ver},|\mathcal Q_c^{\rm fea}|)$ candidates to their source weights and fine-tune each on the support set. The lowest validation MSE after standard fine-tuning determines $q_c^*$. Both rankings use the same resource and index tie rules as above.
+
+\subsection{Structure-Preserving Adaptation}
+\label{sec:adaptation}
+
+Both paths return one source model. To limit overfitting, we first select a shared response by validation. We then calibrate each output using recent load measurements at multiple time scales (Figure~\ref{fig:adaptation-mechanism}).
+
+\textit{Choosing a shared response.} We restart from $\theta_{q_c^*}^0$ and take $T$ support updates. We compare the source state, intermediate checkpoints, the final state, and the midpoint of the source and final parameters. For the state with the lowest validation MSE, we fit bias and affine corrections to support residuals. We choose one configuration across all outputs by mean validation MSE, allowing the response to remain unchanged. Denote this baseline response by $p(x)$ and its output weights by $W_{\rm resp}$.
+
+\Needspace{9\baselineskip}
+\textit{Optional routing.} The hidden representation may omit recent load information. Alongside the unmodified backbone, we evaluate variants that carry the latest load or a recent average through an existing channel. Let $d=d_{a_{q_c^*}}$ be the hidden width. For each channel $j$, let $\hat h_{j\mid-j}$ be the ridge prediction of activation $h_j$ from the other channels. Weighting the unexplained variance by the squared norm of column $w_j$ of $W_{\rm resp}$ gives a proxy for the cost of replacing that channel,
+\begin{equation}
+I(j) = \|w_j\|_2^2 \, \widehat{\operatorname{Var}}_{\mathcal{D}_c^{\mathrm{val}}}\!\left(h_j - \hat{h}_{j\mid -j}\right), \qquad j^* = \operatorname*{arg\,min}_{j\in\{1,\ldots,d\}} I(j),
+\label{eq:channel-importance}
+\end{equation}
+where ties favor the smaller index. Any hidden channel can carry the routed signal through existing weights or connections without changing layer shapes, parameter counts, or estimated operations. For a routed backbone, we zero column $j^*$ and retain the bias, then fit the difference from $p(x)$ by ridge regression on the new hidden activations of validation inputs. This gives the reconstructed response $p'(x)$. The unmodified backbone uses $p'=p$.
+
+\textit{Multi-scale calibration.} A short window follows recent changes in load, while a longer window smooths fluctuations. Let $\tilde h(x)$ denote the hidden vector of a candidate backbone. We fit an affine estimate $\hat u_w(x)$ of the mean load over the last $w$ observations from $\tilde h(x)$ by ridge regression on validation inputs. At a routed scale we use the rescaled channel directly. For windows of lengths $r<s$, the weight $\omega$ controls how far the blend moves from the longer average toward or beyond the shorter one, giving $g_{r,s,\omega}=\hat u_s+\omega(\hat u_r-\hat u_s)$.
+
+We now consider one output and omit its index. On validation inputs, an affine ridge fit of $p'$ on $\hat u_s$ and $\hat u_r-\hat u_s$ yields the load component $c_{r,s}$. Let $b_0$ be zero or the mean of $y-g_{r,s,\omega}$ over the support set. A mixing weight $t$ adjusts the load component, while $\gamma$ controls how much of the residual $p'-c_{r,s}$ to retain. For $\omega,t,\gamma$ on fixed grids, one candidate family predicts
+\begin{equation}
+\hat{y}(x) = (1-t)\,c_{r,s}(x) + t\,\bigl(g_{r,s,\omega}(x) + b_0\bigr) + \gamma\,\bigl(p'(x) - c_{r,s}(x)\bigr).
+\label{eq:decomposed-readout}
+\end{equation}
+The alternatives include $p'$, direct load blends, and affine corrections to support residuals. The unmodified backbone also admits single-scale and joint fits. We minimize validation MSE per output within each backbone, then retain the single backbone with the lowest mean validation MSE. Each chosen predictor is affine in $\tilde h(x)$, so we write its coefficients into the corresponding row and bias of the existing output layer.
+
+\paperfig{\linewidth}
+{fig4.pdf}
+{Structure-preserving adaptation.}
+{fig:adaptation-mechanism}
+
+\subsection{Algorithm and Complexity Analysis}
+
+Algorithm~\ref{alg:msadti} separates the search for a source model from its final adaptation. Filtering scans $N$ profiles. In each block, separate Jacobian rows and dense Gram construction cost $O(nF_c(a_q)+n^2P)$ per model, assuming comparable forward and reverse costs. Two forward passes and one backward pass suffice for a directional block, at cost $O(K_c F_c(a_q)+P+n)$. Shortlist verification then requires at most $B_{\rm ver}$ fine-tuning runs per instantiation.
+
+\begin{algorithm}[!htbp]
+\caption{Target-Side MSA-DTI for One Computing Center}
+\label{alg:msadti}
+\begin{algorithmic}[1]
+\Require Bank and profiles, target data and limits, rule for $H$, historical settings and records or $B_{\rm ver}$, update budget $T$
+\Ensure One target model or termination without instantiation
+\State Filter the bank by Eq.~(\ref{eq:feasible-set})
+\State Stop if the feasible bank is empty or required history is insufficient or incomplete
+\If{historical calibration is prescribed for $H$}
+  \State Probe feasible models by Eq.~(\ref{eq:refresh}) and choose the lowest-loss anchor
+  \State Screen by the lower bound and minimize Eq.~(\ref{eq:corrected-score}) to obtain $q_{\rm init}$
+  \State Find $\mathcal R_c$ by varying one neighbor set at a time and set $q_c^*\gets q_{\rm init}$
+  \If{$|\mathcal R_c|>1$}
+    \State Let $q_{\rm top}$ maximize the mean margin from Eq.~(\ref{eq:pairwise-margin}), retaining $q_{\rm init}$ on a first-place tie
+    \State If $q_{\rm top}\ne q_{\rm init}$ and $m_c(q_{\rm top},q_{\rm init})>0$, set $q_c^*\gets q_{\rm top}$
+  \EndIf
+\Else
+  \State Rank by validation MSE after Eqs.~(\ref{eq:curve}) and~(\ref{eq:direction})
+  \State Restore the leading $\min(B_{\rm ver},|\mathcal Q_c^{\rm fea}|)$ models to their source weights and fine-tune on support data
+  \State Choose $q_c^*$ by validation MSE after fine-tuning
+\EndIf
+\State Restart at $\theta_{q_c^*}^0$, run $T$ updates, and select a state and initial readout by validation
+\State Compare the original backbone and routed variants using the channel in Eq.~(\ref{eq:channel-importance})
+\State For each backbone, obtain $p'$ and select one calibrated row per output from the affine candidates including Eq.~(\ref{eq:decomposed-readout})
+\State Write the winning backbone's rows in place and \Return $\mathrm{DT}_c$
+\end{algorithmic}
+\end{algorithm}
+\FloatBarrier
+
+
+With $|\mathcal V_{\rm hist}|$ historical centers and $k_{\rm eff}=\min(k,|\mathcal V_{\rm hist}|)$, historical calibration checks $\binom{|\mathcal V_{\rm hist}|}{k_{\rm eff}}$ neighbor sets per feasible non-anchor candidate. If multiple candidates can win, it computes margins for all feasible pairs and ranks only the reachable candidates. Final adaptation compares the unmodified backbone and two routed variants over a finite readout grid before deployment.
+
+In summary, historical calibration checks whether alternative matches could change the winner, while directional probing reserves fine-tuning for a shortlist. Both paths return one feasible source model. The platform restarts from its source weights and writes the calibrated readout into the original architecture, preserving both deployment limits at inference.
+
+\FloatBarrier
+\section{Experimental Evaluation}
+\label{sec:experiments}
+
+\subsection{Experimental Setup}
+\label{subsec:setup}
+
+Table~\ref{tab:setup} lists the disjoint groups of virtual machines (VMs) from the Bitbrains fastStorage trace \citep{refBitbrains}. We developed and evaluated MSA-DTI on Bitbrains E and 30 subscriptions from Microsoft Azure Public Dataset V2. We then applied the fixed settings to 12 eligible projects in the Federal University of Campina Grande (UFCG) OpenStack trace.
+
+\input{tables/table1_setup.tex}
+
+We evaluate each model by forecasting CPU utilization from the preceding 96 records sampled at nominal five-minute intervals. Each forecast step gives one scalar output. We write $K$ for the support size $K_c$ and combine $K\in\{10,20\}$ windows with horizons $H\in\{1,4\}$, giving four tasks per center.
+
+In millions of operations and thousands of parameters, the tight, medium, and loose budgets are $(1.5,30)$, $(5,100)$, and $(20,500)$, respectively. We include the output layer for each horizon, count each multiply--add as two operations, and exclude bias additions and elementwise activations.
+
+The first $K$ labeled windows supply the support set. The first validation input comprises the 96 records immediately after the last support target. On Bitbrains E, selection and calibration use 1,342--1,351 validation windows. We hold the model fixed over the next 621--627 evaluation windows.
+
+We divide CPU utilization by 100 and scale the other nine metrics logarithmically using source data. The 25 input channels comprise these metrics, two causal CPU features, 12 validity indicators, and a timestamp gap. Imputation uses only past and current records.
+
+We train 66 configurations per horizon on 20 Bitbrains source VMs across multilayer perceptrons (MLPs), temporal convolutional networks (TCNs), and gated recurrent units (GRUs). Group A selects A55 as the reference. Each group B VM uses one budget across all four tasks. Of the challengers, 18 earn at least two wins under either criterion, yielding a bank of 19 models.
+
+The refreshed and directional probes use five blocks of ten updates with step size 0.01 and unit gradient norm clipping. For $H=1$, we fit $k$ and $\alpha$ on group C and use four chronological validation blocks. For $H=4$, we use a directional difference step of 0.01 and verify the three leading candidates.
+
+Both adaptation methods use $T=50$ steps of stochastic gradient descent (SGD) on the support MSE with gradient norm clipping at 1. Standard fine-tuning (FT) uses a learning rate of 0.01. Structure-preserving adaptation uses 0.02. It compares states at steps 0, 10, 25, and 50 with the parameter midpoint of steps 0 and 50. Load averages span 1, 5, 20, and 96 records.
+
+Table~\ref{tab:baselines} summarizes the baselines. Pre-training and fine-tuning (PT-FT) uses TCN A39 selected on group C. We adapt T-NAS \citep{ref31}, H-Meta-NAS \citep{ref30}, Reuse-Aware \citep{refReuseAware}, PAVE \citep{refPAVE}, and LEAD \citep{refLEAD} to time-series regression. Group D determines the Reuse-Aware checkpoint and the evolution time for the neural tangent kernel (NTK) variant of LEAD. PAVE fits its ranking probe to target validation labels. All neural methods share the same input variables. Full-Val fine-tunes every feasible candidate and selects the one with the lowest validation MSE. In the selector ablations and timing study, we apply the same final adaptation to each choice.
+
+Standalone-CPU constructs predictors from the support mean and causal CPU averages, including blended averages and support-fitted ridge corrections. It selects a predictor for each forecast step by validation loss. All methods use the same information cutoffs and resource definitions.
+
+\input{tables/table2_baselines.tex}
+
+We compute MSE and mean absolute error (MAE) over valid windows and horizon steps. Worst-10\% averages the largest 10\% of window MSEs within a task. At each budget, we average these metrics over the four tasks per center and then equally across centers. Empirical conditional value at risk (CVaR-10\%) averages the largest 10\% of task MSEs in the cohort.
+
+NTK-Q ranks candidates by fixed-Jacobian loss on representative validation windows. We normalize each deployment MSE by the mean MSE of NTK-Q with standard fine-tuning across centers for the same cohort, horizon, support size, and budget. Normalized risk averages these ratios within centers and then equally across centers. Unless stated otherwise, 95\% confidence intervals (CIs) use 4,000 paired bootstrap draws of whole centers with fixed normalization denominators.
+
+\FloatBarrier
+\subsection{Overall Comparison}
+\label{subsec:overall}
+
+Figure~\ref{fig:overall} compares all four error metrics for MSA-DTI and the eight baselines on the 120 Bitbrains E tasks at the medium budget. A dagger ($^{\dagger}$) marks methods evaluated on all 120 tasks after restricting selection to feasible candidates. Before filtering, Reuse-Aware met both limits on 97 of the 120 tasks, PAVE on 102, and LEAD on 119.
+
+\experimentfig{fig5_overall_comparison.pdf}
+{Prediction errors on Bitbrains E at the medium budget.}
+{fig:overall}
+
+MSA-DTI meets both deployment limits and achieves the lowest values of all four error metrics in Figure~\ref{fig:overall}. Relative to PT-FT, it reduces aggregate MSE by 22.86\% (95\% CI 15.76\% to 43.33\%) and CVaR-10\% by 17.27\%. Relative to Full-Val followed by standard fine-tuning, the MSE reduction is 15.06\% (95\% CI 7.39\% to 29.49\%). MSA-DTI also reduces MSE by 17.18\% relative to Standalone-CPU ($4.634\times 10^{-3}$).
+
+
+
+MSA-DTI lowers MSE on 118 of 120 tasks against PT-FT and on 115 against Full-Val with standard fine-tuning (Figure~\ref{fig:paired}). MSA-DTI and Full-Val choose the same architecture on all 60 four-step tasks, so their error differences on these tasks reflect adaptation alone.
+
+\experimentfig{fig6_paired_reliability.pdf}
+{Paired task MSE against PT-FT and Full-Val. Points below the diagonal favor MSA-DTI. Eight errors below $1.05\times10^{-8}$ are plotted at this value. Win counts use the original errors.}
+{fig:paired}
+
+\FloatBarrier
+\subsection{Robustness across Support-Set Sizes, Horizons, and Budgets}
+\label{subsec:robustness}
+
+Figure~\ref{fig:robustness} reports reductions in aggregate MSE on Bitbrains E with 95\% confidence intervals clustered by center.
+
+\experimentfig{fig7_robustness_forest.pdf}
+{Robustness across horizons, support sizes, and budgets.}
+{fig:robustness}
+
+Across the four $(H,K)$ settings at the medium budget, MSE reductions relative to PT-FT range from 21.4\% to 26.9\%. Because PT-FT exceeds the tight operation limit, we use Full-Val with standard fine-tuning as the reference across budgets. The corresponding MSE reductions range from 14.3\% to 15.1\%. The lower confidence bounds exceed 10\% and 7\%, respectively.
+
+\FloatBarrier
+\subsection{Deployment Feasibility and Hardware Cost}
+\label{subsec:cost}
+
+Figure~\ref{fig:budget-architecture} shows the feasible bank for $H=1$ and selection frequencies over 120 Bitbrains E tasks per budget. A46 and A47 share a resource profile, as do A54 and A55.
+
+\experimentfig{fig8_budget_feasibility.pdf}
+{Deployment feasibility and model selection frequencies.}
+{fig:budget-architecture}
+
+The tight, medium, and loose budgets admit 10, 17, and 19 candidates, respectively. At the tight budget, either limit alone admits 14 candidates. On the 60 one-step tasks under standard fine-tuning, enforcing only the operation limit leads to 12 parameter violations, while enforcing only the parameter limit leads to eight operation violations. Under both limits, MSA-DTI is compliant in all 360 deployments. As the budget increases from tight to loose, A32's share falls from 36.7\% to 18.3\%, while the share of architectures outside the six most frequent choices rises from 26.7\% to 47.5\%.
+
+Table~\ref{tab:cost} covers 288 paired measurements on 24 additional Bitbrains VMs (four tasks and three budgets each). MSA-DTI and Full-Val share the same data prefix, feasible bank, single CPU thread, and final adaptation procedure, and Table~\ref{tab:cost} reports total-time savings relative to Full-Val. We time Zero-step-Val separately under the same conditions.
+
+\input{tables/table4_feasibility_cost.tex}
+
+MSA-DTI reduces mean instantiation time from 13.269 to 6.962~s, a reduction of 47.53\% (95\% CI 44.44\% to 50.55\%). The savings are 46.27\% for one-step tasks and 48.77\% for four-step tasks. As the bank expands from 10 to 19 feasible candidates, Full-Val spends an additional 5.81~s on selection, compared with 2.07~s for MSA-DTI.
+
+\FloatBarrier
+\subsection{Ablation Study}
+\label{subsec:ablation}
+
+Table~\ref{tab:ablation} varies one stage at a time on Bitbrains E with fixed source weights and feasible sets, where all variants meet both limits. Removing response-guided selection reverts to Zero-step-Val, removing output calibration and channel routing retains backbone state selection, and removing structure-preserving adaptation reverts to standard fine-tuning. Errors refer to the medium budget, and normalized risk covers all 360 deployments.
+
+\input{tables/table5_ablation.tex}
+
+\textit{Effect of selection.} With final adaptation fixed, response-guided selection lowers normalized risk from $0.8413$ (Zero-step-Val) to $0.8218$ on Bitbrains E. Across 720 deployments on Bitbrains E and Azure, MSA-DTI selection achieves a risk of $0.7466$, compared with $0.7526$ for Full-Val. Because verifying three shortlisted candidates recovers all 360 Full-Val choices on four-step tasks, this difference arises solely from one-step tasks.
+
+\textit{Effect of adaptation.} On the same models selected by MSA-DTI across both cohorts, structure-preserving adaptation reduces normalized risk from $0.9350$ under standard fine-tuning to $0.7466$, a drop of 20.15\% (95\% CI 7.27\% to 31.16\%). On Bitbrains E, risk falls by 11.71\%. The largest reduction follows multi-scale output calibration ($0.9253$ to $0.8258$), which adjusts output bias and load scale while preserving the selected backbone features. Optional routing further lowers risk to $0.8218$.
+
+
+
+All five selectors benefit from full adaptation (Figure~\ref{fig:ablation-coupling}(b)). In Figure~\ref{fig:ablation-coupling}(a), adding hidden-channel routing to output calibration reduces the risk of Reuse-Aware from $1.571$ to $0.902$, moving it below Standalone-CPU ($1.048$).
+
+\experimentfig{fig9_ablation_coupling.pdf}
+{Adaptation effects by selector on Bitbrains E.}
+{fig:ablation-coupling}
+
+\FloatBarrier
+\subsection{External Evaluation}
+\label{subsec:external}
+
+We transfer the Bitbrains bank to Azure \citep{refAzure,dataAzure} and the 2024--2025 UFCG OpenStack trace \citep{dataUFCG}. On both platforms, we use only CPU utilization and mask the other nine raw metrics. Multi-core utilization on UFCG reaches 1324\%.
+
+Table~\ref{tab:external} reports medium-budget errors and normalized risk across budgets. The UFCG tail metrics are unscaled. On Azure, PT-FT violates the tight budget on every task, precluding a three-budget risk estimate. The dagger marks Reuse-Aware after feasibility filtering. On UFCG, Table~\ref{tab:external}(b) compares the frozen bank selectors with Standalone-CPU.
+
+\input{tables/table6_external.tex}
+
+MSA-DTI meets both limits on all 120 Azure tasks per budget. At the medium budget, Reuse-Aware, PAVE, and LEAD violate at least one limit on 18, 33, and 8 tasks before filtering. MSA-DTI reduces MSE by 48.3\% relative to PT-FT and 29.7\% relative to Full-Val with standard fine-tuning. Its MSE and CVaR-10\% also fall below those of Standalone-CPU ($1.427\times10^{-3}$ and $12.739\times10^{-3}$).
+
+On UFCG, MSA-DTI meets both limits in all 144 deployments and recovers the Full-Val choice in all 72 four-step deployments. Its normalized risk is close to that of Standalone-CPU ($0.8290$ versus $0.8325$). At the medium budget, it achieves the lowest MSE and both tail errors, while Standalone-CPU achieves the lowest MAE.
+
+Figure~\ref{fig:external-adaptation} compares full adaptation with standard fine-tuning on the same models selected by MSA-DTI. Each point gives the risk reduction over 12 deployments for one subscription or project. Boxes show medians and quartiles, and whiskers span the range.
+
+\experimentfig{fig10_external_adaptation.pdf}
+{Risk reduction from full adaptation on Azure and UFCG.}
+{fig:external-adaptation}
+
+Full adaptation lowers risk for 29 of 30 Azure subscriptions and 11 of 12 UFCG projects. The median reductions are 58.8\% and 42.6\%, respectively.
+
+We compare Zero-step-Val, Ref-Margin, Full-Val, and MSA-DTI selection, plus Reuse-Aware on Azure and NTK-Q on UFCG. With full adaptation, all five beat Standalone-CPU on Azure ($0.671$--$0.706$ versus $0.756$). MSA-DTI also lowers MSE in 264 of 360 deployments.
+
+On UFCG, full adaptation lowers risk from $0.981$--$1.047$ to $0.791$--$0.829$ across these selectors. For MSA-DTI selection, adding routing improves on output calibration alone by 1.5\% (8 project wins, 3 losses, and 1 tie). With full adaptation fixed, Zero-step-Val achieves the lowest risk ($0.7913$ versus $0.8290$ for MSA-DTI). Overall, structure-preserving adaptation consistently lowers risk across the two platforms and works effectively with both response-guided and simpler validation selectors.
+
+\FloatBarrier
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+This paper presented MSA-DTI for selecting and adapting reusable DT models across heterogeneous computing centers under hard limits on inference operations and trainable parameters. Across Bitbrains E, Azure, and UFCG, MSA-DTI met both limits in all 864 deployments and reduced medium-budget aggregate MSE on Bitbrains E by 22.86\% relative to PT-FT. Under identical adaptation, response-guided selection reduced mean instantiation time by 47.53\% compared with exhaustive fine-tuning on 24 additional Bitbrains VMs and matched Full-Val on all evaluated higher-dimensional tasks across the three platforms. On the same selected models across Bitbrains E and Azure, structure-preserving adaptation lowered normalized risk by 20.15\% relative to standard fine-tuning without increasing parameter or estimated operation counts. Multi-scale output calibration, folded into the original output layer, contributed the largest reduction in the ablation study. On UFCG, this adaptation consistently reduced risk across all five evaluated selectors and lowered risk for 11 of 12 projects under MSA-DTI selection. Together, these results support efficient, compliant few-shot DT instantiation from reusable models across heterogeneous computing centers.
+
+\section*{CRediT authorship contribution statement}
+Jianyong Wang: Conceptualization, Methodology, Software, Investigation,
+Formal analysis, Writing -- original draft, Writing -- review and editing.
+Tie Qiu: Writing -- review and editing, Project administration, Funding acquisition.
+Jie Liu: Writing -- review and editing.
+Fengbiao Zan: Writing -- review and editing.
+Tianyi Xu: Writing -- review and editing, Project administration, Funding acquisition.
+
+\section*{Funding}
+This work was supported by the Major Science and Technology Projects
+in Qinghai Province (grant number 2024-GX-A3).
+
+\section*{Declaration of Competing Interest}
+The authors declare that they have no known competing financial interests
+or personal relationships that could have appeared to influence the work
+reported in this paper.
+
+\section*{Data Availability}
+The \href{https://github.com/w924871681/MSA-DTI/releases/tag/v1.4.0}{MSA-DTI v1.4.0 release} provides the archived manuscript, code, experimental records, verification scripts, and supporting material \citep{dataMSADTI}.
+The original Bitbrains trace is obtained from the Grid Workloads Archive
+\citep{dataBitbrains}. The Azure and UFCG traces are available from the original providers
+\citep{dataAzure,dataUFCG}.
+
+\section*{Acknowledgements}
+The authors acknowledge Bitbrains IT Services Inc.\ and the Grid Workloads
+Archive for the Bitbrains trace \citep{refBitbrains}, Microsoft for the Azure
+Public Dataset V2 \citep{dataAzure}, and the Distributed Systems Laboratory at
+UFCG for making the OpenStack private cloud dataset publicly available
+\citep{dataUFCG}.
+
+\section*{Declaration of Generative AI and AI-Assisted Technologies in the Manuscript Preparation Process}
+During manuscript preparation, the authors used ChatGPT and Codex to improve the clarity and language of the manuscript. The authors reviewed and edited the resulting text and take full responsibility for the published article.
+
+\renewcommand{\bibfont}{\fontsize{8pt}{9pt}\selectfont}
+\begin{thebibliography}{99}
+
+\bibitem[Bitbrains IT Services Inc.(n.d.)]{dataBitbrains}{[dataset]} Bitbrains IT Services Inc., n.d. GWA-T-12 BitBrains, fastStorage trace. Grid Workloads Archive. \url{https://atlarge-research.com/gwa-t-12/} (accessed 5 November 2026).
+
+\bibitem[Bornschein et~al.(2020)]{ref33}Bornschein, J., Visin, F., Osindero, S., 2020. Small data, big decisions: Model selection in the small-data regime. In: \emph{Proc. 37th Int. Conf. Mach. Learn. (ICML)}, vol.~119, pp.~1035--1044. \url{https://proceedings.mlr.press/v119/bornschein20a.html}.
+
+\bibitem[Cortez et~al.(2017)]{refAzure}Cortez, E., Bonde, A., Muzio, A., Russinovich, M., Fontoura, M., Bianchini, R., 2017. Resource Central: Understanding and predicting workloads for improved resource management in large cloud platforms. In: \emph{Proc. 26th Symp. Oper. Syst. Princ. (SOSP)}, pp.~153--167. \url{https://doi.org/10.1145/3132747.3132772}.
+
+\bibitem[Emami Khansari and Sharifian(2025)]{ref27}Emami Khansari, M., Sharifian, S., 2025. A deep reinforcement learning approach towards distributed Function as a Service (FaaS) based edge application orchestration in cloud-edge continuum. \emph{J. Netw. Comput. Appl.} 233, 104042. \url{https://doi.org/10.1016/j.jnca.2024.104042}.
+
+\bibitem[Eustratiadis et~al.(2024)]{ref32}Eustratiadis, P., Dudziak, {\L}., Li, D., Hospedales, T., 2024. Neural fine-tuning search for few-shot learning. In: \emph{Proc. Int. Conf. Learn. Represent. (ICLR)}. \url{https://openreview.net/forum?id=T7YV5UZKBc}.
+
+\bibitem[Gharoun et~al.(2024)]{ref10}Gharoun, H., Momenifar, F., Chen, F., Gandomi, A.H., 2024. Meta-learning approaches for few-shot learning: A survey of recent advances. \emph{ACM Comput. Surv.} 56 (12), 294, 1--41. \url{https://doi.org/10.1145/3659943}.
+
+\bibitem[Giannetti and Essien(2022)]{refGiannetti}Giannetti, C., Essien, A., 2022. Towards scalable and reusable predictive models for cyber twins in manufacturing systems. \emph{J. Intell. Manuf.} 33 (2), 441--455. \url{https://doi.org/10.1007/s10845-021-01804-0}.
+
+\bibitem[Hakiri et~al.(2024)]{ref6}Hakiri, A., Gokhale, A., Ben Yahia, S., Mellouli, N., 2024. A comprehensive survey on digital twin for future networks and emerging Internet of Things industry. \emph{Comput. Netw.} 244, 110350. \url{https://doi.org/10.1016/j.comnet.2024.110350}.
+
+\bibitem[Hortelano et~al.(2023)]{ref28}Hortelano, D., de Miguel, I., Durán Barroso, R.J., Aguado, J.C., Merayo, N., Ruiz, L., Asensio, A., Masip-Bruin, X., Fernández, P., Lorenzo, R.M., Abril, E.J., 2023. A comprehensive survey on reinforcement-learning-based computation offloading techniques in Edge Computing Systems. \emph{J. Netw. Comput. Appl.} 216, 103669. \url{https://doi.org/10.1016/j.jnca.2023.103669}.
+
+\bibitem[Hu et~al.(2024)]{refLEAD}Hu, Z., Li, X., Tang, S., Liu, J., Hu, Y., Duan, L.-Y., 2024. LEAD: Exploring logit space evolution for model selection. In: \emph{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, pp.~28664--28673. \url{https://doi.org/10.1109/CVPR52733.2024.02708}.
+
+
+\bibitem[Khan et~al.(2022)]{ref1}Khan, L.U., Han, Z., Saad, W., Hossain, E., Guizani, M., Hong, C.S., 2022. Digital twin of wireless systems: Overview, taxonomy, challenges, and opportunities. \emph{IEEE Commun. Surv. Tutorials} 24 (4), 2230--2254. \url{https://doi.org/10.1109/COMST.2022.3198273}.
+
+\bibitem[Lacoste et~al.(2014)]{ref34}Lacoste, A., Marchand, M., Laviolette, F., Larochelle, H., 2014. Agnostic Bayesian learning of ensembles. In: \emph{Proc. 31st Int. Conf. Mach. Learn. (ICML)}, vol.~32 (1), pp.~611--619. \url{https://proceedings.mlr.press/v32/lacoste14.html}.
+
+\bibitem[G.~Li et~al.(2024)]{ref15}Li, G., Hoang, D., Bhardwaj, K., Lin, M., Wang, Z., Marculescu, R., 2024. Zero-shot neural architecture search: Challenges, solutions, and opportunities. \emph{IEEE Trans. Pattern Anal. Mach. Intell.} 46 (12), 7618--7635. \url{https://doi.org/10.1109/TPAMI.2024.3395423}.
+
+\bibitem[J.~Li et~al.(2024)]{ref8}Li, J., Guo, S., Liang, W., Wang, J., Chen, Q., Zeng, Y., Ye, B., Jia, X., 2024. Digital twin-enabled service provisioning in edge computing via continual learning. \emph{IEEE Trans. Mob. Comput.} 23 (6), 7335--7350. \url{https://doi.org/10.1109/TMC.2023.3332668}.
+
+\bibitem[Lian et~al.(2020)]{ref31}Lian, D., Zheng, Y., Xu, Y., Lu, Y., Lin, L., Zhao, P., Huang, J., Gao, S., 2020. Towards fast adaptation of neural architectures with meta learning. In: \emph{Proc. Int. Conf. Learn. Represent. (ICLR)}. \url{https://openreview.net/forum?id=r1eowANFvr}.
+
+\bibitem[Liu et~al.(2026)]{refReuseAware}Liu, H.-T., Tan, P., Liu, J.-D., Tan, Z.-H., Zhou, Z.-H., 2026. Integrated learnware identification and reuse via reusability-aware metric learning. In: \emph{Proc. ACM SIGKDD Conf. Knowl. Discov. Data Min. (KDD)}, pp.~3187--3197. \url{https://doi.org/10.1145/3770855.3818210}.
+
+\bibitem[Marques et~al.(2026)]{dataUFCG}{[dataset]} Marques, P., Mendes, M., Pereira, T.E., Farias, G., 2026. Dataset on resource allocation and usage for a private cloud [version 2]. Mendeley Data. \url{https://doi.org/10.17632/trvb5k4x5m.2}.
+
+
+\bibitem[Microsoft(2019)]{dataAzure}{[dataset]} Microsoft, 2019. Azure Public Dataset V2 [version 2]. Microsoft Azure Traces. \url{https://github.com/Azure/AzurePublicDataset/blob/master/AzurePublicDatasetV2.md} (accessed 5 November 2026).
+
+\bibitem[Mihai et~al.(2022)]{ref2}Mihai, S., Yaqoob, M., Hung, D.V., Davis, W., Towakel, P., Raza, M., Karamanoglu, M., Barn, B., Shetve, D., Prasad, R.V., Venkataraman, H., Trestian, R., Nguyen, H.X., 2022. Digital twins: A survey on enabling technologies, challenges, trends and future prospects. \emph{IEEE Commun. Surv. Tutorials} 24 (4), 2255--2291. \url{https://doi.org/10.1109/COMST.2022.3208773}.
+
+\bibitem[MSA-DTI(2026)]{dataMSADTI}{[dataset]} MSA-DTI, 2026. MSA-DTI manuscript and reproduction materials (v1.4.0). GitHub. \url{https://github.com/w924871681/MSA-DTI/releases/tag/v1.4.0} (accessed 16 December 2026).
+
+
+
+\bibitem[Qin et~al.(2024)]{ref5}Qin, B., Pan, H., Dai, Y., Si, X., Huang, X., Yuen, C., Zhang, Y., 2024. Machine and deep learning for digital twin networks: A survey. \emph{IEEE Internet Things J.} 11 (21), 34694--34716. \url{https://doi.org/10.1109/JIOT.2024.3416733}.
+
+\bibitem[Sartaj et~al.(2025)]{ref11}Sartaj, H., Ali, S., Gj{\o}by, J.M., 2025. MeDeT: Medical device digital twins creation with few-shot meta-learning. \emph{ACM Trans. Softw. Eng. Methodol.} 34 (6), 158, 1--36. \url{https://doi.org/10.1145/3708534}.
+
+\bibitem[Shen et~al.(2015)]{refBitbrains}Shen, S., van Beek, V., Iosup, A., 2015. Statistical characterization of business-critical workloads hosted in cloud datacenters. In: \emph{Proc. 15th IEEE/ACM Int. Symp. Cluster, Cloud and Grid Computing (CCGrid)}, pp.~465--474. \url{https://doi.org/10.1109/CCGrid.2015.60}.
+
+\bibitem[Shi et~al.(2026)]{refPAVE}Shi, H.-Y., Tan, Z.-H., Zhao, Z.-C., Yu, Y., Zhou, Z.-H., 2026. A study on PAVE specification for learnware. In: \emph{Proc. Int. Conf. Learn. Represent. (ICLR)}. \url{https://openreview.net/forum?id=JkKkquv5lw}.
+
+\bibitem[Son et~al.(2025)]{ref24}Son, J., Lee, S., Kim, G., 2025. When meta-learning meets online and continual learning: A survey. \emph{IEEE Trans. Pattern Anal. Mach. Intell.} 47 (1), 413--432. \url{https://doi.org/10.1109/TPAMI.2024.3463709}.
+
+\bibitem[Tan et~al.(2019)]{ref12}Tan, M., Chen, B., Pang, R., Vasudevan, V., Sandler, M., Howard, A., Le, Q.V., 2019. MnasNet: Platform-aware neural architecture search for mobile. In: \emph{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, pp.~2815--2823. \url{https://doi.org/10.1109/CVPR.2019.00293}.
+
+\bibitem[Tao et~al.(2019)]{ref4}Tao, F., Zhang, H., Liu, A., Nee, A.Y.C., 2019. Digital twin in industry: State-of-the-art. \emph{IEEE Trans. Ind. Informatics} 15 (4), 2405--2415. \url{https://doi.org/10.1109/TII.2018.2873186}.
+
+\bibitem[Vettoruzzo et~al.(2024)]{ref9}Vettoruzzo, A., Bouguelia, M.-R., Vanschoren, J., R{\"o}gnvaldsson, T., Santosh, K.C., 2024. Advances and challenges in meta-learning: A technical review. \emph{IEEE Trans. Pattern Anal. Mach. Intell.} 46 (7), 4763--4779. \url{https://doi.org/10.1109/TPAMI.2024.3357847}.
+
+
+\bibitem[Wang et~al.(2023)]{ref23}Wang, W., Duan, L., Wang, Y., Fan, J., Zhang, Z., 2023. MMT: Cross domain few-shot learning via meta-memory transfer. \emph{IEEE Trans. Pattern Anal. Mach. Intell.} 45 (12), 15018--15035. \url{https://doi.org/10.1109/TPAMI.2023.3306352}.
+
+\bibitem[Wu et~al.(2019)]{ref13}Wu, B., Dai, X., Zhang, P., Wang, Y., Sun, F., Wu, Y., Tian, Y., Vajda, P., Jia, Y., Keutzer, K., 2019. FBNet: Hardware-aware efficient ConvNet design via differentiable neural architecture search. In: \emph{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, pp.~10726--10734. \url{https://doi.org/10.1109/CVPR.2019.01099}.
+
+\bibitem[J.~Wu et~al.(2024)]{ref22}Wu, J., Liu, X., Yin, X., Zhang, T., Zhang, Y., 2024. Task-adaptive prompted transformer for cross-domain few-shot learning. In: \emph{Proc. AAAI Conf. Artif. Intell.}, vol.~38 (6), pp.~6012--6020. \url{https://doi.org/10.1609/aaai.v38i6.28416}.
+
+\bibitem[M.-T.~Wu et~al.(2024)]{ref16}Wu, M.-T., Lin, H.-I., Tsai, C.-W., 2024. A training-free neural architecture search algorithm based on search economics. \emph{IEEE Trans. Evol. Comput.} 28 (2), 445--459. \url{https://doi.org/10.1109/TEVC.2023.3264533}.
+
+\bibitem[Wu et~al.(2021)]{ref7}Wu, Y., Zhang, K., Zhang, Y., 2021. Digital twin networks: A survey. \emph{IEEE Internet Things J.} 8 (18), 13789--13804. \url{https://doi.org/10.1109/JIOT.2021.3079510}.
+
+\bibitem[Xu et~al.(2023)]{ref3}Xu, H., Wu, J., Pan, Q., Guan, X., Guizani, M., 2023. A survey on digital twin for Industrial Internet of Things: Applications, technologies and tools. \emph{IEEE Commun. Surv. Tutorials} 25 (4), 2569--2598. \url{https://doi.org/10.1109/COMST.2023.3297395}.
+
+\bibitem[You et~al.(2021)]{refLogME}You, K., Liu, Y., Wang, J., Long, M., 2021. LogME: Practical assessment of pre-trained models for transfer learning. In: \emph{Proc. 38th Int. Conf. Mach. Learn. (ICML)}, vol.~139, pp.~12133--12143. \url{https://proceedings.mlr.press/v139/you21b.html}.
+
+\bibitem[You et~al.(2022)]{refBTuning}You, K., Liu, Y., Zhang, Z., Wang, J., Jordan, M.I., Long, M., 2022. Ranking and tuning pre-trained models: A new paradigm for exploiting model hubs. \emph{J. Mach. Learn. Res.} 23 (209), 1--47. \url{https://www.jmlr.org/papers/v23/21-1251.html}.
+
+\bibitem[Zhao et~al.(2021)]{ref14}Zhao, Y., Wang, L., Tian, Y., Fonseca, R., Guo, T., 2021. Few-shot neural architecture search. In: \emph{Proc. 38th Int. Conf. Mach. Learn. (ICML)}, vol.~139, pp.~12707--12718. \url{https://proceedings.mlr.press/v139/zhao21d.html}.
+
+\bibitem[Zhao et~al.(2022)]{ref30}Zhao, Y., Gao, X., Shumailov, I., Fusi, N., Mullins, R., 2022. Rapid model architecture adaption for meta-learning. In: \emph{Adv. Neural Inf. Process. Syst.}, vol.~35, pp.~18721--18732. \url{https://doi.org/10.52202/068431-1360}.
+
+\bibitem[Zhao et~al.(2023)]{ref21}Zhao, Y., Zhang, T., Li, J., Tian, Y., 2023. Dual adaptive representation alignment for cross-domain few-shot learning. \emph{IEEE Trans. Pattern Anal. Mach. Intell.} 45 (10), 11720--11732. \url{https://doi.org/10.1109/TPAMI.2023.3272697}.
+
+\bibitem[Zhao et~al.(2024)]{ref26}Zhao, Y., Wang, L., Guo, T., 2024. Multi-objective neural architecture search by learning search space partitions. \emph{J. Mach. Learn. Res.} 25 (177), 1--41. \url{https://www.jmlr.org/papers/v25/23-1013.html}.
+
+\bibitem[Zhou and Tan(2024)]{refLearnware}Zhou, Z.-H., Tan, Z.-H., 2024. Learnware: small models do big. \emph{Sci. China Inf. Sci.} 67 (1), 112102. \url{https://doi.org/10.1007/s11432-023-3823-6}.
+
+\bibitem[Zintgraf et~al.(2019)]{ref20}Zintgraf, L.M., Shiarlis, K., Kurin, V., Hofmann, K., Whiteson, S., 2019. Fast context adaptation via meta-learning. In: \emph{Proc. 36th Int. Conf. Mach. Learn. (ICML)}, vol.~97, pp.~7693--7702. \url{https://proceedings.mlr.press/v97/zintgraf19a.html}.
+
+\bibitem[Zuo et~al.(2025)]{ref25}Zuo, Z., Huang, Y., Li, Z., Jiang, Y., Liu, C., 2025. Mixed contrastive transfer learning for few-shot workload prediction in the cloud. \emph{Computing} 107 (1), 5. \url{https://doi.org/10.1007/s00607-024-01366-y}.
+
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,30 @@
+[
+  {
+    "source": "original_vm_sources\\r06_20261115\\src\\supernet.py",
+    "source_sha256": "bab6fc5c136ad18412a9c53c4e181dc125fbc84d21bea0e34b39e72a09800b87",
+    "adapter": "nas_supernet.py",
+    "changed": "imports only",
+    "objects": 2
+  },
+  {
+    "source": "original_vm_sources\\r06_20261115\\src\\train.py",
+    "source_sha256": "983ecf737ad6e5184708dd7ac2916f2ff6eb559a42aa80a3b138f08182c654c9",
+    "adapter": "nas_train.py",
+    "changed": "imports only",
+    "objects": 3
+  },
+  {
+    "source": "original_vm_sources\\r06_20261115\\src\\selection.py",
+    "source_sha256": "6fd1d8d79404eab41b50053a747417bce4bf40601f2c26eaaec104a352b14aa9",
+    "adapter": "nas_select.py",
+    "changed": "imports only",
+    "objects": 6
+  },
+  {
+    "source": "original_vm_sources\\r06_20261115\\src\\ntk_exact.py",
+    "source_sha256": "b14468c388100f4b775a77719a747da435fbf884649fcfe80ce66b66e04cb46a",
+    "adapter": "ntk_exact.py",
+    "changed": "imports only",
+    "objects": 1
+  }
+]

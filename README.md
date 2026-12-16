@@ -1,42 +1,57 @@
-# MSA-DTI v1.3.9
+# MSA-DTI v1.4.0
 
 Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation
 
-[Article](manuscript/latex/main.pdf) · [Supplement](manuscript/latex/supplementary.pdf) · [LaTeX sources](manuscript/latex/) · [Release](https://github.com/w924871681/MSA-DTI/releases/tag/v1.3.9)
+[Article, 16 pages](manuscript/latex/main.pdf) · [Supplement, 12 pages](manuscript/latex/supplementary.pdf) · [LaTeX](manuscript/latex/) · [Release](https://github.com/w924871681/MSA-DTI/releases/tag/v1.4.0)
+
+MSA-DTI selects models from a fixed bank under limits on inference operations and trainable parameters. It adapts a selected model within its original architecture. CPU utilization forecasting on Bitbrains, Azure and UFCG tests the framework.
 
 ## Downloads
 
-- [MSA-DTI_LaTeX_and_PDF_v1.3.9.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_LaTeX_and_PDF_v1.3.9.zip)
-- [MSA-DTI_main_v1.3.9.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_main_v1.3.9.pdf)
-- [MSA-DTI_Reproduction_v1.3.9.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_Reproduction_v1.3.9.zip)
-- [MSA-DTI_S5_paired_replay_v1.3.9.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_S5_paired_replay_v1.3.9.zip)
-- [MSA-DTI_supplementary_v1.3.9.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_supplementary_v1.3.9.pdf)
-- [MSA-DTI_v1.3.9_SHA256SUMS.txt](https://github.com/w924871681/MSA-DTI/releases/download/v1.3.9/MSA-DTI_v1.3.9_SHA256SUMS.txt)
+- [MSA-DTI_Reproduction_v1.4.0.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_Reproduction_v1.4.0.zip)
+- [MSA-DTI_S5_paired_replay_v1.4.0.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_S5_paired_replay_v1.4.0.zip)
+- [MSA-DTI_v1.4.0_CN_submission_LaTeX.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_v1.4.0_CN_submission_LaTeX.zip)
+- [MSA-DTI_main_v1.4.0.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_main_v1.4.0.pdf)
+- [MSA-DTI_supplementary_v1.4.0.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_supplementary_v1.4.0.pdf)
+- [MSA-DTI_v1.4.0_SHA256SUMS.txt](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_v1.4.0_SHA256SUMS.txt)
 
-The reproduction ZIP contains both papers, the LaTeX sources, the adopted study records, model code, verification scripts and the paired comparison in Section S5. The smaller LaTeX ZIP includes the editable [Figure 2](manuscript/Figure2/fig2.svg). The standalone S5 ZIP contains the same three files as `paired_replay/` in the reproduction package.
+The submission ZIP contains only LaTeX sources, template files, tables and figures. The reproduction ZIP contains both PDFs, code, source files, the adopted records, verification scripts and the paired replay. The S5 ZIP contains the same paired replay in a smaller download. Verify downloads with the SHA-256 manifest.
 
-## Verify and replay
+## Reproduction
 
-Check the files you downloaded against the SHA-256 manifest. Use `Get-FileHash -Algorithm SHA256` on Windows or `sha256sum` on Linux. Extract the reproduction ZIP to a short path or use [versions/v1.3.9](versions/v1.3.9/). Run all commands below from that directory. Use Python 3.13.5 for the article replay and pdfLaTeX for the last step.
+Extract the reproduction ZIP into a short path or use [versions/v1.4.0](versions/v1.4.0/). Run these commands there, with assertions enabled. Use Python 3.13.5 for the article replay. The last command requires pdfLaTeX.
 
-```sh
+~~~sh
 python -B audit.py check
 python -m pip install -r requirements-replay.txt
 python -B audit.py replay
 python -B audit.py papers
-```
+~~~
 
-The replay uses frozen decisions, errors and measured times. It regenerates tables and figures in local build directories. The papers in `build/papers/` use those regenerated inputs. The supplied PDFs use the approved figure files.
+The replay rebuilds statistics from recorded decisions, errors and times. Regenerated figures and tables are used only for the local build. The archived PDFs use the approved artwork. For the Section S5 comparison run the following command in the same directory or from the extracted S5 ZIP. The separate replay environment uses Python 3.12 with NumPy 2.2.6.
 
-For the paired comparison, use a separate Python 3.12 environment with NumPy 2.2.6. This step recomputes risks and paired confidence intervals for 720 deployments.
-
-```sh
-python -m pip install numpy==2.2.6
+~~~sh
 python -B paired_replay/replay.py
-```
+~~~
 
-Follow the [reproduction guide](versions/v1.3.9/README.md) for the CPU method checks, target fitting and optional Linux CUDA retraining. The [experiment index](versions/v1.3.9/EXPERIMENTS.md) maps the paper to its inputs. The [verification report](versions/v1.3.9/VERIFICATION.md) records observed CPU differences. Fresh evaluation of Bitbrains requires the [provider archive](DATA_AVAILABILITY.md).
+The [reproduction guide](versions/v1.4.0/README.md) covers the CPU environment and method checks. The [readout protocol](versions/v1.4.0/MENU.md) describes the 2,537 configurations per output, three test fixtures and [504 paired fits](versions/v1.4.0/verification/compact/comparison.json). The [experiment index](versions/v1.4.0/EXPERIMENTS.md) links tables and figures to their records. See [verification scope](versions/v1.4.0/VERIFICATION.md) for the separate CPU evaluation. Fresh Bitbrains evaluation requires the [provider archive](DATA_AVAILABILITY.md).
 
-## Earlier releases
+The current implementation and inputs are under [versions/v1.4.0](versions/v1.4.0/). Other research directories and earlier releases preserve historical work.
 
-Older version directories, root-level research files and audit logs preserve published evidence. The current workflow is self-contained in `versions/v1.3.9/`. Use the [release history](https://github.com/w924871681/MSA-DTI/releases) for earlier snapshots.
+## Supplementary tables in v1.4.0
+
+| Table | Subject |
+|---|---|
+| Table S1 | Task windows and decision times |
+| Table S2 | Retained source checkpoints and screening wins |
+| Table S3 | One-step historical calibration settings |
+| Table S4 | Bitbrains E across three budgets |
+| Table S5 | Azure across three budgets |
+| Table S6 | Selection and adaptation on Bitbrains E and Azure |
+| Table S7 | Azure ablation |
+| Table S8 | Historical pool size |
+| Table S9 | Individual deployment limits |
+| Table S10 | Routing fidelity and channel selection controls |
+| Table S11 | Selection and adaptation on UFCG |
+
+Section S5 compares the two selection paths. Its paired replay covers 720 deployments. The reduced enumeration check in Section S3 covers 504 distinct fits across 864 deployments. Section S7 describes the original measurements reported in Table 3 of the article.

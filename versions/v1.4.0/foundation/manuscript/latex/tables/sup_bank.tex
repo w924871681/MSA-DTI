@@ -1,0 +1,27 @@
+\begin{center}\begin{minipage}{\linewidth}\centering
+\captionof{table}{Retained source checkpoints and group-B evidence.}\label{tab:sup_bank}
+\supptablefont\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{llrrrr}
+\toprule
+ID & Architecture & Check wins & Val. wins & \shortstack[r]{Parameters\\$H=1/4$} & \shortstack[r]{Est. operations ($10^6$)\\per forecast ($H=1/4$)}\\\midrule
+A0 & MLP\_L2\_H32\_D0.0 & 8 & 6 & 77,921 / 78,020 & 0.156 / 0.156\\
+A6 & MLP\_L3\_H32\_D0.0 & 8 & 10 & 78,977 / 79,076 & 0.158 / 0.158\\
+A8 & MLP\_L3\_H64\_D0.0 & 2 & 2 & 162,049 / 162,244 & 0.324 / 0.324\\
+A13 & MLP\_L4\_H32\_D0.1 & 2 & 0 & 80,033 / 80,132 & 0.160 / 0.160\\
+A27 & TCN\_B2\_C32\_K3\_Dil2 & 2 & 0 & 12,609 / 12,708 & 2.384 / 2.384\\
+A31 & TCN\_B3\_C8\_K3\_Dil2 & 0 & 2 & 1,825 / 1,852 & 0.338 / 0.338\\
+A32 & TCN\_B3\_C8\_K5\_Dil1 & 17 & 15 & 2,865 / 2,892 & 0.538 / 0.538\\
+A35 & TCN\_B3\_C16\_K3\_Dil2 & 8 & 8 & 5,569 / 5,620 & 1.045 / 1.045\\
+A40 & TCN\_B3\_C32\_K5\_Dil1 & 6 & 6 & 30,657 / 30,756 & 5.837 / 5.837\\
+A45 & TCN\_B4\_C8\_K5\_Dil2 & 6 & 1 & 3,521 / 3,548 & 0.660 / 0.661\\
+A46 & TCN\_B4\_C16\_K3\_Dil1 & 2 & 3 & 7,137 / 7,188 & 1.339 / 1.340\\
+A47 & TCN\_B4\_C16\_K3\_Dil2 & 2 & 4 & 7,137 / 7,188 & 1.339 / 1.340\\
+A50 & TCN\_B4\_C32\_K3\_Dil1 & 0 & 2 & 25,025 / 25,124 & 4.743 / 4.743\\
+A54 & GRU\_L1\_H16\_D0.0 & 2 & 4 & 2,081 / 2,132 & 0.378 / 0.378\\
+A55 & GRU\_L1\_H16\_D0.1 & 0 & 0 & 2,081 / 2,132 & 0.378 / 0.378\\
+A57 & GRU\_L1\_H32\_D0.1 & 0 & 2 & 5,697 / 5,796 & 1.051 / 1.051\\
+A58 & GRU\_L1\_H64\_D0.0 & 2 & 0 & 17,537 / 17,732 & 3.281 / 3.281\\
+A61 & GRU\_L2\_H16\_D0.1 & 1 & 2 & 3,713 / 3,764 & 0.673 / 0.673\\
+A63 & GRU\_L2\_H32\_D0.1 & 2 & 2 & 12,033 / 12,132 & 2.230 / 2.231\\
+\bottomrule\end{tabular}
+\end{minipage}\end{center}

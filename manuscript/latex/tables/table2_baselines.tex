@@ -16,7 +16,7 @@ PAVE & Proxy model valuation & No (also filtered) & Rank by cosine similarity of
 LEAD (Full-NTK) & Transferability estimation & No (also filtered) & Rank estimated responses using the NTK of the backbone and added head \\
 Zero-step-Val & Pre-adaptation validation & Yes & Rank feasible candidates on 256 (all on UFCG) validation windows before fine-tuning \\
 NTK-Q & Linearized query ranking & Yes & Rank feasible candidates by fixed-Jacobian loss on representative validation windows \\
-Ref-Margin & Reference-margin selection & Yes & Keep A57 unless best feasible candidate cuts post-FT validation MSE by $\ge 20\%$ \\
+Ref-Margin & Reference-margin selection & Yes & Keep fixed GRU reference A57 unless best feasible candidate cuts post-FT validation MSE by $\ge 20\%$ \\
 Full-Val & Post-adaptation validation & Yes & Fine-tune all feasible candidates and pick lowest validation MSE \\
 \textbf{MSA-DTI (Ours)} & Selection and adaptation & Yes & Response-guided selection and structure-preserving adaptation \\
 \bottomrule
