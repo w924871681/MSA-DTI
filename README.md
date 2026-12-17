@@ -8,12 +8,14 @@ MSA-DTI selects models from a fixed bank under limits on inference operations an
 
 ## Downloads
 
-- [MSA-DTI_Reproduction_v1.4.0.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_Reproduction_v1.4.0.zip)
-- [MSA-DTI_S5_paired_replay_v1.4.0.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_S5_paired_replay_v1.4.0.zip)
-- [MSA-DTI_v1.4.0_CN_submission_LaTeX.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_v1.4.0_CN_submission_LaTeX.zip)
-- [MSA-DTI_main_v1.4.0.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_main_v1.4.0.pdf)
-- [MSA-DTI_supplementary_v1.4.0.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_supplementary_v1.4.0.pdf)
-- [MSA-DTI_v1.4.0_SHA256SUMS.txt](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.0/MSA-DTI_v1.4.0_SHA256SUMS.txt)
+The final v1.4.0 manuscript files below supersede the original PDFs and source archive attached to the immutable GitHub release. The release notes link to a fixed commit for these downloads. The model code, experimental records and verification scripts are unchanged.
+
+- [main.pdf](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/latex/main.pdf)
+- [supplementary.pdf](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/latex/supplementary.pdf)
+- [MSA-DTI_v1.4.0_CN_submission_LaTeX.zip](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/MSA-DTI_v1.4.0_CN_submission_LaTeX.zip)
+- [MSA-DTI_Reproduction_v1.4.0.zip](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/MSA-DTI_Reproduction_v1.4.0.zip)
+- [MSA-DTI_S5_paired_replay_v1.4.0.zip](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/MSA-DTI_S5_paired_replay_v1.4.0.zip)
+- [MSA-DTI_v1.4.0_SHA256SUMS.txt](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/MSA-DTI_v1.4.0_SHA256SUMS.txt)
 
 The submission ZIP contains only LaTeX sources, template files, tables and figures. The reproduction ZIP contains both PDFs, code, source files, the adopted records, verification scripts and the paired replay. The S5 ZIP contains the same paired replay in a smaller download. Verify downloads with the SHA-256 manifest.
 
