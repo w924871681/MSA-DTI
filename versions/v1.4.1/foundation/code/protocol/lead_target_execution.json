@@ -1,0 +1,176 @@
+{
+  "source_manifest": "evidence/results/baselines/BASELINE_DEPLOYMENT_REPLAY_3600.csv",
+  "source_manifest_sha256": "08aec6ff5d8c37092430452d891041551c15e7955d3237e70e84d04f3fe47298",
+  "rule": "R06 old_state() reused already fitted states from R01/R02/R04/R05; missing states were newly fitted by R06 adapt(), with deterministic default cuDNN and no extra reseed after seeded build. This file records execution provenance only; it contains no predictions or performance metrics.",
+  "fresh_r06_states": [
+    {
+      "stage": "E",
+      "slug": "vm281_H1_K10",
+      "arch": 58,
+      "original_state_path": "original/r06_20261115/outputs/adapted/E/vm281_H1_K10/A58.pt",
+      "original_state_sha256": "b7ccb54bb7de93b409226efddc5bfe97fb741cf95a764bcd88168b584defe621"
+    },
+    {
+      "stage": "E",
+      "slug": "vm943_H1_K10",
+      "arch": 58,
+      "original_state_path": "original/r06_20261115/outputs/adapted/E/vm943_H1_K10/A58.pt",
+      "original_state_sha256": "4346e7461824439345e8510355fa4175b9da0089aeb56457606eb7ee7270dd8c"
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H1_K10",
+      "arch": 54,
+      "original_state_path": "original/r06_20261115/outputs/adapted/E/vm250_H1_K10/A54.pt",
+      "original_state_sha256": "6175773a644a252e743054c1d767ceb4dd15738c0d8f331ac3efb5ae788fb536"
+    },
+    {
+      "stage": "E",
+      "slug": "vm250_H1_K10",
+      "arch": 58,
+      "original_state_path": "original/r06_20261115/outputs/adapted/E/vm250_H1_K10/A58.pt",
+      "original_state_sha256": "b13583f505beb6f2e45e3818b2fee94f7af83ab3d7e79f8605c1a57d949ffa6d"
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H1_K10",
+      "arch": 61,
+      "original_state_path": "original/r06_20261115/outputs/adapted/E/vm587_H1_K10/A61.pt",
+      "original_state_sha256": "9ef15de92463f93e8a75d0675e32fe24dfe17b09dd876fcd870bc0e86628c576"
+    },
+    {
+      "stage": "E",
+      "slug": "vm587_H1_K10",
+      "arch": 58,
+      "original_state_path": "original/r06_20261115/outputs/adapted/E/vm587_H1_K10/A58.pt",
+      "original_state_sha256": "c0f3cfeb7f74078b6e7d2694ac5f17fd47a6e44ea34d1a2b4eff9a018aebb29e"
+    },
+    {
+      "stage": "E",
+      "slug": "vm657_H1_K10",
+      "arch": 35,
+      "original_state_path": "original/r06_20261115/outputs/adapted/E/vm657_H1_K10/A35.pt",
+      "original_state_sha256": "3a8b3a07af974417239023ada0a2580987acd4110791d513c4f13175ddb64004"
+    },
+    {
+      "stage": "E",
+      "slug": "vm171_H1_K10",
+      "arch": 27,
+      "original_state_path": "original/r06_20261115/outputs/adapted/E/vm171_H1_K10/A27.pt",
+      "original_state_sha256": "95614e09bff551345f9e9f24d2ead2b64681f002f814299632009e4fa5af5d46"
+    },
+    {
+      "stage": "E",
+      "slug": "vm1036_H1_K10",
+      "arch": 55,
+      "original_state_path": "original/r06_20261115/outputs/adapted/E/vm1036_H1_K10/A55.pt",
+      "original_state_sha256": "dc144c0d01083f04992678817bec79f1034b09f1b71d68a1c68d0ce4968ef193"
+    },
+    {
+      "stage": "azure",
+      "slug": "56e5b0cc6e6d4892_H1_K10",
+      "arch": 40,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/56e5b0cc6e6d4892_H1_K10/A40.pt",
+      "original_state_sha256": "4ca2057f259a8d19cd5b3c38a947715bd5b9cac5a812db224daa1346070ffddc"
+    },
+    {
+      "stage": "azure",
+      "slug": "7cc007517668f3ab_H1_K10",
+      "arch": 31,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/7cc007517668f3ab_H1_K10/A31.pt",
+      "original_state_sha256": "514c6e0d3658bb8b58af95288ae4078b0bd8b6d71b1a2ea995ce2cbedc025cb4"
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H1_K10",
+      "arch": 35,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/7ce2318a576f7a61_H1_K10/A35.pt",
+      "original_state_sha256": "a61c0ba1d1b040a08eef241a225af57aa9a77322f25cf23760bbcab4435b8fa7"
+    },
+    {
+      "stage": "azure",
+      "slug": "7ce2318a576f7a61_H1_K10",
+      "arch": 8,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/7ce2318a576f7a61_H1_K10/A8.pt",
+      "original_state_sha256": "3a072565447310bc17c42e801c9c08a7ae7ef97ec6d530f6e34fc7715b7354a5"
+    },
+    {
+      "stage": "azure",
+      "slug": "916ed1a22aed8c17_H1_K10",
+      "arch": 27,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/916ed1a22aed8c17_H1_K10/A27.pt",
+      "original_state_sha256": "8005dee2d0f178badb5a0ea80e761f3c78f1bb23af8a9d19fd35e760881db0f9"
+    },
+    {
+      "stage": "azure",
+      "slug": "0a49b5c19f8a734e_H1_K10",
+      "arch": 31,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/0a49b5c19f8a734e_H1_K10/A31.pt",
+      "original_state_sha256": "c0256f7b9e51b474a3b9cfbbf51f39536635e08592edd3ee882a64e7b75354f9"
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H1_K10",
+      "arch": 27,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/d1ac8cd76cad5309_H1_K10/A27.pt",
+      "original_state_sha256": "e2c39dccb65d69198be935cd47085ab0e5819ca54c9e919dd3aea04d06c126b6"
+    },
+    {
+      "stage": "azure",
+      "slug": "d1ac8cd76cad5309_H1_K10",
+      "arch": 40,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/d1ac8cd76cad5309_H1_K10/A40.pt",
+      "original_state_sha256": "48a58ecf781ffd09481113ac4d939437dd85067125b57e843d02ab8f899463b0"
+    },
+    {
+      "stage": "azure",
+      "slug": "3902516fdfa93544_H1_K10",
+      "arch": 40,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/3902516fdfa93544_H1_K10/A40.pt",
+      "original_state_sha256": "dff43d897dd2146ac96a8fd69d2134fa687b43c1a013e00d38477e4820596950"
+    },
+    {
+      "stage": "azure",
+      "slug": "61dd828ba44c7b0d_H1_K10",
+      "arch": 27,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/61dd828ba44c7b0d_H1_K10/A27.pt",
+      "original_state_sha256": "9907abce6e95fd24204a31107ad819394e8e4bd474f23af7b4bd8ed0d93621fa"
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H1_K10",
+      "arch": 54,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/b895068e931e4032_H1_K10/A54.pt",
+      "original_state_sha256": "4b1b7a7ba422b805e86fa50d5408619f7f9cd5271cce31f093ba7775d3dcebc9"
+    },
+    {
+      "stage": "azure",
+      "slug": "b895068e931e4032_H1_K10",
+      "arch": 40,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/b895068e931e4032_H1_K10/A40.pt",
+      "original_state_sha256": "dbac73bb560ea44fe55e290ef21808b9ba2a22089674176e6dd20a60dd7ce29a"
+    },
+    {
+      "stage": "azure",
+      "slug": "fdd01403048cbfc7_H1_K20",
+      "arch": 31,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/fdd01403048cbfc7_H1_K20/A31.pt",
+      "original_state_sha256": "039f9293855f41323083d18297386e5f621e9440de3e637243767e49b4de722f"
+    },
+    {
+      "stage": "azure",
+      "slug": "30411d3a8ed97123_H1_K20",
+      "arch": 45,
+      "original_state_path": "original/r06_20261115/outputs/adapted/azure/30411d3a8ed97123_H1_K20/A45.pt",
+      "original_state_sha256": "70052c9389524e07951a12eb9a0c8ed06206efa21ea2c5e863bc78819d51929d"
+    },
+    {
+      "stage": "E",
+      "slug": "vm514_H4_K20",
+      "arch": 31,
+      "original_state_path": "original/r06_20261115/outputs/adapted/E/vm514_H4_K20/A31.pt",
+      "original_state_sha256": "d6e838539d14afca2f265827bc6b321d513a8eb6d28fc7f68bf74edb27ebf3d6"
+    }
+  ],
+  "historical_weights_loaded_by_training": false
+}

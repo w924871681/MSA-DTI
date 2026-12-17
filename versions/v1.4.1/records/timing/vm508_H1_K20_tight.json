@@ -1,0 +1,39 @@
+{
+  "slug": "vm508_H1_K20",
+  "H": 1,
+  "K": 20,
+  "budget": "tight",
+  "worker": 0,
+  "prefix": "c5ecb94d73320125ec6a2e8b6368011d7b5d2ec466e430c39ab8e64d6696ac8e",
+  "result": {
+    "full": {
+      "arch": 32,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47
+      ],
+      "select": 8.864621981978416,
+      "adapt": 0.7842468544840813,
+      "total": 9.648868836462498,
+      "identity": "a3fcb561dd96ca2b1100502685abbf4ac2e161c860885682f3d36d7fc88abfde"
+    },
+    "proposed": {
+      "arch": 32,
+      "ids": [
+        32
+      ],
+      "select": 2.8887950778007507,
+      "adapt": 0.8006463944911957,
+      "total": 3.6894414722919464,
+      "identity": "a3fcb561dd96ca2b1100502685abbf4ac2e161c860885682f3d36d7fc88abfde"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "tasks": 288,
+  "deployments": 864,
+  "stages": {
+    "E": {
+      "risk": 0.8217500531360132,
+      "medium_mse": 0.003838169562525609,
+      "medium_mae": 0.015323797065863605,
+      "medium_worst10": 0.02535871160972754,
+      "medium_cvar10": 0.03200469590267257,
+      "published_risk": 0.8217659720714469,
+      "published_medium_mse": 0.0038382822705835032,
+      "published_medium_mae": 0.01533383920417294,
+      "published_medium_worst10": 0.02533731587275033,
+      "published_medium_cvar10": 0.03200586027928494
+    },
+    "azure": {
+      "risk": 0.6713168862458511,
+      "medium_mse": 0.0012612699003067723,
+      "medium_mae": 0.011031508727250533,
+      "medium_worst10": 0.006370595100112734,
+      "medium_cvar10": 0.01110230875379527,
+      "published_risk": 0.6713732793840775,
+      "published_medium_mse": 0.0012614569521204272,
+      "published_medium_mae": 0.011033934036736378,
+      "published_medium_worst10": 0.006371283925984767,
+      "published_medium_cvar10": 0.011102310555544967
+    },
+    "ufcg": {
+      "risk": 0.8290427518876298,
+      "medium_mse": 0.02180498666472544,
+      "medium_mae": 0.03498574177335303,
+      "medium_worst10": 0.18980410147969975,
+      "medium_cvar10": 0.16863146998226264,
+      "published_risk": 0.8290427185070582,
+      "published_medium_mse": 0.02180499524028286,
+      "published_medium_mae": 0.0349864962227679,
+      "published_medium_worst10": 0.1898040745941525,
+      "published_medium_cvar10": 0.16863147419280494
+    }
+  },
+  "settings": {
+    "E/H1": {
+      "n": 180,
+      "same": 180,
+      "max_abs_mse_difference": 5.818557452708008e-07,
+      "mean_mse": 0.002079041081876151,
+      "recorded_mean_mse": 0.002079034637957366
+    },
+    "E/H4": {
+      "n": 180,
+      "same": 178,
+      "max_abs_mse_difference": 3.5390028318593725e-05,
+      "mean_mse": 0.0055853813997435746,
+      "recorded_mean_mse": 0.005585615695405149
+    },
+    "azure/H1": {
+      "n": 180,
+      "same": 180,
+      "max_abs_mse_difference": 1.2439414538880484e-06,
+      "mean_mse": 0.0012186233735299056,
+      "recorded_mean_mse": 0.001218616516949283
+    },
+    "azure/H4": {
+      "n": 180,
+      "same": 180,
+      "max_abs_mse_difference": 2.6943447879868856e-05,
+      "mean_mse": 0.001328643177451849,
+      "recorded_mean_mse": 0.0013288924965774163
+    },
+    "ufcg/H1": {
+      "n": 72,
+      "same": 72,
+      "max_abs_mse_difference": 5.311865815512198e-07,
+      "mean_mse": 0.019451607628583847,
+      "recorded_mean_mse": 0.019451603967293236
+    },
+    "ufcg/H4": {
+      "n": 72,
+      "same": 72,
+      "max_abs_mse_difference": 3.6821457852264164e-07,
+      "mean_mse": 0.024423291170907954,
+      "recorded_mean_mse": 0.024423294607716504
+    }
+  },
+  "same_arch": 862,
+  "normalization": "Fixed publication NTK-Q denominators",
+  "meaning": "Descriptive comparison, not a claim of bitwise or statistical equivalence"
+}

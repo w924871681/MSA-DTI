@@ -1,0 +1,24 @@
+[
+  {
+    "source": "r117_cross_coupling_20261123/src/run117.py",
+    "sha256": "71759892d268dfc5521866401adebc200418fb92e4cff9d765ac87d2c27b03c1",
+    "verbatim_functions": [
+      "center_bootstrap_ci",
+      "paired_summary"
+    ]
+  },
+  {
+    "source": "r119_external_confirm_20261123/src/run119.py",
+    "sha256": "bdc7ad2eb6a92675495296d44d338abfb3c984488eb41817ef38b051763c5df2",
+    "verbatim_functions": [
+      "boot_ci_single_cohort"
+    ]
+  },
+  {
+    "source": "r64_native_channel_20261121/src/evaluate64.py",
+    "sha256": "54064083cab83316e8bdc22bc81a53953fb943ce37ed4f7c76535222a3b951d5",
+    "verbatim_functions": [
+      "bootstrap"
+    ]
+  }
+]

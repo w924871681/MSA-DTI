@@ -1,27 +1,25 @@
-# MSA-DTI v1.4.0
+# MSA-DTI v1.4.1
 
 Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation
 
-[Article, 16 pages](manuscript/latex/main.pdf) · [Supplement, 12 pages](manuscript/latex/supplementary.pdf) · [LaTeX](manuscript/latex/) · [Release](https://github.com/w924871681/MSA-DTI/releases/tag/v1.4.0)
+[Article, 16 pages](manuscript/latex/main.pdf) · [Supplement, 12 pages](manuscript/latex/supplementary.pdf) · [LaTeX](manuscript/latex/) · [Release](https://github.com/w924871681/MSA-DTI/releases/tag/v1.4.1)
 
 MSA-DTI selects models from a fixed bank under limits on inference operations and trainable parameters. It adapts a selected model within its original architecture. CPU utilization forecasting on Bitbrains, Azure and UFCG tests the framework.
 
 ## Downloads
 
-The final v1.4.0 manuscript files below supersede the original PDFs and source archive attached to the immutable GitHub release. The release notes link to a fixed commit for these downloads. The model code, experimental records and verification scripts are unchanged.
-
-- [main.pdf](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/latex/main.pdf)
-- [supplementary.pdf](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/latex/supplementary.pdf)
-- [MSA-DTI_v1.4.0_CN_submission_LaTeX.zip](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/MSA-DTI_v1.4.0_CN_submission_LaTeX.zip)
-- [MSA-DTI_Reproduction_v1.4.0.zip](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/MSA-DTI_Reproduction_v1.4.0.zip)
-- [MSA-DTI_S5_paired_replay_v1.4.0.zip](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/MSA-DTI_S5_paired_replay_v1.4.0.zip)
-- [MSA-DTI_v1.4.0_SHA256SUMS.txt](https://raw.githubusercontent.com/w924871681/MSA-DTI/main/manuscript/MSA-DTI_v1.4.0_SHA256SUMS.txt)
+- [MSA-DTI_main_v1.4.1.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.1/MSA-DTI_main_v1.4.1.pdf)
+- [MSA-DTI_supplementary_v1.4.1.pdf](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.1/MSA-DTI_supplementary_v1.4.1.pdf)
+- [MSA-DTI_v1.4.1_CN_submission_LaTeX.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.1/MSA-DTI_v1.4.1_CN_submission_LaTeX.zip)
+- [MSA-DTI_Reproduction_v1.4.1.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.1/MSA-DTI_Reproduction_v1.4.1.zip)
+- [MSA-DTI_S5_paired_replay_v1.4.1.zip](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.1/MSA-DTI_S5_paired_replay_v1.4.1.zip)
+- [MSA-DTI_v1.4.1_SHA256SUMS.txt](https://github.com/w924871681/MSA-DTI/releases/download/v1.4.1/MSA-DTI_v1.4.1_SHA256SUMS.txt)
 
 The submission ZIP contains only LaTeX sources, template files, tables and figures. The reproduction ZIP contains both PDFs, code, source files, the adopted records, verification scripts and the paired replay. The S5 ZIP contains the same paired replay in a smaller download. Verify downloads with the SHA-256 manifest.
 
 ## Reproduction
 
-Extract the reproduction ZIP into a short path or use [versions/v1.4.0](versions/v1.4.0/). Run these commands there, with assertions enabled. Use Python 3.13.5 for the article replay. The last command requires pdfLaTeX.
+Extract the reproduction ZIP into a short path or use [versions/v1.4.1](versions/v1.4.1/). Run these commands there, with assertions enabled. Use Python 3.13.5 for the article replay. The last command requires pdfLaTeX.
 
 ~~~sh
 python -B audit.py check
@@ -36,11 +34,11 @@ The replay rebuilds statistics from recorded decisions, errors and times. Regene
 python -B paired_replay/replay.py
 ~~~
 
-The [reproduction guide](versions/v1.4.0/README.md) covers the CPU environment and method checks. The [readout protocol](versions/v1.4.0/MENU.md) describes the 2,537 configurations per output, three test fixtures and [504 paired fits](versions/v1.4.0/verification/compact/comparison.json). The [experiment index](versions/v1.4.0/EXPERIMENTS.md) links tables and figures to their records. See [verification scope](versions/v1.4.0/VERIFICATION.md) for the separate CPU evaluation. Fresh Bitbrains evaluation requires the [provider archive](DATA_AVAILABILITY.md).
+The [reproduction guide](versions/v1.4.1/README.md) covers the CPU environment and method checks. The [readout protocol](versions/v1.4.1/MENU.md) describes the 2,537 configurations per output, three test fixtures and [504 paired fits](versions/v1.4.1/verification/compact/comparison.json). The [experiment index](versions/v1.4.1/EXPERIMENTS.md) links tables and figures to their records. See [verification scope](versions/v1.4.1/VERIFICATION.md) for the separate CPU evaluation. Fresh Bitbrains evaluation requires the [provider archive](DATA_AVAILABILITY.md).
 
-The current implementation and inputs are under [versions/v1.4.0](versions/v1.4.0/). Other research directories and earlier releases preserve historical work.
+The current implementation and inputs are under [versions/v1.4.1](versions/v1.4.1/). Other research directories and earlier releases preserve historical work.
 
-## Supplementary tables in v1.4.0
+## Supplementary tables in v1.4.1
 
 | Table | Subject |
 |---|---|

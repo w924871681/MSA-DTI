@@ -1,8 +1,8 @@
-# MSA-DTI v1.4.0 readout enumeration
+# MSA-DTI v1.4.1 readout enumeration
 
-See the [full enumeration and verification protocol](versions/v1.4.0/MENU.md) and [paired results](versions/v1.4.0/verification/compact/comparison.json). The default implementation scores 2,537 configurations per output. Table 3 retains the measurements from the original 2,945 configurations.
+See the [full enumeration and verification protocol](versions/v1.4.1/MENU.md) and [paired results](versions/v1.4.1/verification/compact/comparison.json). The default implementation scores 2,537 configurations per output. Table 3 retains the measurements from the original 2,945 configurations.
 
-## Supplementary tables in v1.4.0
+## Supplementary tables in v1.4.1
 
 | Table | Subject |
 |---|---|

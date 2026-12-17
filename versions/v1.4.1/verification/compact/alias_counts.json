@@ -1,0 +1,50 @@
+{
+  "algebraic": {
+    "deployments": 864,
+    "evaluations": 504,
+    "by_platform": {
+      "ufcg": 93,
+      "azure": 232,
+      "E": 179
+    },
+    "branches": 1512,
+    "checked_pairs": 205632,
+    "endpoint_float_mismatches": 2,
+    "decomposition_float_mismatches": 39,
+    "skipped": 205632,
+    "mismatches": {
+      "equal": 0,
+      "same_body": 0,
+      "same_val": 0,
+      "same_actions": 0
+    },
+    "nonidentical_branches": 0,
+    "max_branch_val_delta": 0.0,
+    "median_ratio": 1.0048809066390714,
+    "weighted_mismatches": 0
+  },
+  "guarded": {
+    "deployments": 864,
+    "evaluations": 504,
+    "by_platform": {
+      "ufcg": 93,
+      "azure": 232,
+      "E": 179
+    },
+    "branches": 1512,
+    "checked_pairs": 205632,
+    "endpoint_float_mismatches": 2,
+    "decomposition_float_mismatches": 39,
+    "skipped": 205591,
+    "mismatches": {
+      "equal": 0,
+      "same_body": 0,
+      "same_val": 0,
+      "same_actions": 0
+    },
+    "nonidentical_branches": 0,
+    "max_branch_val_delta": 0.0,
+    "median_ratio": 1.0116459112322465,
+    "weighted_mismatches": 0
+  }
+}

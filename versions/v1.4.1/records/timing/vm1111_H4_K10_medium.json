@@ -1,0 +1,48 @@
+{
+  "slug": "vm1111_H4_K10",
+  "H": 4,
+  "K": 10,
+  "budget": "medium",
+  "worker": 4,
+  "prefix": "9af72cb03a2fa8abda6937eba1ede04659c324ebd27220baf4188f4efcbb5f49",
+  "result": {
+    "full": {
+      "arch": 55,
+      "ids": [
+        31,
+        54,
+        55,
+        32,
+        45,
+        61,
+        35,
+        57,
+        46,
+        47,
+        63,
+        27,
+        58,
+        50,
+        0,
+        6,
+        13
+      ],
+      "select": 13.030206739902496,
+      "adapt": 1.9714660793542862,
+      "total": 15.001672819256783,
+      "identity": "9ed1fff48b0a676d0e4bd38c539d91188fca53432fa0e0683b53efb6a516864e"
+    },
+    "proposed": {
+      "arch": 55,
+      "ids": [
+        55,
+        32,
+        47
+      ],
+      "select": 4.848217457532883,
+      "adapt": 1.942703403532505,
+      "total": 6.790920861065388,
+      "identity": "9ed1fff48b0a676d0e4bd38c539d91188fca53432fa0e0683b53efb6a516864e"
+    }
+  }
+}
