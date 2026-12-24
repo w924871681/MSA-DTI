@@ -1,0 +1,22 @@
+\begin{table}[pos=!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Multi-metric forecasting on Bitbrains E at the medium budget ($H\in\{3,12\}$, errors $\times 10^{-3}$).}
+\label{tab:multimetric}
+\begin{tabular}{l rrrr rrr}
+\toprule
+& \multicolumn{4}{c}{Aggregate multi-metric errors} & \multicolumn{3}{c}{Per-metric MSE} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-8}
+Method & MSE & MAE & Worst-10\% & CVaR-10\% & CPU & NetRx & NetTx \\
+\midrule
+PT-FT & 12.283 & 45.346 & 68.354 & 58.562 & 5.261 & 15.778 & 15.810 \\
+Zero-step-Val & 11.089 & 41.933 & 64.026 & 52.327 & 4.838 & 15.333 & 13.097 \\
+Full-Val & 10.506 & 39.532 & 62.733 & 52.327 & 4.928 & 14.991 & 11.599 \\
+Standalone-Multi & 8.961 & \textbf{27.402} & 59.799 & 51.084 & 4.634 & 13.213 & 9.036 \\
+Zero-step-Val + SPA & 21.662 & 30.500 & 189.142 & 173.399 & 4.028 & 18.625 & 42.332 \\
+Full-Val + SPA & \textbf{8.467} & 28.199 & \textbf{57.043} & \textbf{47.016} & \textbf{3.901} & \textbf{12.788} & \textbf{8.714} \\
+\textbf{MSA-DTI (Ours)} & \textbf{8.467} & 28.199 & \textbf{57.043} & \textbf{47.016} & \textbf{3.901} & \textbf{12.788} & \textbf{8.714} \\
+\bottomrule
+\end{tabular}
+\end{table}

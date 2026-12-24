@@ -5,7 +5,7 @@
 \usepackage[authoryear,round,sort]{natbib}
 \usepackage{booktabs,graphicx,caption,microtype,flafter,placeins}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Supplementary Material: Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation},pdfauthor={Jianyong Wang, Tie Qiu, Jie Liu, Fengbiao Zan, Tianyi Xu}}
+\hypersetup{pdftitle={Supplementary Material: Response-Guided Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation},pdfauthor={Jianyong Wang, Tie Qiu, Jie Liu, Fengbiao Zan, Tianyi Xu}}
 \setlength{\parindent}{1em}
 \setlength{\parskip}{2pt}
 \captionsetup{font=normalsize,labelfont=normalfont,labelsep=colon,hypcap=false}
@@ -14,23 +14,23 @@
 \renewcommand{\thesection}{S\arabic{section}}
 \renewcommand{\thetable}{S\arabic{table}}
 \renewcommand{\thefigure}{S\arabic{figure}}
-\newcommand{\suppfig}[2]{\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/#1.pdf}\captionof{figure}{#2}\label{fig:#1}\end{minipage}\end{center}}
+
 \usepackage{amsthm}
 \newtheorem{proposition}{Proposition}
 \renewcommand{\theproposition}{S\arabic{proposition}}
 \renewcommand{\theequation}{S\arabic{equation}}
 \begin{document}
 \begin{center}
-{\Large\bfseries Supplementary Material}\par\medskip
-{\large Response-Guided Model Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation}
+{\Large\bfseries Supplementary Material:}\par\medskip
+{\large Response-Guided Selection and Structure-Preserving Adaptation for Few-Shot Digital Twin Instantiation}
 \end{center}
 
 \section{Task chronology, cohort roles, and measurement}
-The 154 virtual machines (VMs) selected from the Bitbrains fastStorage trace form seven disjoint groups. We use 20 VMs for source training, 20 for reference selection (A), 20 for candidate screening (B), 20 as historical centers $\mathcal{V}_{\mathrm{hist}}$ (C), 20 for development checks (D), 30 for primary evaluation (E), and 24 additional VMs for paired CPU timing. Each VM in groups A--E and the timing group contributes four tasks combining a forecast horizon of $H\in\{1,4\}$ steps with $K\in\{10,20\}$ labeled support windows. Here $K$ is the experimental value of $K_c$ at center $c$, where $V_c$ counts the validation windows.
+The 154 Bitbrains fastStorage virtual machines (VMs) form seven disjoint cohorts (Table~1 of the main article). The source cohort and groups A--D each contain 20 VMs. Group E contains 30 VMs, and 24 additional VMs supply paired timing measurements. Each VM outside the source cohort contributes four CPU forecasting tasks combining $H\in\{1,4\}$ future steps with $K\in\{10,20\}$ labeled support windows. At center $c$, $K_c=K$ and $V_c$ counts validation windows.
 
-We transferred the settings developed on Bitbrains E and Azure to the Federal University of Campina Grande (UFCG). The roster of 27 projects and task clocks were fixed from administrative metadata before utilization traces were downloaded. Each task required $K$ valid support windows and a final validation target at the decision time. After masking, the validation set had to contain at least as many windows as scheduled forecast origins (621--627), exceeding the 50-window minimum. Scoring required at least one valid future window, leaving 48 tasks from 12 projects.
+On the Federal University of Campina Grande (UFCG) trace, we applied settings developed on Bitbrains E and Azure. Before downloading utilization data, we fixed 27 projects and their task clocks from administrative metadata. At decision time each task required $K$ valid support windows and a final validation target. After masking, the number of validation windows had to reach the number of scheduled forecast origins (621--627), exceeding the minimum of 50. Requiring at least one valid future window for scoring left 48 tasks across 12 projects.
 
-For UFCG, selection and adaptation use only observations available at the decision time. Each four-step task yields a shortlist for each budget. In all 72 four-step deployments, the selected architecture matched that selected by Full-Val, which fine-tunes every feasible candidate and selects the one with the lowest validation mean squared error (MSE). Repeated choices of the same architecture across budgets share one fit per task.
+On UFCG, selection and adaptation use only data available at decision time. Each four-step task has a separate shortlist per budget. Identical architecture choices across budgets share one fit per task.
 
 An input contains the 96 records ending at its forecast origin, with a nominal sampling interval of five minutes. The target is CPU utilization over the next $H$ records. The zero-based support origins run from 95 to $K+94$, with targets spanning records 96 through $K+94+H$. The first validation input starts at record $K+95+H$. Table~\ref{tab:sup_windows} lists the decision time $t_{\mathrm{dec}}$ and nominal validation and forecast origins. Validation and evaluation retain only windows whose $H$ CPU targets are finite and nonnegative. The valid window ranges on Azure match those on Bitbrains E. On UFCG, there are 1,329--1,351 validation windows and 326--627 future evaluation windows.
 
@@ -40,14 +40,12 @@ The four CPU channels record core count, provisioned capacity, usage in MHz, and
 
 CPU utilization and its labels are divided by 100. For each of the other nine raw channels, let $q_{.99}$ be the 99th percentile of its valid log-transformed observations in the first 24 hours of the 20 source VMs. We scale a raw measurement $u$ as $\log(1+u)/\max(q_{.99},10^{-6})$. The two derived features are the trailing five-record mean of CPU utilization (averaged over available records when fewer than five exist) and the change in CPU utilization from the preceding record, both computed on the filled series. A derived value is marked valid only when all contributing raw observations are valid, and the first change is set to zero and marked invalid. Adding their validity indicators and the time gap in units of 1,200 seconds yields 25 inputs in total. On Azure and UFCG, validity indicators identify the nine unavailable raw channels, and recorded multi-core utilization values above 100\% remain valid without clipping. At each forecast origin, the input features use no later observations.
 
-\paragraph{Evaluation metrics and aggregation.} We report MSE and mean absolute error (MAE). Worst-10\% averages the largest window MSEs within a task, and empirical conditional value at risk (CVaR-10\%) averages the largest task MSEs within a cohort at a given budget. For Worst-10\%, a task with $n$ valid windows contributes $\max\{1,\operatorname{round}(0.1n)\}$ windows, with ties rounded to the nearest even integer. For the reported CVaR-10\%, we average the 12 largest task MSEs out of 120 on each of Bitbrains E and Azure, and the five largest out of 48 on UFCG.
+\paragraph{Evaluation metrics and aggregation.} We report mean squared error (MSE) and mean absolute error (MAE). Worst-10\% averages the largest window MSEs within a task, and empirical conditional value at risk (CVaR-10\%) averages the largest task MSEs within a cohort at a given budget. For Worst-10\%, a task with $n$ valid windows contributes $\max\{1,\operatorname{round}(0.1n)\}$ windows, with ties rounded to the nearest even integer. For the reported CVaR-10\%, we average the 12 largest task MSEs out of 120 on each of Bitbrains E and Azure, and the five largest out of 48 on UFCG.
 
 \section{Candidate bank screening and architecture profiles}
-For each horizon, we train 66 architectures from three families, namely multilayer perceptrons (MLPs), temporal convolutional networks (TCNs), and gated recurrent units (GRUs). Each uses 100 windows from the first 24 hours of each source VM. In each of 50 epochs, Adam visits each VM once in batches of 64 and 36, minimizing MSE with learning rate 0.001.
+For each horizon, we train 66 configurations of multilayer perceptrons (MLPs), temporal convolutional networks (TCNs), and gated recurrent units (GRUs). Each configuration uses 100 windows from the first 24 hours of each source VM. In each of 50 epochs, Adam visits every VM once in batches of 64 and 36, minimizing MSE at a learning rate of 0.001.
 
-A55 achieved the lowest mean validation MSE after adaptation in group A while meeting both deployment limits at every budget. In group B, each challenger competed against A55 on the tasks for which it met both limits. For each VM in group B, the SHA-256 hash of its UTF-8 identifier modulo three determines the budget for all four screening tasks, with values 0, 1, and 2 corresponding to the tight (28 tasks), medium (24 tasks), and loose (28 tasks) budgets, respectively. A challenger earned a check win by achieving the lowest error on subsequent check windows while beating A55 there, and earned a validation win by winning on validation while beating A55 on both validation and check windows. Table~\ref{tab:sup_bank} lists the retained source models, comprising A55 and the 18 challengers that earned at least two wins of either type. Figure~\ref{fig:figS_bank} summarizes the offline pipeline.
-
-\suppfig{figS_bank}{Candidate bank construction and historical profiling.}
+Among models feasible at every budget, A55 had the lowest mean validation MSE after adaptation on group A and served as the reference. In group B, each VM used one budget for all four tasks. We assigned budgets by taking the SHA-256 hash of each UTF-8 VM identifier modulo three. Remainders 0, 1, and 2 corresponded to the tight (28 tasks), medium (24 tasks), and loose (28 tasks) budgets, respectively. Only feasible challengers competed. A check win required the lowest check MSE and a strict improvement over A55 on the subsequent check windows. A validation win required the lowest validation MSE and a strict improvement over A55 on both validation and check windows. Table~\ref{tab:sup_bank} lists A55 and the 18 challengers with at least two wins of either type. Group C ($\mathcal V_{\mathrm{hist}}$) supplied the historical response profiles and losses after standard fine-tuning for these 19 models.
 
 \input{tables/sup_bank.tex}
 
@@ -58,12 +56,12 @@ Inter-layer dropout is inactive in a one-layer GRU, so A54 and A55 share an exec
 \section{Frozen implementation and baseline settings}
 
 \subsection*{Selection and adaptation under a common reference}
-Let $A(q)=R_c(a_q,\theta_{c,q}^{\rm std})$ denote risk after standard fine-tuning on the support set, $A_*=\min_{q\in\mathcal Q_c^{\rm fea}}A(q)$, and $U(q)=R_c(a_q,\mathcal U_c(q,\mathcal D_c^{\rm tar}))$. For any selected $q_c^*$,
+Let $A(q)=R_c(a_q,\theta_{c,q}^{\rm std})$ denote risk after standard fine-tuning on the support set. Write $U(q)=R_c(a_q,\mathcal U_c(q,\mathcal D_c^{\rm tar}))$ for risk after adaptation. With $A_*=\min_{q\in\mathcal Q_c^{\rm fea}}A(q)$, any choice $q_c^*$ satisfies
 \begin{equation}
 U(q_c^*)-A_*=\underbrace{A(q_c^*)-A_*}_{\text{selection excess loss}}
 +\underbrace{U(q_c^*)-A(q_c^*)}_{\text{adaptation difference}}.
 \end{equation}
-The first term is nonnegative. The second can be negative and depends on the selected model. Full-Val minimizes validation MSE, whereas $A_*$ uses the unknown target distribution.
+Selection excess loss is nonnegative. The adaptation difference can be negative and depends on the model. Full-Val minimizes validation MSE after standard fine-tuning of all feasible candidates. The minimum $A_*$ refers to the unknown target distribution.
 
 \subsection*{Linearization and choice of update space}
 For a block of $n$ scalar support outputs and $P$ parameters, let $J$ be the prediction Jacobian and $r_{\rm sup}$ the support labels minus predictions, denoted by $\mathbf r$ in the main article. Define $\widehat{\mathcal L}(\delta)=\|r_{\rm sup}-J\delta\|^2/n$, $g_{\rm sup}=-2J^\top r_{\rm sup}/n$, $\mathcal S_{\rm full}=\operatorname{row}(J)$, and $\mathcal S_1=\operatorname{span}(g_{\rm sup})$. The scalar $\eta$ in the following proposition parameterizes a line.
@@ -85,7 +83,8 @@ with equality if and only if $\Pi r_{\mathrm{sup}}$ is an eigenvector of $G$.
 \end{proposition}
 
 \begin{proof}
-Each entry of $G$ is an inner product of two rows of length $P$. Expanding $\lVert r_{\mathrm{sup}}+\eta Jg_{\mathrm{sup}}\rVert_2^2/n$ and using $r_{\mathrm{sup}}^\top Jg_{\mathrm{sup}}=-n\lVert g_{\mathrm{sup}}\rVert_2^2/2$ gives (i). For (ii), $J$ maps $\mathcal S_{\mathrm{full}}$ onto $\operatorname{col}(J)$ because it annihilates the orthogonal complement of its row space. It maps $\mathcal S_1$ onto $\operatorname{span}(Jg_{\mathrm{sup}})$. The two least-squares residuals therefore satisfy
+Each entry of $G$ is an inner product of two rows of length $P$. Expanding $\lVert r_{\mathrm{sup}}+\eta Jg_{\mathrm{sup}}\rVert_2^2/n$
+and using $r_{\mathrm{sup}}^\top Jg_{\mathrm{sup}}=-n\lVert g_{\mathrm{sup}}\rVert_2^2/2$ gives (i). For (ii), $J$ maps $\mathcal S_{\mathrm{full}}$ onto $\operatorname{col}(J)$ because it annihilates the orthogonal complement of its row space. It maps $\mathcal S_1$ onto $\operatorname{span}(Jg_{\mathrm{sup}})$. The two least-squares residuals therefore satisfy
 \begin{equation}
 r_{\mathrm{sup}}-\Pi_1 r_{\mathrm{sup}}=(r_{\mathrm{sup}}-\Pi r_{\mathrm{sup}})+(\Pi-\Pi_1)r_{\mathrm{sup}}.
 \end{equation}
@@ -93,7 +92,7 @@ The terms on the right are orthogonal, which gives the gap by the Pythagorean th
 \end{proof}
 
 \subsection*{One-step response profiling and anchor-relative matching}
-For candidate $q=(a_q,\theta_q^0)$ at center $c$, let $X^{\rm sup}$ and $X^{\rm val}$ denote the support and validation inputs and let $y^{\rm sup}$ and $y^{\rm val}$ denote their labels. Flatten the outputs from the $K_c$ support windows into a vector of length $n=K_c H$. At the start of each linearization block, compute the Jacobian $J$ of the support outputs with respect to all parameters at the current state and its Gram matrix $G=JJ^\top$. Let $\mathbf r=y^{\rm sup}-f(X^{\rm sup})$. At step $\ell=0,\ldots,9$ within a block, $\mathbf v_\ell\in\mathbb R^n$ gives the coefficients of the parameter displacement $J^\top \mathbf v_\ell$ within the block. Starting from $\mathbf v_0=0$, compute the residual $e_\ell$ (prediction minus label), the gradient clipping factor $\chi_\ell$, and the next coefficient vector as follows.
+For candidate $q=(a_q,\theta_q^0)$ at center $c$, write the support and validation data as $(X^{\rm sup},y^{\rm sup})$ and $(X^{\rm val},y^{\rm val})$. Stack the $K_c$ support windows' outputs into a vector of length $n=K_c H$. At each block start, compute the support Jacobian $J$ with respect to all current parameters, the Gram matrix $G=JJ^\top$, and $\mathbf r=y^{\rm sup}-f(X^{\rm sup})$. At step $\ell=0,\ldots,9$, the displacement is $J^\top\mathbf v_\ell$ with $\mathbf v_\ell\in\mathbb R^n$. Starting at $\mathbf v_0=0$, compute the prediction error $e_\ell$ (prediction minus label), clipping factor $\chi_\ell$, and next coefficient vector by
 \begin{equation}
 \begin{aligned}
 e_\ell&=G\mathbf v_\ell-\mathbf r,\\
@@ -102,7 +101,9 @@ e_\ell&=G\mathbf v_\ell-\mathbf r,\\
 \end{aligned}
 \end{equation}
 
-After each block, update the parameters by $J^\top \mathbf v_{10}$ and refresh the Jacobian for the next block. We use five blocks of ten steps and evaluate the final model on validation inputs to obtain $J_c^{\rm lin}(q)$. The source-state diagnostic uses the same recurrence but keeps the source Jacobian fixed for all 50 virtual steps. Its prediction increment $z^{\rm ntk}$ on validation inputs is the product of the validation Jacobian at the source state and the resulting parameter displacement. The actual change in predictions after applying that displacement is $z^{\rm end}$. Let $z^{\rm joint}$ denote the validation prediction increment from the refreshed-block probe, and $p_0$ the source prediction. Define $r_0=y^{\rm val}-p_0-z^{\rm ntk}$, $d_j=z^{\rm joint}-z^{\rm ntk}$, and $d_e=z^{\rm end}-z^{\rm ntk}$. For the following five response statistics, the overline denotes the mean over validation outputs. The statistics are $\overline{r_0^2}, -2\overline{r_0d_j},\overline{d_j^2},-2\overline{r_0d_e},\overline{d_e^2}$. The first three sum to the refreshed-block validation MSE. For the fixed-Jacobian prediction increment, we use double backpropagation for MLPs and propagate directional derivatives through the TCN receptive field or the GRU gates and hidden state. The neural tangent kernel (NTK) query score (NTK-Q) below supplies a common normalization scale over the full bank. Detailed validation responses are evaluated only for candidates that pass the historical lower-bound test. Candidates excluded by this test retain their linearized losses and zero-filled profile and block features during enumeration over the feasible set, and only the reachable submatrix of the full feasible-pair margin matrix enters consensus and direct comparison.
+Apply $J^\top\mathbf v_{10}$ at each block boundary and refresh $J$ for the next block. After five blocks, the validation MSE is $J_c^{\rm lin}(q)$. For comparison, hold the source Jacobian fixed for 50 virtual steps of the same recurrence. Multiplying the resulting displacement by the source validation Jacobian gives the predicted increment $z^{\rm ntk}$. Applying that displacement to the model gives the actual increment $z^{\rm end}$. Let $p_0$ be the source prediction and $z^{\rm joint}$ the increment from the refreshed probe. Define $r_0=y^{\rm val}-p_0-z^{\rm ntk}$, $d_j=z^{\rm joint}-z^{\rm ntk}$, and $d_e=z^{\rm end}-z^{\rm ntk}$. Averaging over validation outputs gives five statistics, $\overline{r_0^2}, -2\overline{r_0d_j},\overline{d_j^2},-2\overline{r_0d_e},\overline{d_e^2}$. The first three sum to the refreshed probe's validation MSE.
+
+For $z^{\rm ntk}$, we use double backpropagation for MLPs and propagate directional derivatives through TCN receptive fields or GRU gates and hidden states. The neural tangent kernel (NTK) query score (NTK-Q) sets a common scale across the bank. We compute detailed responses only for candidates passing the lower-bound test. Excluded candidates retain their linearized losses and zero-filled profile and block features during enumeration. Only the reachable submatrix of pairwise margins enters consensus and direct comparison.
 
 For NTK-Q, select representative windows from the validation inputs using MiniBatchKMeans on flattened inputs. The settings are 50 clusters, three initializations, batch size 256, at most 50 iterations, and the frozen seed for each task. Each nonempty cluster contributes the observed window nearest its center, with weight $\beta_j$ equal to its fraction of all validation windows. Let $x_j,y_j$ denote the representative input and label, and $J_j$ the Jacobian of its $H$ outputs at the source state. With $J$ at the source state and $\mathbf v_{50}$ from the fixed Jacobian recurrence, the score is
 \begin{equation}
@@ -137,7 +138,7 @@ q_{\mathrm{init}} \in \operatorname*{arg\,min}_{q\in\mathcal{Q}_c^{\mathrm{act}}
 
 For both anchor and initial selection, exact ties are resolved by smaller parameter count, then smaller operation count, and finally lower candidate index.
 
-Corrected scores can still misorder candidates with similar losses. MSA-DTI therefore identifies possible winners under changes to the historical evidence. For each candidate $m\in\mathcal Q_c^{\mathrm{act}}\setminus\{q_{\mathrm{anc}}\}$, replace its selected neighbors by any subset $S\subseteq\mathcal V_{\mathrm{hist}}$ of size $k_{\mathrm{eff}}$. Let $\tilde J_c^{(m,S)}$ denote the score vector with only the score of $m$ recomputed. The operator $\operatorname{choose}$ selects the active candidate with the lowest score using the same tie-breaking rule as initial selection. The reachable candidate set $\mathcal R_c$ is defined as
+To identify other possible winners, vary one candidate's neighbors at a time. For $m\in\mathcal Q_c^{\mathrm{act}}\setminus\{q_{\mathrm{anc}}\}$ and $S\subseteq\mathcal V_{\mathrm{hist}}$ of size $k_{\mathrm{eff}}$, let $\tilde J_c^{(m,S)}$ replace only the score of $m$ with its score using $S$. The operator $\operatorname{choose}$ minimizes the score over active candidates using the initial tie rule. The reachable set is
 \begin{equation}
 \begin{aligned}
 \mathcal R_c={}&\{q_{\mathrm{init}}\}\cup\bigcup_{m\in\mathcal Q_c^{\mathrm{act}}\setminus\{q_{\mathrm{anc}}\}}
@@ -153,7 +154,7 @@ u_v(i,j)=\frac{1}{s_v}\left[\tilde J_v(j)-\tilde J_v(i),\
 \big(e^{(1)}_{v,j,\kappa}-e^{(1)}_{v,i,\kappa}\big)_{\kappa=1}^{M},\
 \big(a_{v,i,\kappa}-a_{v,j,\kappa}\big)_{\kappa=1}^{M}\right].
 \end{equation}
-Divide each coordinate by its historical standard deviation for this pair, with the unit fallback specified below. Sum the mean absolute target-to-donor distances within the three groups and use the $k_{\rm eff}$ closest donors in Eq. (6) of the main article. We include the zero diagonal in the mean $\bar m_c(i)=|\mathcal R_c|^{-1}\sum_{j\in\mathcal R_c}m_c(i,j)$. Prefer the initial candidate on a numerical tie for first place and use the resource priority for other ties. For a singleton, return its only member. Otherwise, with $q_{\rm top}$ the highest-ranked candidate, the decision is
+Divide each coordinate by its historical standard deviation for this pair, using 1 for values at or below $10^{-10}$. Sum the mean absolute target-to-donor distances within the three groups and use the $k_{\rm eff}$ closest donors in Eq. (6) of the main article. Include the zero diagonal in the mean $\bar m_c(i)=|\mathcal R_c|^{-1}\sum_{j\in\mathcal R_c}m_c(i,j)$. Prefer the initial candidate on a numerical tie for first place and use the resource priority for other ties. For a singleton, return its only member. Otherwise, with $q_{\rm top}$ the highest-ranked candidate, the decision is
 \begin{equation}
 q_c^* = \begin{cases}
 q_{\mathrm{top}}, & \text{if } q_{\mathrm{top}}\neq q_{\mathrm{init}} \text{ and } m_c(q_{\mathrm{top}},q_{\mathrm{init}})>0, \\
@@ -178,7 +179,7 @@ An excluded candidate cannot win, and varying its donors alone leaves the winner
 Hold all scores except that of candidate $m$ fixed. The best unchanged candidate $j$ is fixed by the deterministic priority rule. Every outcome is either $m$ or $j$. If $m$ did not win initially, it can win for some subset exactly when it beats $j$ at its minimum corrected score, counting priority on ties. If it won initially, $j$ can replace it exactly when $j$ wins at the maximum corrected score of $m$. Since $\alpha\ge0$, these extremes use the $k_{\rm eff}$ smallest or largest relative residuals. The anchor never varies. Once the reachable set is known, each required pair can be evaluated independently with the original normalization and donor pool. Historical scores can be reused when the historical inputs, calibration settings, and feasible order are identical. The implementation enumerates subsets and computes the full feasible margin matrix when multiple candidates are reachable.
 
 \subsection*{Four-step directional probe}
-At center $c$, let $X^{\rm sup}$ contain the $K_c$ support inputs and let $n=4K_c$ be the number of scalar support outputs. At the start of each block, let $\theta$ denote the current parameters and $g$ the gradient of support MSE with respect to $\theta$. With the same dropout mask in both evaluations and all outputs flattened, compute the directional difference $d_g$ and curvature coefficient $\hat\lambda$ as follows.
+For four-step CPU forecasts, $X^{\rm sup}$ contains $K_c$ support inputs and $n=4K_c$. At each block start, let $g$ be the gradient of support MSE at $\theta$. Flatten both outputs and use the same dropout mask to estimate the directional difference $d_g$ and curvature $\hat\lambda$.
 \begin{equation}
 d_g = \frac{f_{\theta-0.01g}(X^{\rm sup})-f_\theta(X^{\rm sup})}{0.01},\qquad
 \hat\lambda = \frac{2\|d_g\|^2}{n\max(\|g\|^2,10^{-30})}.
@@ -187,7 +188,7 @@ A zero gradient gives zero displacement. Otherwise, initialize the cumulative st
 \begin{equation}
  \xi_{\ell+1}=\xi_\ell+0.01u_\ell\min\left(1,\frac{1}{|u_\ell|\|g\|+10^{-6}}\right).
 \end{equation}
-Set $\theta\leftarrow\theta-\xi_{10}g$ and refresh the direction for the next block. Rank candidates by validation MSE after five blocks. Reset the three candidates with the lowest validation MSE ($B_{\mathrm{ver}}=3$) to their source weights and run 50 steps of standard fine-tuning on each. Validation MSE determines the winner, with ties resolved by parameter count, operation count, and architecture identifier.
+Update $\theta\leftarrow\theta-\xi_{10}g$ and refresh the direction. After five blocks, reset the three candidates with the lowest validation MSE ($B_{\mathrm{ver}}=3$) to their source weights. Run 50 steps of standard fine-tuning on each and select the lowest validation MSE. Both rankings break ties by increasing parameter count, operation count, and architecture identifier, in that order.
 
 \subsection*{Initial readout and affine calibration}
 The five candidate states are steps 0, 10, 25, 50, and the parameter midpoint between steps 0 and 50. Backbone state selection uses a tolerance of $10^{-14}$, with priority given to step $50$, step $25$, step $10$, the midpoint, and step $0$, in that order.
@@ -202,7 +203,7 @@ On each rewritten backbone, zero the routed column of the initial output weights
 \end{equation}
 Use ridge penalty 0.01 and an unpenalized intercept. The reconstructed response is $p'(x)$, with $p'=p$ for the unmodified backbone. Using the same normalization and penalty, regress each causal load average $u_w(x)$ on the hidden vector to obtain $\hat{u}_w(x)$ for $w\in\{1,5,20,96\}$. For the scale carried by the routed channel, use that channel divided by its input scaling factor. In the decomposition of Eq.~(10) of the main article, center the two load features by their validation means and scale them by their standard deviations floored at $10^{-6}$. Use ridge penalty $10^{-6}$ with an unpenalized intercept.
 
-For scales $r<s$, $g_{r,s,\omega}$ denotes the blend of the load estimates $\hat{u}_r$ and $\hat{u}_s$ in the main article, $g_{r,s,\omega}=\hat u_s+\omega(\hat u_r-\hat u_s)$. The grids for the blend weight $\omega$, mixing weight $t$, and residual weight $\gamma$ are $\Omega=\{0,0.25,0.5,0.75,1,1.25\}$, $\mathcal T=\{0.25,0.5,0.75,1\}$, and $\Gamma=\{0.5,1\}$. The four families below define the grid before removing repeats. Each configuration supplies one row per output step.
+For $r<s$, blend the load estimates as $g_{r,s,\omega}=\hat u_s+\omega(\hat u_r-\hat u_s)$. The grids for the blend weight $\omega$, mixing weight $t$, and residual weight $\gamma$ are $\Omega=\{0,0.25,0.5,0.75,1,1.25\}$, $\mathcal T=\{0.25,0.5,0.75,1\}$, and $\Gamma=\{0.5,1\}$, respectively. Before deduplication, each configuration in the following four families supplies one row per output step.
 
 \begin{enumerate}
 \item Base response $p'_h$.
@@ -228,14 +229,14 @@ The correction weight is $t\in\{0.25,0.5,1\}$.
 \item Single-scale response decomposition $p_h+t(\hat{u}_w+b_{0,h}-c_{w,h})$, where $c_{w,h}$ is the least-squares affine fit of $p_h$ to $\hat{u}_w$ on unlabeled validation inputs, with zero slope if the variance of $\hat{u}_w$ does not exceed $10^{-12}$. Use both choices of $b_{0,h}$ from the single-scale blends and $t\in\{0.25,0.5,1\}$.
 \end{itemize}
 
-The four families initially contain 1, 288, 63, and 576 configurations. For direct blends, $\omega=0$ or $1$ selects one scale. The six pairs give 12 endpoints but only four scales. Keeping the first occurrence of each scale for each offset option and $t$ removes $8\times2\times4=64$ rows. For decomposed blends, $t=\gamma=0.5$ cancels $c_{r,s}$ in Eq.~(10) of the main article, recovering a direct blend. We skip these $6\times6\times2=72$ rows. The resulting counts are 1, 224, 63, and 504. Each routed backbone thus has 792 configurations. The unmodified backbone retains 161 additional configurations, including its repeated initial response, for a total of 953.
+The four families contain 1, 288, 63, and 576 configurations before deduplication. At $\omega=0$ or $1$, the 12 endpoints of the six scale pairs reduce to four distinct scales. Retaining the first occurrence for each offset and $t$ removes $8\times2\times4=64$ direct blends. At $t=\gamma=0.5$, $c_{r,s}$ cancels in Eq.~(10) of the main article, removing $6\times6\times2=72$ duplicates of direct blends. Each routed backbone retains $1+224+63+504=792$ configurations. The unmodified backbone adds 161, including its repeated initial response, for a total of 953.
 
 Within $10^{-14}$ of the minimum validation MSE, take the first row in the additional menu if eligible, then consider the four shared families in the order above. Within a family, visit scale pairs by increasing $s$, then $r$, and use the listed grid order. Backbone ties favor the unmodified model, then current load, then the five-step mean. Validation labels guide selection alone.
 
-\paragraph{Comparison with the original enumeration.} The original evaluation used $1{,}089+2\times928=2{,}945$ configurations per output. The reduced implementation uses $953+2\times792=2{,}537$. We held the selected architectures fixed and compared both implementations in a newer local CPU environment (PyTorch 2.13.0), whereas the original experiments used PyTorch 2.5.1. Across 864 deployments, repeated choices shared a fit, leaving 504 distinct task and model pairs. Although 41 of 205,632 algebraically equivalent coefficient pairs differed in single precision, both implementations gave identical validation MSEs, backbone choices, readout choices, and deployed parameter hashes in all 504 comparisons. This check covers the selected models on the stated grid.
+\paragraph{Enumeration check.} The original CPU experiments used $1{,}089+2\times928=2{,}945$ configurations per output in PyTorch 2.5.1. With architectures fixed, we compared this grid with the reduced grid ($953+2\times792=2{,}537$) in PyTorch 2.13.0 on a CPU. Sharing fits across repeated choices left 504 distinct task and model pairs from 864 CPU deployments. In single precision, 41 of 205,632 algebraically equivalent coefficient pairs differed. For all 504 task and model pairs, the grids yielded identical validation MSEs, backbone choices, readout choices, and deployed parameter hashes.
 
-\subsection*{Frozen calibration settings}
-Table~\ref{tab:calibration} gives the historical neighbor count $k$ and shrinkage weight $\alpha$ for one-step tasks, with weights rounded to four decimal places for display. Computation uses the full-precision values in the archived calibration records. The donor pool size limits the effective value of $k$. The floor on the median probe loss is $\varepsilon_0=10^{-12}$.
+\paragraph{Frozen calibration settings.}
+Table~\ref{tab:calibration} gives the neighbor count $k$ and shrinkage weight $\alpha$ for one-step tasks. We display four decimal places for $\alpha$ and use full precision in computation. The donor pool caps the effective $k$.
 
 \begin{center}\begin{minipage}{\linewidth}\centering
 \captionof{table}{One-step calibration settings for the full historical pool (group C).}\label{tab:calibration}
@@ -250,34 +251,34 @@ $H$ & $K$ & $k$ (full pool) & $\alpha$ (full pool)\\
 \end{tabular}
 \end{minipage}\end{center}
 
-The lower-bound screen uses $\tau=10^{-10}$. The margin matrix has zero diagonal. In pairwise feature scaling, a historical standard deviation at or below $10^{-10}$ is replaced by 1. Anchor and initial score ties use exact equality. Consensus scores within $10^{-12}$ of the maximum are treated as tied, following the priority in Section 4.3 of the main article.
+The lower-bound screen uses $\tau=10^{-10}$. Anchor and initial score ties require exact equality. Consensus scores within $10^{-12}$ of the maximum are treated as tied, following the priority in Section~4.3 of the main article.
 
-\subsection*{Experimental environment}
-The original experiments used PyTorch 2.5.1 \citep{refTorchPaper,refTorchSoftware}. For the CPU timing study, we run 16 single-threaded workers on 32 logical CPUs. The plotting scripts use Matplotlib 3.10 \citep{refMatplotlib,refHunter}.
+\paragraph{Experimental environment.}
+The original experiments used PyTorch 2.5.1 \citep{refTorchPaper,refTorchSoftware}. CPU timing used 16 workers with one thread each on 32 logical CPUs. Plots used Matplotlib 3.10 \citep{refMatplotlib,refHunter}.
 
 \subsection*{Baseline configurations}
-Pre-training and fine-tuning (PT-FT) uses A39 (\texttt{TCN\_B3\_C32\_K3\_Dil2}: three residual TCN blocks, 32 channels, kernel width 3, dilation 2, with 18,817 / 18,916 parameters and 3.564 million estimated operations per forecast at $H=1/4$), selected from 66 configurations on group C and fixed thereafter.
+Pre-training and fine-tuning (PT-FT) fixes A39 (\texttt{TCN\_B3\_C32\_K3\_Dil2}), selected from 66 configurations on group C. Its three residual TCN blocks use 32 channels, kernel width 3, and dilation 2. At $H=1$ and $H=4$, it has 18,817 and 18,916 parameters, respectively, and requires an estimated 3.564 million operations per forecast.
 
-Standalone-CPU uses load averages over 1, 5, 20, and 96 steps, or the support mean, as initial predictors. It adds ridge corrections with penalties of 0.01, 0.1, 1, 10, or 100. It also considers blends of two load averages with weights $\{0,0.25,0.5,0.75,1,1.25\}$. The blend intercept is zero or the mean support residual. Validation selects one predictor per output step.
+Standalone-CPU starts from the support mean or load averages over 1, 5, 20, and 96 steps. Ridge corrections use penalties of 0.01, 0.1, 1, 10, or 100. Blends of two load averages use weights $\{0,0.25,0.5,0.75,1,1.25\}$ and either zero or the mean support residual as the intercept. Validation selects one predictor per output step.
 
-T-NAS and H-Meta-NAS use shared supernets within the MLP, TCN, and GRU families. Both use first-order model-agnostic meta-learning (FOMAML) for 400 outer updates with four tasks per update and five inner updates. Checkpoints at 100, 200, and 400 updates are compared on group C. T-NAS searches 19 configurations and jointly updates weights and architecture parameters on the target support set for ten steps before decoding. H-Meta-NAS searches 66 configurations, uses progressive shrinking after 40 outer updates, and replaces measured device latency with the two count limits. Its target search uses a population of six, three parents, and four generations. Each feasible subnet is scored on validation after five support updates. For both methods, the decoded architecture undergoes 400 source FOMAML updates before standard target fine-tuning.
+T-NAS and H-Meta-NAS share weights within each family (MLP, TCN, and GRU). Both train supernets by first-order model-agnostic meta-learning (FOMAML) for 400 outer updates with four tasks per update and five inner updates. We compare checkpoints on group C at 100, 200, and 400 updates. T-NAS jointly updates weights and architecture parameters for ten target support steps before decoding from 19 configurations. H-Meta-NAS searches 66 configurations with progressive shrinking after 40 outer updates and uses the two deployment limits in place of measured latency. Its target search uses six individuals, three parents, and four generations. Each feasible subnet receives five support updates before validation. Both methods train the decoded architecture for 400 source FOMAML updates before standard target fine-tuning.
 
 Reuse-Aware, PAVE, and LEAD use the frozen 19-model bank. Reuse-Aware replaces synthetic specifications with 50 weighted representative windows. Its 64-dimensional specification encoder is learned from group C reuse outcomes using marginal and conditional maximum mean discrepancy (MMD) and ListMLE ranking loss. Training uses AdamW at $0.001$ for up to 50 epochs, batch size four, and checkpoint selection on group D.
 
-PAVE trains a probe of dimensions $2400\!\to\!64\!\to\!H$ on source data for 600 steps, then fits a copy to each candidate's predictions for 200 steps. Another copy fits the target validation labels for 200 steps. Probe training uses AdamW at $0.001$, batch size 128, and gradient norm limit 1. PAVE ranks candidates by the cosine similarity between the candidate and target probe updates, both measured from the common source probe.
+PAVE trains a $2400\!\to\!64\!\to\!H$ source probe for 600 steps. Separate copies fit each candidate's predictions and the target validation labels for 200 steps each. All probes use AdamW at $0.001$ with batch size 128 and gradient norm limit 1. PAVE ranks candidates by cosine similarity between candidate and target updates from the same source probe.
 
-LEAD estimates the initial response by support vector regression (SVR) on standardized backbone features from at most 256 validation windows. The SVR uses a radial basis function kernel with $C=1$ and a tolerance band of $0.01$. The randomly initialized prediction head has hidden layers of widths 64 and 128. The NTK diagonal is evaluated using ten quantile groups per output, with at most eight samples per group. The evolution time is chosen on group D by normalized discounted cumulative gain from $\{0,10^{-6},10^{-5},10^{-4},10^{-3},10^{-2},10^{-1},1\}$. For $(H,K)=(1,10),(1,20),(4,10),(4,20)$, the times are $10^{-3},1,1,0.1$, respectively.
+LEAD estimates initial responses by support vector regression with a radial basis kernel ($C=1$, tolerance band $0.01$) on standardized backbone features from at most 256 validation windows. Its randomly initialized head has hidden widths 64 and 128. The NTK diagonal uses ten quantile groups per output with up to eight samples each. On group D, normalized discounted cumulative gain selects the evolution time from $\{0, 10^{-6}, 10^{-5}, 10^{-4}, 10^{-3}, 10^{-2}, 10^{-1}, 1\}$. For $(H,K)=(1,10),(1,20),(4,10),(4,20)$, the times are $10^{-3},1,1,0.1$, respectively.
 
 \FloatBarrier
 \section{Complete three-budget results on Bitbrains E and Azure}
-Tables~\ref{tab:supp_3budgets_bitbrains} and~\ref{tab:supp_3budgets_azure} compare MSA-DTI with eight baselines on 120 tasks per budget in each cohort. Errors are reported in units of $10^{-3}$. Feas. counts tasks meeting both limits before any added filtering. A dagger marks errors calculated after restricting selection to feasible candidates. N/F denotes incomplete feasibility across the task set.
+Tables~\ref{tab:supp_3budgets_bitbrains} and~\ref{tab:supp_3budgets_azure} compare MSA-DTI and eight baselines on 120 tasks per budget per cohort. Feas. counts tasks meeting both limits before extra filtering. A dagger marks errors after restricting selection to feasible models. N/F indicates incomplete feasibility.
 
 \input{tables/art_table_supp_3budgets_bitbrains.tex}
 \input{tables/art_table_supp_3budgets_azure.tex}
 
 \FloatBarrier
 \section{Complete cross-coupling matrix and Azure ablation}
-Table~\ref{tab:supp_coupling} combines 360 deployments from Bitbrains E and 360 from Azure, giving the cohorts equal weight. Standalone-CPU has a normalized risk of $0.9022$. Backbone state selection selects among the five backbone parameter states prior to readout calibration, whereas External-Bypass adds a branch outside the existing architecture, unlike the structure-preserving adaptation in MSA-DTI Full. The last column gives the percentage change in risk from standard fine-tuning to MSA-DTI Full for each selector. NTK-P applies the fixed Jacobian approximation to the full validation set. At both horizons, Pairwise-KNN selects the candidate with the lowest score after correction relative to the anchor. Ref-Margin replaces A57 if the best feasible candidate reduces validation MSE by at least 20\% after standard fine-tuning. Here A57 is the jointly feasible candidate with the lowest mean assessment MSE after standard fine-tuning on group C. With structure-preserving adaptation, normalized risk is $0.0060$ lower for MSA-DTI selection than for Full-Val. Table~\ref{tab:supp_ablation_azure} reports medium-budget errors and normalized risk across all three budgets for the Azure ablation.
+Table~\ref{tab:supp_coupling} weights Bitbrains E and Azure equally (360 deployments each). Standalone-CPU has normalized risk $0.9022$. Backbone state selection compares five states before readout calibration. External-Bypass adds a branch outside the architecture. The last column reports the risk change from standard fine-tuning (FT) to full adaptation. NTK-P uses the fixed Jacobian on all validation windows. Pairwise-KNN minimizes the score corrected relative to the anchor at both horizons. Ref-Margin replaces A57 only when the best feasible model reduces validation MSE by at least 20\% after standard fine-tuning. A57 minimizes mean assessment MSE after standard fine-tuning on group C among jointly feasible candidates. With structure-preserving adaptation, MSA-DTI selection lowers normalized risk by $0.0060$ relative to Full-Val. Table~\ref{tab:supp_ablation_azure} gives Azure errors at the medium budget and normalized risk across all three budgets.
 
 \paragraph{Selection by output dimension.}
 We compared the two selection rules on the same 720 deployments using a common set of recomputed outcomes after structure-preserving adaptation. We replayed historical calibration from stored response features and used three candidates per shortlist. Mean normalized risk for historical calibration and shortlist verification was $0.7696$ and $0.7833$, respectively, for one-step tasks and $0.7282$ and $0.7234$ for four-step tasks.
@@ -288,17 +289,17 @@ Pooled over both horizons, mean normalized risk under the preset rule was $0.32\
 
 \FloatBarrier
 \section{Sensitivity to historical pool size, deployment limits, and routing fidelity}
-The following comparisons keep the source models fixed.
 
-Table~\ref{tab:supp_hist_sensitivity} varies the donor pool for one-step tasks, where historical matching is used. We report the mean and sample standard deviation over five subsets at each intermediate pool size. With 20 donors the combined risk after standard fine-tuning falls from $0.9603$ for the refreshed probe alone to $0.9214$.
+We keep the source models fixed throughout this section. Table~\ref{tab:supp_hist_sensitivity} reports one-step results by historical pool size, with means and sample standard deviations over five subsets at each intermediate size. Combined risk after standard fine-tuning falls from $0.9603$ with the refreshed probe alone to $0.9214$ with 20 donors.
 
 \input{tables/art_table_supp_hist_sensitivity.tex}
 
-Figure~8(a) of the main article shows the exact number of feasible candidates at $H=1$ across logarithmic parameter and operation limits, with all 19 models and the three experimental budgets marked. Table~\ref{tab:supp_single_cap} isolates each limit under standard fine-tuning on the 60 one-step Bitbrains E tasks per budget. At the tight budget, four additional MLPs pass the operation limit alone and four additional TCN or GRU candidates pass the parameter limit alone. Changed tasks count selections that differ from the dual-limit choice.
+Table~\ref{tab:supp_single_cap} isolates each deployment limit on 60 one-step Bitbrains E tasks per budget with standard fine-tuning. Relative to the dual limits in Figure~8(a) of the main article, the tight operation limit alone admits four additional MLPs and the parameter limit alone admits four additional TCN or GRU candidates. Changed tasks count selections that differ from the dual-limit choice.
 
 \input{tables/art_table_supp_single_cap.tex}
+\FloatBarrier
 
-Table~\ref{tab:supp_routing_fidelity}(a) reports routing errors for 1,082 backbone states. For 408 task--architecture pairs from the development cohorts (180 from Bitbrains E and 228 from Azure), recomputing predictions from cached hidden states and output-layer weights reproduced the recorded outputs. Panel (b) compares channel selection and reconstruction across 720 deployments. We resample centers within each cohort in 10,000 paired draws (seed 62011) and weight the cohorts equally. Gain denotes the percentage reduction in normalized risk relative to each control. Adding routing to output calibration reduces risk by 0.85\%. The 95\% CI is 0.26\% to 1.52\%. The intervals for alternative channel choices and for omitting response reconstruction include zero, so these comparisons do not establish a separate benefit for either design choice.
+Table~\ref{tab:supp_routing_fidelity}(a) reports routing errors for 1,082 backbone states. Panel (a) uses earlier model selections for a separate check of 408 task--architecture pairs (180 from Bitbrains E and 228 from Azure). Predictions recomputed from cached hidden states and output-layer weights matched all recorded outputs. Panel (b) compares channel selection and reconstruction across 720 deployments. We resample centers within each cohort in 10,000 paired draws (seed 62011) and weight the cohorts equally. Gain denotes the percentage reduction in normalized risk relative to each control. Adding routing to output calibration reduces risk by 0.85\%. The 95\% CI is 0.26\% to 1.52\%. The intervals for alternative channel choices and for omitting response reconstruction include zero, so these comparisons do not establish a separate benefit for either design choice.
 
 \input{tables/art_table_supp_routing_fidelity.tex}
 
@@ -308,15 +309,30 @@ Table~\ref{tab:supp_routing_fidelity}(a) reports routing errors for 1,082 backbo
 
 Parameter counts include the horizon-specific linear output layer. Operation estimates cover dense layers, convolutions, recurrent layers, and residual projections, counting one multiply--add as two operations while excluding bias additions and elementwise activations.
 
-Figure~\ref{fig:figS3} reports single-window inference latency for the 19 unmodified candidate models. On the logarithmic axes, symbols mark medians and lines extend to the 95th percentile.
+Figure~\ref{fig:figS3} shows inference latency per window for all 19 unmodified models. Symbols mark medians and lines extend to the 95th percentile on logarithmic axes.
 
-Table 3 of the main article measures wall time from a prepared prefix to a selected model and then to the fitted output layer using the original 2,945 configurations for every selector. For one-step tasks, we selected representative validation windows and computed their weights before timing began. We use 24 additional Bitbrains VMs, each with two horizons, two support sizes, and three budgets. Each process uses one CPU thread. The separate Zero-step-Val timing run uses all validation windows on the same tasks. The Bitbrains accuracy benchmark uses 256 windows for this baseline. Full-Val fine-tunes each candidate once. Four-step selection verifies the three shortlisted candidates. Structure-preserving adaptation starts from the selected source weights and uses its own learning rate of 0.02. We pair times by task and resample whole VMs in 4,000 draws.
+For Table~3 of the main article, we timed selection and final adaptation separately on 24 additional Bitbrains VMs (two horizons, two support sizes, and three budgets per VM). Timing started after prefix preparation and, for one-step tasks, representative window selection and weighting. Each process used one CPU thread. The separate Zero-step-Val run used all validation windows, compared with 256 in the Bitbrains accuracy benchmark. Full-Val fine-tuned each candidate once. Four-step selection verified the top three. All selectors used the original 2,945 configurations for final adaptation from source weights at a learning rate of 0.02. We paired times by task and resampled whole VMs in 4,000 draws.
 
 \begin{center}\begin{minipage}{0.81\linewidth}\centering\includegraphics[width=\linewidth]{figures/figS3.pdf}\captionof{figure}{Inference latency of the retained candidate models.}\label{fig:figS3}\end{minipage}\end{center}
 
 \FloatBarrier
+\section{Multi-metric evaluation across budgets and timing}
+Bitbrains E forecasts combine CPU utilization, received network throughput (NetRx), and transmitted network throughput (NetTx), giving $H=3$ outputs at one step and $H=12$ at four steps. Both horizons use the inputs, scaling, task windows, source training, A39 baseline, budgets, and adaptation settings of Sections~S1--S3. Of 19 candidates, 10, 17, and 19 meet the tight, medium, and loose limits, respectively.
+
+The directional probe shortlists three candidates for verification. Structure-preserving adaptation (SPA) uses each metric's causal averages over 1, 5, 20, and 96 records. It compares the original backbone with three variants routing current CPU, NetRx, or NetTx through one channel (columns 3, 8, and 9, respectively, indexed from zero). In Table~\ref{tab:supp_multimetric_3budgets}, Zero-step-Val and Full-Val use standard fine-tuning unless marked with SPA.
+
+\input{tables/art_table_supp_multimetric_3budgets.tex}
+\FloatBarrier
+
+MSA-DTI preserved both resource counts in all 360 deployments. Its choices matched Full-Val in 357 cases (177 of 180 at $H=3$ and 180 of 180 at $H=12$). Of 229 deployments with routing, 114 used NetRx, 59 used NetTx, and 56 used CPU.
+
+Table~\ref{tab:supp_multimetric_timing} compares 288 paired runs on 24 timing VMs with identical multi-metric SPA. We ran 16 workers on 32 logical CPUs, one thread per worker, and used 4,000 bootstrap draws clustered by VM. MSA-DTI was faster in all 288 comparisons with Full-Val. Mean selection time fell by 44.19\% (95\% CI 40.99\% to 47.75\%). The table gives total time savings and confidence intervals by budget and overall.
+
+\input{tables/art_table_supp_multimetric_timing.tex}
+
+\FloatBarrier
 \section{Additional selector comparisons on UFCG}
-Across 144 UFCG deployments on 12 projects, all seven selectors yield higher risk than Standalone-CPU ($0.8325$) with standard fine-tuning and lower risk with structure-preserving adaptation (Table~\ref{tab:supp_ufcg_selectors}). The relative reductions range from 16.5\% to 24.4\%.
+On UFCG, MSA-DTI matched Full-Val in all 72 four-step deployments. Across 144 deployments on 12 projects, all seven selectors yielded higher risk than Standalone-CPU ($0.8325$) with standard fine-tuning and lower risk with SPA (Table~\ref{tab:supp_ufcg_selectors}). Switching from standard fine-tuning to SPA reduced risk by 16.5\% to 24.4\%.
 \input{tables/art_table_supp_ufcg_selectors.tex}
 \section*{Data availability}
 The MSA-DTI v1.4.1 release provides the archived manuscript, supplementary material, code, adopted experimental records, reduced-enumeration verification, and paired replay for Section S5.

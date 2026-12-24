@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\supptablefont
+\setlength{\tabcolsep}{4.0pt}
+\caption{Single-thread CPU instantiation time for multi-metric forecasting on 24 Bitbrains VMs.}
+\label{tab:supp_multimetric_timing}
+\begin{tabular}{l rrr rrr r}
+\toprule
+& \multicolumn{3}{c}{Selection (s)} & \multicolumn{3}{c}{Selection and adaptation (s)} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Budget & Zero-step & Full-Val & MSA-DTI & Zero-step & Full-Val & MSA-DTI & Saving (95\% CI) \\
+\midrule
+Tight & 0.832 & 8.559 & 5.756 & 3.002 & 10.969 & 8.176 & 25.47\% [22.02, 29.57] \\
+Medium & 1.391 & 13.830 & 7.355 & 3.759 & 16.373 & 9.908 & 39.48\% [36.22, 43.26] \\
+Loose & 1.562 & 14.535 & 7.497 & 3.882 & 17.109 & 10.058 & 41.22\% [37.77, 45.17] \\
+\midrule
+Overall & 1.262 & 12.308 & 6.869 & 3.547 & 14.817 & 9.381 & 36.69\% [33.47, 40.46] \\
+\bottomrule
+\end{tabular}
+\end{table}

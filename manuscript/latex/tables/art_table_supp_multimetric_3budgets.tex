@@ -1,0 +1,44 @@
+\begin{table}[!htbp]
+\centering
+\supptablefont
+\setlength{\tabcolsep}{3.4pt}
+\caption{Multi-metric performance across budgets on Bitbrains E ($H\in\{3,12\}$, errors $\times 10^{-3}$).}
+\label{tab:supp_multimetric_3budgets}
+\begin{tabular}{l c rrrr rrr}
+\toprule
+& & \multicolumn{4}{c}{Aggregate multi-metric errors} & \multicolumn{3}{c}{Per-metric MSE} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-9}
+Method & Feas. & MSE & MAE & Worst-10\% & CVaR-10\% & CPU & NetRx & NetTx \\
+\midrule
+\multicolumn{9}{l}{\textbf{Tight Budget ($\le 1.5\times 10^6$ Ops, $\le 3\times 10^4$ Params, 10 feasible)}} \\
+\midrule
+PT-FT & 0/120 & N/F & N/F & N/F & N/F & N/F & N/F & N/F \\
+Zero-step-Val & 120/120 & 11.481 & 43.639 & 65.365 & 53.037 & 4.972 & 15.385 & 14.087 \\
+Full-Val & 120/120 & 10.906 & 40.697 & 64.030 & 52.868 & 4.797 & 14.867 & 13.055 \\
+Standalone-Multi & 120/120 & 8.961 & \textbf{27.402} & 59.799 & 51.084 & 4.634 & 13.213 & 9.036 \\
+Zero-step-Val + SPA & 120/120 & 8.534 & 28.619 & 57.316 & \textbf{47.132} & 3.973 & 12.751 & 8.878 \\
+Full-Val + SPA & 120/120 & \textbf{8.478} & 28.374 & \textbf{56.929} & \textbf{47.132} & \textbf{3.939} & \textbf{12.717} & \textbf{8.777} \\
+\textbf{MSA-DTI (Ours)} & \textbf{120/120} & \textbf{8.478} & 28.374 & \textbf{56.929} & \textbf{47.132} & \textbf{3.939} & \textbf{12.717} & \textbf{8.777} \\
+\midrule
+\multicolumn{9}{l}{\textbf{Medium Budget ($\le 5.0\times 10^6$ Ops, $\le 10^5$ Params, 17 feasible)}} \\
+\midrule
+PT-FT & 120/120 & 12.283 & 45.346 & 68.354 & 58.562 & 5.261 & 15.778 & 15.810 \\
+Zero-step-Val & 120/120 & 11.089 & 41.933 & 64.026 & 52.327 & 4.838 & 15.333 & 13.097 \\
+Full-Val & 120/120 & 10.506 & 39.532 & 62.733 & 52.327 & 4.928 & 14.991 & 11.599 \\
+Standalone-Multi & 120/120 & 8.961 & \textbf{27.402} & 59.799 & 51.084 & 4.634 & 13.213 & 9.036 \\
+Zero-step-Val + SPA & 120/120 & 21.662 & 30.500 & 189.142 & 173.399 & 4.028 & 18.625 & 42.332 \\
+Full-Val + SPA & 120/120 & \textbf{8.467} & 28.199 & \textbf{57.043} & \textbf{47.016} & \textbf{3.901} & \textbf{12.788} & \textbf{8.714} \\
+\textbf{MSA-DTI (Ours)} & \textbf{120/120} & \textbf{8.467} & 28.199 & \textbf{57.043} & \textbf{47.016} & \textbf{3.901} & \textbf{12.788} & \textbf{8.714} \\
+\midrule
+\multicolumn{9}{l}{\textbf{Loose Budget ($\le 20\times 10^6$ Ops, $\le 5\times 10^5$ Params, 19 feasible)}} \\
+\midrule
+PT-FT & 120/120 & 12.283 & 45.346 & 68.354 & 58.562 & 5.261 & 15.778 & 15.810 \\
+Zero-step-Val & 120/120 & 11.088 & 41.922 & 64.017 & 52.327 & 4.837 & 15.332 & 13.094 \\
+Full-Val & 120/120 & 10.431 & 39.221 & 62.574 & 51.999 & 4.863 & 14.904 & 11.527 \\
+Standalone-Multi & 120/120 & 8.961 & \textbf{27.402} & 59.799 & 51.084 & 4.634 & 13.213 & 9.036 \\
+Zero-step-Val + SPA & 120/120 & 21.662 & 30.499 & 189.143 & 173.399 & 4.028 & 18.625 & 42.333 \\
+Full-Val + SPA & 120/120 & \textbf{8.455} & 28.269 & \textbf{56.828} & \textbf{46.886} & \textbf{3.908} & \textbf{12.779} & \textbf{8.678} \\
+\textbf{MSA-DTI (Ours)} & \textbf{120/120} & \textbf{8.455} & 28.269 & \textbf{56.828} & \textbf{46.886} & \textbf{3.908} & \textbf{12.779} & \textbf{8.678} \\
+\bottomrule
+\end{tabular}
+\end{table}

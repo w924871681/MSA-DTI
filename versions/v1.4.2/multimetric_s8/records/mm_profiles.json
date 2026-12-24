@@ -1,0 +1,246 @@
+{
+  "3": {
+    "0": {
+      "parameters": 77987,
+      "operations": 155840,
+      "family": "MLP",
+      "sha256": "16e4a68f3e9d744ec8d03ab9251f785ff05b6c6dc1a4945fc2dc0e408b245888"
+    },
+    "6": {
+      "parameters": 79043,
+      "operations": 157888,
+      "family": "MLP",
+      "sha256": "ca91ee5cbb97e28578356e94b8613a658af1021bc9f583fc9c9f115b1e631048"
+    },
+    "8": {
+      "parameters": 162179,
+      "operations": 323968,
+      "family": "MLP",
+      "sha256": "91d06725e34ccfc45ed34bc7eebd62043d0d5cc972818353473c4d143c629d43"
+    },
+    "13": {
+      "parameters": 80099,
+      "operations": 159936,
+      "family": "MLP",
+      "sha256": "21056e44c56f67d4ac054ec8a5e963b98a741704cba661d46b812baad69d1c68"
+    },
+    "27": {
+      "parameters": 12675,
+      "operations": 2384064,
+      "family": "TCN",
+      "sha256": "6930be360e1711ce78ffa97bf081391b18b370d73eae328e45b47b47d2ea6678"
+    },
+    "31": {
+      "parameters": 1843,
+      "operations": 337968,
+      "family": "TCN",
+      "sha256": "3fd577a389205b1dda4269f98f5b67217e2b991406f3edae17cbbb54524682d9"
+    },
+    "32": {
+      "parameters": 2883,
+      "operations": 537648,
+      "family": "TCN",
+      "sha256": "71d472217975ca2b9a96a80bd368f2cfd53b8446206d062ff004e87646f23442"
+    },
+    "35": {
+      "parameters": 5603,
+      "operations": 1044576,
+      "family": "TCN",
+      "sha256": "3a127df263c54c9bad0cc20f934435da60e6c5108b1cdfed70a1238007b600ee"
+    },
+    "39": {
+      "parameters": 18883,
+      "operations": 3563712,
+      "family": "TCN",
+      "sha256": "9dceff8421908bf9a5d7f7c9ce0f672300187d4f3f7fd99c0dc7882e9b9ea441"
+    },
+    "40": {
+      "parameters": 30723,
+      "operations": 5836992,
+      "family": "TCN",
+      "sha256": "65cbd7d0799b492b7d33998718f2dde2a229b69f19074b178831d1e2e73317f8"
+    },
+    "45": {
+      "parameters": 3539,
+      "operations": 660528,
+      "family": "TCN",
+      "sha256": "bb6dc500442d0e7430714206e6f6a6a212726469ae3b95b3031cf5940205f104"
+    },
+    "46": {
+      "parameters": 7171,
+      "operations": 1339488,
+      "family": "TCN",
+      "sha256": "47621d0c5a05452be2f6f0546a30935fb3f589112419ed30b7ed938f5545d71f"
+    },
+    "47": {
+      "parameters": 7171,
+      "operations": 1339488,
+      "family": "TCN",
+      "sha256": "389ea17ccae8a281bbdb160d6693ffff39dc42f8d490a2b8fc6cb609153a2425"
+    },
+    "50": {
+      "parameters": 25091,
+      "operations": 4743360,
+      "family": "TCN",
+      "sha256": "dd4fcc0501f4ff77f3f8d3bc00c5ea6b48337ce47125257db91285ced0f154c6"
+    },
+    "54": {
+      "parameters": 2115,
+      "operations": 377952,
+      "family": "GRU",
+      "sha256": "7c5156190fe76d417a4eea491f3a2bb245a45ca2981c2f22fe66ba20f94b7109"
+    },
+    "55": {
+      "parameters": 2115,
+      "operations": 377952,
+      "family": "GRU",
+      "sha256": "77c0f4fdcdab2b4b2dfbbbb1d90e9fa2504257b5dc26d582338939e4b72c1717"
+    },
+    "57": {
+      "parameters": 5763,
+      "operations": 1050816,
+      "family": "GRU",
+      "sha256": "0b5b99eaf859cb2beafa369054bec94359adc546d21e39852a6593c8e9cadd5c"
+    },
+    "58": {
+      "parameters": 17667,
+      "operations": 3281280,
+      "family": "GRU",
+      "sha256": "19d42df7b1662a1b07ba064e91dfebd9db3f98e3741ec83701d2e0de7065084f"
+    },
+    "61": {
+      "parameters": 3747,
+      "operations": 672864,
+      "family": "GRU",
+      "sha256": "d35f84c41be3a014bb93fbcce9dd9c0b292785b7b44bc0f8a767e75cc8ece2b8"
+    },
+    "63": {
+      "parameters": 12099,
+      "operations": 2230464,
+      "family": "GRU",
+      "sha256": "e5a84f624dcfaf2e32dffa9752f855fe63481eebc0c30ebd4638c5152a9297df"
+    }
+  },
+  "12": {
+    "0": {
+      "parameters": 78284,
+      "operations": 156416,
+      "family": "MLP",
+      "sha256": "dc2a18b2e600f30065b82043c4ec06c47fcafb9463a36d70c9cceefc24e1ded5"
+    },
+    "6": {
+      "parameters": 79340,
+      "operations": 158464,
+      "family": "MLP",
+      "sha256": "75fe98f0f54e1c76d40b02c74aae864b16515e9ed18e0583e5ed45331b53dd55"
+    },
+    "8": {
+      "parameters": 162764,
+      "operations": 325120,
+      "family": "MLP",
+      "sha256": "0b72c81706a4035f6b2ec364841d665bc8f41ff06b9ec5aaaa2fc44cccfbf503"
+    },
+    "13": {
+      "parameters": 80396,
+      "operations": 160512,
+      "family": "MLP",
+      "sha256": "ae9cd92c91b8bcbe58039c29e9a4538e16eabce1a55681fa7508b5cdd9e97bac"
+    },
+    "27": {
+      "parameters": 12972,
+      "operations": 2384640,
+      "family": "TCN",
+      "sha256": "9ef0f575f2ac3ea9d364a9538e5dca39e41c88dad8a9b362080fa962acdf47b2"
+    },
+    "31": {
+      "parameters": 1924,
+      "operations": 338112,
+      "family": "TCN",
+      "sha256": "cacc91729af81f7c9d40691ca9108f02bcb917d64bc64eb84739ff2476ca68ea"
+    },
+    "32": {
+      "parameters": 2964,
+      "operations": 537792,
+      "family": "TCN",
+      "sha256": "bf794bd86d7c24790775fab040e3b1cf498da9598593747d8e35da4b9c061eea"
+    },
+    "35": {
+      "parameters": 5756,
+      "operations": 1044864,
+      "family": "TCN",
+      "sha256": "b954a92fa393db485d984de70fe992f039000a537e39bbece4ec171bacb32a88"
+    },
+    "39": {
+      "parameters": 19180,
+      "operations": 3564288,
+      "family": "TCN",
+      "sha256": "6040d52a815ddef565319f6901ff18d0c24e6674d884c377959290e416f9269e"
+    },
+    "40": {
+      "parameters": 31020,
+      "operations": 5837568,
+      "family": "TCN",
+      "sha256": "93400c16ae51e3e5db64b108fafa951cb7292c460b8ca97a74b86acf300576ff"
+    },
+    "45": {
+      "parameters": 3620,
+      "operations": 660672,
+      "family": "TCN",
+      "sha256": "da472a1b351c539349f976ae3c8ec3959b3dbc37dab0aa181a5c7aa51b1ed1f9"
+    },
+    "46": {
+      "parameters": 7324,
+      "operations": 1339776,
+      "family": "TCN",
+      "sha256": "ce04e6fec621d602fd304c83daa1514a22cebe63212aa36493ca29782bf9892a"
+    },
+    "47": {
+      "parameters": 7324,
+      "operations": 1339776,
+      "family": "TCN",
+      "sha256": "f88e2f822c45ad530d4d34fdf7eeaf8812fa07b84907c887300982e28ed38319"
+    },
+    "50": {
+      "parameters": 25388,
+      "operations": 4743936,
+      "family": "TCN",
+      "sha256": "7087343445192a94d624e87d492381a11124d751aabbf4a74dacdbff2a8b1a57"
+    },
+    "54": {
+      "parameters": 2268,
+      "operations": 378240,
+      "family": "GRU",
+      "sha256": "c0d2b53011a01fb17014d6efac312aace420829d2b296e0ab3d79dda5008aac2"
+    },
+    "55": {
+      "parameters": 2268,
+      "operations": 378240,
+      "family": "GRU",
+      "sha256": "942f3b518b836b0894568cd806f211e172317b6f35a2781a84982512cf0db7d6"
+    },
+    "57": {
+      "parameters": 6060,
+      "operations": 1051392,
+      "family": "GRU",
+      "sha256": "5a29a5ebb1cae62819e55d66659c42c101cf8f00ad1a7a574847213a190f2ab7"
+    },
+    "58": {
+      "parameters": 18252,
+      "operations": 3282432,
+      "family": "GRU",
+      "sha256": "f26579c1f5be32ceab6086624e5c059efd03414cb411dd917f3aff8063e32bb6"
+    },
+    "61": {
+      "parameters": 3900,
+      "operations": 673152,
+      "family": "GRU",
+      "sha256": "b8e931de50735332f723f8d56691a4a5d87d91338788c4d98abc70eb2f970d31"
+    },
+    "63": {
+      "parameters": 12396,
+      "operations": 2231040,
+      "family": "GRU",
+      "sha256": "5e88941dcdefa2b60f06f3a5abd46d48571edcd6a3ea549474e99c99ee0b1350"
+    }
+  }
+}
